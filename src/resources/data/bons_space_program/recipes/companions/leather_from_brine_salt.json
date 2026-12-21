@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:rotten_flesh"
+    },
+    {
+      "item": "bons_space_program:brine_salt"
+    }
+  ],
+  "result": {
+    "item": "minecraft:leather"
+  }
+}

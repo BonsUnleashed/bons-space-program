@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "ad_astra"
+    }
+  ],
+  "pattern": [
+    "PFP",
+    "GTG",
+    "PCP"
+  ],
+  "key": {
+    "P": {
+      "tag": "ad_astra:steel_plates"
+    },
+    "F": {
+      "item": "ad_astra:fan"
+    },
+    "G": {
+      "item": "ad_astra:gas_tank"
+    },
+    "T": {
+      "item": "ad_astra:steel_tank"
+    },
+    "C": {
+      "item": "ad_astra:etrionic_capacitor"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:gas_scoop"
+  }
+}

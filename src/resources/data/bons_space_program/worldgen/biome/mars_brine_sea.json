@@ -1,0 +1,64 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.9,
+  "downfall": 0.0,
+  "effects": {
+    "fog_color": 2046528,
+    "sky_color": 15117444,
+    "water_color": 2976362,
+    "water_fog_color": 992810,
+    "mood_sound": {
+      "block_search_extent": 8,
+      "offset": 2.0,
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000
+    },
+    "music": {
+      "sound": "minecraft:music.nether.soul_sand_valley",
+      "min_delay": 12000,
+      "max_delay": 24000,
+      "replace_current_music": false
+    }
+  },
+  "spawners": {
+    "monster": [],
+    "creature": [],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {
+    "air": [
+      "bons_space_program:planet_caves",
+      "bons_space_program:planet_caves_deep",
+      "bons_space_program:lava_tubes",
+      "bons_space_program:planet_canyon"
+    ]
+  },
+  "features": [
+    [],
+    [
+      "bons_space_program:mars_hollows_brine_lake"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "bons_space_program:mars_hollows_lichen",
+      "bons_space_program:mars_hollows_salt_pillar"
+    ],
+    [
+      "bons_space_program:mars_hollows_brine_spring"
+    ],
+    [
+      "bons_space_program:mars_hollows_brine_glow"
+    ],
+    []
+  ]
+}

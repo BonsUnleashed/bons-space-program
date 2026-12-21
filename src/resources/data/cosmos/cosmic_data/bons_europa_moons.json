@@ -1,0 +1,35 @@
+{
+  "attached_dimention_id": "cosmos:europa_lands",
+  "sky_data": {
+    "io": {
+      "type": "object",
+      "texture_id": "bons/io",
+      "object_yaw": 15,
+      "object_pitch": 20,
+      "object_roll": 10,
+      "yaw": -40,
+      "pitch": 15,
+      "roll": 100,
+      "yaw_speed": 0,
+      "pitch_speed": 0,
+      "roll_speed": 1.4,
+      "scale": 0.016,
+      "fade": "night"
+    },
+    "ganymede": {
+      "type": "object",
+      "texture_id": "bons/ganymede",
+      "object_yaw": 15,
+      "object_pitch": 20,
+      "object_roll": 10,
+      "yaw": 50,
+      "pitch": 20,
+      "roll": 230,
+      "yaw_speed": 0,
+      "pitch_speed": 0,
+      "roll_speed": 0.6,
+      "scale": 0.011,
+      "fade": "night"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "bons_space_program:configured_spawns",
+  "biomes": "#bons_space_program:ocean_floor",
+  "entity": "bons_space_program:ventcrawler",
+  "weight_key": "ventcrawler_floor",
+  "min_count": 1,
+  "max_count": 2
+}

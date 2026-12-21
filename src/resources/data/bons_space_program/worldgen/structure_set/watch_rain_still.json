@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "bons_space_program:watch_rain_still",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 52,
+    "separation": 20,
+    "salt": 136153673
+  }
+}

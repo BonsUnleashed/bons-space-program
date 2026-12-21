@@ -1,0 +1,73 @@
+{
+  "template": "ad_astra:dungeon/moon/meet",
+  "from_module": "planetlife",
+  "block_entities": [
+    {
+      "pos": [
+        12,
+        1,
+        13
+      ],
+      "nbt": "{back_text:{filtered_messages:[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"],has_glowing_text:0b,color:\"black\",messages:[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]},GlowingText:0b,Color:\"black\",Text4:\"{\\\"text\\\":\\\"\\\"}\",Text3:\"{\\\"text\\\":\\\"\\\"}\",Text2:\"{\\\"text\\\":\\\"\\\"}\",Text1:\"{\\\"text\\\":\\\"\\\"}\",front_text:{filtered_messages:[\"{\\\"text\\\":\\\"Seat of the\\\"}\",\"{\\\"text\\\":\\\"First Elder\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"],has_glowing_text:0b,color:\"black\",messages:[\"{\\\"text\\\":\\\"Seat of the\\\"}\",\"{\\\"text\\\":\\\"First Elder\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]},is_waxed:1b}"
+    },
+    {
+      "pos": [
+        12,
+        1,
+        15
+      ],
+      "nbt": "{back_text:{filtered_messages:[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"],has_glowing_text:0b,color:\"black\",messages:[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]},GlowingText:0b,Color:\"black\",Text4:\"{\\\"text\\\":\\\"\\\"}\",Text3:\"{\\\"text\\\":\\\"\\\"}\",Text2:\"{\\\"text\\\":\\\"\\\"}\",Text1:\"{\\\"text\\\":\\\"\\\"}\",front_text:{filtered_messages:[\"{\\\"text\\\":\\\"Seat of the\\\"}\",\"{\\\"text\\\":\\\"Desh Smith\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"],has_glowing_text:0b,color:\"black\",messages:[\"{\\\"text\\\":\\\"Seat of the\\\"}\",\"{\\\"text\\\":\\\"Desh Smith\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]},is_waxed:1b}"
+    },
+    {
+      "pos": [
+        12,
+        1,
+        17
+      ],
+      "nbt": "{back_text:{filtered_messages:[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"],has_glowing_text:0b,color:\"black\",messages:[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]},GlowingText:0b,Color:\"black\",Text4:\"{\\\"text\\\":\\\"\\\"}\",Text3:\"{\\\"text\\\":\\\"\\\"}\",Text2:\"{\\\"text\\\":\\\"\\\"}\",Text1:\"{\\\"text\\\":\\\"\\\"}\",front_text:{filtered_messages:[\"{\\\"text\\\":\\\"Seat of the\\\"}\",\"{\\\"text\\\":\\\"Ice Keeper\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"],has_glowing_text:0b,color:\"black\",messages:[\"{\\\"text\\\":\\\"Seat of the\\\"}\",\"{\\\"text\\\":\\\"Ice Keeper\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]},is_waxed:1b}"
+    },
+    {
+      "pos": [
+        16,
+        1,
+        9
+      ],
+      "nbt": "{back_text:{filtered_messages:[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"],has_glowing_text:0b,color:\"black\",messages:[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]},GlowingText:0b,Color:\"black\",Text4:\"{\\\"text\\\":\\\"\\\"}\",Text3:\"{\\\"text\\\":\\\"\\\"}\",Text2:\"{\\\"text\\\":\\\"\\\"}\",Text1:\"{\\\"text\\\":\\\"\\\"}\",front_text:{filtered_messages:[\"{\\\"text\\\":\\\"High Council\\\"}\",\"{\\\"text\\\":\\\"of the Moon\\\"}\",\"{\\\"text\\\":\\\"speak in turn\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"],has_glowing_text:0b,color:\"black\",messages:[\"{\\\"text\\\":\\\"High Council\\\"}\",\"{\\\"text\\\":\\\"of the Moon\\\"}\",\"{\\\"text\\\":\\\"speak in turn\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]},is_waxed:1b}"
+    },
+    {
+      "pos": [
+        16,
+        1,
+        21
+      ],
+      "nbt": "{back_text:{filtered_messages:[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"],has_glowing_text:0b,color:\"black\",messages:[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]},GlowingText:0b,Color:\"black\",Text4:\"{\\\"text\\\":\\\"\\\"}\",Text3:\"{\\\"text\\\":\\\"\\\"}\",Text2:\"{\\\"text\\\":\\\"\\\"}\",Text1:\"{\\\"text\\\":\\\"\\\"}\",front_text:{filtered_messages:[\"{\\\"text\\\":\\\"Guests sit\\\"}\",\"{\\\"text\\\":\\\"here and\\\"}\",\"{\\\"text\\\":\\\"listen\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"],has_glowing_text:0b,color:\"black\",messages:[\"{\\\"text\\\":\\\"Guests sit\\\"}\",\"{\\\"text\\\":\\\"here and\\\"}\",\"{\\\"text\\\":\\\"listen\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]},is_waxed:1b}"
+    },
+    {
+      "pos": [
+        20,
+        1,
+        13
+      ],
+      "nbt": "{back_text:{filtered_messages:[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"],has_glowing_text:0b,color:\"black\",messages:[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]},GlowingText:0b,Color:\"black\",Text4:\"{\\\"text\\\":\\\"\\\"}\",Text3:\"{\\\"text\\\":\\\"\\\"}\",Text2:\"{\\\"text\\\":\\\"\\\"}\",Text1:\"{\\\"text\\\":\\\"\\\"}\",front_text:{filtered_messages:[\"{\\\"text\\\":\\\"Seat of the\\\"}\",\"{\\\"text\\\":\\\"Star Reader\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"],has_glowing_text:0b,color:\"black\",messages:[\"{\\\"text\\\":\\\"Seat of the\\\"}\",\"{\\\"text\\\":\\\"Star Reader\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]},is_waxed:1b}"
+    },
+    {
+      "pos": [
+        20,
+        1,
+        15
+      ],
+      "nbt": "{back_text:{filtered_messages:[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"],has_glowing_text:0b,color:\"black\",messages:[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]},GlowingText:0b,Color:\"black\",Text4:\"{\\\"text\\\":\\\"\\\"}\",Text3:\"{\\\"text\\\":\\\"\\\"}\",Text2:\"{\\\"text\\\":\\\"\\\"}\",Text1:\"{\\\"text\\\":\\\"\\\"}\",front_text:{filtered_messages:[\"{\\\"text\\\":\\\"Seat of the\\\"}\",\"{\\\"text\\\":\\\"Cheese Warden\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"],has_glowing_text:0b,color:\"black\",messages:[\"{\\\"text\\\":\\\"Seat of the\\\"}\",\"{\\\"text\\\":\\\"Cheese Warden\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]},is_waxed:1b}"
+    },
+    {
+      "pos": [
+        20,
+        1,
+        17
+      ],
+      "nbt": "{back_text:{filtered_messages:[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"],has_glowing_text:0b,color:\"black\",messages:[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]},GlowingText:0b,Color:\"black\",Text4:\"{\\\"text\\\":\\\"\\\"}\",Text3:\"{\\\"text\\\":\\\"\\\"}\",Text2:\"{\\\"text\\\":\\\"\\\"}\",Text1:\"{\\\"text\\\":\\\"\\\"}\",front_text:{filtered_messages:[\"{\\\"text\\\":\\\"Seat left\\\"}\",\"{\\\"text\\\":\\\"empty since\\\"}\",\"{\\\"text\\\":\\\"the sickness\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"],has_glowing_text:0b,color:\"black\",messages:[\"{\\\"text\\\":\\\"Seat left\\\"}\",\"{\\\"text\\\":\\\"empty since\\\"}\",\"{\\\"text\\\":\\\"the sickness\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]},is_waxed:1b}"
+    }
+  ],
+  "entities": [],
+  "placed_entities": [],
+  "attachments": []
+}

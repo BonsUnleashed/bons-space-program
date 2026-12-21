@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "P P",
+    "P P"
+  ],
+  "key": {
+    "P": {
+      "item": "cosmos:steel_plate"
+    }
+  },
+  "result": {
+    "item": "cosmos:steel_suit_leggings",
+    "count": 1
+  }
+}

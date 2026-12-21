@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:mul",
+    "argument1": 0.2,
+    "argument2": "bons_space_program:j1407b/band"
+  }
+}

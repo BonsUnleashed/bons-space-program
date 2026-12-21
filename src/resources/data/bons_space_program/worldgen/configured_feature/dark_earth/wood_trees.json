@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "features": [
+      {
+        "feature": {
+          "feature": "bons_space_program:dark_earth/elder_lantern",
+          "placement": [
+            {
+              "type": "minecraft:block_predicate_filter",
+              "predicate": {
+                "type": "minecraft:would_survive",
+                "state": {
+                  "Name": "minecraft:dark_oak_sapling"
+                }
+              }
+            }
+          ]
+        },
+        "chance": 0.14
+      }
+    ],
+    "default": {
+      "feature": "bons_space_program:dark_earth/lantern_tree",
+      "placement": [
+        {
+          "type": "minecraft:block_predicate_filter",
+          "predicate": {
+            "type": "minecraft:would_survive",
+            "state": {
+              "Name": "minecraft:dark_oak_sapling"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

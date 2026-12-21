@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:add",
+  "argument1": {
+    "type": "bons_space_program:crater_field",
+    "seed_noise": "bons_space_program:landform_seed",
+    "salt": 7151,
+    "cell": 110.0,
+    "density": 0.7,
+    "radius_min": 14.0,
+    "radius_max": 30.0,
+    "size_exponent": 1.6,
+    "jitter": 1.0,
+    "search": 1,
+    "output": "distance",
+    "profile": {
+      "reach": 1.5
+    }
+  },
+  "argument2": {
+    "type": "minecraft:mul",
+    "argument1": 0.12,
+    "argument2": {
+      "type": "minecraft:noise",
+      "noise": "bons_space_program:s7/saturn/skylight_warp",
+      "xz_scale": 1.0,
+      "y_scale": 0.0
+    }
+  }
+}

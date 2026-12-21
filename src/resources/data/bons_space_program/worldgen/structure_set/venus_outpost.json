@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "bons_space_program:venus_outpost",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 178,
+    "separation": 71,
+    "salt": 1621133192
+  }
+}

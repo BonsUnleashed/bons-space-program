@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TNT",
+    "GBG",
+    "TCT"
+  ],
+  "key": {
+    "T": {
+      "tag": "forge:plates/titanium"
+    },
+    "N": {
+      "item": "ad_astra:steel_engine"
+    },
+    "G": {
+      "item": "ad_astra:gas_tank"
+    },
+    "B": {
+      "item": "minecraft:iron_block"
+    },
+    "C": {
+      "item": "ad_astra:etrionic_capacitor"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:powerful_thruster_block"
+  }
+}

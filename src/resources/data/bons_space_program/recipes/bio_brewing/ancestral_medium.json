@@ -1,0 +1,29 @@
+{
+  "type": "biomancy:bio_brewing",
+  "reactant": {
+    "item": "biomancy:exotic_compound"
+  },
+  "ingredients": [
+    {
+      "item": "bons_space_program:cinder_culture"
+    },
+    {
+      "item": "bons_space_program:pelagic_culture"
+    },
+    {
+      "item": "bons_space_program:aetheric_culture"
+    }
+  ],
+  "nutrientsCost": 12,
+  "processingTime": 300,
+  "result": {
+    "item": "bons_space_program:ancestral_medium",
+    "count": 3
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "biomancy"
+    }
+  ]
+}

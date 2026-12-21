@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "pattern": [
+    "SCS",
+    "AHA",
+    "SFS"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:plates/steel"
+    },
+    "C": {
+      "tag": "forge:circuits/basic"
+    },
+    "A": {
+      "tag": "forge:circuits/advanced"
+    },
+    "H": {
+      "item": "mekanism:fuelwood_heater"
+    },
+    "F": {
+      "item": "cosmos:steel_fueltank"
+    }
+  },
+  "result": {
+    "item": "cosmos:steelengine"
+  }
+}

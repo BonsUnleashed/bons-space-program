@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "bons_space_program:glacio_outpost",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 171,
+    "separation": 68,
+    "salt": 1311931535
+  }
+}

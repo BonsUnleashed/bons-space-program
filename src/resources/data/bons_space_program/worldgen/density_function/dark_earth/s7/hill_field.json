@@ -1,0 +1,68 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:mul",
+    "argument1": {
+      "type": "minecraft:mul",
+      "argument1": {
+        "type": "minecraft:add",
+        "argument1": 7.0,
+        "argument2": {
+          "type": "minecraft:mul",
+          "argument1": 10.0,
+          "argument2": {
+            "type": "minecraft:clamp",
+            "input": {
+              "type": "minecraft:add",
+              "argument1": {
+                "type": "minecraft:mul",
+                "argument1": 2.2222222222222223,
+                "argument2": "bons_space_program:dark_earth/vegetation"
+              },
+              "argument2": -0.0
+            },
+            "min": 0.0,
+            "max": 1.0
+          }
+        }
+      },
+      "argument2": {
+        "type": "minecraft:mul",
+        "argument1": {
+          "type": "minecraft:clamp",
+          "input": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:mul",
+              "argument1": 2.0,
+              "argument2": "bons_space_program:dark_earth/s7/eye_d"
+            },
+            "argument2": -2.5
+          },
+          "min": 0.0,
+          "max": 1.0
+        },
+        "argument2": {
+          "type": "minecraft:clamp",
+          "input": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:mul",
+              "argument1": 2.5,
+              "argument2": "bons_space_program:dark_earth/s7/watcher_d"
+            },
+            "argument2": -2.25
+          },
+          "min": 0.0,
+          "max": 1.0
+        }
+      }
+    },
+    "argument2": {
+      "type": "minecraft:noise",
+      "noise": "bons_space_program:dark_earth/hills",
+      "xz_scale": 1.0,
+      "y_scale": 0.0
+    }
+  }
+}

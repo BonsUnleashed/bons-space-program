@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "bons_space_program:watch_glass_belfry",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 51,
+    "separation": 20,
+    "salt": 136154815
+  }
+}

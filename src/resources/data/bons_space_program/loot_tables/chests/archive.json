@@ -1,0 +1,67 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "bons_space_program:archive_fragment",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "bons_space_program:optional/biomancy/exotic_compound",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 2
+            }
+          ],
+          "expand": false
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "bons_space_program:optional/biomancy/exotic_dust",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 6
+            }
+          ],
+          "expand": false
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{title:\"The Helix Field Notes\",author:\"Helix Research\",pages:[\"{\\\"text\\\": \\\"The stones fell separately. Their contents did not. Cinder, Pelagic and Aetheric cultures share the same impossible ancestry.\\\"}\",\"{\\\"text\\\": \\\"Recover sample nodules from small surface meteors or sealed laboratory tanks. The Decomposer separates a viable culture. The Bio-Lab expands it with a sterile carrier, genetic compound and organic compound.\\\"}\",\"{\\\"text\\\": \\\"Cinder uses Flesh Blob essence. Pelagic uses Hungry Flesh Blob essence. Aetheric uses Primordial Flesh Blob essence. The Bio-Forge makes the matrices; the Bio-Injector applies genesis to the matching donor.\\\"}\",\"{\\\"text\\\": \\\"All preparation can be completed in Biomancy. Create and Mekanism are useful alternative processing routes when available.\\\"}\",\"{\\\"text\\\": \\\"Carapace trades speed for armor. Tendon trades health for speed. Vital trades speed for health. Matching specimen parents preserve their strain.\\\"}\",\"{\\\"text\\\": \\\"The receiving station was abandoned first. The nursery was evacuated second. No evacuation was recorded from the biobank. The Sleeping Ark holds the final aerial record.\\\"}\"]}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

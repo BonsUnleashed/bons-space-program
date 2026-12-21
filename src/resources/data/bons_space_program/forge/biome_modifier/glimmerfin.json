@@ -1,0 +1,8 @@
+{
+  "type": "bons_space_program:configured_spawns",
+  "biomes": "#bons_space_program:water_column",
+  "entity": "bons_space_program:glimmerfin",
+  "weight_key": "glimmerfin",
+  "min_count": 5,
+  "max_count": 9
+}

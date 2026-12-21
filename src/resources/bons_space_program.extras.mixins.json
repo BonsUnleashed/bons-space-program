@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "bons.spaceprogram.extras.mixin",
+  "plugin": "bons.spaceprogram.extras.mixin.Plugin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "SinglePoolElementMixin",
+    "WorldGenRegionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

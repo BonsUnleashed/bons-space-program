@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "bons_space_program:ark_memory"
+    },
+    "title": "The Ark Remembers",
+    "description": "Recover a memory of the Sleeping Ark.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "bons_space_program:ark_memory"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "bons_space_program:helix_archive"
+}

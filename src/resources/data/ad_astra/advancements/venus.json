@@ -1,0 +1,45 @@
+{
+  "parent": "ad_astra:tier_3_rocket",
+  "criteria": {
+    "entered_venus": {
+      "conditions": {
+        "to": "ad_astra:venus"
+      },
+      "trigger": "minecraft:changed_dimension"
+    },
+    "entered_venus_cosmic_horizons": {
+      "conditions": {
+        "to": "cosmos:venuslands"
+      },
+      "trigger": "minecraft:changed_dimension"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ad_astra.venus.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "ad_astra:venus_globe"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ad_astra.venus.title"
+    }
+  },
+  "requirements": [
+    [
+      "entered_venus",
+      "entered_venus_cosmic_horizons"
+    ]
+  ],
+  "rewards": {
+    "experience": 200,
+    "loot": [
+      "bons_space_program:rewards/venus_globe"
+    ]
+  },
+  "sends_telemetry_event": true
+}

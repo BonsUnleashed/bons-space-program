@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "bons_space_program:mars_skylight_pits",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:mars_lava_tubes",
+      "required": false
+    }
+  ]
+}

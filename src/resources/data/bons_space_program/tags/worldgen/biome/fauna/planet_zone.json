@@ -1,0 +1,165 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:glacio_ice_peaks",
+      "required": false
+    },
+    {
+      "id": "ad_astra:glacio_snowy_barrens",
+      "required": false
+    },
+    {
+      "id": "ad_astra:infernal_venus_barrens",
+      "required": false
+    },
+    {
+      "id": "ad_astra:martian_canyon_creek",
+      "required": false
+    },
+    {
+      "id": "ad_astra:martian_polar_caps",
+      "required": false
+    },
+    {
+      "id": "ad_astra:martian_wastelands",
+      "required": false
+    },
+    {
+      "id": "ad_astra:mercury_deltas",
+      "required": false
+    },
+    {
+      "id": "ad_astra:venus_wastelands",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:europa_chaos",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:europa_ocean",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:europa_vents",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:lunar_maria",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:mars_aeronos_cathedral",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:mars_brine_sea",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:mars_lava_tubes",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:mars_rift_chasms",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:mars_skylight_pits",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:mars_vent_gardens",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:martian_lowlands",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:meteoric_iron_fields",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:pluto_nitrogen_plains",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:pluto_tholin_highlands",
+      "required": false
+    },
+    {
+      "id": "cosmos:ashed_lands",
+      "required": false
+    },
+    {
+      "id": "cosmos:cobbled_wastelands",
+      "required": false
+    },
+    {
+      "id": "cosmos:earth_moon_land",
+      "required": false
+    },
+    {
+      "id": "cosmos:frostylands",
+      "required": false
+    },
+    {
+      "id": "cosmos:j_1407b_gas_lands",
+      "required": false
+    },
+    {
+      "id": "cosmos:jupiter_gas_lands",
+      "required": false
+    },
+    {
+      "id": "cosmos:martianlands",
+      "required": false
+    },
+    {
+      "id": "cosmos:neptune_gas_lands",
+      "required": false
+    },
+    {
+      "id": "cosmos:nickel_wastelands",
+      "required": false
+    },
+    {
+      "id": "cosmos:nickle_yard",
+      "required": false
+    },
+    {
+      "id": "cosmos:plutolands",
+      "required": false
+    },
+    {
+      "id": "cosmos:saturn_gas_lands",
+      "required": false
+    },
+    {
+      "id": "cosmos:scorching_lands",
+      "required": false
+    },
+    {
+      "id": "cosmos:snowywastelands",
+      "required": false
+    },
+    {
+      "id": "cosmos:space",
+      "required": false
+    },
+    {
+      "id": "cosmos:uranus_gas_lands",
+      "required": false
+    },
+    "bons_space_program:jupiter_belt",
+    "bons_space_program:jupiter_storm",
+    "bons_space_program:saturn_belt",
+    "bons_space_program:saturn_storm",
+    "bons_space_program:uranus_belt",
+    "bons_space_program:neptune_belt",
+    "bons_space_program:neptune_storm",
+    "bons_space_program:j1407b_belt"
+  ]
+}

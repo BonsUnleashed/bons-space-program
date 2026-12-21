@@ -1,0 +1,26 @@
+{
+  "type": "bons_space_program:planet_biome",
+  "biomes": [
+    "cosmos:j_1407b_gas_lands",
+    "bons_space_program:j1407b_belt"
+  ],
+  "effects": {
+    "ambient_sound": {
+      "sound_id": "bons_space_program:ambient.j_1407b.loop"
+    },
+    "mood_sound": {
+      "sound": {
+        "sound_id": "bons_space_program:fauna.j_1407b.crawler"
+      },
+      "tick_delay": 3600,
+      "block_search_extent": 8,
+      "offset": 16.0
+    },
+    "additions_sound": {
+      "sound": {
+        "sound_id": "bons_space_program:ambient.j_1407b.additions"
+      },
+      "tick_chance": 0.003194
+    }
+  }
+}

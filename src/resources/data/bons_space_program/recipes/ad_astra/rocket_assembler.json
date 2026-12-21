@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SCS",
+    "LPL",
+    "SES"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:plates/steel"
+    },
+    "C": {
+      "item": "ad_astra:etrionic_capacitor"
+    },
+    "L": {
+      "item": "ad_astra:steel_cable"
+    },
+    "P": {
+      "item": "ad_astra:launch_pad"
+    },
+    "E": {
+      "item": "ad_astra:engine_frame"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:rocket_assembler"
+  }
+}

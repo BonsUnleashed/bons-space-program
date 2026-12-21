@@ -1,0 +1,44 @@
+{
+    "name": "Saturn",
+    "icon": "bons_space_program:spindrift_spawn_egg",
+    "category": "bons_space_program:wildlife",
+    "sortnum": 14,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Two native animals float over Saturn's cloud decks."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bons_space_program:spindrift_spawn_egg",
+            "title": "Spindrift",
+            "link_recipe": false,
+            "text": "Not one animal but a swarm of glowing motes, afloat in the open air over the decks. It scatters from anything that moves fast within 6 blocks. Larger animals feed on it and do it no harm."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Tame$(), it is a support: an empty hand gives you Resistance for 30 seconds.$(br2)$(l)Taming$(): Aetheric Culture, 3 hearts. Sneak to come close.$(br2)$(l)Leaves$(): Aetheric Aroma Culture. To a hunter, rarely an Aetheric Meteor Sample."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Kept",
+            "text": "Fed, once a day it leaves Glowstone Dust, after time aloft.$(br2)See $(l)Keeping Companions$()."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bons_space_program:cathedral_ray_spawn_egg",
+            "title": "Cathedral Ray",
+            "link_recipe": false,
+            "text": "A living sail around a sheltered hollow. It drifts over Saturn's decks, settles on them, and feeds on the Spindrift swarms within 16 blocks."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Tame$(), it is a flying mount: ride it with an empty hand, no saddle.$(br2)$(l)Taming$(): Aetheric Culture, 8 hearts. Sneak to come close.$(br2)$(l)Leaves$(): Aetheric Aroma Culture. To a hunter, rarely an Aetheric Meteor Sample."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Kept",
+            "text": "Fed, once a day it leaves a Phantom Membrane, after a minute in the air.$(br2)See $(l)Keeping Companions$()."
+        }
+    ]
+}

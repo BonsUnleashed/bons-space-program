@@ -1,0 +1,27 @@
+{
+  "type": "bons_space_program:planet_biome",
+  "biomes": [
+    "cosmos:martianlands",
+    "ad_astra:martian_wastelands",
+    "ad_astra:martian_canyon_creek",
+    "ad_astra:martian_polar_caps",
+    "bons_space_program:martian_lowlands"
+  ],
+  "effects": {
+    "ambient_sound": {
+      "sound_id": "bons_space_program:ambient.mars_surface.loop"
+    },
+    "mood_sound": {
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000,
+      "block_search_extent": 8,
+      "offset": 2.0
+    },
+    "additions_sound": {
+      "sound": {
+        "sound_id": "bons_space_program:ambient.mars_surface.additions"
+      },
+      "tick_chance": 0.005
+    }
+  }
+}

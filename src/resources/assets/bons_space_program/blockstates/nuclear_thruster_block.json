@@ -1,0 +1,56 @@
+{
+ "variants": {
+  "facing=north,lit=false": {
+   "model": "bons_space_program:block/nuclear_thruster_block",
+   "x": 90
+  },
+  "facing=north,lit=true": {
+   "model": "bons_space_program:block/nuclear_thruster_block_lit",
+   "x": 90
+  },
+  "facing=east,lit=false": {
+   "model": "bons_space_program:block/nuclear_thruster_block",
+   "x": 90,
+   "y": 90
+  },
+  "facing=east,lit=true": {
+   "model": "bons_space_program:block/nuclear_thruster_block_lit",
+   "x": 90,
+   "y": 90
+  },
+  "facing=south,lit=false": {
+   "model": "bons_space_program:block/nuclear_thruster_block",
+   "x": 90,
+   "y": 180
+  },
+  "facing=south,lit=true": {
+   "model": "bons_space_program:block/nuclear_thruster_block_lit",
+   "x": 90,
+   "y": 180
+  },
+  "facing=west,lit=false": {
+   "model": "bons_space_program:block/nuclear_thruster_block",
+   "x": 90,
+   "y": 270
+  },
+  "facing=west,lit=true": {
+   "model": "bons_space_program:block/nuclear_thruster_block_lit",
+   "x": 90,
+   "y": 270
+  },
+  "facing=up,lit=false": {
+   "model": "bons_space_program:block/nuclear_thruster_block"
+  },
+  "facing=up,lit=true": {
+   "model": "bons_space_program:block/nuclear_thruster_block_lit"
+  },
+  "facing=down,lit=false": {
+   "model": "bons_space_program:block/nuclear_thruster_block",
+   "x": 180
+  },
+  "facing=down,lit=true": {
+   "model": "bons_space_program:block/nuclear_thruster_block_lit",
+   "x": 180
+  }
+ }
+}

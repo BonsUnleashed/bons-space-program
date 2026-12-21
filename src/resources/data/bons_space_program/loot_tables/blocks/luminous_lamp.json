@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "bons_space_program:luminous_lamp"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "bons_space_program:blocks/luminous_lamp"
+}

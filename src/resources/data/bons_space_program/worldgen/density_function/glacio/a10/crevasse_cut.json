@@ -1,0 +1,290 @@
+{
+  "type": "minecraft:range_choice",
+  "input": "bons_space_program:glacio/a10/crevasse_zone",
+  "min_inclusive": 0.5,
+  "max_exclusive": 10.0,
+  "when_in_range": {
+    "type": "minecraft:mul",
+    "argument1": -10.0,
+    "argument2": {
+      "type": "minecraft:max",
+      "argument1": {
+        "type": "minecraft:mul",
+        "argument1": {
+          "type": "minecraft:mul",
+          "argument1": {
+            "type": "minecraft:clamp",
+            "input": {
+              "type": "minecraft:mul",
+              "argument1": 4.0,
+              "argument2": {
+                "type": "minecraft:add",
+                "argument1": {
+                  "type": "minecraft:add",
+                  "argument1": 1.5,
+                  "argument2": {
+                    "type": "minecraft:mul",
+                    "argument1": 2.0,
+                    "argument2": {
+                      "type": "minecraft:add",
+                      "argument1": {
+                        "type": "bons_space_program:lineaments",
+                        "seed_noise": "bons_space_program:landform_seed",
+                        "salt": 5704,
+                        "cell": 34.0,
+                        "density": 0.85,
+                        "length_min": 40.0,
+                        "length_max": 100.0,
+                        "azimuth": 30.0,
+                        "spread": 10.0,
+                        "curvature": 0.004,
+                        "reach": 6.0,
+                        "output": "weight"
+                      },
+                      "argument2": -0.5
+                    }
+                  }
+                },
+                "argument2": {
+                  "type": "minecraft:mul",
+                  "argument1": -1.0,
+                  "argument2": {
+                    "type": "bons_space_program:lineaments",
+                    "seed_noise": "bons_space_program:landform_seed",
+                    "salt": 5704,
+                    "cell": 34.0,
+                    "density": 0.85,
+                    "length_min": 40.0,
+                    "length_max": 100.0,
+                    "azimuth": 30.0,
+                    "spread": 10.0,
+                    "curvature": 0.004,
+                    "reach": 6.0,
+                    "output": "distance"
+                  }
+                }
+              }
+            },
+            "min": 0.0,
+            "max": 1.0
+          },
+          "argument2": {
+            "type": "minecraft:clamp",
+            "input": {
+              "type": "minecraft:add",
+              "argument1": {
+                "type": "minecraft:y_clamped_gradient",
+                "from_y": -64,
+                "to_y": 736,
+                "from_value": -32.0,
+                "to_value": 368.0
+              },
+              "argument2": {
+                "type": "minecraft:mul",
+                "argument1": -0.5,
+                "argument2": {
+                  "type": "minecraft:add",
+                  "argument1": "bons_space_program:glacio/a10/surface_q",
+                  "argument2": {
+                    "type": "minecraft:mul",
+                    "argument1": -1.0,
+                    "argument2": {
+                      "type": "minecraft:add",
+                      "argument1": 20.0,
+                      "argument2": {
+                        "type": "minecraft:mul",
+                        "argument1": 40.0,
+                        "argument2": {
+                          "type": "minecraft:add",
+                          "argument1": {
+                            "type": "bons_space_program:lineaments",
+                            "seed_noise": "bons_space_program:landform_seed",
+                            "salt": 5704,
+                            "cell": 34.0,
+                            "density": 0.85,
+                            "length_min": 40.0,
+                            "length_max": 100.0,
+                            "azimuth": 30.0,
+                            "spread": 10.0,
+                            "curvature": 0.004,
+                            "reach": 6.0,
+                            "output": "weight"
+                          },
+                          "argument2": -0.5
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "min": 0.0,
+            "max": 1.0
+          }
+        },
+        "argument2": {
+          "type": "minecraft:clamp",
+          "input": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:mul",
+              "argument1": 30.0,
+              "argument2": {
+                "type": "minecraft:noise",
+                "noise": "bons_space_program:s7/glacio/glacier",
+                "xz_scale": 0.25,
+                "y_scale": 0.0
+              }
+            },
+            "argument2": 0.5
+          },
+          "min": 0.0,
+          "max": 1.0
+        }
+      },
+      "argument2": {
+        "type": "minecraft:mul",
+        "argument1": {
+          "type": "minecraft:mul",
+          "argument1": {
+            "type": "minecraft:clamp",
+            "input": {
+              "type": "minecraft:mul",
+              "argument1": 4.0,
+              "argument2": {
+                "type": "minecraft:add",
+                "argument1": {
+                  "type": "minecraft:add",
+                  "argument1": 1.5,
+                  "argument2": {
+                    "type": "minecraft:mul",
+                    "argument1": 2.0,
+                    "argument2": {
+                      "type": "minecraft:add",
+                      "argument1": {
+                        "type": "bons_space_program:lineaments",
+                        "seed_noise": "bons_space_program:landform_seed",
+                        "salt": 5705,
+                        "cell": 34.0,
+                        "density": 0.85,
+                        "length_min": 40.0,
+                        "length_max": 100.0,
+                        "azimuth": 120.0,
+                        "spread": 10.0,
+                        "curvature": 0.004,
+                        "reach": 6.0,
+                        "output": "weight"
+                      },
+                      "argument2": -0.5
+                    }
+                  }
+                },
+                "argument2": {
+                  "type": "minecraft:mul",
+                  "argument1": -1.0,
+                  "argument2": {
+                    "type": "bons_space_program:lineaments",
+                    "seed_noise": "bons_space_program:landform_seed",
+                    "salt": 5705,
+                    "cell": 34.0,
+                    "density": 0.85,
+                    "length_min": 40.0,
+                    "length_max": 100.0,
+                    "azimuth": 120.0,
+                    "spread": 10.0,
+                    "curvature": 0.004,
+                    "reach": 6.0,
+                    "output": "distance"
+                  }
+                }
+              }
+            },
+            "min": 0.0,
+            "max": 1.0
+          },
+          "argument2": {
+            "type": "minecraft:clamp",
+            "input": {
+              "type": "minecraft:add",
+              "argument1": {
+                "type": "minecraft:y_clamped_gradient",
+                "from_y": -64,
+                "to_y": 736,
+                "from_value": -32.0,
+                "to_value": 368.0
+              },
+              "argument2": {
+                "type": "minecraft:mul",
+                "argument1": -0.5,
+                "argument2": {
+                  "type": "minecraft:add",
+                  "argument1": "bons_space_program:glacio/a10/surface_q",
+                  "argument2": {
+                    "type": "minecraft:mul",
+                    "argument1": -1.0,
+                    "argument2": {
+                      "type": "minecraft:add",
+                      "argument1": 20.0,
+                      "argument2": {
+                        "type": "minecraft:mul",
+                        "argument1": 40.0,
+                        "argument2": {
+                          "type": "minecraft:add",
+                          "argument1": {
+                            "type": "bons_space_program:lineaments",
+                            "seed_noise": "bons_space_program:landform_seed",
+                            "salt": 5705,
+                            "cell": 34.0,
+                            "density": 0.85,
+                            "length_min": 40.0,
+                            "length_max": 100.0,
+                            "azimuth": 120.0,
+                            "spread": 10.0,
+                            "curvature": 0.004,
+                            "reach": 6.0,
+                            "output": "weight"
+                          },
+                          "argument2": -0.5
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "min": 0.0,
+            "max": 1.0
+          }
+        },
+        "argument2": {
+          "type": "minecraft:add",
+          "argument1": 1.0,
+          "argument2": {
+            "type": "minecraft:mul",
+            "argument1": -1.0,
+            "argument2": {
+              "type": "minecraft:clamp",
+              "input": {
+                "type": "minecraft:add",
+                "argument1": {
+                  "type": "minecraft:mul",
+                  "argument1": 30.0,
+                  "argument2": {
+                    "type": "minecraft:noise",
+                    "noise": "bons_space_program:s7/glacio/glacier",
+                    "xz_scale": 0.25,
+                    "y_scale": 0.0
+                  }
+                },
+                "argument2": 0.5
+              },
+              "min": 0.0,
+              "max": 1.0
+            }
+          }
+        }
+      }
+    }
+  },
+  "when_out_of_range": 0.0
+}

@@ -1,0 +1,13 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "ad_astra:martian_wastelands",
+    "ad_astra:martian_canyon_creek",
+    "ad_astra:martian_polar_caps"
+  ],
+  "features": [
+    "bons_space_program:ore/s7_strata/ad_astra_mars_ice_shard_ore",
+    "bons_space_program:ore/s7_strata/ad_astra_mars_ostrum_ore"
+  ],
+  "step": "underground_ores"
+}

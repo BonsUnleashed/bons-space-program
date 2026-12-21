@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:huge_fungus",
+  "config": {
+    "valid_base_block": {
+      "Name": "minecraft:snow_block"
+    },
+    "stem_state": {
+      "Name": "bons_space_program:frost_cap_stem",
+      "Properties": {
+        "axis": "y"
+      }
+    },
+    "hat_state": {
+      "Name": "bons_space_program:frost_cap_cap"
+    },
+    "decor_state": {
+      "Name": "bons_space_program:frost_cap_pod"
+    },
+    "replaceable_blocks": {
+      "type": "minecraft:matching_block_tag",
+      "tag": "minecraft:replaceable"
+    },
+    "planted": false
+  }
+}

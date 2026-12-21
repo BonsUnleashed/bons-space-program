@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:clamp",
+    "input": {
+      "type": "minecraft:add",
+      "argument1": -80.0,
+      "argument2": {
+        "type": "minecraft:mul",
+        "argument1": 150.0,
+        "argument2": {
+          "type": "minecraft:noise",
+          "noise": "bons_space_program:s7/mars/descent_y",
+          "xz_scale": 0.6666666666666666,
+          "y_scale": 0.0
+        }
+      }
+    },
+    "min": -165.0,
+    "max": 6.0
+  }
+}

@@ -1,0 +1,1 @@
+{"type":"forge:add_spawns","biomes":"#bons_space_program:fauna/mercury_deltas","spawners":[{"type":"bons_space_program:kiln_stilt","weight":15,"minCount":1,"maxCount":3}]}

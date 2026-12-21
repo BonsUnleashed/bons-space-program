@@ -1,0 +1,23 @@
+{
+  "name": "Bridge Console",
+  "icon": "bons_space_program:bridge_console",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Place a Bridge Console on an assembled ship. Use it to see the next crossing, the vertical limits for the whole group and how many nearby crew have air or suit protection. Your own suit gets a separate check."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The return point follows the landing setting. On departure the console shows the current chunk as a preview. The actual launch fixes the new return point. In space it reports the nearest planet and the remembered chunk or first landing range."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "With Create, put a Display Link on the console and point it at a board with four lines. Allow room for all four readings. Air describes the crew now. It cannot guarantee the cabin will stay sealed after a crossing."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:bridge_console"
+    }
+  ]
+}

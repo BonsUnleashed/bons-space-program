@@ -1,0 +1,45 @@
+{
+  "parent": "ad_astra:tier_1_rocket",
+  "criteria": {
+    "entered_moon": {
+      "conditions": {
+        "to": "ad_astra:moon"
+      },
+      "trigger": "minecraft:changed_dimension"
+    },
+    "entered_moon_cosmic_horizons": {
+      "conditions": {
+        "to": "cosmos:earth_moon"
+      },
+      "trigger": "minecraft:changed_dimension"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ad_astra.moon.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "ad_astra:moon_globe"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ad_astra.moon.title"
+    }
+  },
+  "requirements": [
+    [
+      "entered_moon",
+      "entered_moon_cosmic_horizons"
+    ]
+  ],
+  "rewards": {
+    "experience": 100,
+    "loot": [
+      "bons_space_program:rewards/moon_globe"
+    ]
+  },
+  "sends_telemetry_event": true
+}

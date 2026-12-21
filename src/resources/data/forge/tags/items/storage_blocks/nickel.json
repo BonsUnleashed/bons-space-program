@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cosmos:nickle_block",
+      "required": false
+    }
+  ]
+}

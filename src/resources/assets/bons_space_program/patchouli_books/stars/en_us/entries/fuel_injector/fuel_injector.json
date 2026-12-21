@@ -1,0 +1,32 @@
+{
+    "name": "Thruster Fuel Injector",
+    "icon": "bons_space_program:fuel_injector",
+    "category": "bons_space_program:blocks",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Pipe liquid fuel into it (4,000 mB tank). It burns up to 20 mB per tick into a 32,000 FE store and pushes up to 8,192 FE per tick into every block it touches: air thrusters and gyros first, then other machines."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Energy per mB: cryo fuel 2,048, rocket fuel 1,126, crude oil 205, hydrogen 80, and the fuels of other mods. An air thruster at full signal burns about 0.03 mB of rocket fuel per tick, a gyroscope about 0.23.$(br2)With Clockwork, a gas duct joined to it also turns hot gas (above 370 K) into energy."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:ad_astra/fuel_injector",
+            "text": "With Ad Astra parts."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:mekanism/fuel_injector",
+            "text": "With Mekanism parts.",
+            "flag": "mod:mekanism"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:fuel_injector",
+            "flag": "mod:create",
+            "text": "With Create parts (a Clockwork duct instead of the pump when Clockwork is installed)."
+        }
+    ]
+}

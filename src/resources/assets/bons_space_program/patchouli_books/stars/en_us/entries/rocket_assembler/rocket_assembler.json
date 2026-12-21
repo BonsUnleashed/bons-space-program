@@ -1,0 +1,32 @@
+{
+    "name": "Rocket Assembler",
+    "icon": "bons_space_program:rocket_assembler",
+    "category": "bons_space_program:blocks",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Build your ship on the green front face of the assembler, then give the assembler a redstone pulse on any other side. Everything connected to the block on its front becomes a Valkyrien Skies ship, machines and their contents included."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "The side lamp shows the result. Green: done. Yellow: try again (chunk not loaded, not enough energy, another assembler at work). Red: fix the build (nothing on the front, the ship touches the assembler, too big, or a block that may not be assembled). With Jade, look at it to read the reason."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:ad_astra/rocket_assembler",
+            "text": "With Ad Astra parts."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:mekanism/rocket_assembler",
+            "text": "With Mekanism parts.",
+            "flag": "mod:mekanism"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:rocket_assembler",
+            "flag": "mod:create",
+            "text": "With Create parts."
+        }
+    ]
+}

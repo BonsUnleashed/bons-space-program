@@ -1,0 +1,1 @@
+{"type":"create:mixing","ingredients":[{"item":"bons_space_program:ancestral_medium"},{"item":"bons_space_program:marbled_cut"},{"item":"bons_space_program:pearl_roe"},{"item":"bons_space_program:aroma_culture"}],"results":[{"item":"bons_space_program:astral_bento","count":2}],"conditions":[{"type":"forge:mod_loaded","modid":"create"}]}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "cookingtime": 600,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "bons_space_program:glimmerfin"
+  },
+  "result": "bons_space_program:cooked_glimmerfin"
+}

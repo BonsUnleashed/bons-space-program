@@ -1,0 +1,25 @@
+{
+  "type": "create:mixing",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "ingredients": [
+    {
+      "fluidTag": "forge:hydrogen",
+      "amount": 500
+    },
+    {
+      "fluidTag": "forge:oxygen",
+      "amount": 250
+    }
+  ],
+  "results": [
+    {
+      "fluid": "minecraft:water",
+      "amount": 500
+    }
+  ]
+}

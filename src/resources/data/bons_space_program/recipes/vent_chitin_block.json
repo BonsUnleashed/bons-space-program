@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "CCC",
+    "CCC",
+    "CCC"
+  ],
+  "key": {
+    "C": {
+      "item": "bons_space_program:vent_chitin"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:vent_chitin_block"
+  }
+}

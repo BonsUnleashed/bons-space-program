@@ -1,0 +1,13 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#bons_space_program:planet/glacio",
+  "features": [
+    "bons_space_program:glacio_stone_blob",
+    "bons_space_program:permafrost_blob",
+    "bons_space_program:ore/glacio_coal_ore",
+    "bons_space_program:ore/glacio_copper_ore",
+    "bons_space_program:ore/glacio_iron_ore",
+    "bons_space_program:ore/glacio_lapis_ore"
+  ],
+  "step": "underground_ores"
+}

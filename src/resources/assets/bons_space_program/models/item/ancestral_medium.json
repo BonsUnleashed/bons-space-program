@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bons_space_program:item/ancestral_medium"
+  }
+}

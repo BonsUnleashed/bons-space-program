@@ -1,0 +1,50 @@
+{
+  "template": "ad_astra:dungeon/moon/main",
+  "from_module": "planetlife",
+  "block_entities": [
+    {
+      "pos": [
+        3,
+        2,
+        23
+      ],
+      "nbt": "{MaxNearbyEntities:6s,RequiredPlayerRange:16s,SpawnCount:4s,SpawnData:{entity:{id:\"ad_astra:corrupted_lunarian\"}},MaxSpawnDelay:800s,SpawnRange:4s,Delay:144s,MinSpawnDelay:200s,SpawnPotentials:[]}"
+    },
+    {
+      "pos": [
+        15,
+        2,
+        22
+      ],
+      "nbt": "{MaxNearbyEntities:6s,RequiredPlayerRange:16s,SpawnCount:4s,SpawnData:{entity:{id:\"ad_astra:corrupted_lunarian\"}},MaxSpawnDelay:800s,SpawnRange:4s,Delay:435s,MinSpawnDelay:200s,SpawnPotentials:[]}"
+    },
+    {
+      "pos": [
+        15,
+        2,
+        24
+      ],
+      "nbt": "{MaxNearbyEntities:6s,RequiredPlayerRange:16s,SpawnCount:4s,SpawnData:{entity:{id:\"ad_astra:corrupted_lunarian\"}},MaxSpawnDelay:800s,SpawnRange:4s,Delay:58s,MinSpawnDelay:200s,SpawnPotentials:[]}"
+    },
+    {
+      "pos": [
+        27,
+        2,
+        23
+      ],
+      "nbt": "{MaxNearbyEntities:6s,RequiredPlayerRange:16s,SpawnCount:4s,SpawnData:{entity:{id:\"ad_astra:corrupted_lunarian\"}},MaxSpawnDelay:800s,SpawnRange:4s,Delay:98s,MinSpawnDelay:200s,SpawnPotentials:[]}"
+    }
+  ],
+  "entities": [],
+  "placed_entities": [],
+  "attachments": [
+    {
+      "template": "bons_space_program:last_shift/desk/main0",
+      "offset": [
+        2,
+        2,
+        15
+      ]
+    }
+  ]
+}

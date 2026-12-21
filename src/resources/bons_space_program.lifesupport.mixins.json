@@ -1,0 +1,21 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "bons.spaceprogram.lifesupport.mixin",
+  "plugin": "bons.spaceprogram.lifesupport.mixin.Plugin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "OxygenAtmosphereMixin",
+    "TemperatureAtmosphereMixin",
+    "SuitOxygenMixin",
+    "ShipBubbleMixin",
+    "ShipAirContextMixin",
+    "ShipWarmthContextMixin",
+    "CosmicSuitThrustMixin",
+    "PlanetUndergroundMixin",
+    "BubbleCellsAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

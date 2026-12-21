@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "cosmos:nickel_wastelands",
+    "cosmos:nickle_yard",
+    "bons_space_program:meteoric_iron_fields"
+  ],
+  "features": [
+    "bons_space_program:living/nickel_lichen"
+  ],
+  "step": "vegetal_decoration"
+}

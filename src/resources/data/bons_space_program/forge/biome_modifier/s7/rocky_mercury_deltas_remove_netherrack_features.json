@@ -1,0 +1,13 @@
+{
+  "type": "forge:remove_features",
+  "biomes": "ad_astra:mercury_deltas",
+  "features": [
+    "minecraft:ore_magma",
+    "minecraft:basalt_blobs",
+    "minecraft:blackstone_blobs"
+  ],
+  "steps": [
+    "underground_ores",
+    "underground_decoration"
+  ]
+}

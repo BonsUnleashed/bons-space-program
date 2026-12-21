@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cosmos:uranus_gas_lands",
+      "required": false
+    },
+    "bons_space_program:uranus_belt"
+  ]
+}

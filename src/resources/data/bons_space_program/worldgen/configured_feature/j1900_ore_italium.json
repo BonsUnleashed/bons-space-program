@@ -1,0 +1,82 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "brainrotprotocol"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "cosmos"
+    }
+  ],
+  "type": "minecraft:ore",
+  "config": {
+    "size": 6,
+    "discard_chance_on_air_exposure": 0.0,
+    "targets": [
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "cosmos:raw_nickel_stone"
+        },
+        "state": {
+          "Name": "brainrotprotocol:ore_italium"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:tuff"
+        },
+        "state": {
+          "Name": "brainrotprotocol:ore_italium"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:smooth_basalt"
+        },
+        "state": {
+          "Name": "brainrotprotocol:ore_italium"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:basalt"
+        },
+        "state": {
+          "Name": "brainrotprotocol:ore_italium"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:deepslate"
+        },
+        "state": {
+          "Name": "brainrotprotocol:ore_italium"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:terracotta"
+        },
+        "state": {
+          "Name": "brainrotprotocol:ore_italium"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:brown_terracotta"
+        },
+        "state": {
+          "Name": "brainrotprotocol:ore_italium"
+        }
+      }
+    ]
+  }
+}

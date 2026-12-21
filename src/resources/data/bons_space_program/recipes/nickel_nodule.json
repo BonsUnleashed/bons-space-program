@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PGP",
+    "PNP",
+    "PXP"
+  ],
+  "key": {
+    "G": {
+      "tag": "forge:glass_panes"
+    },
+    "N": {
+      "item": "cosmos:titanium_space_nodule"
+    },
+    "P": {
+      "tag": "forge:plates/nickel"
+    },
+    "X": {
+      "item": "cosmos:t_4_thruster"
+    }
+  },
+  "result": {
+    "item": "cosmos:nickel_space_nodule",
+    "count": 1,
+    "nbt": {
+      "engine": 3.0
+    }
+  }
+}

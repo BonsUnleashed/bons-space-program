@@ -1,0 +1,107 @@
+{
+  "parent": "bons_space_program:space_program/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:nautilus_shell"
+    },
+    "title": {
+      "text": "The Last Dive on Europa"
+    },
+    "description": {
+      "text": "Recover the probe log, check a drill record, visit the vent lab and record a smoker. Use /spaceprogram survey."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "probe": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bons_space_program:s9_europa_probe_wreck"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "station": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bons_space_program:s9_europa_station"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "shaft": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bons_space_program:s9_europa_drill_shaft"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "lab": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bons_space_program:s9_europa_vent_lab"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "signal": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "probe"
+    ],
+    [
+      "station",
+      "shaft"
+    ],
+    [
+      "lab"
+    ],
+    [
+      "signal"
+    ]
+  ],
+  "rewards": {
+    "loot": [
+      "bons_space_program:rewards/last_dive"
+    ]
+  }
+}

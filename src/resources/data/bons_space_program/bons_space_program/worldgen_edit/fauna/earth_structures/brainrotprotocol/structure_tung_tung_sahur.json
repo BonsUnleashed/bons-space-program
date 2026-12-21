@@ -1,0 +1,13 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "brainrotprotocol"
+    }
+  ],
+  "type": "bons_space_program:remove_structure_set_entries",
+  "structure_set": "brainrotprotocol:structure_tung_tung_sahur",
+  "structures": [
+    "brainrotprotocol:structure_tung_tung_sahur"
+  ]
+}

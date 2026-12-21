@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cosmos:steel_ingot",
+      "required": false
+    }
+  ]
+}

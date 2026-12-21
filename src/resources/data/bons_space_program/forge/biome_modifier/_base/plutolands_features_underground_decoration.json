@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "cosmos:plutolands",
+  "features": "bons_space_program:pluto_ice_geode",
+  "step": "underground_decoration"
+}

@@ -1,0 +1,22 @@
+{
+  "template": "ad_astra_more_structures:mars_tower_dungeon",
+  "if_mod": "ad_astra_more_structures",
+  "attachments": [
+    {
+      "template": "bons_space_program:last_shift/desk/mars_tower_dungeon0",
+      "offset": [
+        27,
+        9,
+        22
+      ]
+    },
+    {
+      "template": "bons_space_program:last_shift/desk/mars_tower_dungeon1",
+      "offset": [
+        16,
+        46,
+        25
+      ]
+    }
+  ]
+}

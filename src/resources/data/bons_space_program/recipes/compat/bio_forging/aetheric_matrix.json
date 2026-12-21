@@ -1,0 +1,44 @@
+{
+  "type": "biomancy:bio_forging",
+  "bio_forge_tab": "biomancy:components",
+  "ingredients": [
+    {
+      "type": "biomancy:essence",
+      "item": {
+        "id": "biomancy:essence",
+        "tag": "{essence_data:{entity_type:\"bloblings_genesis:mern\",name:\"entity.bloblings_genesis.mern\"}}"
+      },
+      "predicate_tag": "{essence_data:{entity_type:\"bloblings_genesis:mern\"}}"
+    },
+    {
+      "item": "bons_space_program:aetheric_culture",
+      "count": 4
+    },
+    {
+      "item": "biomancy:living_flesh",
+      "count": 2
+    },
+    {
+      "item": "biomancy:elastic_fibers",
+      "count": 16
+    },
+    {
+      "item": "biomancy:exotic_compound",
+      "count": 4
+    }
+  ],
+  "nutrientsCost": 80,
+  "result": {
+    "item": "bons_space_program:aetheric_matrix"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bloblings_genesis"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "biomancy"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "type": "biomancy:bio_forging",
+  "bio_forge_tab": "biomancy:components",
+  "ingredients": [
+    {
+      "item": "bons_space_program:aroma_culture"
+    },
+    {
+      "item": "bons_space_program:pearl_roe"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "bloblings_genesis:caviaryogurt"
+    }
+  ],
+  "nutrientsCost": 12,
+  "result": {
+    "item": "bons_space_program:aetheric_parfait",
+    "count": 2
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bloblings_genesis"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "biomancy"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+    "name": "Pluto",
+    "icon": "minecraft:blue_ice",
+    "category": "bons_space_program:items",
+    "sortnum": 29,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "The Nitrogen Plains cover about 27% of a 16 km survey around the origin. In the heart basin, domed polygons have blue-ice troughs; sheer ice blocks stand along the shore. Red uplands carry glacier valleys, dark belts and tall tholin blades with snowy tops."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "The heart is centred at x 900, z -600, about 3,000 blocks across. The origin lies inside it. At x -1800, z 1500 stands a cryovolcano 1,200 blocks across, with a deep summit pit and frozen blue-ice flows. Pluto has no animals or plants."
+        }
+    ]
+}

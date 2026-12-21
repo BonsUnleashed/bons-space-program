@@ -1,0 +1,32 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "bons_space_program:block/thruster",
+      "x": 90,
+      "y": 0
+    },
+    "facing=east": {
+      "model": "bons_space_program:block/thruster",
+      "x": 90,
+      "y": 90
+    },
+    "facing=south": {
+      "model": "bons_space_program:block/thruster",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "bons_space_program:block/thruster",
+      "x": 90,
+      "y": 270
+    },
+    "facing=up": {
+      "model": "bons_space_program:block/thruster",
+      "x": 0
+    },
+    "facing=down": {
+      "model": "bons_space_program:block/thruster",
+      "x": 180
+    }
+  }
+}

@@ -1,0 +1,18 @@
+[
+	{
+		"block": "bons_space_program:air_thruster_block",
+		"mass": 100
+	},
+	{
+		"block": "bons_space_program:powerful_thruster_block",
+		"mass": 100
+	},
+	{
+		"block": "bons_space_program:drag_inducer_block",
+		"mass": 100
+	},
+	{
+		"block": "bons_space_program:gyro",
+		"mass": 8192
+	}
+]

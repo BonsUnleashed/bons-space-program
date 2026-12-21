@@ -1,0 +1,31 @@
+{
+  "type": "bons_space_program:planet_biome",
+  "biomes": "ad_astra:martian_canyon_creek",
+  "carvers": {
+    "remove": [
+      "minecraft:cave",
+      "minecraft:cave_extra_underground",
+      "minecraft:canyon"
+    ],
+    "add": [
+      "bons_space_program:planet_caves",
+      "bons_space_program:planet_caves_deep",
+      "bons_space_program:lava_tubes",
+      "bons_space_program:planet_canyon"
+    ]
+  },
+  "effects": {
+    "music": {
+      "sound": "minecraft:music.overworld.desert",
+      "min_delay": 12000,
+      "max_delay": 24000,
+      "replace_current_music": false
+    },
+    "particle": {
+      "options": {
+        "type": "bons_space_program:mars_dust"
+      },
+      "probability": 0.006
+    }
+  }
+}

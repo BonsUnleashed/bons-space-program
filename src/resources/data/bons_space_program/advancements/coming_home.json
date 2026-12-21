@@ -1,0 +1,160 @@
+{
+  "parent": "bons_space_program:space_program/first_flight",
+  "display": {
+    "icon": {
+      "item": "ad_astra:earth_globe"
+    },
+    "title": {
+      "text": "Coming Home"
+    },
+    "description": {
+      "text": "Land on another planet, then return to Earth"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "landed_earth_moon": {
+      "trigger": "minecraft:impossible"
+    },
+    "landed_marslands": {
+      "trigger": "minecraft:impossible"
+    },
+    "landed_venuslands": {
+      "trigger": "minecraft:impossible"
+    },
+    "landed_mercury_wasteland": {
+      "trigger": "minecraft:impossible"
+    },
+    "landed_glacio_lands": {
+      "trigger": "minecraft:impossible"
+    },
+    "landed_europa_lands": {
+      "trigger": "minecraft:impossible"
+    },
+    "landed_plutowastelands": {
+      "trigger": "minecraft:impossible"
+    },
+    "landed_jupiterlands": {
+      "trigger": "minecraft:impossible"
+    },
+    "landed_saturn_lands": {
+      "trigger": "minecraft:impossible"
+    },
+    "landed_uranus_lands": {
+      "trigger": "minecraft:impossible"
+    },
+    "landed_neptune_lands": {
+      "trigger": "minecraft:impossible"
+    },
+    "landed_j_1407blands": {
+      "trigger": "minecraft:impossible"
+    },
+    "landed_j_1900": {
+      "trigger": "minecraft:impossible"
+    },
+    "home_from_solar_system": {
+      "trigger": "minecraft:impossible"
+    },
+    "home_from_alpha_system": {
+      "trigger": "minecraft:impossible"
+    },
+    "home_from_b_1400_centauri": {
+      "trigger": "minecraft:impossible"
+    },
+    "home_from_gaia_bh_1": {
+      "trigger": "minecraft:impossible"
+    },
+    "home_from_earth_moon": {
+      "trigger": "minecraft:impossible"
+    },
+    "home_from_marslands": {
+      "trigger": "minecraft:impossible"
+    },
+    "home_from_venuslands": {
+      "trigger": "minecraft:impossible"
+    },
+    "home_from_mercury_wasteland": {
+      "trigger": "minecraft:impossible"
+    },
+    "home_from_glacio_lands": {
+      "trigger": "minecraft:impossible"
+    },
+    "home_from_europa_lands": {
+      "trigger": "minecraft:impossible"
+    },
+    "home_from_plutowastelands": {
+      "trigger": "minecraft:impossible"
+    },
+    "home_from_jupiterlands": {
+      "trigger": "minecraft:impossible"
+    },
+    "home_from_saturn_lands": {
+      "trigger": "minecraft:impossible"
+    },
+    "home_from_uranus_lands": {
+      "trigger": "minecraft:impossible"
+    },
+    "home_from_neptune_lands": {
+      "trigger": "minecraft:impossible"
+    },
+    "home_from_j_1407blands": {
+      "trigger": "minecraft:impossible"
+    },
+    "home_from_j_1900": {
+      "trigger": "minecraft:impossible"
+    },
+    "landed_dark_earth": {
+      "trigger": "minecraft:impossible"
+    },
+    "home_from_dark_earth": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "landed_earth_moon",
+      "landed_marslands",
+      "landed_venuslands",
+      "landed_mercury_wasteland",
+      "landed_glacio_lands",
+      "landed_europa_lands",
+      "landed_plutowastelands",
+      "landed_jupiterlands",
+      "landed_saturn_lands",
+      "landed_uranus_lands",
+      "landed_neptune_lands",
+      "landed_j_1407blands",
+      "landed_j_1900",
+      "landed_dark_earth"
+    ],
+    [
+      "home_from_solar_system",
+      "home_from_alpha_system",
+      "home_from_b_1400_centauri",
+      "home_from_gaia_bh_1",
+      "home_from_earth_moon",
+      "home_from_marslands",
+      "home_from_venuslands",
+      "home_from_mercury_wasteland",
+      "home_from_glacio_lands",
+      "home_from_europa_lands",
+      "home_from_plutowastelands",
+      "home_from_jupiterlands",
+      "home_from_saturn_lands",
+      "home_from_uranus_lands",
+      "home_from_neptune_lands",
+      "home_from_j_1407blands",
+      "home_from_j_1900",
+      "home_from_dark_earth"
+    ]
+  ],
+  "rewards": {
+    "experience": 100,
+    "loot": [
+      "bons_space_program:rewards/earth_globe"
+    ]
+  }
+}

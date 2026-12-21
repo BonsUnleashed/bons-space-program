@@ -1,0 +1,75 @@
+{
+  "advancements": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "biomancy"
+        }
+      ],
+      "advancement": {
+        "display": {
+          "icon": {
+            "item": "bons_space_program:cinder_sample"
+          },
+          "title": "First Contact",
+          "description": "Recover a meteor sample from a nodule or an abandoned laboratory.",
+          "frame": "task",
+          "show_toast": true,
+          "announce_to_chat": false,
+          "hidden": false,
+          "background": "biomancy:textures/block/flesh.png"
+        },
+        "criteria": {
+          "obtain": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "bons_space_program:cinder_sample",
+                    "bons_space_program:aetheric_sample",
+                    "bons_space_program:pelagic_sample"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "conditions": [],
+      "advancement": {
+        "display": {
+          "icon": {
+            "item": "bons_space_program:cinder_sample"
+          },
+          "title": "First Contact",
+          "description": "Recover a meteor sample from a nodule or an abandoned laboratory.",
+          "frame": "task",
+          "show_toast": true,
+          "announce_to_chat": false,
+          "hidden": false,
+          "background": "minecraft:textures/block/nether_wart_block.png"
+        },
+        "criteria": {
+          "obtain": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "bons_space_program:cinder_sample",
+                    "bons_space_program:aetheric_sample",
+                    "bons_space_program:pelagic_sample"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

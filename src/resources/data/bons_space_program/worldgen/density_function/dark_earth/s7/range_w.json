@@ -1,0 +1,81 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:mul",
+    "argument1": {
+      "type": "minecraft:mul",
+      "argument1": {
+        "type": "minecraft:mul",
+        "argument1": {
+          "type": "minecraft:clamp",
+          "input": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:mul",
+              "argument1": -0.002631578947368421,
+              "argument2": {
+                "type": "bons_space_program:lineaments",
+                "seed_noise": "bons_space_program:landform_seed",
+                "salt": 19014,
+                "cell": 3600.0,
+                "density": 0.6,
+                "length_min": 3000.0,
+                "length_max": 8000.0,
+                "azimuth": 0.0,
+                "spread": 180.0,
+                "curvature": 0.0003,
+                "reach": 520.0,
+                "output": "distance"
+              }
+            },
+            "argument2": 1.368421052631579
+          },
+          "min": 0.0,
+          "max": 1.0
+        },
+        "argument2": {
+          "type": "bons_space_program:lineaments",
+          "seed_noise": "bons_space_program:landform_seed",
+          "salt": 19014,
+          "cell": 3600.0,
+          "density": 0.6,
+          "length_min": 3000.0,
+          "length_max": 8000.0,
+          "azimuth": 0.0,
+          "spread": 180.0,
+          "curvature": 0.0003,
+          "reach": 520.0,
+          "output": "taper"
+        }
+      },
+      "argument2": {
+        "type": "minecraft:clamp",
+        "input": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:mul",
+            "argument1": 5.555555555555555,
+            "argument2": "bons_space_program:dark_earth/c_noise"
+          },
+          "argument2": 0.3333333333333333
+        },
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    "argument2": {
+      "type": "minecraft:clamp",
+      "input": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:mul",
+          "argument1": 2.5,
+          "argument2": "bons_space_program:dark_earth/s7/home_d"
+        },
+        "argument2": -2.25
+      },
+      "min": 0.0,
+      "max": 1.0
+    }
+  }
+}

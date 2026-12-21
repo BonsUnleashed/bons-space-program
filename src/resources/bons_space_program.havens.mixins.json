@@ -1,0 +1,16 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "bons.spaceprogram.havens.mixin",
+  "plugin": "bons.spaceprogram.havens.mixin.Plugin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "SteepHavenMixin",
+    "HavenBucketMixin",
+    "HavenFootingMixin",
+    "HavenPieceMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

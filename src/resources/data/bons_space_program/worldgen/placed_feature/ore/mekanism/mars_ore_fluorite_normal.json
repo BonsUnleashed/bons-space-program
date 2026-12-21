@@ -1,0 +1,51 @@
+{
+  "feature": "mekanismaaa:ore_fluorite_normal",
+  "placement": [
+    {
+      "type": "mekanism:disableable",
+      "oreVeinType": {
+        "type": "fluorite",
+        "index": 0
+      },
+      "retroGen": false
+    },
+    {
+      "type": "minecraft:count",
+      "count": {
+        "type": "mekanism:configurable_constant",
+        "oreVeinType": {
+          "type": "fluorite",
+          "index": 0
+        }
+      }
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "min_inclusive": {
+          "absolute": -64
+        },
+        "max_inclusive": {
+          "absolute": 23
+        }
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ],
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanismaaa"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ]
+}

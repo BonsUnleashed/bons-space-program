@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "bons_space_program:block/living/bracket_fungus"
+    },
+    "facing=east": {
+      "model": "bons_space_program:block/living/bracket_fungus",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "bons_space_program:block/living/bracket_fungus",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "bons_space_program:block/living/bracket_fungus",
+      "y": 270
+    }
+  }
+}

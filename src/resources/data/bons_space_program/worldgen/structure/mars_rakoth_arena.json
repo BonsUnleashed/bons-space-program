@@ -1,0 +1,25 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bons_space_program"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "monsterexpansion"
+    }
+  ],
+  "type": "bons_space_program:cave_floor_anchor",
+  "biomes": [
+    "bons_space_program:mars_aeronos_cathedral"
+  ],
+  "step": "underground_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "start_pool": "monsterexpansion:rakoth_pool",
+  "size": 1,
+  "min_y": -150,
+  "max_y": -40,
+  "clearance": 6,
+  "max_distance_from_center": 80
+}

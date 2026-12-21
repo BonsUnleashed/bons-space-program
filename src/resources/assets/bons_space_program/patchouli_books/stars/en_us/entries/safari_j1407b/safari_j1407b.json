@@ -1,0 +1,28 @@
+{
+    "name": "J-1407b",
+    "icon": "bons_space_program:pavement_crawler_spawn_egg",
+    "category": "bons_space_program:wildlife",
+    "sortnum": 19,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "One animal is native to J-1407b, a world with three times Earth's gravity."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bons_space_program:pavement_crawler_spawn_egg",
+            "title": "Pavement Crawler",
+            "link_recipe": false,
+            "text": "Wide, flat and twelve-legged: a body for three times Earth's gravity. It crawls the fluorine decks under open sky in straight lines, twelve blocks at a time, and turns at right angles."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Tame$(), it is a heavy guard. Blows to its front lose two thirds of their force.$(br2)$(l)Taming$(): Cinder Culture, 8 hearts.$(br2)$(l)Leaves$(): Cultured Protein. To a hunter, rarely a Cinder Meteor Sample."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Kept",
+            "text": "Fed, once a day it leaves Cultured Protein, after time on guard or a fight.$(br2)See $(l)Keeping Companions$()."
+        }
+    ]
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SCS",
+    "LEL",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:plates/steel"
+    },
+    "C": {
+      "item": "ad_astra:etrionic_capacitor"
+    },
+    "L": {
+      "item": "ad_astra:steel_cable"
+    },
+    "E": {
+      "item": "ad_astra:engine_frame"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:gravity_inducer_block"
+  }
+}

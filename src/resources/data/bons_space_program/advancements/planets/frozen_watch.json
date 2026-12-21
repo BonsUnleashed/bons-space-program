@@ -1,0 +1,56 @@
+{
+  "advancements": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "ad_astra_more_structures"
+        }
+      ],
+      "advancement": {
+        "parent": "ad_astra:interstellar",
+        "display": {
+          "icon": {
+            "item": "ad_astra:chiseled_glacio_stone_bricks"
+          },
+          "title": {
+            "text": "Frozen Watch"
+          },
+          "description": {
+            "text": "Find the Glacio tower"
+          },
+          "frame": "task",
+          "show_toast": true,
+          "announce_to_chat": true,
+          "hidden": false
+        },
+        "criteria": {
+          "glacio_tower_dungeon": {
+            "trigger": "minecraft:location",
+            "conditions": {
+              "player": [
+                {
+                  "condition": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "location": {
+                      "structure": "ad_astra_more_structures:glacio_tower_dungeon"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "requirements": [
+          [
+            "glacio_tower_dungeon"
+          ]
+        ],
+        "rewards": {
+          "experience": 100
+        }
+      }
+    }
+  ]
+}

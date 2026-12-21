@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:lunar_wastelands",
+      "required": false
+    },
+    {
+      "id": "#bons_space_program:planet/moon",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"type":"forge:add_spawns","biomes":["cosmos:nickel_wastelands","cosmos:nickle_yard","bons_space_program:meteoric_iron_fields"],"spawners":[{"type":"bons_space_program:ferric_racer","weight":10,"minCount":1,"maxCount":2}],"forge:conditions":[{"type":"forge:mod_loaded","modid":"bons_space_program"},{"type":"forge:mod_loaded","modid":"cosmos"}]}

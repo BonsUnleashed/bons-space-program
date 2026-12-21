@@ -1,0 +1,86 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:mul",
+    "argument1": {
+      "type": "minecraft:mul",
+      "argument1": {
+        "type": "minecraft:mul",
+        "argument1": 5.0,
+        "argument2": {
+          "type": "minecraft:clamp",
+          "input": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:mul",
+              "argument1": 9.090909090909092,
+              "argument2": {
+                "type": "bons_space_program:cells",
+                "seed_noise": "bons_space_program:landform_seed",
+                "salt": 19010,
+                "cell": 48.0,
+                "jitter": 0.9,
+                "output": "value"
+              }
+            },
+            "argument2": -5.000000000000001
+          },
+          "min": 0.0,
+          "max": 1.0
+        }
+      },
+      "argument2": {
+        "type": "minecraft:clamp",
+        "input": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:mul",
+            "argument1": -2.2222222222222223,
+            "argument2": {
+              "type": "bons_space_program:cells",
+              "seed_noise": "bons_space_program:landform_seed",
+              "salt": 19010,
+              "cell": 48.0,
+              "jitter": 0.9,
+              "output": "center"
+            }
+          },
+          "argument2": 1.6666666666666667
+        },
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    "argument2": {
+      "type": "minecraft:max",
+      "argument1": {
+        "type": "minecraft:clamp",
+        "input": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:mul",
+            "argument1": 5.0,
+            "argument2": "bons_space_program:dark_earth/erosion"
+          },
+          "argument2": 0.25
+        },
+        "min": 0.0,
+        "max": 1.0
+      },
+      "argument2": {
+        "type": "minecraft:clamp",
+        "input": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:mul",
+            "argument1": -6.666666666666666,
+            "argument2": "bons_space_program:dark_earth/s7/bay_d"
+          },
+          "argument2": 6.666666666666666
+        },
+        "min": 0.0,
+        "max": 1.0
+      }
+    }
+  }
+}

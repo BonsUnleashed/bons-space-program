@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SGS",
+    "SCS",
+    "FXF"
+  ],
+  "key": {
+    "C": {
+      "item": "cosmos:siliconchip"
+    },
+    "F": {
+      "item": "cosmos:steel_fueltank"
+    },
+    "G": {
+      "tag": "forge:glass_panes"
+    },
+    "S": {
+      "tag": "forge:plates/steel"
+    },
+    "X": {
+      "item": "cosmos:t_2_thruster"
+    }
+  },
+  "result": {
+    "item": "cosmos:steel_space_nodule",
+    "count": 1,
+    "nbt": {
+      "engine": 1.0
+    }
+  }
+}

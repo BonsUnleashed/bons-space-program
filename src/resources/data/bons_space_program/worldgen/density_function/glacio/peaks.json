@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:square",
+    "argument": {
+      "type": "minecraft:clamp",
+      "input": {
+        "type": "minecraft:add",
+        "argument1": 1.0,
+        "argument2": {
+          "type": "minecraft:mul",
+          "argument1": -1.4,
+          "argument2": {
+            "type": "minecraft:abs",
+            "argument": "bons_space_program:glacio/ridges"
+          }
+        }
+      },
+      "min": 0.0,
+      "max": 1.0
+    }
+  }
+}

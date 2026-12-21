@@ -1,0 +1,20 @@
+{
+    "name": "Power and Fuel",
+    "icon": "bons_space_program:fuel_injector",
+    "category": "bons_space_program:blocks",
+    "sortnum": -2,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Thrusters push only while they get a redstone signal; a stronger signal gives more thrust. Each kind also needs its own fuel (next page). A Gyroscope draws up to 256 FE per tick (server settings); any Forge Energy source works."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "The Air Thruster needs 32 FE per tick and air. In thin air and in space it takes water instead, up to 4 mB per tick.$(br2)The Powerful Thruster needs no energy: it burns oxygen, 10 mB per tick at full signal, and twice as much hydrogen. Pipe both in.$(br2)The Nuclear Thrusters run on steam from a fission reactor and give it back as water."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "No generator aboard? Put a $(l:fuel_injector/fuel_injector)Thruster Fuel Injector$(/l) next to the air thrusters and gyros and pipe liquid fuel into it. It turns the fuel into energy for every block it touches. Each thruster shows its force and what it uses in its tooltip."
+        }
+    ]
+}

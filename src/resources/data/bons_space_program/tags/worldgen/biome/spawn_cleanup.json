@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#bons_space_program:planet/all",
+      "required": false
+    },
+    {
+      "id": "#bons_space_program:ad_astra_planet_biomes",
+      "required": false
+    },
+    {
+      "id": "cosmos:space",
+      "required": false
+    },
+    {
+      "id": "#bons_space_program:planet/mars_caves",
+      "required": false
+    }
+  ]
+}

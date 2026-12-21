@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:min",
+    "argument1": "bons_space_program:dark_earth/s7/carved",
+    "argument2": 316.0
+  }
+}

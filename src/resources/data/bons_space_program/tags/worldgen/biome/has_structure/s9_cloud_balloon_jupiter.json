@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cosmos:jupiter_gas_lands",
+      "required": false
+    },
+    "bons_space_program:jupiter_belt"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "cosmos:moon_claydust",
+    "ad_astra:moon_sand",
+    "ad_astra:moon_stone",
+    "cosmos:siliconedmoonclay",
+    "minecraft:basalt",
+    "minecraft:smooth_basalt"
+  ]
+}

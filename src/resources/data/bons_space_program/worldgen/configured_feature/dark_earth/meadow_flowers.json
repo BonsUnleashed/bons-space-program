@@ -1,0 +1,53 @@
+{
+  "type": "minecraft:random_patch",
+  "config": {
+    "tries": 24,
+    "xz_spread": 6,
+    "y_spread": 2,
+    "feature": {
+      "feature": {
+        "type": "minecraft:simple_block",
+        "config": {
+          "to_place": {
+            "type": "minecraft:weighted_state_provider",
+            "entries": [
+              {
+                "weight": 3,
+                "data": {
+                  "Name": "minecraft:cornflower"
+                }
+              },
+              {
+                "weight": 2,
+                "data": {
+                  "Name": "minecraft:allium"
+                }
+              },
+              {
+                "weight": 2,
+                "data": {
+                  "Name": "minecraft:blue_orchid"
+                }
+              },
+              {
+                "weight": 1,
+                "data": {
+                  "Name": "minecraft:lily_of_the_valley"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "placement": [
+        {
+          "type": "minecraft:block_predicate_filter",
+          "predicate": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:air"
+          }
+        }
+      ]
+    }
+  }
+}

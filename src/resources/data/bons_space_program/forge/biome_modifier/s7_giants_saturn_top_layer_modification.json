@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "cosmos:saturn_gas_lands",
+    "bons_space_program:saturn_belt",
+    "bons_space_program:saturn_storm"
+  ],
+  "features": [
+    "bons_space_program:s7/saturn_site_guard"
+  ],
+  "step": "top_layer_modification"
+}

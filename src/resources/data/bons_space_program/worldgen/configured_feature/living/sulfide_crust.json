@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:multiface_growth",
+  "config": {
+    "block": "bons_space_program:sulfide_crust",
+    "search_range": 20,
+    "can_place_on_floor": true,
+    "can_place_on_wall": true,
+    "can_place_on_ceiling": false,
+    "chance_of_spreading": 0.5,
+    "can_be_placed_on": [
+      "ad_astra:mercury_stone",
+      "cosmos:compressed_stone",
+      "minecraft:basalt",
+      "minecraft:blackstone",
+      "minecraft:calcite",
+      "minecraft:deepslate",
+      "minecraft:magma_block",
+      "minecraft:smooth_basalt",
+      "minecraft:stone",
+      "minecraft:tuff"
+    ]
+  }
+}

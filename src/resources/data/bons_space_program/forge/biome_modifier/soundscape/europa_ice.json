@@ -1,0 +1,15 @@
+{
+  "type": "bons_space_program:planet_biome",
+  "biomes": [
+    "cosmos:frostylands",
+    "bons_space_program:europa_chaos"
+  ],
+  "effects": {
+    "mood_sound": {
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000,
+      "block_search_extent": 8,
+      "offset": 2.0
+    }
+  }
+}

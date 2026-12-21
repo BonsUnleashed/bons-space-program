@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "item": "ad_astra:oxygen_distributor"
+    },
+    "title": {
+      "translate": "advancements.bons_space_program.oxygenated_cabin.title"
+    },
+    "description": {
+      "translate": "advancements.bons_space_program.oxygenated_cabin.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "cabin": {
+      "trigger": "bons_space_program:oxygenated_cabin"
+    }
+  },
+  "requirements": [
+    [
+      "cabin"
+    ]
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bons_space_program"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "valkyrienskies"
+    }
+  ],
+  "parent": "bons_space_program:space_program/ship_in_space"
+}

@@ -1,0 +1,194 @@
+{
+  "type": "bons_space_program:shared",
+  "argument": {
+    "type": "minecraft:range_choice",
+    "input": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:abs",
+        "argument": "bons_space_program:mars/s7_a3_ta"
+      },
+      "argument2": -1.0
+    },
+    "min_inclusive": -2.0,
+    "max_exclusive": 0.0,
+    "when_in_range": {
+      "type": "minecraft:abs",
+      "argument": "bons_space_program:mars/s7_a3_tp"
+    },
+    "when_out_of_range": {
+      "type": "minecraft:spline",
+      "spline": {
+        "coordinate": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:square",
+            "argument": {
+              "type": "minecraft:mul",
+              "argument1": 10000.0,
+              "argument2": {
+                "type": "minecraft:add",
+                "argument1": {
+                  "type": "minecraft:abs",
+                  "argument": "bons_space_program:mars/s7_a3_ta"
+                },
+                "argument2": -1.0
+              }
+            }
+          },
+          "argument2": {
+            "type": "minecraft:square",
+            "argument": "bons_space_program:mars/s7_a3_tp"
+          }
+        },
+        "points": [
+          {
+            "location": 0.0,
+            "value": 0.0,
+            "derivative": 0.0625
+          },
+          {
+            "location": 256.0,
+            "value": 16.0,
+            "derivative": 0.03125
+          },
+          {
+            "location": 576.0,
+            "value": 24.0,
+            "derivative": 0.020833333333333332
+          },
+          {
+            "location": 1024.0,
+            "value": 32.0,
+            "derivative": 0.015625
+          },
+          {
+            "location": 1600.0,
+            "value": 40.0,
+            "derivative": 0.0125
+          },
+          {
+            "location": 2304.0,
+            "value": 48.0,
+            "derivative": 0.010416666666666666
+          },
+          {
+            "location": 4096.0,
+            "value": 64.0,
+            "derivative": 0.0078125
+          },
+          {
+            "location": 6400.0,
+            "value": 80.0,
+            "derivative": 0.00625
+          },
+          {
+            "location": 9216.0,
+            "value": 96.0,
+            "derivative": 0.005208333333333333
+          },
+          {
+            "location": 12544.0,
+            "value": 112.0,
+            "derivative": 0.004464285714285714
+          },
+          {
+            "location": 16384.0,
+            "value": 128.0,
+            "derivative": 0.00390625
+          },
+          {
+            "location": 25600.0,
+            "value": 160.0,
+            "derivative": 0.003125
+          },
+          {
+            "location": 36864.0,
+            "value": 192.0,
+            "derivative": 0.0026041666666666665
+          },
+          {
+            "location": 50176.0,
+            "value": 224.0,
+            "derivative": 0.002232142857142857
+          },
+          {
+            "location": 65536.0,
+            "value": 256.0,
+            "derivative": 0.001953125
+          },
+          {
+            "location": 102400.0,
+            "value": 320.0,
+            "derivative": 0.0015625
+          },
+          {
+            "location": 147456.0,
+            "value": 384.0,
+            "derivative": 0.0013020833333333333
+          },
+          {
+            "location": 200704.0,
+            "value": 448.0,
+            "derivative": 0.0011160714285714285
+          },
+          {
+            "location": 262144.0,
+            "value": 512.0,
+            "derivative": 0.0009765625
+          },
+          {
+            "location": 409600.0,
+            "value": 640.0,
+            "derivative": 0.00078125
+          },
+          {
+            "location": 589824.0,
+            "value": 768.0,
+            "derivative": 0.0006510416666666666
+          },
+          {
+            "location": 802816.0,
+            "value": 896.0,
+            "derivative": 0.0005580357142857143
+          },
+          {
+            "location": 1048576.0,
+            "value": 1024.0,
+            "derivative": 0.00048828125
+          },
+          {
+            "location": 1638400.0,
+            "value": 1280.0,
+            "derivative": 0.000390625
+          },
+          {
+            "location": 2359296.0,
+            "value": 1536.0,
+            "derivative": 0.0003255208333333333
+          },
+          {
+            "location": 3211264.0,
+            "value": 1792.0,
+            "derivative": 0.00027901785714285713
+          },
+          {
+            "location": 4194304.0,
+            "value": 2048.0,
+            "derivative": 0.000244140625
+          },
+          {
+            "location": 6553600.0,
+            "value": 2560.0,
+            "derivative": 0.0001953125
+          },
+          {
+            "location": 9437184.0,
+            "value": 3072.0,
+            "derivative": 0.00016276041666666666
+          }
+        ]
+      }
+    }
+  }
+}

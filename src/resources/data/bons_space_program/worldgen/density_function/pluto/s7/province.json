@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:mul",
+  "argument1": {
+    "type": "minecraft:clamp",
+    "input": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:mul",
+        "argument1": 6.666666666666666,
+        "argument2": "bons_space_program:pluto/temperature"
+      },
+      "argument2": -1.9999999999999998
+    },
+    "min": 0.0,
+    "max": 1.0
+  },
+  "argument2": {
+    "type": "minecraft:clamp",
+    "input": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:mul",
+        "argument1": 10.000000000000002,
+        "argument2": "bons_space_program:pluto/continents"
+      },
+      "argument2": -2.0000000000000004
+    },
+    "min": 0.0,
+    "max": 1.0
+  }
+}

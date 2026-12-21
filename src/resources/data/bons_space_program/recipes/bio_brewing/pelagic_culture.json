@@ -1,0 +1,29 @@
+{
+  "type": "biomancy:bio_brewing",
+  "reactant": {
+    "item": "bons_space_program:pelagic_culture"
+  },
+  "ingredients": [
+    {
+      "item": "biomancy:genetic_compound"
+    },
+    {
+      "item": "bons_space_program:sterile_carrier"
+    },
+    {
+      "item": "biomancy:organic_compound"
+    }
+  ],
+  "nutrientsCost": 8,
+  "processingTime": 300,
+  "result": {
+    "item": "bons_space_program:pelagic_culture",
+    "count": 2
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "biomancy"
+    }
+  ]
+}

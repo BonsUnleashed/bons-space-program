@@ -1,0 +1,31 @@
+{
+  "type": "biomancy:bio_forging",
+  "bio_forge_tab": "biomancy:components",
+  "ingredients": [
+    {
+      "item": "bons_space_program:ark_memory"
+    },
+    {
+      "item": "bons_space_program:ancestral_medium",
+      "count": 4
+    },
+    {
+      "item": "biomancy:primordial_core"
+    },
+    {
+      "item": "biomancy:creator_mix",
+      "count": 2
+    }
+  ],
+  "nutrientsCost": 400,
+  "result": {
+    "item": "bons_space_program:ark_memory",
+    "count": 2
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "biomancy"
+    }
+  ]
+}

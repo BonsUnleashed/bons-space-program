@@ -1,0 +1,12 @@
+{
+  "type": "bons_space_program:planet_biome",
+  "biomes": "bons_space_program:mars_brine_sea",
+  "effects": {
+    "particle": {
+      "options": {
+        "type": "bons_space_program:air_mote"
+      },
+      "probability": 0.003
+    }
+  }
+}

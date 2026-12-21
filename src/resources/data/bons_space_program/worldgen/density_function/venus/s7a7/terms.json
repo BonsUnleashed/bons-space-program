@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:add",
+  "argument1": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:add",
+        "argument1": "bons_space_program:venus/s7a7/shield",
+        "argument2": "bons_space_program:venus/s7a7/shields"
+      },
+      "argument2": "bons_space_program:venus/s7a7/corona"
+    },
+    "argument2": "bons_space_program:venus/s7a7/coronae"
+  },
+  "argument2": "bons_space_program:venus/s7a7/massif"
+}

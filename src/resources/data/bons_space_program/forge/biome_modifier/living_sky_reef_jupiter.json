@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "cosmos:jupiter_gas_lands",
+    "bons_space_program:jupiter_belt",
+    "bons_space_program:jupiter_storm"
+  ],
+  "features": [
+    "bons_space_program:living/sky_reef_jupiter"
+  ],
+  "step": "top_layer_modification"
+}

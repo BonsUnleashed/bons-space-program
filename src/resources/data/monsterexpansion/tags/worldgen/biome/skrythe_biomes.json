@@ -1,0 +1,13 @@
+{
+  "replace": true,
+  "values": [
+    "cosmos:saturn_gas_lands",
+    "cosmos:uranus_gas_lands",
+    "cosmos:neptune_gas_lands",
+    "bons_space_program:saturn_belt",
+    "bons_space_program:saturn_storm",
+    "bons_space_program:uranus_belt",
+    "bons_space_program:neptune_belt",
+    "bons_space_program:neptune_storm"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "dimension": "cosmos:europa_lands",
+  "oxygen": true,
+  "temperature": 15,
+  "gravity": 9.807,
+  "solar_power": 6,
+  "solar_system": "ad_astra:solar_system",
+  "orbit": "cosmos:solar_system",
+  "tier": 3
+}

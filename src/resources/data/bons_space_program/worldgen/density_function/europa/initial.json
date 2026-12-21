@@ -1,0 +1,51 @@
+{
+  "type": "minecraft:max",
+  "argument1": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:mul",
+      "argument1": 0.041666666666666664,
+      "argument2": "bons_space_program:europa/floor_height"
+    },
+    "argument2": {
+      "type": "minecraft:y_clamped_gradient",
+      "from_y": -64,
+      "to_y": 320,
+      "from_value": 2.6666666666666665,
+      "to_value": -13.333333333333334
+    }
+  },
+  "argument2": {
+    "type": "minecraft:min",
+    "argument1": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:mul",
+        "argument1": 0.041666666666666664,
+        "argument2": "bons_space_program:europa/shell_top"
+      },
+      "argument2": {
+        "type": "minecraft:y_clamped_gradient",
+        "from_y": -64,
+        "to_y": 320,
+        "from_value": 2.6666666666666665,
+        "to_value": -13.333333333333334
+      }
+    },
+    "argument2": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:y_clamped_gradient",
+        "from_y": -64,
+        "to_y": 320,
+        "from_value": -4.145833333333333,
+        "to_value": 11.854166666666666
+      },
+      "argument2": {
+        "type": "minecraft:mul",
+        "argument1": -0.041666666666666664,
+        "argument2": "bons_space_program:europa/a4/underside"
+      }
+    }
+  }
+}

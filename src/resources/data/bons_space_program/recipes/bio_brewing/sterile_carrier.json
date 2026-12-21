@@ -1,0 +1,27 @@
+{
+  "type": "biomancy:bio_brewing",
+  "reactant": {
+    "item": "biomancy:organic_matter"
+  },
+  "ingredients": [
+    {
+      "item": "biomancy:bile"
+    },
+    {
+      "item": "biomancy:mineral_fragment",
+      "count": 2
+    }
+  ],
+  "nutrientsCost": 8,
+  "processingTime": 300,
+  "result": {
+    "item": "bons_space_program:sterile_carrier",
+    "count": 2
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "biomancy"
+    }
+  ]
+}

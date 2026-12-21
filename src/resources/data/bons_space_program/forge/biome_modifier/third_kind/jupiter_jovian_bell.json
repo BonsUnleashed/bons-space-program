@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#bons_space_program:third_kind/jupiter_jovian_bell",
+  "spawners": [
+    {
+      "type": "bons_space_program:jovian_bell",
+      "weight": 1,
+      "minCount": 1,
+      "maxCount": 1
+    }
+  ]
+}

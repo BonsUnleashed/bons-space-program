@@ -1,0 +1,21 @@
+{
+  "type": "bons_space_program:waterline_rings",
+  "config": {
+    "mats": [
+      {
+        "Name": "bons_space_program:brine_mat_orange"
+      },
+      {
+        "Name": "bons_space_program:brine_mat_yellow"
+      },
+      {
+        "Name": "bons_space_program:brine_mat_green"
+      },
+      {
+        "Name": "bons_space_program:brine_mat_cyan"
+      }
+    ],
+    "y": -165,
+    "min_body": 40
+  }
+}

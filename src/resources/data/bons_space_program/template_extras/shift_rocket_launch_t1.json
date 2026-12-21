@@ -1,0 +1,14 @@
+{
+  "template": "ad_astra_more_structures:rocket_launch_t1",
+  "if_mod": "ad_astra_more_structures",
+  "attachments": [
+    {
+      "template": "bons_space_program:last_shift/desk/rocket_launch_t10",
+      "offset": [
+        1,
+        4,
+        2
+      ]
+    }
+  ]
+}

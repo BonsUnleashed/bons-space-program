@@ -1,0 +1,30 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "betterend"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bons_space_program"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "cosmos"
+    }
+  ],
+  "type": "forge:add_spawns",
+  "biomes": [
+    "bons_space_program:pluto_nitrogen_plains",
+    "cosmos:plutolands",
+    "bons_space_program:pluto_tholin_highlands"
+  ],
+  "spawners": [
+    {
+      "type": "betterend:shadow_walker",
+      "weight": 25,
+      "minCount": 1,
+      "maxCount": 2
+    }
+  ]
+}

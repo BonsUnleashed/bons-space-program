@@ -1,0 +1,32 @@
+{
+  "template": "ad_astra_more_structures:glacio_tower_dungeon",
+  "from_module": "planetlife",
+  "block_entities": [],
+  "entities": [],
+  "placed_entities": [
+    {
+      "type": "minecraft:iron_golem",
+      "replace": "legendary_monsters:frostbitten_golem",
+      "if_mod": "legendary_monsters"
+    }
+  ],
+  "attachments": [
+    {
+      "template": "bons_space_program:last_shift/desk/glacio_tower_dungeon0",
+      "offset": [
+        6,
+        9,
+        8
+      ]
+    },
+    {
+      "template": "bons_space_program:last_shift/desk/glacio_tower_dungeon1",
+      "offset": [
+        17,
+        55,
+        19
+      ]
+    }
+  ],
+  "if_mod": "ad_astra_more_structures"
+}

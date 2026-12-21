@@ -1,0 +1,51 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:spline",
+    "spline": {
+      "coordinate": "bons_space_program:mars/temperature",
+      "points": [
+        {
+          "location": -1.0,
+          "value": 45.0,
+          "derivative": 0.0
+        },
+        {
+          "location": -0.6,
+          "value": 40.0,
+          "derivative": 0.0
+        },
+        {
+          "location": -0.5,
+          "value": 33.0,
+          "derivative": 0.0
+        },
+        {
+          "location": -0.474,
+          "value": 31.0,
+          "derivative": 0.0
+        },
+        {
+          "location": -0.47,
+          "value": 16.0,
+          "derivative": 0.0
+        },
+        {
+          "location": -0.454,
+          "value": 15.0,
+          "derivative": 0.0
+        },
+        {
+          "location": -0.45,
+          "value": 0.0,
+          "derivative": 0.0
+        },
+        {
+          "location": 1.0,
+          "value": 0.0,
+          "derivative": 0.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "pattern": [
+    " C ",
+    "AOA",
+    " O "
+  ],
+  "key": {
+    "C": {
+      "tag": "forge:circuits/basic"
+    },
+    "A": {
+      "tag": "mekanism:alloys/infused"
+    },
+    "O": {
+      "tag": "forge:ingots/osmium"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:air_thruster_block"
+  }
+}

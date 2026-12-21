@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "bons_space_program:jupiter_belt",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:jupiter_storm",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:saturn_belt",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:saturn_storm",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:uranus_belt",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:neptune_belt",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:neptune_storm",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:j1407b_belt",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "cosmos:earth_moon_land",
+  "features": "bons_space_program:moon_ice_shard_ore",
+  "step": "underground_ores"
+}

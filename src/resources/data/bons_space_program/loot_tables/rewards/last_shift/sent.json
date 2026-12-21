@@ -1,0 +1,49 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{title:\"A Door Opens\",author:\"Night Post\",pages:[\"{\\\"text\\\":\\\"At number eleven, a woman takes the first letter. She sits on the step to read it. When she reaches the drawing, there is a laugh from the kitchen.\\\"}\",\"{\\\"text\\\":\\\"She takes down a chipped cup and sets it beside her own. All down the street the doors begin to open.\\\"}\"]}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:echo_shard",
+          "functions": [
+            {
+              "function": "minecraft:set_name",
+              "name": {
+                "text": "A Knock at the Door",
+                "color": "aqua",
+                "italic": false
+              }
+            },
+            {
+              "function": "minecraft:set_lore",
+              "lore": [
+                {
+                  "text": "The night post remembers you.",
+                  "color": "gray",
+                  "italic": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

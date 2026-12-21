@@ -1,0 +1,16 @@
+{
+    "name": "Mars",
+    "icon": "minecraft:red_sand",
+    "category": "bons_space_program:items",
+    "sortnum": 23,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "On the surface Mars is red sand and terracotta lowlands, high wastelands, polar ice caps and canyons up to about 56 blocks deep, under a shield volcano that rises more than 100 blocks. Nothing lives up there."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Dark dunes fill parts of the lowlands. Basalt provinces break up the bright dust, and canyon walls show rock beds. Polar caps rise as layered ice plateaus cut by long troughs. Shallow trenches follow high lava tubes; their skylight pits lead into the Hollows."
+        }
+    ]
+}

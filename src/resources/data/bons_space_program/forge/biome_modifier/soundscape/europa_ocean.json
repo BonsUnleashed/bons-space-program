@@ -1,0 +1,20 @@
+{
+  "type": "bons_space_program:planet_biome",
+  "biomes": [
+    "bons_space_program:europa_ocean"
+  ],
+  "effects": {
+    "mood_sound": {
+      "sound": "minecraft:ambient.warped_forest.mood",
+      "tick_delay": 6000,
+      "block_search_extent": 8,
+      "offset": 2.0
+    },
+    "additions_sound": {
+      "sound": {
+        "sound_id": "bons_space_program:ambient.europa_ocean.additions"
+      },
+      "tick_chance": 0.005389
+    }
+  }
+}

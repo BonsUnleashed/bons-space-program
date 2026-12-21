@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "bons_space_program:block/fuel_injector_side",
+    "top": "bons_space_program:block/fuel_injector_end",
+    "bottom": "bons_space_program:block/fuel_injector_end",
+    "particle": "bons_space_program:block/fuel_injector_side"
+  }
+}

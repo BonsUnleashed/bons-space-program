@@ -1,0 +1,14 @@
+{
+  "type": "bons_space_program:lineaments",
+  "seed_noise": "bons_space_program:landform_seed",
+  "salt": 7501,
+  "cell": 1000.0,
+  "density": 1.0,
+  "length_min": 1200.0,
+  "length_max": 3000.0,
+  "azimuth": 0.0,
+  "spread": 180.0,
+  "curvature": 0.0012,
+  "reach": 40.0,
+  "output": "distance"
+}

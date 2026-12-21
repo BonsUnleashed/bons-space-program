@@ -1,0 +1,25 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "item": "bons_space_program:sulphur_crystal"
+    }
+  ],
+  "processingTime": 100,
+  "results": [
+    {
+      "item": "cosmos:sulpher_dust",
+      "count": 2
+    },
+    {
+      "item": "cosmos:sulpher_dust",
+      "chance": 0.25
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}

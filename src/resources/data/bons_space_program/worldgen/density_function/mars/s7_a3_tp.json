@@ -1,0 +1,17 @@
+{
+  "type": "bons_space_program:bands",
+  "azimuth": 4.0,
+  "period": 1.0,
+  "phase": -219.24725191732557,
+  "shape": "linear",
+  "warp": {
+    "type": "minecraft:mul",
+    "argument1": 200.0,
+    "argument2": {
+      "type": "minecraft:noise",
+      "noise": "bons_space_program:s7/mars/a3_meander",
+      "xz_scale": 1.0,
+      "y_scale": 0.0
+    }
+  }
+}

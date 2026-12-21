@@ -1,0 +1,26 @@
+{
+  "parent": "bons_space_program:last_shift/pluto",
+  "display": {
+    "icon": {
+      "item": "minecraft:written_book"
+    },
+    "title": {
+      "text": "Signed for at Last"
+    },
+    "description": {
+      "text": "Choose the fate of the night post at the Pluto counter."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "dispatch": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 75
+  }
+}

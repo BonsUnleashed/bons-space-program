@@ -1,0 +1,23 @@
+{
+  "type": "bons_space_program:planet_biome",
+  "biomes": [
+    "bons_space_program:mars_aeronos_cathedral"
+  ],
+  "effects": {
+    "ambient_sound": "minecraft:ambient.warped_forest.loop",
+    "mood_sound": {
+      "sound": {
+        "sound_id": "bons_space_program:fauna.mars_aeronos_cathedral.yips"
+      },
+      "tick_delay": 1200,
+      "block_search_extent": 8,
+      "offset": 12.0
+    },
+    "additions_sound": {
+      "sound": {
+        "sound_id": "bons_space_program:ambient.mars_aeronos_cathedral.additions"
+      },
+      "tick_chance": 0.011656
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:shifted_noise",
+    "noise": "bons_planet_worlds:j1407b/continents",
+    "xz_scale": 0.25,
+    "y_scale": 0.0,
+    "shift_x": "bons_space_program:j1407b/shift_x",
+    "shift_y": 0.0,
+    "shift_z": "bons_space_program:j1407b/shift_z"
+  }
+}

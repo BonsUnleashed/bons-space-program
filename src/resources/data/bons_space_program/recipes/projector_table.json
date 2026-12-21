@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "PCP",
+    "PRP"
+  ],
+  "key": {
+    "C": {
+      "item": "cosmos:siliconchip"
+    },
+    "G": {
+      "tag": "forge:glass_panes"
+    },
+    "P": {
+      "tag": "forge:plates/steel"
+    },
+    "R": {
+      "tag": "forge:dusts/redstone"
+    }
+  },
+  "result": {
+    "item": "cosmos:projector_table",
+    "count": 1
+  }
+}

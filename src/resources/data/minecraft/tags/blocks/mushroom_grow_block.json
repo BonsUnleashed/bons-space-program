@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:mars_sand",
+      "required": false
+    },
+    {
+      "id": "ad_astra:venus_sand",
+      "required": false
+    },
+    {
+      "id": "cosmos:matian_sand",
+      "required": false
+    },
+    {
+      "id": "cosmos:sulphuric_sand",
+      "required": false
+    }
+  ]
+}

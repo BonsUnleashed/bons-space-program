@@ -1,0 +1,213 @@
+{
+  "type": "minecraft:range_choice",
+  "input": "bons_space_program:jupiter/tower_distance",
+  "min_inclusive": -1.0,
+  "max_exclusive": 3.3,
+  "when_in_range": {
+    "type": "minecraft:range_choice",
+    "input": {
+      "type": "minecraft:y_clamped_gradient",
+      "from_y": -64,
+      "to_y": 736,
+      "from_value": -64.0,
+      "to_value": 736.0
+    },
+    "min_inclusive": 92.0,
+    "max_exclusive": 316.0,
+    "when_in_range": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:mul",
+          "argument1": 1.5,
+          "argument2": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:spline",
+              "spline": {
+                "coordinate": {
+                  "type": "minecraft:add",
+                  "argument1": 104.0,
+                  "argument2": {
+                    "type": "minecraft:mul",
+                    "argument1": {
+                      "type": "minecraft:y_clamped_gradient",
+                      "from_y": -64,
+                      "to_y": 736,
+                      "from_value": -168.0,
+                      "to_value": 632.0
+                    },
+                    "argument2": {
+                      "type": "minecraft:add",
+                      "argument1": 1.28,
+                      "argument2": {
+                        "type": "minecraft:mul",
+                        "argument1": -0.28,
+                        "argument2": "bons_space_program:jupiter/tower_age"
+                      }
+                    }
+                  }
+                },
+                "points": [
+                  {
+                    "location": 95.999,
+                    "value": -1.0,
+                    "derivative": 0.0
+                  },
+                  {
+                    "location": 96.001,
+                    "value": -0.9997125,
+                    "derivative": 0.2875
+                  },
+                  {
+                    "location": 103.999,
+                    "value": 1.2997125,
+                    "derivative": 0.2875
+                  },
+                  {
+                    "location": 104.001,
+                    "value": 1.2999791666666667,
+                    "derivative": -0.020833333333333332
+                  },
+                  {
+                    "location": 115.999,
+                    "value": 1.0500208333333334,
+                    "derivative": -0.020833333333333332
+                  },
+                  {
+                    "location": 116.001,
+                    "value": 1.0499958333333335,
+                    "derivative": -0.00416666666666667
+                  },
+                  {
+                    "location": 127.999,
+                    "value": 1.0000041666666666,
+                    "derivative": -0.00416666666666667
+                  },
+                  {
+                    "location": 128.001,
+                    "value": 1.0000025,
+                    "derivative": 0.0025000000000000022
+                  },
+                  {
+                    "location": 175.999,
+                    "value": 1.1199975000000002,
+                    "derivative": 0.0025000000000000022
+                  },
+                  {
+                    "location": 176.001,
+                    "value": 1.1200020000000002,
+                    "derivative": 0.001999999999999996
+                  },
+                  {
+                    "location": 215.999,
+                    "value": 1.199998,
+                    "derivative": 0.001999999999999996
+                  },
+                  {
+                    "location": 216.001,
+                    "value": 1.19999375,
+                    "derivative": -0.006249999999999996
+                  },
+                  {
+                    "location": 239.999,
+                    "value": 1.05000625,
+                    "derivative": -0.006249999999999996
+                  },
+                  {
+                    "location": 240.001,
+                    "value": 1.0500156250000001,
+                    "derivative": 0.015625
+                  },
+                  {
+                    "location": 255.999,
+                    "value": 1.299984375,
+                    "derivative": 0.015625
+                  },
+                  {
+                    "location": 256.001,
+                    "value": 1.3000500000000001,
+                    "derivative": 0.04999999999999999
+                  },
+                  {
+                    "location": 267.999,
+                    "value": 1.8999499999999998,
+                    "derivative": 0.04999999999999999
+                  },
+                  {
+                    "location": 268.001,
+                    "value": 1.9000583333333332,
+                    "derivative": 0.05833333333333335
+                  },
+                  {
+                    "location": 279.999,
+                    "value": 2.5999416666666666,
+                    "derivative": 0.05833333333333335
+                  },
+                  {
+                    "location": 280.001,
+                    "value": 2.60002,
+                    "derivative": 0.019999999999999973
+                  },
+                  {
+                    "location": 289.999,
+                    "value": 2.7999799999999997,
+                    "derivative": 0.019999999999999973
+                  },
+                  {
+                    "location": 290.001,
+                    "value": 2.8,
+                    "derivative": 0.0
+                  },
+                  {
+                    "location": 295.999,
+                    "value": 2.8,
+                    "derivative": 0.0
+                  },
+                  {
+                    "location": 296.001,
+                    "value": 2.79905,
+                    "derivative": -0.95
+                  },
+                  {
+                    "location": 299.999,
+                    "value": -0.99905,
+                    "derivative": -0.95
+                  },
+                  {
+                    "location": 300.001,
+                    "value": -1.0,
+                    "derivative": 0.0
+                  }
+                ]
+              }
+            },
+            "argument2": {
+              "type": "minecraft:mul",
+              "argument1": -1.0,
+              "argument2": "bons_space_program:jupiter/tower_distance"
+            }
+          }
+        },
+        "argument2": {
+          "type": "minecraft:mul",
+          "argument1": 0.55,
+          "argument2": {
+            "type": "minecraft:noise",
+            "noise": "bons_space_program:s7/jupiter/billow",
+            "xz_scale": 1.0,
+            "y_scale": 1.0
+          }
+        }
+      },
+      "argument2": {
+        "type": "minecraft:mul",
+        "argument1": 2.0,
+        "argument2": "bons_space_program:jupiter/cover"
+      }
+    },
+    "when_out_of_range": -1.0
+  },
+  "when_out_of_range": -1.0
+}

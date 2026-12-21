@@ -1,0 +1,84 @@
+{
+  "processors": [
+    {
+      "processor_type": "bons_space_program:block_swap",
+      "blocks": {
+        "minecraft:basalt": "ad_astra:infernal_spire_block",
+        "minecraft:blackstone_slab": "ad_astra:venus_stone_slab",
+        "minecraft:blackstone_stairs": "ad_astra:venus_stone_stairs",
+        "minecraft:blackstone_wall": "ad_astra:venus_stone_brick_wall",
+        "minecraft:chiseled_polished_blackstone": "ad_astra:chiseled_venus_stone_bricks",
+        "minecraft:cracked_polished_blackstone_bricks": "ad_astra:cracked_venus_stone_bricks",
+        "minecraft:crimson_button": "ad_astra:calorite_plating_button",
+        "minecraft:crimson_door": "ad_astra:strophar_door",
+        "minecraft:crimson_fence": "ad_astra:strophar_fence",
+        "minecraft:crimson_fence_gate": "ad_astra:strophar_fence_gate",
+        "minecraft:crimson_fungus": "ad_astra:strophar_mushroom",
+        "minecraft:crimson_hyphae": "ad_astra:strophar_stem",
+        "minecraft:crimson_nylium": "ad_astra:venus_sand",
+        "minecraft:crimson_planks": "ad_astra:strophar_planks",
+        "minecraft:crimson_pressure_plate": "ad_astra:calorite_plating_pressure_plate",
+        "minecraft:crimson_roots": "ad_astra:strophar_mushroom",
+        "minecraft:crimson_slab": "ad_astra:strophar_slab",
+        "minecraft:crimson_stairs": "ad_astra:strophar_stairs",
+        "minecraft:crimson_stem": "ad_astra:strophar_stem",
+        "minecraft:crimson_trapdoor": "ad_astra:strophar_trapdoor",
+        "minecraft:gilded_blackstone": "ad_astra:venus_gold_ore",
+        "minecraft:nether_sprouts": "ad_astra:strophar_mushroom",
+        "minecraft:nether_wart_block": "ad_astra:strophar_cap",
+        "minecraft:netherrack": "ad_astra:venus_stone",
+        "minecraft:polished_basalt": "ad_astra:infernal_spire_block",
+        "minecraft:polished_blackstone_brick_slab": "ad_astra:venus_stone_brick_slab",
+        "minecraft:polished_blackstone_brick_stairs": "ad_astra:venus_stone_brick_stairs",
+        "minecraft:polished_blackstone_brick_wall": "ad_astra:venus_stone_brick_wall",
+        "minecraft:polished_blackstone_bricks": "ad_astra:venus_stone_bricks",
+        "minecraft:polished_blackstone_button": "ad_astra:calorite_plating_button",
+        "minecraft:polished_blackstone_stairs": "ad_astra:polished_venus_stone_stairs",
+        "minecraft:red_nether_brick_slab": "ad_astra:venus_sandstone_brick_slab",
+        "minecraft:red_nether_brick_stairs": "ad_astra:venus_sandstone_brick_stairs",
+        "minecraft:red_nether_bricks": "ad_astra:venus_sandstone_bricks",
+        "minecraft:respawn_anchor": "ad_astra:calorite_factory_block",
+        "minecraft:soul_soil": "ad_astra:venus_sand",
+        "minecraft:warped_button": "ad_astra:calorite_plating_button",
+        "minecraft:warped_door": "ad_astra:aeronos_door",
+        "minecraft:warped_fence": "ad_astra:aeronos_fence",
+        "minecraft:warped_fence_gate": "ad_astra:aeronos_fence_gate",
+        "minecraft:warped_fungus": "ad_astra:aeronos_mushroom",
+        "minecraft:warped_hyphae": "ad_astra:aeronos_stem",
+        "minecraft:warped_nylium": "ad_astra:venus_sand",
+        "minecraft:warped_planks": "ad_astra:aeronos_planks",
+        "minecraft:warped_pressure_plate": "ad_astra:calorite_plating_pressure_plate",
+        "minecraft:warped_slab": "ad_astra:aeronos_slab",
+        "minecraft:warped_stairs": "ad_astra:aeronos_stairs",
+        "minecraft:warped_stem": "ad_astra:aeronos_stem",
+        "minecraft:warped_trapdoor": "ad_astra:aeronos_trapdoor",
+        "minecraft:warped_wart_block": "ad_astra:aeronos_cap"
+      }
+    },
+    {
+      "processor_type": "bons_space_program:condition",
+      "if_true": {
+        "type": "bons_space_program:matching_blocks",
+        "blocks": "minecraft:barrel"
+      },
+      "then": {
+        "processor_type": "bons_space_program:set_block",
+        "preserve_state": true,
+        "state_provider": {
+          "type": "minecraft:simple_state_provider",
+          "state": {
+            "Name": "minecraft:barrel",
+            "Properties": {
+              "facing": "north",
+              "open": "false"
+            }
+          }
+        },
+        "block_entity_modifier": {
+          "type": "minecraft:append_loot",
+          "loot_table": "bons_space_program:chests/venus/pygro_supplies"
+        }
+      }
+    }
+  ]
+}

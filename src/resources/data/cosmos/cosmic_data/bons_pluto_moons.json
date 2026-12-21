@@ -1,0 +1,19 @@
+{
+  "attached_dimention_id": "cosmos:plutowastelands",
+  "sky_data": {
+    "charon": {
+      "type": "object",
+      "texture_id": "bons/charon",
+      "object_yaw": 15,
+      "object_pitch": 20,
+      "object_roll": 10,
+      "yaw": 10,
+      "pitch": 30,
+      "roll": 150,
+      "yaw_speed": 0,
+      "pitch_speed": 0,
+      "roll_speed": 0.0,
+      "scale": 0.07
+    }
+  }
+}

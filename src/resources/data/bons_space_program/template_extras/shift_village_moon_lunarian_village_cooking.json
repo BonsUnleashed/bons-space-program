@@ -1,0 +1,13 @@
+{
+  "template": "ad_astra:village/moon/lunarian_village/cooking",
+  "attachments": [
+    {
+      "template": "bons_space_program:last_shift/desk/cooking0",
+      "offset": [
+        6,
+        2,
+        1
+      ]
+    }
+  ]
+}

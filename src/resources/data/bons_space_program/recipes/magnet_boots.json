@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TBT",
+    "E E"
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:iron_boots"
+    },
+    "E": {
+      "item": "create:electron_tube"
+    },
+    "T": {
+      "tag": "forge:plates/titanium"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:magnet_boot",
+    "count": 1
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "type": "bons_space_program:shared",
+  "argument": {
+    "type": "minecraft:flat_cache",
+    "argument": {
+      "type": "bons_space_program:crater_field",
+      "seed_noise": "bons_space_program:landform_seed",
+      "salt": 7401,
+      "cell": 400.0,
+      "density": 0.6,
+      "radius_min": 10.0,
+      "radius_max": 14.0,
+      "size_exponent": 2.0,
+      "jitter": 1.0,
+      "search": 1,
+      "output": "distance",
+      "profile": {
+        "reach": 2.0
+      },
+      "mask": {
+        "type": "minecraft:mul",
+        "argument1": {
+          "type": "minecraft:mul",
+          "argument1": "bons_space_program:mars/s7_cathedral_country",
+          "argument2": {
+            "type": "minecraft:clamp",
+            "input": {
+              "type": "minecraft:mul",
+              "argument1": 2.0,
+              "argument2": {
+                "type": "minecraft:add",
+                "argument1": "bons_space_program:mars/s7_arrival_distance",
+                "argument2": -1.0
+              }
+            },
+            "min": 0.0,
+            "max": 1.0
+          }
+        },
+        "argument2": {
+          "type": "minecraft:clamp",
+          "input": {
+            "type": "minecraft:mul",
+            "argument1": 10.0,
+            "argument2": {
+              "type": "minecraft:add",
+              "argument1": {
+                "type": "minecraft:shifted_noise",
+                "noise": "bons_planet_worlds:mars/hol_cave",
+                "xz_scale": 1.0,
+                "y_scale": 0.0,
+                "shift_x": 0.0,
+                "shift_y": -143.75,
+                "shift_z": 0.0
+              },
+              "argument2": -0.1
+            }
+          },
+          "min": 0.0,
+          "max": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+	"parent": "minecraft:block/cube_bottom_top",
+	"textures": {
+		"bottom": "bons_space_program:block/rocket_assembler_bottom",
+		"particle": "bons_space_program:block/rocket_assembler_side",
+		"side": "bons_space_program:block/rocket_assembler_side",
+		"top": "bons_space_program:block/rocket_assembler_top"
+	}
+}

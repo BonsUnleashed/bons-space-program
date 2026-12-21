@@ -1,0 +1,224 @@
+{
+  "type": "minecraft:add",
+  "argument1": {
+    "type": "minecraft:mul",
+    "argument1": {
+      "type": "minecraft:clamp",
+      "input": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:mul",
+          "argument1": -16.666666666666682,
+          "argument2": "bons_space_program:mercury/s7a6/basin"
+        },
+        "argument2": 16.500000000000014
+      },
+      "min": 0.0,
+      "max": 1.0
+    },
+    "argument2": {
+      "type": "minecraft:add",
+      "argument1": -0.15,
+      "argument2": {
+        "type": "minecraft:mul",
+        "argument1": -0.4,
+        "argument2": {
+          "type": "minecraft:clamp",
+          "input": {
+            "type": "minecraft:mul",
+            "argument1": 0.3333333333333333,
+            "argument2": {
+              "type": "minecraft:add",
+              "argument1": 66.0,
+              "argument2": {
+                "type": "minecraft:mul",
+                "argument1": -1.0,
+                "argument2": "bons_space_program:mercury/s7a6/floor"
+              }
+            }
+          },
+          "min": 0.0,
+          "max": 1.0
+        }
+      }
+    }
+  },
+  "argument2": {
+    "type": "minecraft:mul",
+    "argument1": {
+      "type": "minecraft:add",
+      "argument1": 1.0,
+      "argument2": {
+        "type": "minecraft:mul",
+        "argument1": -1.0,
+        "argument2": {
+          "type": "minecraft:clamp",
+          "input": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:mul",
+              "argument1": -16.666666666666682,
+              "argument2": "bons_space_program:mercury/s7a6/basin"
+            },
+            "argument2": 16.500000000000014
+          },
+          "min": 0.0,
+          "max": 1.0
+        }
+      }
+    },
+    "argument2": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:mul",
+        "argument1": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:mul",
+            "argument1": {
+              "type": "minecraft:clamp",
+              "input": {
+                "type": "minecraft:add",
+                "argument1": {
+                  "type": "minecraft:mul",
+                  "argument1": 33.33333333333343,
+                  "argument2": "bons_space_program:mercury/s7a6/basin"
+                },
+                "argument2": -30.666666666666757
+              },
+              "min": 0.0,
+              "max": 1.0
+            },
+            "argument2": {
+              "type": "minecraft:clamp",
+              "input": {
+                "type": "minecraft:add",
+                "argument1": {
+                  "type": "minecraft:mul",
+                  "argument1": -12.500000000000023,
+                  "argument2": "bons_space_program:mercury/s7a6/basin"
+                },
+                "argument2": 15.000000000000027
+              },
+              "min": 0.0,
+              "max": 1.0
+            }
+          },
+          "argument2": {
+            "type": "minecraft:mul",
+            "argument1": {
+              "type": "minecraft:clamp",
+              "input": {
+                "type": "minecraft:add",
+                "argument1": {
+                  "type": "minecraft:mul",
+                  "argument1": 24.99999999999998,
+                  "argument2": "bons_space_program:mercury/s7a6/basin"
+                },
+                "argument2": -31.499999999999975
+              },
+              "min": 0.0,
+              "max": 1.0
+            },
+            "argument2": {
+              "type": "minecraft:clamp",
+              "input": {
+                "type": "minecraft:add",
+                "argument1": {
+                  "type": "minecraft:mul",
+                  "argument1": -16.666666666666654,
+                  "argument2": "bons_space_program:mercury/s7a6/basin"
+                },
+                "argument2": 25.333333333333314
+              },
+              "min": 0.0,
+              "max": 1.0
+            }
+          }
+        },
+        "argument2": {
+          "type": "minecraft:max",
+          "argument1": "bons_space_program:mercury/s7a6/continents_raw",
+          "argument2": -0.2
+        }
+      },
+      "argument2": {
+        "type": "minecraft:mul",
+        "argument1": {
+          "type": "minecraft:add",
+          "argument1": 1.0,
+          "argument2": {
+            "type": "minecraft:mul",
+            "argument1": -1.0,
+            "argument2": {
+              "type": "minecraft:add",
+              "argument1": {
+                "type": "minecraft:mul",
+                "argument1": {
+                  "type": "minecraft:clamp",
+                  "input": {
+                    "type": "minecraft:add",
+                    "argument1": {
+                      "type": "minecraft:mul",
+                      "argument1": 33.33333333333343,
+                      "argument2": "bons_space_program:mercury/s7a6/basin"
+                    },
+                    "argument2": -30.666666666666757
+                  },
+                  "min": 0.0,
+                  "max": 1.0
+                },
+                "argument2": {
+                  "type": "minecraft:clamp",
+                  "input": {
+                    "type": "minecraft:add",
+                    "argument1": {
+                      "type": "minecraft:mul",
+                      "argument1": -12.500000000000023,
+                      "argument2": "bons_space_program:mercury/s7a6/basin"
+                    },
+                    "argument2": 15.000000000000027
+                  },
+                  "min": 0.0,
+                  "max": 1.0
+                }
+              },
+              "argument2": {
+                "type": "minecraft:mul",
+                "argument1": {
+                  "type": "minecraft:clamp",
+                  "input": {
+                    "type": "minecraft:add",
+                    "argument1": {
+                      "type": "minecraft:mul",
+                      "argument1": 24.99999999999998,
+                      "argument2": "bons_space_program:mercury/s7a6/basin"
+                    },
+                    "argument2": -31.499999999999975
+                  },
+                  "min": 0.0,
+                  "max": 1.0
+                },
+                "argument2": {
+                  "type": "minecraft:clamp",
+                  "input": {
+                    "type": "minecraft:add",
+                    "argument1": {
+                      "type": "minecraft:mul",
+                      "argument1": -16.666666666666654,
+                      "argument2": "bons_space_program:mercury/s7a6/basin"
+                    },
+                    "argument2": 25.333333333333314
+                  },
+                  "min": 0.0,
+                  "max": 1.0
+                }
+              }
+            }
+          }
+        },
+        "argument2": "bons_space_program:mercury/s7a6/continents_raw"
+      }
+    }
+  }
+}

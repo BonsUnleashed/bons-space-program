@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "bons_space_program:mars_aeronos_cathedral",
+      "required": false
+    }
+  ]
+}

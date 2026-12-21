@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TBT",
+    "L L"
+  ],
+  "key": {
+    "T": {
+      "tag": "forge:plates/titanium"
+    },
+    "B": {
+      "item": "minecraft:iron_boots"
+    },
+    "L": {
+      "item": "ad_astra:steel_cable"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:magnet_boot"
+  }
+}

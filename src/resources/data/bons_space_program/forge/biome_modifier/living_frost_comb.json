@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "cosmos:snowywastelands",
+    "ad_astra:glacio_snowy_barrens",
+    "ad_astra:glacio_ice_peaks"
+  ],
+  "features": [
+    "bons_space_program:living/frost_comb"
+  ],
+  "step": "vegetal_decoration"
+}

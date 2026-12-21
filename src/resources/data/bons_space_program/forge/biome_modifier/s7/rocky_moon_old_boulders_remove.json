@@ -1,0 +1,10 @@
+{
+  "type": "forge:remove_features",
+  "biomes": "cosmos:earth_moon_land",
+  "features": [
+    "bons_space_program:moon_boulders"
+  ],
+  "steps": [
+    "vegetal_decoration"
+  ]
+}

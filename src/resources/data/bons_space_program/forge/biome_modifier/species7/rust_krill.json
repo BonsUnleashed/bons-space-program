@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#bons_space_program:species7/rust_krill",
+  "spawners": [
+    {
+      "type": "bons_space_program:rust_krill",
+      "weight": 10,
+      "minCount": 1,
+      "maxCount": 2
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "bons_space_program:spire",
+  "config": {
+    "body": {
+      "Name": "bons_space_program:ferro_stalk"
+    },
+    "tip": {
+      "Name": "bons_space_program:ferro_spire_tip"
+    },
+    "height": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 12,
+        "max_inclusive": 30
+      }
+    },
+    "tip_length": 2,
+    "lean": 0.35,
+    "direction": "east"
+  }
+}

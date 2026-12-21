@@ -1,0 +1,28 @@
+{
+    "name": "Wrench",
+    "icon": "bons_space_program:wrench",
+    "category": "bons_space_program:items",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Allows you to change the mode of thrusters. When in GLOBAL mode, thrusters will apply force along the entire ship. In POSITION mode, they will apply the force at their position. POSITION mode can cause unwanted rotation with un-balanced thruster placements, which is where GLOBAL mode helps. Thrusters default to POSITION mode (can be changed in the config)."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:ad_astra/wrench",
+            "text": "With Ad Astra parts."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:mekanism/wrench",
+            "text": "With Mekanism parts.",
+            "flag": "mod:mekanism"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:wrench",
+            "flag": "mod:create",
+            "text": "With Create parts."
+        }
+    ]
+}

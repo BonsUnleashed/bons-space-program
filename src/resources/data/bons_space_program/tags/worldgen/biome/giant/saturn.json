@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cosmos:saturn_gas_lands",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:saturn_belt",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:saturn_storm",
+      "required": false
+    }
+  ]
+}

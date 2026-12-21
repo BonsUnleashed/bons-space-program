@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "bons_space_program:block/gas_scoop_side",
+    "north": "bons_space_program:block/gas_scoop_front",
+    "south": "bons_space_program:block/gas_scoop_back",
+    "east": "bons_space_program:block/gas_scoop_side",
+    "west": "bons_space_program:block/gas_scoop_side",
+    "up": "bons_space_program:block/gas_scoop_top",
+    "down": "bons_space_program:block/gas_scoop_side"
+  }
+}

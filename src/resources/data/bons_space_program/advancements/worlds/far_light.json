@@ -1,0 +1,44 @@
+{
+  "parent": "bons_space_program:space_program/first_flight",
+  "display": {
+    "icon": {
+      "item": "minecraft:daylight_detector"
+    },
+    "title": {
+      "translate": "advancements.bons_space_program.far_light.title"
+    },
+    "description": {
+      "translate": "advancements.bons_space_program.far_light.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "probe": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bons_space_program:s9_pluto_probe_site"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "probe"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}

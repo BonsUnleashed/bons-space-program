@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:advancement_reward",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "bons_space_program:optional/patchouli/guide_book",
+          "expand": true,
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{\"patchouli:book\":\"bons_space_program:stars\"}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

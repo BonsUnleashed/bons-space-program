@@ -1,0 +1,37 @@
+{
+  "template": "ad_astra:village/moon/lunar_tower",
+  "from_module": "fauna",
+  "block_entities": [],
+  "entities": [
+    {
+      "id": "minecraft:shulker",
+      "pos": [
+        7.5,
+        34.0,
+        7.5
+      ],
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "nbt": "{AttachFace:0b,Peek:0b,Color:16b,Rotation:[0.0f,0.0f],PersistenceRequired:1b}"
+    }
+  ],
+  "placed_entities": [],
+  "attachments": [
+    {
+      "template": "bons_space_program:last_shift/desk/lunar_tower0",
+      "offset": [
+        10,
+        7,
+        2
+      ]
+    },
+    {
+      "template": "bons_space_program:last_shift/desk/lunar_tower1",
+      "offset": [
+        3,
+        34,
+        4
+      ]
+    }
+  ]
+}

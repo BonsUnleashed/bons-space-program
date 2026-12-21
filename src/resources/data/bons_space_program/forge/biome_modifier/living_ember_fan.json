@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "bons_space_program:mars_lava_tubes",
+    "bons_space_program:mars_vent_gardens",
+    "bons_space_program:mars_rift_chasms"
+  ],
+  "features": [
+    "bons_space_program:living/ember_fan"
+  ],
+  "step": "vegetal_decoration"
+}

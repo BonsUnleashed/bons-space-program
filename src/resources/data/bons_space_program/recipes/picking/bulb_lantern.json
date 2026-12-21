@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "bons_space_program:bulb_lantern"
+    }
+  ],
+  "pattern": [
+    "NNN",
+    "NCN",
+    "NNN"
+  ],
+  "key": {
+    "N": {
+      "item": "minecraft:iron_nugget"
+    },
+    "C": {
+      "tag": "bons_space_program:lantern_cores"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:bulb_lantern"
+  }
+}

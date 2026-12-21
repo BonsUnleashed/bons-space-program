@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "cosmos:snowywastelands",
+  "features": "bons_space_program:glacio_ice_shard_ore",
+  "step": "underground_ores"
+}

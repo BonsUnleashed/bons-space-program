@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "item": "bons_space_program:powerful_thruster_block"
+    },
+    "title": {
+      "translate": "advancements.bons_space_program.thrust.title"
+    },
+    "description": {
+      "translate": "advancements.bons_space_program.thrust.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "thruster": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "bons_space_program:air_thruster_block",
+                  "bons_space_program:powerful_thruster_block",
+                  "bons_space_program:nuclear_thruster_block",
+                  "bons_space_program:heavy_nuclear_thruster_block",
+                  "bons_space_program:creative_thruster_block"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "thruster"
+    ]
+  ],
+  "parent": "bons_space_program:space_program/root"
+}

@@ -1,0 +1,8 @@
+{
+  "type": "forge:remove_spawns",
+  "biomes": {
+    "type": "forge:not",
+    "value": "#bons_space_program:fauna/planet_zone"
+  },
+  "entity_types": "#bons_space_program:fauna/planet_only"
+}

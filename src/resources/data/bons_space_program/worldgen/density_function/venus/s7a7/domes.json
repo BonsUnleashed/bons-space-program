@@ -1,0 +1,658 @@
+{
+  "type": "minecraft:mul",
+  "argument1": {
+    "type": "minecraft:mul",
+    "argument1": {
+      "type": "minecraft:max",
+      "argument1": {
+        "type": "minecraft:max",
+        "argument1": {
+          "type": "minecraft:max",
+          "argument1": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:mul",
+              "argument1": {
+                "type": "minecraft:spline",
+                "spline": {
+                  "coordinate": {
+                    "type": "bons_space_program:crater_field",
+                    "seed_noise": "bons_space_program:landform_seed",
+                    "salt": 5403,
+                    "output": "radius",
+                    "cell": 420.0,
+                    "density": 0.35,
+                    "radius_min": 20.0,
+                    "radius_max": 90.0,
+                    "size_exponent": 1.8,
+                    "profile": {
+                      "reach": 1.1
+                    }
+                  },
+                  "points": [
+                    {
+                      "location": 20.0,
+                      "value": 9.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": 50.0,
+                      "value": 17.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": 90.0,
+                      "value": 25.0,
+                      "derivative": 0.0
+                    }
+                  ]
+                }
+              },
+              "argument2": {
+                "type": "minecraft:spline",
+                "spline": {
+                  "coordinate": {
+                    "type": "bons_space_program:crater_field",
+                    "seed_noise": "bons_space_program:landform_seed",
+                    "salt": 5403,
+                    "output": "distance",
+                    "cell": 420.0,
+                    "density": 0.35,
+                    "radius_min": 20.0,
+                    "radius_max": 90.0,
+                    "size_exponent": 1.8,
+                    "profile": {
+                      "reach": 1.1
+                    }
+                  },
+                  "points": [
+                    {
+                      "location": 0.0,
+                      "value": 1.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": 0.5,
+                      "value": 0.97,
+                      "derivative": -0.1
+                    },
+                    {
+                      "location": 0.7,
+                      "value": 0.9,
+                      "derivative": -0.8
+                    },
+                    {
+                      "location": 0.85,
+                      "value": 0.6,
+                      "derivative": -3.0
+                    },
+                    {
+                      "location": 0.95,
+                      "value": 0.2,
+                      "derivative": -3.0
+                    },
+                    {
+                      "location": 1.02,
+                      "value": 0.0,
+                      "derivative": 0.0
+                    }
+                  ]
+                }
+              }
+            },
+            "argument2": {
+              "type": "minecraft:mul",
+              "argument1": -1.0,
+              "argument2": {
+                "type": "minecraft:mul",
+                "argument1": {
+                  "type": "minecraft:mul",
+                  "argument1": 7.0,
+                  "argument2": {
+                    "type": "minecraft:spline",
+                    "spline": {
+                      "coordinate": {
+                        "type": "bons_space_program:crater_field",
+                        "seed_noise": "bons_space_program:landform_seed",
+                        "salt": 5403,
+                        "output": "distance",
+                        "cell": 420.0,
+                        "density": 0.35,
+                        "radius_min": 20.0,
+                        "radius_max": 90.0,
+                        "size_exponent": 1.8,
+                        "profile": {
+                          "reach": 1.1
+                        }
+                      },
+                      "points": [
+                        {
+                          "location": 0.0,
+                          "value": 1.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": 0.1,
+                          "value": 1.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": 0.17,
+                          "value": 0.0,
+                          "derivative": 0.0
+                        }
+                      ]
+                    }
+                  }
+                },
+                "argument2": {
+                  "type": "minecraft:clamp",
+                  "input": {
+                    "type": "minecraft:add",
+                    "argument1": {
+                      "type": "minecraft:mul",
+                      "argument1": -99.99999999999991,
+                      "argument2": {
+                        "type": "bons_space_program:crater_field",
+                        "seed_noise": "bons_space_program:landform_seed",
+                        "salt": 5403,
+                        "output": "age",
+                        "cell": 420.0,
+                        "density": 0.35,
+                        "radius_min": 20.0,
+                        "radius_max": 90.0,
+                        "size_exponent": 1.8,
+                        "profile": {
+                          "reach": 1.1
+                        }
+                      }
+                    },
+                    "argument2": 32.99999999999997
+                  },
+                  "min": 0.0,
+                  "max": 1.0
+                }
+              }
+            }
+          },
+          "argument2": 0.0
+        },
+        "argument2": {
+          "type": "minecraft:max",
+          "argument1": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:mul",
+              "argument1": {
+                "type": "minecraft:spline",
+                "spline": {
+                  "coordinate": {
+                    "type": "bons_space_program:crater_field",
+                    "seed_noise": "bons_space_program:landform_seed",
+                    "salt": 5404,
+                    "output": "radius",
+                    "cell": 140.0,
+                    "density": 0.8,
+                    "radius_min": 25.0,
+                    "radius_max": 60.0,
+                    "size_exponent": 1.5,
+                    "profile": {
+                      "reach": 1.1
+                    },
+                    "mask": {
+                      "type": "minecraft:clamp",
+                      "input": {
+                        "type": "minecraft:add",
+                        "argument1": {
+                          "type": "minecraft:mul",
+                          "argument1": -0.03333333333333333,
+                          "argument2": {
+                            "type": "bons_space_program:lineaments",
+                            "seed_noise": "bons_space_program:landform_seed",
+                            "salt": 5405,
+                            "output": "distance",
+                            "cell": 1600.0,
+                            "density": 0.5,
+                            "length_min": 600.0,
+                            "length_max": 1400.0,
+                            "curvature": 0.0006,
+                            "reach": 80.0
+                          }
+                        },
+                        "argument2": 2.0
+                      },
+                      "min": 0.0,
+                      "max": 1.0
+                    }
+                  },
+                  "points": [
+                    {
+                      "location": 20.0,
+                      "value": 9.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": 50.0,
+                      "value": 17.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": 90.0,
+                      "value": 25.0,
+                      "derivative": 0.0
+                    }
+                  ]
+                }
+              },
+              "argument2": {
+                "type": "minecraft:spline",
+                "spline": {
+                  "coordinate": {
+                    "type": "bons_space_program:crater_field",
+                    "seed_noise": "bons_space_program:landform_seed",
+                    "salt": 5404,
+                    "output": "distance",
+                    "cell": 140.0,
+                    "density": 0.8,
+                    "radius_min": 25.0,
+                    "radius_max": 60.0,
+                    "size_exponent": 1.5,
+                    "profile": {
+                      "reach": 1.1
+                    },
+                    "mask": {
+                      "type": "minecraft:clamp",
+                      "input": {
+                        "type": "minecraft:add",
+                        "argument1": {
+                          "type": "minecraft:mul",
+                          "argument1": -0.03333333333333333,
+                          "argument2": {
+                            "type": "bons_space_program:lineaments",
+                            "seed_noise": "bons_space_program:landform_seed",
+                            "salt": 5405,
+                            "output": "distance",
+                            "cell": 1600.0,
+                            "density": 0.5,
+                            "length_min": 600.0,
+                            "length_max": 1400.0,
+                            "curvature": 0.0006,
+                            "reach": 80.0
+                          }
+                        },
+                        "argument2": 2.0
+                      },
+                      "min": 0.0,
+                      "max": 1.0
+                    }
+                  },
+                  "points": [
+                    {
+                      "location": 0.0,
+                      "value": 1.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": 0.5,
+                      "value": 0.97,
+                      "derivative": -0.1
+                    },
+                    {
+                      "location": 0.7,
+                      "value": 0.9,
+                      "derivative": -0.8
+                    },
+                    {
+                      "location": 0.85,
+                      "value": 0.6,
+                      "derivative": -3.0
+                    },
+                    {
+                      "location": 0.95,
+                      "value": 0.2,
+                      "derivative": -3.0
+                    },
+                    {
+                      "location": 1.02,
+                      "value": 0.0,
+                      "derivative": 0.0
+                    }
+                  ]
+                }
+              }
+            },
+            "argument2": {
+              "type": "minecraft:mul",
+              "argument1": -1.0,
+              "argument2": {
+                "type": "minecraft:mul",
+                "argument1": {
+                  "type": "minecraft:mul",
+                  "argument1": 7.0,
+                  "argument2": {
+                    "type": "minecraft:spline",
+                    "spline": {
+                      "coordinate": {
+                        "type": "bons_space_program:crater_field",
+                        "seed_noise": "bons_space_program:landform_seed",
+                        "salt": 5404,
+                        "output": "distance",
+                        "cell": 140.0,
+                        "density": 0.8,
+                        "radius_min": 25.0,
+                        "radius_max": 60.0,
+                        "size_exponent": 1.5,
+                        "profile": {
+                          "reach": 1.1
+                        },
+                        "mask": {
+                          "type": "minecraft:clamp",
+                          "input": {
+                            "type": "minecraft:add",
+                            "argument1": {
+                              "type": "minecraft:mul",
+                              "argument1": -0.03333333333333333,
+                              "argument2": {
+                                "type": "bons_space_program:lineaments",
+                                "seed_noise": "bons_space_program:landform_seed",
+                                "salt": 5405,
+                                "output": "distance",
+                                "cell": 1600.0,
+                                "density": 0.5,
+                                "length_min": 600.0,
+                                "length_max": 1400.0,
+                                "curvature": 0.0006,
+                                "reach": 80.0
+                              }
+                            },
+                            "argument2": 2.0
+                          },
+                          "min": 0.0,
+                          "max": 1.0
+                        }
+                      },
+                      "points": [
+                        {
+                          "location": 0.0,
+                          "value": 1.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": 0.1,
+                          "value": 1.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": 0.17,
+                          "value": 0.0,
+                          "derivative": 0.0
+                        }
+                      ]
+                    }
+                  }
+                },
+                "argument2": {
+                  "type": "minecraft:clamp",
+                  "input": {
+                    "type": "minecraft:add",
+                    "argument1": {
+                      "type": "minecraft:mul",
+                      "argument1": -99.99999999999991,
+                      "argument2": {
+                        "type": "bons_space_program:crater_field",
+                        "seed_noise": "bons_space_program:landform_seed",
+                        "salt": 5404,
+                        "output": "age",
+                        "cell": 140.0,
+                        "density": 0.8,
+                        "radius_min": 25.0,
+                        "radius_max": 60.0,
+                        "size_exponent": 1.5,
+                        "profile": {
+                          "reach": 1.1
+                        },
+                        "mask": {
+                          "type": "minecraft:clamp",
+                          "input": {
+                            "type": "minecraft:add",
+                            "argument1": {
+                              "type": "minecraft:mul",
+                              "argument1": -0.03333333333333333,
+                              "argument2": {
+                                "type": "bons_space_program:lineaments",
+                                "seed_noise": "bons_space_program:landform_seed",
+                                "salt": 5405,
+                                "output": "distance",
+                                "cell": 1600.0,
+                                "density": 0.5,
+                                "length_min": 600.0,
+                                "length_max": 1400.0,
+                                "curvature": 0.0006,
+                                "reach": 80.0
+                              }
+                            },
+                            "argument2": 2.0
+                          },
+                          "min": 0.0,
+                          "max": 1.0
+                        }
+                      }
+                    },
+                    "argument2": 32.99999999999997
+                  },
+                  "min": 0.0,
+                  "max": 1.0
+                }
+              }
+            }
+          },
+          "argument2": 0.0
+        }
+      },
+      "argument2": {
+        "type": "bons_space_program:landmark",
+        "seed_noise": "bons_space_program:landform_seed",
+        "salt": 5406,
+        "output": "height",
+        "landmarks": [
+          {
+            "x": 420.0,
+            "z": 260.0,
+            "radius": 55.0,
+            "profile": [
+              [
+                0.0,
+                16
+              ],
+              [
+                0.6,
+                15.0
+              ],
+              [
+                0.85,
+                9.6
+              ],
+              [
+                0.95,
+                3.2
+              ],
+              [
+                1.02,
+                0.0
+              ]
+            ]
+          },
+          {
+            "x": 580.0,
+            "z": 315.0,
+            "radius": 75.0,
+            "profile": [
+              [
+                0.0,
+                14.0
+              ],
+              [
+                0.1,
+                14.0
+              ],
+              [
+                0.18,
+                21
+              ],
+              [
+                0.6,
+                20.0
+              ],
+              [
+                0.85,
+                12.6
+              ],
+              [
+                0.95,
+                4.2
+              ],
+              [
+                1.02,
+                0.0
+              ]
+            ]
+          },
+          {
+            "x": 740.0,
+            "z": 370.0,
+            "radius": 90.0,
+            "profile": [
+              [
+                0.0,
+                25
+              ],
+              [
+                0.6,
+                24.0
+              ],
+              [
+                0.85,
+                15.0
+              ],
+              [
+                0.95,
+                5.0
+              ],
+              [
+                1.02,
+                0.0
+              ]
+            ]
+          },
+          {
+            "x": 900.0,
+            "z": 425.0,
+            "radius": 70.0,
+            "profile": [
+              [
+                0.0,
+                20
+              ],
+              [
+                0.6,
+                19.0
+              ],
+              [
+                0.85,
+                12.0
+              ],
+              [
+                0.95,
+                4.0
+              ],
+              [
+                1.02,
+                0.0
+              ]
+            ]
+          },
+          {
+            "x": 1060.0,
+            "z": 480.0,
+            "radius": 50.0,
+            "profile": [
+              [
+                0.0,
+                8.0
+              ],
+              [
+                0.1,
+                8.0
+              ],
+              [
+                0.18,
+                15
+              ],
+              [
+                0.6,
+                14.0
+              ],
+              [
+                0.85,
+                9.0
+              ],
+              [
+                0.95,
+                3.0
+              ],
+              [
+                1.02,
+                0.0
+              ]
+            ]
+          },
+          {
+            "x": 1220.0,
+            "z": 535.0,
+            "radius": 80.0,
+            "profile": [
+              [
+                0.0,
+                23
+              ],
+              [
+                0.6,
+                22.0
+              ],
+              [
+                0.85,
+                13.799999999999999
+              ],
+              [
+                0.95,
+                4.6000000000000005
+              ],
+              [
+                1.02,
+                0.0
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "argument2": {
+      "type": "minecraft:add",
+      "argument1": 1.0,
+      "argument2": {
+        "type": "minecraft:mul",
+        "argument1": -1.0,
+        "argument2": "bons_space_program:venus/s7a7/on_shield"
+      }
+    }
+  },
+  "argument2": {
+    "type": "minecraft:add",
+    "argument1": 1.0,
+    "argument2": {
+      "type": "minecraft:mul",
+      "argument1": -1.0,
+      "argument2": "bons_space_program:venus/s7a7/on_massif"
+    }
+  }
+}

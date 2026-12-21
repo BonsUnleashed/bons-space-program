@@ -1,0 +1,44 @@
+{
+    "name": "J-1900",
+    "icon": "bons_space_program:lode_grazer_spawn_egg",
+    "category": "bons_space_program:wildlife",
+    "sortnum": 18,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Two animals are native to the nickel world J-1900, and they are usually found together."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bons_space_program:lode_grazer_spawn_egg",
+            "title": "Lode Grazer",
+            "link_recipe": false,
+            "text": "A cow-sized grazer under a magnetite shell. Herds walk the nickel plains and rasp raw nickel stone in showers of sparks. Thimblemaws ride on its back."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Tame$(), it is a carrier with 18 slots: an empty hand opens it.$(br2)$(l)Taming$(): Cinder Culture, 5 hearts. Sneak to come close.$(br2)$(l)Leaves$(): Cultured Protein. To a hunter, rarely a Cinder Meteor Sample."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Kept",
+            "text": "Fed, once a day it leaves Cultured Protein, near raw nickel stone or with cargo aboard.$(br2)See $(l)Keeping Companions$()."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bons_space_program:thimblemaw_spawn_egg",
+            "title": "Thimblemaw",
+            "link_recipe": false,
+            "text": "A living sample pouch with tiny, careful fingers. It climbs onto a wild Lode Grazer and rides for half a minute to a minute."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Tame$(), it is a courier: use an item on it to choose what it collects. It picks that item up nearby and brings it to you.$(br2)$(l)Taming$(): Cinder Culture, 3 hearts. Sneak to come close.$(br2)$(l)Leaves$(): Cultured Protein. To a hunter, rarely a Cinder Meteor Sample."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Kept",
+            "text": "Fed, once a day it leaves Cultured Protein, when its pouch carries something.$(br2)See $(l)Keeping Companions$()."
+        }
+    ]
+}

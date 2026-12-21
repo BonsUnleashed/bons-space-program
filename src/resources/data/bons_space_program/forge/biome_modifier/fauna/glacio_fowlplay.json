@@ -1,0 +1,1 @@
+{"type":"bons_space_program:set_spawns","biomes":"#bons_space_program:fauna/glacio","spawners":[{"type":"bons_space_program:keel_diver","weight":3,"minCount":4,"maxCount":8}]}

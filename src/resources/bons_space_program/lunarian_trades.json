@@ -1,0 +1,46 @@
+{
+  "_what": "L12 Lunarian trades (sweep: 'new trades: CH oxygen and suit parts, buys planet stones and nickel'). Ad Astra builds Lunarian trades in Java (LunarianMerchantOffer.PROFESSION_TO_LEVELED_TRADE, a HashMap<VillagerProfession, Int2ObjectMap<ItemListing[]>>; Forge's VillagerTradesEvent never reaches it), so this is a spec for Bons Space Compat, not data in Planet Life. In FMLCommonSetupEvent.enqueueWork: for each entry, append an ItemListing to the array of that profession and level (new array, put back). sell = the Lunarian gives `item` x count for `emeralds` emeralds; buy = the Lunarian takes `item` x count for 1 emerald. ItemListing = (entity, random) -> new MerchantOffer(cost, result, max_uses, xp, 0.05F). Only Lunarians that reach a level after the update get them (existing offers stay). Item ids checked against the installed jars 2026-10-13.",
+  "professions": {
+    "minecraft:armorer": [
+      {"level": 2, "kind": "sell", "item": "cosmos:steel_suit_helmet", "count": 1, "emeralds": 8, "max_uses": 4, "xp": 10},
+      {"level": 2, "kind": "sell", "item": "cosmos:steel_suit_boots", "count": 1, "emeralds": 7, "max_uses": 4, "xp": 10},
+      {"level": 3, "kind": "sell", "item": "cosmos:steel_suit_chestplate", "count": 1, "emeralds": 12, "max_uses": 3, "xp": 15},
+      {"level": 3, "kind": "sell", "item": "cosmos:steel_suit_leggings", "count": 1, "emeralds": 10, "max_uses": 3, "xp": 15},
+      {"level": 4, "kind": "sell", "item": "cosmos:titanium_suit_helmet", "count": 1, "emeralds": 16, "max_uses": 3, "xp": 20},
+      {"level": 4, "kind": "sell", "item": "cosmos:titanium_suit_chestplate", "count": 1, "emeralds": 22, "max_uses": 3, "xp": 20},
+      {"level": 5, "kind": "sell", "item": "cosmos:titanium_suit_leggings", "count": 1, "emeralds": 20, "max_uses": 3, "xp": 30},
+      {"level": 5, "kind": "sell", "item": "cosmos:titanium_suit_boots", "count": 1, "emeralds": 16, "max_uses": 3, "xp": 30}
+    ],
+    "minecraft:cleric": [
+      {"level": 1, "kind": "sell", "item": "ad_astra:oxygen_bucket", "count": 1, "emeralds": 3, "max_uses": 8, "xp": 2},
+      {"level": 2, "kind": "sell", "item": "ad_astra:gas_tank", "count": 1, "emeralds": 4, "max_uses": 6, "xp": 10},
+      {"level": 3, "kind": "sell", "item": "ad_astra:oxygen_gear", "count": 1, "emeralds": 6, "max_uses": 6, "xp": 15},
+      {"level": 4, "kind": "sell", "item": "ad_astra:large_gas_tank", "count": 1, "emeralds": 9, "max_uses": 4, "xp": 20}
+    ],
+    "minecraft:mason": [
+      {"level": 1, "kind": "buy", "item": "ad_astra:moon_stone", "count": 20, "max_uses": 16, "xp": 2},
+      {"level": 2, "kind": "buy", "item": "ad_astra:mars_stone", "count": 16, "max_uses": 16, "xp": 10},
+      {"level": 3, "kind": "buy", "item": "ad_astra:venus_stone", "count": 14, "max_uses": 16, "xp": 20},
+      {"level": 3, "kind": "buy", "item": "ad_astra:mercury_stone", "count": 14, "max_uses": 16, "xp": 20},
+      {"level": 4, "kind": "buy", "item": "ad_astra:glacio_stone", "count": 12, "max_uses": 16, "xp": 30}
+    ],
+    "minecraft:toolsmith": [
+      {"level": 2, "kind": "buy", "item": "cosmos:raw_nickle", "count": 8, "max_uses": 16, "xp": 10},
+      {"level": 3, "kind": "buy", "item": "cosmos:nickle_ingot", "count": 4, "max_uses": 12, "xp": 20}
+    ],
+    "minecraft:weaponsmith": [
+      {"level": 3, "kind": "buy", "item": "cosmos:raw_nickle", "count": 8, "max_uses": 16, "xp": 20}
+    ]
+  },
+  "wandering_trader": {
+    "_what": "LunarianMerchantOffer.WANDERING_TRADER_TRADES level 1 (5 of 19 picked per trader) and level 2 (1 of 8): append",
+    "1": [
+      {"kind": "sell", "item": "cosmos:steel_suit_helmet", "count": 1, "emeralds": 10, "max_uses": 2, "xp": 1},
+      {"kind": "sell", "item": "ad_astra:oxygen_bucket", "count": 1, "emeralds": 3, "max_uses": 6, "xp": 1},
+      {"kind": "buy", "item": "cosmos:raw_nickle", "count": 6, "max_uses": 8, "xp": 1}
+    ],
+    "2": [
+      {"kind": "sell", "item": "cosmos:titanium_suit_chestplate", "count": 1, "emeralds": 24, "max_uses": 1, "xp": 1}
+    ]
+  }
+}

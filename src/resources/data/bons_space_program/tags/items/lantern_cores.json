@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "bons_space_program:ash_pitcher_pod",
+    "bons_space_program:frost_cap_pod",
+    "bons_space_program:tendril_bulb",
+    "bons_space_program:tube_plume",
+    "bons_space_program:lightreach_bud",
+    "bons_space_program:ember_resin",
+    "bons_space_program:aurora_sap"
+  ]
+}

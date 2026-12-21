@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "ingredient": {
+    "item": "bons_space_program:shed_glass"
+  },
+  "result": "minecraft:glass",
+  "experience": 0.1,
+  "cookingtime": 200
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "PUP",
+    "P P"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/nickel"
+    },
+    "U": {
+      "item": "cosmos:titanium_suit_leggings"
+    }
+  },
+  "result": {
+    "item": "cosmos:nickel_suit_leggings",
+    "count": 1
+  }
+}

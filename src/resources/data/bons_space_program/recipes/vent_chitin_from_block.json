@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "bons_space_program:vent_chitin_block"
+    }
+  ],
+  "result": {
+    "item": "bons_space_program:vent_chitin",
+    "count": 9
+  }
+}

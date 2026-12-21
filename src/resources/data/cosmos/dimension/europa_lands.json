@@ -1,0 +1,111 @@
+{
+  "type": "cosmos:europa_lands",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "biomes": [
+        {
+          "biome": "cosmos:frostylands",
+          "parameters": {
+            "temperature": 0.0,
+            "humidity": 0.0,
+            "continentalness": [
+              -1.0,
+              0.15
+            ],
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "bons_space_program:europa_chaos",
+          "parameters": {
+            "temperature": 0.0,
+            "humidity": 0.0,
+            "continentalness": [
+              0.15,
+              1.0
+            ],
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "bons_space_program:europa_ocean",
+          "parameters": {
+            "temperature": 0.0,
+            "humidity": 0.0,
+            "continentalness": 0.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": [
+              0.25,
+              0.85
+            ],
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "bons_space_program:europa_ocean",
+          "parameters": {
+            "temperature": 0.0,
+            "humidity": 0.0,
+            "continentalness": 0.0,
+            "erosion": 0.0,
+            "weirdness": [
+              -1.0,
+              -0.1
+            ],
+            "depth": [
+              0.85,
+              1.6
+            ],
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "bons_space_program:europa_ocean",
+          "parameters": {
+            "temperature": 0.0,
+            "humidity": 0.0,
+            "continentalness": 0.0,
+            "erosion": 0.0,
+            "weirdness": [
+              0.1,
+              1.0
+            ],
+            "depth": [
+              0.85,
+              1.6
+            ],
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "bons_space_program:europa_vents",
+          "parameters": {
+            "temperature": 0.0,
+            "humidity": 0.0,
+            "continentalness": 0.0,
+            "erosion": 0.0,
+            "weirdness": [
+              -0.1,
+              0.1
+            ],
+            "depth": [
+              0.85,
+              1.6
+            ],
+            "offset": 0.0
+          }
+        }
+      ]
+    },
+    "settings": "bons_space_program:europa"
+  }
+}

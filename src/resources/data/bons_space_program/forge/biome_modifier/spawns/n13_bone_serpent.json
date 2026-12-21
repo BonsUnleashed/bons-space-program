@@ -1,0 +1,1 @@
+{"type":"forge:add_spawns","biomes":["cosmos:cobbled_wastelands","ad_astra:mercury_deltas"],"spawners":[{"type":"bons_space_program:basalt_saw","weight":8,"minCount":1,"maxCount":1}],"forge:conditions":[{"type":"forge:mod_loaded","modid":"ad_astra"},{"type":"forge:mod_loaded","modid":"cosmos"}]}

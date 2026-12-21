@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "XFX",
+    "WEW"
+  ],
+  "key": {
+    "X": {
+      "tag": "forge:plates/titanium"
+    },
+    "F": {
+      "item": "ad_astra:engine_frame"
+    },
+    "W": {
+      "item": "ad_astra:wheel"
+    },
+    "E": {
+      "item": "cosmos:steelengine"
+    }
+  },
+  "result": {
+    "item": "cosmos:titanium_rover_spawn_egg"
+  }
+}

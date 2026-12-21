@@ -1,0 +1,24 @@
+{
+  "type": "bons_space_program:planet_biome",
+  "biomes": "cosmos:earth_moon_land",
+  "carvers": {
+    "remove": [
+      "minecraft:cave",
+      "minecraft:cave_extra_underground",
+      "minecraft:canyon"
+    ],
+    "add": [
+      "bons_space_program:planet_caves",
+      "bons_space_program:planet_caves_deep",
+      "bons_space_program:lava_tubes"
+    ]
+  },
+  "effects": {
+    "music": {
+      "sound": "cosmos:cosmos",
+      "min_delay": 12000,
+      "max_delay": 24000,
+      "replace_current_music": false
+    }
+  }
+}

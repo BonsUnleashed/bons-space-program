@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": "ad_astra:mercury_deltas",
+  "features": [
+    "bons_space_program:s7/mercury_ore_magma"
+  ],
+  "step": "underground_ores"
+}

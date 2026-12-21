@@ -1,0 +1,145 @@
+{
+  "type": "minecraft:mul",
+  "argument1": {
+    "type": "minecraft:mul",
+    "argument1": {
+      "type": "minecraft:mul",
+      "argument1": {
+        "type": "minecraft:mul",
+        "argument1": {
+          "type": "minecraft:clamp",
+          "input": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:mul",
+              "argument1": -6.666666666666668,
+              "argument2": {
+                "type": "minecraft:mul",
+                "argument1": 1.0,
+                "argument2": "bons_space_program:glacio/erosion"
+              }
+            },
+            "argument2": -1.3333333333333337
+          },
+          "min": 0.0,
+          "max": 1.0
+        },
+        "argument2": {
+          "type": "minecraft:clamp",
+          "input": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:mul",
+              "argument1": 4.0,
+              "argument2": {
+                "type": "minecraft:mul",
+                "argument1": 1.0,
+                "argument2": "bons_space_program:glacio/s7_crest"
+              }
+            },
+            "argument2": -0.6
+          },
+          "min": 0.0,
+          "max": 1.0
+        }
+      },
+      "argument2": {
+        "type": "minecraft:add",
+        "argument1": 22.0,
+        "argument2": {
+          "type": "minecraft:mul",
+          "argument1": 32.0,
+          "argument2": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "bons_space_program:lineaments",
+              "seed_noise": "bons_space_program:landform_seed",
+              "salt": 5703,
+              "cell": 300.0,
+              "density": 0.8,
+              "length_min": 150.0,
+              "length_max": 500.0,
+              "azimuth": 0.0,
+              "spread": 180.0,
+              "curvature": 0.005,
+              "reach": 26.0,
+              "output": "weight"
+            },
+            "argument2": -0.5
+          }
+        }
+      }
+    },
+    "argument2": {
+      "type": "minecraft:mul",
+      "argument1": {
+        "type": "minecraft:clamp",
+        "input": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:mul",
+            "argument1": 0.3333333333333333,
+            "argument2": {
+              "type": "bons_space_program:lineaments",
+              "seed_noise": "bons_space_program:landform_seed",
+              "salt": 5703,
+              "cell": 300.0,
+              "density": 0.8,
+              "length_min": 150.0,
+              "length_max": 500.0,
+              "azimuth": 0.0,
+              "spread": 180.0,
+              "curvature": 0.005,
+              "reach": 26.0,
+              "output": "signed"
+            }
+          },
+          "argument2": 0.5
+        },
+        "min": 0.0,
+        "max": 1.0
+      },
+      "argument2": {
+        "type": "minecraft:clamp",
+        "input": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:mul",
+            "argument1": -0.05002501250625313,
+            "argument2": {
+              "type": "bons_space_program:lineaments",
+              "seed_noise": "bons_space_program:landform_seed",
+              "salt": 5703,
+              "cell": 300.0,
+              "density": 0.8,
+              "length_min": 150.0,
+              "length_max": 500.0,
+              "azimuth": 0.0,
+              "spread": 180.0,
+              "curvature": 0.005,
+              "reach": 26.0,
+              "output": "signed"
+            }
+          },
+          "argument2": 1.3001500750375188
+        },
+        "min": 0.0,
+        "max": 1.0
+      }
+    }
+  },
+  "argument2": {
+    "type": "bons_space_program:lineaments",
+    "seed_noise": "bons_space_program:landform_seed",
+    "salt": 5703,
+    "cell": 300.0,
+    "density": 0.8,
+    "length_min": 150.0,
+    "length_max": 500.0,
+    "azimuth": 0.0,
+    "spread": 180.0,
+    "curvature": 0.005,
+    "reach": 26.0,
+    "output": "taper"
+  }
+}

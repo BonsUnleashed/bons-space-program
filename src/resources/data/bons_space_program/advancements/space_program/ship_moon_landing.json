@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "item": "ad_astra:moon_globe"
+    },
+    "title": {
+      "translate": "advancements.bons_space_program.ship_moon_landing.title"
+    },
+    "description": {
+      "translate": "advancements.bons_space_program.ship_moon_landing.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ship_to_moon": {
+      "trigger": "bons_space_program:ship_travel",
+      "conditions": {
+        "direction": "to_planet",
+        "dimension": "cosmos:earth_moon"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "ship_to_moon"
+    ]
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bons_space_program"
+    }
+  ],
+  "parent": "bons_space_program:space_program/ship_in_space"
+}

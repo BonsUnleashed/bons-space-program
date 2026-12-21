@@ -1,0 +1,30 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#bons_space_program:fauna/j_1900",
+  "spawners": [
+    {
+      "type": "alexscaves:magnetron",
+      "weight": 80,
+      "minCount": 1,
+      "maxCount": 1
+    },
+    {
+      "type": "alexscaves:teletor",
+      "weight": 225,
+      "minCount": 1,
+      "maxCount": 1
+    },
+    {
+      "type": "alexscaves:boundroid",
+      "weight": 350,
+      "minCount": 1,
+      "maxCount": 2
+    }
+  ],
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "alexscaves"
+    }
+  ]
+}

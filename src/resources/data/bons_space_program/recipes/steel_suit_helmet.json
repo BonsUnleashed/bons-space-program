@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "PGP"
+  ],
+  "key": {
+    "G": {
+      "tag": "forge:glass_panes"
+    },
+    "P": {
+      "item": "cosmos:steel_plate"
+    }
+  },
+  "result": {
+    "item": "cosmos:steel_suit_helmet",
+    "count": 1
+  }
+}

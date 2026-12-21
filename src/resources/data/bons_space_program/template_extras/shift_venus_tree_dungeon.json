@@ -1,0 +1,22 @@
+{
+  "template": "ad_astra_more_structures:venus_tree_dungeon",
+  "if_mod": "ad_astra_more_structures",
+  "attachments": [
+    {
+      "template": "bons_space_program:last_shift/desk/venus_tree_dungeon0",
+      "offset": [
+        48,
+        6,
+        73
+      ]
+    },
+    {
+      "template": "bons_space_program:last_shift/desk/venus_tree_dungeon1",
+      "offset": [
+        34,
+        29,
+        46
+      ]
+    }
+  ]
+}

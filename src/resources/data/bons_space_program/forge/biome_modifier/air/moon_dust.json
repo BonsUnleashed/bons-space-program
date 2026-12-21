@@ -1,0 +1,15 @@
+{
+  "type": "bons_space_program:planet_biome",
+  "biomes": [
+    "cosmos:earth_moon_land",
+    "bons_space_program:lunar_maria"
+  ],
+  "effects": {
+    "particle": {
+      "options": {
+        "type": "bons_space_program:air_mote"
+      },
+      "probability": 0.004
+    }
+  }
+}

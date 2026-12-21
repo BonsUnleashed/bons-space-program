@@ -1,0 +1,31 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bons_space_program"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bosses_of_mass_destruction"
+    }
+  ],
+  "type": "minecraft:jigsaw",
+  "start_pool": "bosses_of_mass_destruction:obsidilith_arena/start_pool",
+  "size": 1,
+  "max_distance_from_center": 80,
+  "step": "surface_structures",
+  "biomes": [
+    "bons_space_program:lunar_maria"
+  ],
+  "use_expansion_hack": false,
+  "start_height": {
+    "absolute": -44
+  },
+  "spawn_overrides": {
+    "monster": {
+      "bounding_box": "full",
+      "spawns": []
+    }
+  },
+  "project_start_to_heightmap": "WORLD_SURFACE_WG"
+}

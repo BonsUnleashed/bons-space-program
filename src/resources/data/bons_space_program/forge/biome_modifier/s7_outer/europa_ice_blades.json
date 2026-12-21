@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "cosmos:frostylands",
+  "features": "bons_space_program:s7/europa_ice_blades",
+  "step": "surface_structures"
+}

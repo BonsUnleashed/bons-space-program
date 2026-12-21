@@ -1,0 +1,1 @@
+{"type":"forge:add_spawns","biomes":"#bons_space_program:planet/venus","spawners":[{"type":"bons_space_program:fumarole_boar","maxCount":3,"minCount":1,"weight":100},{"type":"ad_astra:sulfur_creeper","maxCount":3,"minCount":1,"weight":100},{"type":"ad_astra:zombified_pygro","maxCount":2,"minCount":1,"weight":100}]}

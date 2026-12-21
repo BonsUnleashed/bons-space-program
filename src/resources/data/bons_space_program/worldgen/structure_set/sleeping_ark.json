@@ -1,0 +1,20 @@
+{
+  "structures": [
+    {
+      "structure": "bons_space_program:sleeping_ark",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 512,
+    "separation": 256,
+    "salt": 1409202602
+  },
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "biomancy"
+    }
+  ]
+}

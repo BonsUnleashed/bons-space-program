@@ -1,0 +1,61 @@
+{
+  "parent": "bons_space_program:worlds/event_horizon",
+  "display": {
+    "icon": {
+      "item": "minecraft:lantern"
+    },
+    "title": {
+      "translate": "advancements.bons_space_program.far_shore.title"
+    },
+    "description": {
+      "translate": "advancements.bons_space_program.far_shore.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "camp": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bons_space_program:s9_dark_earth_far_shore_camp"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "outpost": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bons_space_program:s9_dark_earth_shore_outpost"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "camp",
+      "outpost"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}

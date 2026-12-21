@@ -1,0 +1,1 @@
+{"type":"forge:add_spawns","biomes":"#bons_space_program:planet/glacio","spawners":[{"type":"bons_space_program:firn_auger","maxCount":4,"minCount":2,"weight":12}]}

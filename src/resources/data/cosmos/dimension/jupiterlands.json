@@ -1,0 +1,66 @@
+{
+  "type": "cosmos:jupiterlands",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "biomes": [
+        {
+          "biome": "cosmos:jupiter_gas_lands",
+          "parameters": {
+            "temperature": 0.0,
+            "humidity": 0.0,
+            "continentalness": 0.0,
+            "erosion": [
+              1.02,
+              2.0
+            ],
+            "weirdness": [
+              -0.45,
+              2.0
+            ],
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "bons_space_program:jupiter_belt",
+          "parameters": {
+            "temperature": 0.0,
+            "humidity": 0.0,
+            "continentalness": 0.0,
+            "erosion": [
+              1.02,
+              2.0
+            ],
+            "weirdness": [
+              -2.0,
+              -0.45
+            ],
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "bons_space_program:jupiter_storm",
+          "parameters": {
+            "temperature": 0.0,
+            "humidity": 0.0,
+            "continentalness": 0.0,
+            "erosion": [
+              -2.0,
+              0.98
+            ],
+            "weirdness": [
+              -2.0,
+              2.0
+            ],
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        }
+      ]
+    },
+    "settings": "bons_space_program:jupiter"
+  }
+}

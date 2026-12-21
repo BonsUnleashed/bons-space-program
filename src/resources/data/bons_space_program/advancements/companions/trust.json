@@ -1,0 +1,39 @@
+{
+  "parent": "bons_space_program:living_culture",
+  "display": {
+    "icon": {
+      "item": "bons_space_program:pelagic_culture"
+    },
+    "title": {
+      "translate": "advancements.bons_space_program.companions.trust.title"
+    },
+    "description": {
+      "translate": "advancements.bons_space_program.companions.trust.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "tamed": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "#bons_space_program:companions/menagerie"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "tamed"
+    ]
+  ]
+}

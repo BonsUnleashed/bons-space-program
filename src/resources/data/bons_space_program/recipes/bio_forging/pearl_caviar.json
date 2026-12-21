@@ -1,0 +1,26 @@
+{
+  "type": "biomancy:bio_forging",
+  "bio_forge_tab": "biomancy:components",
+  "ingredients": [
+    {
+      "item": "bons_space_program:pearl_roe"
+    },
+    {
+      "item": "bons_space_program:ancestral_medium"
+    },
+    {
+      "item": "minecraft:dried_kelp"
+    }
+  ],
+  "nutrientsCost": 12,
+  "result": {
+    "item": "bons_space_program:pearl_caviar",
+    "count": 2
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "biomancy"
+    }
+  ]
+}

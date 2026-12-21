@@ -1,0 +1,29 @@
+{
+  "type": "biomancy:bio_forging",
+  "bio_forge_tab": "biomancy:components",
+  "ingredients": [
+    {
+      "item": "bons_space_program:cultured_protein"
+    },
+    {
+      "item": "bons_space_program:cinder_culture"
+    },
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "item": "biomancy:gelling_agent"
+    }
+  ],
+  "nutrientsCost": 12,
+  "result": {
+    "item": "bons_space_program:cinder_broth",
+    "count": 2
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "biomancy"
+    }
+  ]
+}

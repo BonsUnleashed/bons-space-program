@@ -1,0 +1,21 @@
+{
+  "template": "ad_astra:venus_tower",
+  "attachments": [
+    {
+      "template": "bons_space_program:last_shift/desk/venus_tower0",
+      "offset": [
+        3,
+        13,
+        3
+      ]
+    },
+    {
+      "template": "bons_space_program:last_shift/desk/venus_tower1",
+      "offset": [
+        3,
+        35,
+        3
+      ]
+    }
+  ]
+}

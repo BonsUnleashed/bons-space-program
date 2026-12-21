@@ -1,0 +1,139 @@
+{
+  "display": {
+    "icon": {
+      "item": "ad_astra:earth_globe"
+    },
+    "title": {
+      "translate": "advancements.bons_space_program.all_planets.title"
+    },
+    "description": {
+      "translate": "advancements.bons_space_program.all_planets.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "visit_earth_moon": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "cosmos:earth_moon"
+      }
+    },
+    "visit_marslands": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "cosmos:marslands"
+      }
+    },
+    "visit_venuslands": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "cosmos:venuslands"
+      }
+    },
+    "visit_mercury_wasteland": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "cosmos:mercury_wasteland"
+      }
+    },
+    "visit_europa_lands": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "cosmos:europa_lands"
+      }
+    },
+    "visit_jupiterlands": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "cosmos:jupiterlands"
+      }
+    },
+    "visit_saturn_lands": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "cosmos:saturn_lands"
+      }
+    },
+    "visit_uranus_lands": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "cosmos:uranus_lands"
+      }
+    },
+    "visit_neptune_lands": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "cosmos:neptune_lands"
+      }
+    },
+    "visit_plutowastelands": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "cosmos:plutowastelands"
+      }
+    },
+    "visit_glacio_lands": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "cosmos:glacio_lands"
+      }
+    },
+    "visit_j_1900": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "cosmos:j_1900"
+      }
+    },
+    "visit_j_1407blands": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "cosmos:j_1407blands"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "visit_earth_moon"
+    ],
+    [
+      "visit_marslands"
+    ],
+    [
+      "visit_venuslands"
+    ],
+    [
+      "visit_mercury_wasteland"
+    ],
+    [
+      "visit_europa_lands"
+    ],
+    [
+      "visit_jupiterlands"
+    ],
+    [
+      "visit_saturn_lands"
+    ],
+    [
+      "visit_uranus_lands"
+    ],
+    [
+      "visit_neptune_lands"
+    ],
+    [
+      "visit_plutowastelands"
+    ],
+    [
+      "visit_glacio_lands"
+    ],
+    [
+      "visit_j_1900"
+    ],
+    [
+      "visit_j_1407blands"
+    ]
+  ],
+  "parent": "bons_space_program:space_program/first_flight"
+}

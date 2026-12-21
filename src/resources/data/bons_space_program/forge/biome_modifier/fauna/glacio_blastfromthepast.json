@@ -1,0 +1,1 @@
+{"type":"forge:add_spawns","biomes":"#bons_space_program:fauna/glacio","spawners":[{"type":"bons_space_program:fanhoof","weight":8,"minCount":3,"maxCount":5},{"type":"bons_space_program:snow_flute","weight":6,"minCount":2,"maxCount":4},{"type":"bons_space_program:moraine_tusker","weight":8,"minCount":2,"maxCount":3}]}

@@ -1,0 +1,27 @@
+{
+  "template": "ad_astra:dungeon/moon/entrance",
+  "from_module": "sites",
+  "block_entities": [],
+  "entities": [],
+  "placed_entities": [],
+  "attachments": [
+    {
+      "template": "bons_space_program:beacon/moon_dungeon_mast",
+      "offset": [
+        0,
+        10,
+        0
+      ]
+    }
+  ],
+  "mast": {
+    "blocks": 1523,
+    "size": [
+      17,
+      58,
+      17
+    ],
+    "palette": 17,
+    "offset_y": 10
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "vs_clockwork"
+        }
+      ],
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "IPI",
+          "TBT",
+          "IDI"
+        ],
+        "key": {
+          "I": {
+            "item": "create:iron_sheet"
+          },
+          "P": {
+            "item": "create:fluid_pipe"
+          },
+          "T": {
+            "item": "create:fluid_tank"
+          },
+          "B": {
+            "item": "create:blaze_burner"
+          },
+          "D": {
+            "tag": "bons_space_program:injector_duct"
+          }
+        },
+        "result": {
+          "item": "bons_space_program:fuel_injector"
+        }
+      }
+    },
+    {
+      "conditions": [
+        {
+          "type": "forge:not",
+          "value": {
+            "type": "forge:mod_loaded",
+            "modid": "vs_clockwork"
+          }
+        }
+      ],
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "IPI",
+          "TBT",
+          "IDI"
+        ],
+        "key": {
+          "I": {
+            "item": "create:iron_sheet"
+          },
+          "P": {
+            "item": "create:fluid_pipe"
+          },
+          "T": {
+            "item": "create:fluid_tank"
+          },
+          "B": {
+            "item": "create:blaze_burner"
+          },
+          "D": {
+            "item": "create:mechanical_pump"
+          }
+        },
+        "result": {
+          "item": "bons_space_program:fuel_injector"
+        }
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}

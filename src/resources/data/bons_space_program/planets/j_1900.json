@@ -1,0 +1,10 @@
+{
+  "dimension": "cosmos:j_1900",
+  "oxygen": true,
+  "temperature": 15,
+  "gravity": 9.807,
+  "solar_power": 0,
+  "solar_system": "cosmos:b_1400_centauri",
+  "orbit": "cosmos:b_1400_centauri",
+  "tier": 4
+}

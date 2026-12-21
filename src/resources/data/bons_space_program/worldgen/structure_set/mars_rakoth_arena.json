@@ -1,0 +1,24 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bons_space_program"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "monsterexpansion"
+    }
+  ],
+  "structures": [
+    {
+      "structure": "bons_space_program:mars_rakoth_arena",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 80,
+    "separation": 32,
+    "salt": 1367530100
+  }
+}

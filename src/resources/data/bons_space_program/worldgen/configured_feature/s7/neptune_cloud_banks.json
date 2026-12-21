@@ -1,0 +1,55 @@
+{
+  "type": "bons_space_program:giant_clouds",
+  "config": {
+    "layers": [
+      {
+        "state": {
+          "Name": "bons_space_program:neptune_deep_cloud"
+        },
+        "sample_y": 64,
+        "min_y": 46,
+        "max_y": 90
+      },
+      {
+        "state": {
+          "Name": "bons_space_program:neptune_cloud"
+        },
+        "sample_y": 160,
+        "min_y": 136,
+        "max_y": 184
+      }
+    ],
+    "streaks": [
+      {
+        "state": {
+          "Name": "bons_space_program:neptune_cloud"
+        },
+        "sample_y": 288,
+        "y": 288,
+        "core": 1.4
+      },
+      {
+        "state": {
+          "Name": "bons_space_program:neptune_cloud"
+        },
+        "sample_y": 308,
+        "y": 308,
+        "core": 1.4
+      },
+      {
+        "state": {
+          "Name": "bons_space_program:neptune_cloud"
+        },
+        "sample_y": 328,
+        "y": 328,
+        "core": 1.4
+      }
+    ],
+    "clear_xz": 10,
+    "clear_y": 10,
+    "fade": 10,
+    "clear_origin": 24,
+    "storm_clear": 1.16,
+    "streak_storm_clear": 1.6
+  }
+}

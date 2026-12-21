@@ -1,0 +1,24 @@
+{
+  "name": "Reaching Space",
+  "icon": "ad_astra:space_helmet",
+  "category": "bons_space_program:blocks",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ships and Cosmic Horizons nodules leave the Overworld at y 1,000 and arrive in the space of Sol. Ad Astra rockets leave at y 600 and open their planet menu."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "In space, fly close to a planet to land on it. A ship comes down where it last launched from on that planet; the first time, about 2,000 blocks from the middle of that world."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l:terrain_glacio/terrain_glacio)Glacio$(/l) and $(l:dark_earth/dark_earth)Dark Earth$(/l) have air. Mars is airless outside local pockets in the $(l:terrain_hollows/terrain_hollows)Hollows$(/l), such as the Aeronos Cathedral. Use $(l)/spaceprogram air$() to check where you stand. Space has no air. Bring a full suit with oxygen or run an oxygen distributor in a sealed cabin."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Temperature is separate from oxygen. Glacio is cold, Dark Earth is mild. On Venus and Mercury bring a heat-proof suit. A roof keeps off the acid rain on Venus.$(br2)A spare manual takes a book and one copper ingot."
+    }
+  ]
+}

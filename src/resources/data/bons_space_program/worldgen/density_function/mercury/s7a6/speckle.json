@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:noise",
+  "noise": "bons_space_program:s7/mercury_basin_floor",
+  "xz_scale": 32.0,
+  "y_scale": 0.0
+}

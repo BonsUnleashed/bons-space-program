@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:clamp",
+  "input": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:mul",
+      "argument1": -12.500000000000007,
+      "argument2": "bons_space_program:moon/s7/basin"
+    },
+    "argument2": 11.750000000000005
+  },
+  "min": 0.0,
+  "max": 1.0
+}

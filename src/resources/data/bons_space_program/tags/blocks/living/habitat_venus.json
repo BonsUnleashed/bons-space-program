@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "bons_space_program:acid_crust_green",
+    "bons_space_program:acid_crust_violet",
+    "bons_space_program:acid_crust_yellow",
+    "bons_space_program:ash_lichen",
+    "bons_space_program:ash_pitcher_cap",
+    "bons_space_program:ash_pitcher_pod",
+    "bons_space_program:ash_pitcher_stem",
+    "bons_space_program:cinder_pitcher",
+    "bons_space_program:ember_cap",
+    "bons_space_program:pitcher_rim",
+    "bons_space_program:sulphur_crystal",
+    "bons_space_program:sulphur_sprout"
+  ]
+}

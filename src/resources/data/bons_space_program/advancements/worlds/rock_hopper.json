@@ -1,0 +1,39 @@
+{
+  "parent": "bons_space_program:space_program/first_flight",
+  "display": {
+    "icon": {
+      "item": "bons_space_program:aetheric_nodule"
+    },
+    "title": {
+      "translate": "advancements.bons_space_program.rock_hopper.title"
+    },
+    "description": {
+      "translate": "advancements.bons_space_program.rock_hopper.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "meteor_field": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bons_space_program:meteor_field"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 50
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "type": "bons_space_program:open_sky_cleanup",
+  "config": {
+    "dimension": "cosmos:marslands",
+    "living": [
+      "bons_space_program:lightreach",
+      "bons_space_program:lightreach_bud",
+      "bons_space_program:sun_mat",
+      "bons_space_program:ember_fan",
+      "bons_space_program:bracket_fungus",
+      "bons_space_program:cathedral_tendril",
+      "bons_space_program:tendril_bulb",
+      "bons_space_program:hive_mass",
+      "bons_space_program:chandelier_bulb",
+      "bons_space_program:sailfern",
+      "bons_space_program:sporeling",
+      "bons_space_program:velvet_sporebed",
+      "bons_space_program:rift_whisker",
+      "bons_space_program:brine_lantern",
+      "bons_space_program:brine_mat_cyan",
+      "bons_space_program:brine_mat_green",
+      "bons_space_program:brine_mat_orange",
+      "bons_space_program:brine_mat_yellow",
+      "ad_astra:aeronos_cap",
+      "ad_astra:aeronos_stem",
+      "minecraft:shroomlight",
+      "minecraft:glow_lichen",
+      "minecraft:spore_blossom",
+      "minecraft:sea_pickle",
+      "minecraft:ochre_froglight"
+    ],
+    "ground": "bons_space_program:mars/height",
+    "openings": [
+      "bons_space_program:mars/hol_pit_ind",
+      "bons_space_program:mars/s7_deep_pit_ind",
+      "bons_space_program:mars/s7_rift"
+    ],
+    "opening_threshold": 0.01,
+    "opening_biomes": [
+      "bons_space_program:mars_skylight_pits",
+      "bons_space_program:mars_rift_chasms"
+    ],
+    "underground_biomes": [
+      "bons_space_program:mars_skylight_pits",
+      "bons_space_program:mars_lava_tubes",
+      "bons_space_program:mars_aeronos_cathedral",
+      "bons_space_program:mars_rift_chasms",
+      "bons_space_program:mars_brine_sea",
+      "bons_space_program:mars_vent_gardens"
+    ],
+    "depth": 15,
+    "max_y": 72
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "attached_dimention_id": "minecraft:overworld",
+  "dimensional_data": {
+    "dimension_type": "planet",
+    "sky_objects": true,
+    "atmospheric_data": {
+      "atmosphere_y": 1000.0,
+      "travel_to": "cosmos:solar_system",
+      "origin_x": -24100,
+      "origin_y": 1000,
+      "origin_z": 5100,
+      "overlay_texture_id": "earth_bar",
+      "shipbit_y": 24,
+      "ship_min_y": 120
+    }
+  }
+}

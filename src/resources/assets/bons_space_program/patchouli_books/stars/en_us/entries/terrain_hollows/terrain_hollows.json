@@ -1,0 +1,21 @@
+{
+  "name": "The Martian Hollows",
+  "icon": "minecraft:smooth_basalt",
+  "category": "bons_space_program:items",
+  "sortnum": 24,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Below Mars, cathedral country opens into tall halls; elsewhere the rock closes around tubes and small chambers. Rift provinces carry deep chasms. Layered walls show the scale, with rock bridges across the rifts and balconies along the cathedrals."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A winding gallery descends from the lava tubes toward the brine shores. Daylight shafts reach some cathedrals. The vent gardens have magma-tipped black chimneys and stepped mineral pools. Life stays in the Hollows; Mars' surface remains bare."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Pockets of air",
+      "text": "Keep your suit on. The Aeronos Cathedral has air, while most of Mars does not. Use $(l)/spaceprogram air$() to check your exact position. See $(l:reaching_space/reaching_space)Reaching Space$(/l) for suit advice."
+    }
+  ]
+}

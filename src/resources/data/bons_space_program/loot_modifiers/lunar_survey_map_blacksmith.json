@@ -1,0 +1,11 @@
+{
+  "type": "bons_space_program:add_loot_table",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "ad_astra:chests/village/moon/blacksmith"
+    }
+  ],
+  "loot_table": "bons_space_program:inject/lunar_survey_map_blacksmith",
+  "replace": false
+}

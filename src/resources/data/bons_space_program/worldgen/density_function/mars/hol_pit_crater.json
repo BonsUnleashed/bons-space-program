@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "ad_astra:craters",
+    "scale": 0.83
+  }
+}

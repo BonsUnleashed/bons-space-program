@@ -1,0 +1,14 @@
+{
+  "template": "bons_space_program:last_shift/red_cut",
+  "entities": [
+    {
+      "id": "ad_astra:martian_raptor",
+      "pos": [
+        13.5,
+        3.0,
+        14.5
+      ],
+      "nbt": "{CustomName:\"{\\\"text\\\":\\\"The Red Surveyor\\\",\\\"color\\\":\\\"red\\\"}\",PersistenceRequired:1b,CanPickUpLoot:0b,Tags:[\"bsp_shift_mars\"],DeathLootTable:\"bons_space_program:entities/last_shift/mars\",Health:145f,Attributes:[{Name:\"minecraft:generic.max_health\",Base:145d},{Name:\"minecraft:generic.armor\",Base:7d},{Name:\"minecraft:generic.knockback_resistance\",Base:0.6d}]}"
+    }
+  ]
+}

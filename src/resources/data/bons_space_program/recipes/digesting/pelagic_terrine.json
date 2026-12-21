@@ -1,0 +1,18 @@
+{
+  "type": "biomancy:digesting",
+  "ingredient": {
+    "item": "bons_space_program:pelagic_terrine"
+  },
+  "nutrientsCost": 2,
+  "processingTime": 200,
+  "result": {
+    "item": "biomancy:nutrient_paste",
+    "count": 4
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "biomancy"
+    }
+  ]
+}

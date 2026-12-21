@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#bons_space_program:planet/mercury",
+      "required": false
+    },
+    {
+      "id": "ad_astra:mercury_deltas",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "cosmos:nickle_block"
+    }
+  ],
+  "result": {
+    "item": "cosmos:nickle_ingot",
+    "count": 9
+  }
+}

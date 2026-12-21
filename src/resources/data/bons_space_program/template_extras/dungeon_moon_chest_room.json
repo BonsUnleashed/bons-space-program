@@ -1,0 +1,42 @@
+{
+  "template": "ad_astra:dungeon/moon/chest_room",
+  "from_module": "fauna",
+  "block_entities": [],
+  "entities": [
+    {
+      "id": "minecraft:shulker",
+      "pos": [
+        9.5,
+        2.0,
+        3.5
+      ],
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "nbt": "{AttachFace:0b,Peek:0b,Color:16b,Rotation:[0.0f,0.0f],PersistenceRequired:1b}"
+    },
+    {
+      "id": "minecraft:shulker",
+      "pos": [
+        9.5,
+        2.0,
+        15.5
+      ],
+      "yaw": 180.0,
+      "pitch": 0.0,
+      "nbt": "{AttachFace:0b,Peek:0b,Color:16b,Rotation:[180.0f,0.0f],PersistenceRequired:1b}"
+    },
+    {
+      "id": "minecraft:shulker",
+      "pos": [
+        15.5,
+        2.0,
+        9.5
+      ],
+      "yaw": 90.0,
+      "pitch": 0.0,
+      "nbt": "{AttachFace:0b,Peek:0b,Color:16b,Rotation:[90.0f,0.0f],PersistenceRequired:1b}"
+    }
+  ],
+  "placed_entities": [],
+  "attachments": []
+}

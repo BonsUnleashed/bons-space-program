@@ -1,0 +1,32 @@
+{
+  "type": "biomancy:bio_forging",
+  "bio_forge_tab": "biomancy:components",
+  "ingredients": [
+    {
+      "item": "bons_space_program:archive_fragment"
+    },
+    {
+      "item": "biomancy:exotic_compound",
+      "count": 2
+    },
+    {
+      "item": "biomancy:exotic_dust",
+      "count": 16
+    },
+    {
+      "item": "biomancy:elastic_fibers",
+      "count": 8
+    }
+  ],
+  "nutrientsCost": 100,
+  "result": {
+    "item": "bons_space_program:archive_fragment",
+    "count": 2
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "biomancy"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "born_in_chaos_v1"
+    }
+  ],
+  "type": "bons_space_program:remove_structure_set_entries",
+  "structure_set": "born_in_chaos_v1:grave_rotborne",
+  "structures": [
+    "born_in_chaos_v1:grave_rotborne"
+  ]
+}

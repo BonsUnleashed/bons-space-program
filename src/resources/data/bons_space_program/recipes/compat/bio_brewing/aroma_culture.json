@@ -1,0 +1,33 @@
+{
+  "type": "biomancy:bio_brewing",
+  "reactant": {
+    "item": "bloblings_genesis:flavorgel"
+  },
+  "ingredients": [
+    {
+      "item": "bons_space_program:aetheric_culture"
+    },
+    {
+      "item": "biomancy:organic_compound"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "nutrientsCost": 8,
+  "processingTime": 240,
+  "result": {
+    "item": "bons_space_program:aroma_culture",
+    "count": 4
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bloblings_genesis"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "biomancy"
+    }
+  ]
+}

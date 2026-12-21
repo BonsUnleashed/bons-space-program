@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SWS",
+    "WCW",
+    "SWS"
+  ],
+  "key": {
+    "C": {
+      "item": "create:brass_casing"
+    },
+    "S": {
+      "tag": "forge:plates/steel"
+    },
+    "W": {
+      "item": "create:white_sail"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:drag_inducer_block",
+    "count": 1
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}

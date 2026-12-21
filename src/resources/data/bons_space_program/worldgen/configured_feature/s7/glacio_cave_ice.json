@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:disk",
+  "config": {
+    "state_provider": {
+      "fallback": {
+        "type": "minecraft:weighted_state_provider",
+        "entries": [
+          {
+            "weight": 4,
+            "data": {
+              "Name": "minecraft:blue_ice"
+            }
+          },
+          {
+            "weight": 1,
+            "data": {
+              "Name": "minecraft:packed_ice"
+            }
+          }
+        ]
+      },
+      "rules": []
+    },
+    "target": {
+      "type": "minecraft:matching_blocks",
+      "blocks": [
+        "minecraft:snow_block",
+        "minecraft:packed_ice",
+        "ad_astra:glacio_stone",
+        "ad_astra:permafrost"
+      ]
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 2,
+        "max_inclusive": 3
+      }
+    },
+    "half_height": 3
+  }
+}

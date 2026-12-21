@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "cosmos:raw_nickel_stone",
+    "cosmos:nickle_block",
+    "minecraft:raw_iron_block",
+    "minecraft:tuff",
+    "minecraft:smooth_basalt",
+    "bons_space_program:meteoric_iron",
+    "bons_space_program:magnetite_sand",
+    "bons_space_program:metal_frost"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:clamp",
+  "input": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:mul",
+      "argument1": -1.2,
+      "argument2": "bons_space_program:dark_earth/s7/stream_d"
+    },
+    "argument2": 1.2
+  },
+  "min": 0.0,
+  "max": 1.0
+}

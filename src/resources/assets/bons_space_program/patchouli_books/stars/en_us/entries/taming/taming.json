@@ -1,0 +1,33 @@
+{
+    "name": "Taming",
+    "icon": "bons_space_program:cinder_culture",
+    "category": "bons_space_program:wildlife",
+    "priority": true,
+    "sortnum": 1,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "A wild animal is tamed with its family's culture: $(l)Cinder$(), $(l)Pelagic$() or $(l)Aetheric$(), named on its page.$(br2)Each culture you use on it fills a heart over its head. It is yours at the third heart (small), fifth (medium) or eighth (large), now and then sooner."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "The approach",
+            "text": "Most wild animals run from a player who comes within 5 to 7 blocks. $(l)Sneak$() and they let you come close.$(br2)The fighting species do not run. They also strike back, and the Jovian Bell strikes first."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Cultures",
+            "text": "A culture is made from a Meteor Sample. Samples come from meteor nodules, on Earth and in the meteor fields, and now and then from a wild animal you killed.$(br2)Biomancy's Decomposer makes the culture. Without Biomancy, craft the sample with bone meal and a water bucket, or use a Create basin or Mekanism's reaction chamber."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "A tame animal",
+            "text": "It follows you. Sneak and use an empty hand to tell it to follow, stay or guard the spot.$(br2)Its culture heals it and refills its reserve of 12, which ranged fighters and support animals spend.$(br2)These mounts need no saddle. Carriers open like a chest."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Three older mounts",
+            "text": "$(l)Thornback Strider$(): tamed like a horse, by mounting it; it needs a saddle.$(br2)$(l)Bellback Leviathan$(): fed kelp, it accepts 1 time in 3.$(br2)$(l)Veilwing Seraph$(): drop rabbit's feet near it; after four to eight it accepts you."
+        }
+    ]
+}

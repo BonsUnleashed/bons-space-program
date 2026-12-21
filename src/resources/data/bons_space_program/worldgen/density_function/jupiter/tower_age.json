@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "bons_space_program:crater_field",
+    "seed_noise": "bons_space_program:landform_seed",
+    "salt": 7111,
+    "cell": 96.0,
+    "density": 0.95,
+    "radius_min": 9.0,
+    "radius_max": 20.0,
+    "size_exponent": 1.4,
+    "jitter": 1.0,
+    "search": 1,
+    "output": "age",
+    "profile": {
+      "reach": 3.6
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "type": "bons_space_program:crater_field",
+  "seed_noise": "bons_space_program:landform_seed",
+  "salt": 5311,
+  "output": "distance",
+  "cell": 520.0,
+  "density": 0.25,
+  "radius_min": 7.0,
+  "radius_max": 11.0,
+  "size_exponent": 1.5,
+  "profile": {
+    "reach": 2.0
+  },
+  "mask": {
+    "type": "minecraft:mul",
+    "argument1": {
+      "type": "minecraft:clamp",
+      "input": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:mul",
+          "argument1": 16.666666666666668,
+          "argument2": "bons_space_program:mercury/s7a6/continents_raw"
+        },
+        "argument2": -5.0
+      },
+      "min": 0.0,
+      "max": 1.0
+    },
+    "argument2": {
+      "type": "minecraft:clamp",
+      "input": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:mul",
+          "argument1": 16.666666666666654,
+          "argument2": "bons_space_program:mercury/s7a6/basin"
+        },
+        "argument2": -19.66666666666665
+      },
+      "min": 0.0,
+      "max": 1.0
+    }
+  }
+}

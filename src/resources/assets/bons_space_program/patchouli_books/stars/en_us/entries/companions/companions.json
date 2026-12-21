@@ -1,0 +1,46 @@
+{
+  "name": "Keeping Companions",
+  "icon": "bons_space_program:silk_skein",
+  "category": "bons_space_program:wildlife",
+  "priority": true,
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Trust you can see$(). Each culture fed to a wild animal fills a heart over its head. It is yours at the last heart, now and then sooner.$(br2)An animal with hearts filled waits for you and does not wander off."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fed and kept",
+      "text": "A tame animal that has eaten leaves something once a day and comes to no harm. Feed it Ember Resin, Aurora Sap, a pod or its culture; a carrier can eat from cargo. Courier shipments stay untouched.$(br2)Then it does what its kind does: a Loomkeeper keeps a hoard, a Cradleback wades. Its page says what it leaves."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Calves",
+      "text": "Feed two tame adults of one kind their culture and they find each other. The calf is yours.$(br2)It wears the pattern of one parent and the colours of the world it was born on. It grows up in twenty minutes, faster on its culture."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Orders",
+      "text": "Sneak and use an empty hand: follow, stay or guard.$(br2)Bind $(l)Companion orders$() in Controls and press it while looking at your companion: home, spacing, work, its ability. /companion does the same."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Work",
+      "text": "At work a Loomkeeper sweeps one kind of item, the one in your hand, into its cabinet. A Thimblemaw runs stacks between two containers you showed it.$(br2)A Veilkit scouts, a Marrow Lantern heals your pets, a Bastion Maw guards you, carriers walk as a caravan."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hold a sample. Choose Take or Bring and use the container face after the panel closes. Sneak and use to cancel. Choose different chests up to 32 blocks apart, then give the Work order. The Thimblemaw keeps the shipment for delivery. Feed it by hand while it works."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Working pets keep their saved home. Use Status to check the destination. A home must be loaded, in the same dimension and within 64 blocks for the animal to walk there."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Carried and set down",
+      "text": "A carrier shows on its back what it carries.$(br2)Getting off a mount, you are set down on safe ground beside it when there is some."
+    }
+  ]
+}

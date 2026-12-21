@@ -1,0 +1,32 @@
+{
+  "name": "Dark Earth",
+  "icon": "bons_space_program:dark_earth_lantern_fruit",
+  "category": "bons_space_program:items",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The last stop of the lightspeed chain is Gaia BH-1, and the ringed planet on its map is a world you can land on: Dark Earth. Fly into it from Gaia's space and pick a landing spot in the landing menu; the first one is the planet's origin, in an open meadow."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The air is breathable and mild, and you weigh what you weigh at home: no suit is needed. Low in the south stands the Disc, the black hole's glowing ring, which never moves. A small white star, the Far Sun, crosses the sky; its daylight is the colour of dusk."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "You land in the Duskmeadow. To the west lies the Lantern Wood, where the trees carry pale lantern fruit and pools drop into the dark under the canopy. To the east the Mirror Fens hold the Disc in still water. Far to the north stand the shards of the highlands and the horn called the Watcher."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Life is everywhere. Lumehorn herds graze the meadow; walk up slowly, or crouch, and they stay. Gloamstalker packs hunt them from the wood but leave you alone unless you strike first. Out on the fens wades the Grovewalker, a gentle giant with a grove on its back.$(br2)About 430 blocks east of the landing, on the fens' shore, stands the first expedition's camp; its survey log tells the rest."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "When it rains the plants answer: light rises from the lanterns and the glow reeds chime, and afterward mist lies on the water.$(br2)To leave, fly above the clouds to the edge of the air (y 560): you come out in Gaia's space beside the planet."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Return to Far Shore",
+      "text": "Take a spyglass to the Mirror Fens. $(l:disc_panorama/disc_panorama)The Other Side of the Disc$(/l) follows the work of the first survey."
+    }
+  ]
+}

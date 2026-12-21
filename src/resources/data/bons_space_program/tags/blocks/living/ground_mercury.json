@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "ad_astra:mercury_stone",
+    "minecraft:basalt",
+    "minecraft:magma_block",
+    "cosmos:compressed_stone",
+    "minecraft:stone",
+    "minecraft:blackstone",
+    "minecraft:tuff",
+    "minecraft:deepslate",
+    "minecraft:smooth_basalt",
+    "minecraft:calcite"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "cosmos:cobbled_wastelands",
+    "ad_astra:mercury_deltas"
+  ],
+  "features": [
+    "bons_space_program:living/sulfide_crust"
+  ],
+  "step": "vegetal_decoration"
+}

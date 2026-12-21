@@ -1,0 +1,83 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cosmos:compressed_stone",
+      "required": false
+    },
+    {
+      "id": "cosmos:sulpher_stone",
+      "required": false
+    },
+    {
+      "id": "cosmos:raw_nickel_stone",
+      "required": false
+    },
+    {
+      "id": "cosmos:ashed_sulpher_stone",
+      "required": false
+    },
+    {
+      "id": "cosmos:titanium_block",
+      "required": false
+    },
+    {
+      "id": "cosmos:steel_block",
+      "required": false
+    },
+    {
+      "id": "cosmos:chiseled_martian_stone",
+      "required": false
+    },
+    {
+      "id": "cosmos:martian_stone_bricks",
+      "required": false
+    },
+    {
+      "id": "cosmos:martian_stone_tiles",
+      "required": false
+    },
+    {
+      "id": "cosmos:polished_martian_stone",
+      "required": false
+    },
+    "bons_space_program:fuel_injector",
+    "bons_space_program:vent_block",
+    "bons_space_program:air_thruster_block",
+    "bons_space_program:powerful_thruster_block",
+    "bons_space_program:creative_thruster_block",
+    "bons_space_program:drag_inducer_block",
+    "bons_space_program:gravity_inducer_block",
+    "bons_space_program:gyro",
+    "bons_space_program:rocket_assembler",
+    "bons_space_program:magnet_block",
+    "bons_space_program:tier_1",
+    "bons_space_program:tier_2",
+    "bons_space_program:tier_3",
+    "bons_space_program:tier_4",
+    "bons_space_program:tier_5",
+    "bons_space_program:gas_scoop",
+    "bons_space_program:cargo_pad",
+    "bons_space_program:glimmer_lantern",
+    "bons_space_program:vent_chitin_block",
+    "bons_space_program:lab_resonator",
+    "bons_space_program:acid_crust_violet",
+    "bons_space_program:acid_crust_green",
+    "bons_space_program:acid_crust_yellow",
+    "bons_space_program:oxidised_nickel",
+    "bons_space_program:salt_stained_ice",
+    "bons_space_program:raft_ice",
+    "bons_space_program:quenched_metal",
+    "bons_space_program:meteoric_iron",
+    "bons_space_program:deep_glow_silver",
+    "bons_space_program:deep_glow_blue",
+    "bons_space_program:deep_glow_red",
+    "bons_space_program:smoker_vent",
+    "bons_space_program:mat_stone",
+    "bons_space_program:ferro_stalk",
+    "bons_space_program:ferro_spire_tip",
+    "bons_space_program:nuclear_thruster_block",
+    "bons_space_program:heavy_nuclear_thruster_block",
+    "bons_space_program:heavy_nuclear_thruster_part"
+  ]
+}

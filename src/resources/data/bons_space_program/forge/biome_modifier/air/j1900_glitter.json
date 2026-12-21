@@ -1,0 +1,16 @@
+{
+  "type": "bons_space_program:planet_biome",
+  "biomes": [
+    "cosmos:nickel_wastelands",
+    "cosmos:nickle_yard",
+    "bons_space_program:meteoric_iron_fields"
+  ],
+  "effects": {
+    "particle": {
+      "options": {
+        "type": "bons_space_program:air_glint"
+      },
+      "probability": 0.004
+    }
+  }
+}

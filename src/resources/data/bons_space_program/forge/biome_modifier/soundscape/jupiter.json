@@ -1,0 +1,27 @@
+{
+  "type": "bons_space_program:planet_biome",
+  "biomes": [
+    "cosmos:jupiter_gas_lands",
+    "bons_space_program:jupiter_belt",
+    "bons_space_program:jupiter_storm"
+  ],
+  "effects": {
+    "ambient_sound": {
+      "sound_id": "bons_space_program:ambient.jupiter.loop"
+    },
+    "mood_sound": {
+      "sound": {
+        "sound_id": "bons_space_program:fauna.jupiter.bell"
+      },
+      "tick_delay": 2400,
+      "block_search_extent": 8,
+      "offset": 20.0
+    },
+    "additions_sound": {
+      "sound": {
+        "sound_id": "bons_space_program:ambient.jupiter.additions"
+      },
+      "tick_chance": 0.005
+    }
+  }
+}

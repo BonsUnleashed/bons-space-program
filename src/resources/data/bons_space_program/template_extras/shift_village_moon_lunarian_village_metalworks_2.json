@@ -1,0 +1,13 @@
+{
+  "template": "ad_astra:village/moon/lunarian_village/metalworks_2",
+  "attachments": [
+    {
+      "template": "bons_space_program:last_shift/desk/metalworks_20",
+      "offset": [
+        2,
+        2,
+        5
+      ]
+    }
+  ]
+}

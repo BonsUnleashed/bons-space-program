@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:spring_feature",
+  "config": {
+    "state": {
+      "Name": "minecraft:water",
+      "Properties": {
+        "falling": "true"
+      }
+    },
+    "requires_block_below": false,
+    "rock_count": 4,
+    "hole_count": 1,
+    "valid_blocks": [
+      "ad_astra:mars_stone",
+      "minecraft:calcite",
+      "minecraft:tuff",
+      "ad_astra:conglomerate",
+      "minecraft:smooth_basalt",
+      "minecraft:basalt",
+      "minecraft:blackstone",
+      "cosmos:matian_sand"
+    ]
+  }
+}

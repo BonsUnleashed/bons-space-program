@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": "ad_astra:mercury_deltas",
+  "features": [
+    "bons_space_program:s7/mercury_basalt_blobs",
+    "bons_space_program:s7/mercury_blackstone_blobs"
+  ],
+  "step": "underground_decoration"
+}

@@ -1,0 +1,10 @@
+{
+  "type": "bons_space_program:set_pool_element_processors",
+  "template_pool": [
+    "ad_astra:crimson_village/crimson_start",
+    "ad_astra:crimson_village/hallway",
+    "ad_astra:crimson_village/side"
+  ],
+  "processor_list": "bons_space_program:venus_retheme",
+  "append": true
+}

@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#bons_space_program:planet/moon",
+  "features": [
+    "bons_space_program:moon_stone_blob",
+    "bons_space_program:moon_sand_blob",
+    "bons_space_program:ore/moon_iron_ore"
+  ],
+  "step": "underground_ores"
+}

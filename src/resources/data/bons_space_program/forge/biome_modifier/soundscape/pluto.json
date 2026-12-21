@@ -1,0 +1,16 @@
+{
+  "type": "bons_space_program:planet_biome",
+  "biomes": [
+    "cosmos:plutolands",
+    "bons_space_program:pluto_nitrogen_plains",
+    "bons_space_program:pluto_tholin_highlands"
+  ],
+  "effects": {
+    "mood_sound": {
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000,
+      "block_search_extent": 8,
+      "offset": 2.0
+    }
+  }
+}

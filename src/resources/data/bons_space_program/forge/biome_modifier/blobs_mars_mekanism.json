@@ -1,0 +1,23 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanismaaa"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "type": "forge:add_features",
+  "biomes": "#bons_space_program:planet/mars",
+  "features": [
+    "bons_space_program:ore/mekanism/mars_ore_fluorite_buried",
+    "bons_space_program:ore/mekanism/mars_ore_fluorite_normal",
+    "bons_space_program:ore/mekanism/mars_ore_tin_large",
+    "bons_space_program:ore/mekanism/mars_ore_tin_small",
+    "bons_space_program:ore/mekanism/mars_ore_uranium_buried",
+    "bons_space_program:ore/mekanism/mars_ore_uranium_small"
+  ],
+  "step": "underground_ores"
+}

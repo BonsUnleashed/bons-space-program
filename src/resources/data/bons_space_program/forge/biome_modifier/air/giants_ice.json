@@ -1,0 +1,18 @@
+{
+  "type": "bons_space_program:planet_biome",
+  "biomes": [
+    "cosmos:uranus_gas_lands",
+    "cosmos:neptune_gas_lands",
+    "bons_space_program:uranus_belt",
+    "bons_space_program:neptune_belt",
+    "bons_space_program:neptune_storm"
+  ],
+  "effects": {
+    "particle": {
+      "options": {
+        "type": "bons_space_program:air_glint"
+      },
+      "probability": 0.0025
+    }
+  }
+}

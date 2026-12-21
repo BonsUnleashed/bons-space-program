@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:add",
+  "argument1": "bons_space_program:mars/s7_dune_field",
+  "argument2": {
+    "type": "minecraft:mul",
+    "argument1": 0.25,
+    "argument2": {
+      "type": "minecraft:noise",
+      "noise": "bons_space_program:s7/mars/dune_fray",
+      "xz_scale": 1.0,
+      "y_scale": 0.0
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+    "name": "Jupiter",
+    "icon": "minecraft:white_wool",
+    "category": "bons_space_program:items",
+    "sortnum": 25,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Jupiter has three decks of solid gas, marbled with other gases. Thunderhead columns rise from the middle deck into broad anvils above the top one. Travel north or south to cross darker, ragged belts and fuller cloud zones."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "The Great Red Spot is centred at x 2400, z -1800. Its oval spans about 3,000 by 1,600 blocks. Spiral cloud walls rise around an eye about 480 blocks across, open to the deep. Red-brown fog marks the storm's country."
+        }
+    ]
+}

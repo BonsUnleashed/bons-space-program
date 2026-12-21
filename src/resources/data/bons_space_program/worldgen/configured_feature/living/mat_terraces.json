@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:disk",
+  "config": {
+    "state_provider": {
+      "fallback": {
+        "type": "minecraft:simple_state_provider",
+        "state": {
+          "Name": "bons_space_program:mat_stone"
+        }
+      },
+      "rules": []
+    },
+    "target": {
+      "type": "minecraft:all_of",
+      "predicates": [
+        {
+          "type": "minecraft:matching_blocks",
+          "blocks": [
+            "minecraft:basalt",
+            "minecraft:blackstone",
+            "minecraft:magma_block"
+          ]
+        },
+        {
+          "type": "minecraft:matching_fluids",
+          "fluids": "minecraft:water",
+          "offset": [
+            0,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 2,
+        "max_inclusive": 4
+      }
+    },
+    "half_height": 1
+  }
+}

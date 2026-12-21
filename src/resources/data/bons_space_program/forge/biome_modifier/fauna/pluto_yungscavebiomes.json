@@ -1,0 +1,1 @@
+{"type":"forge:add_spawns","biomes":"#bons_space_program:fauna/pluto","spawners":[{"type":"bons_space_program:frost_shard","weight":60,"minCount":1,"maxCount":2}]}

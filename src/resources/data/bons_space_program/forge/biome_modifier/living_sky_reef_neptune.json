@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "cosmos:neptune_gas_lands",
+    "bons_space_program:neptune_belt",
+    "bons_space_program:neptune_storm"
+  ],
+  "features": [
+    "bons_space_program:living/sky_reef_neptune"
+  ],
+  "step": "top_layer_modification"
+}

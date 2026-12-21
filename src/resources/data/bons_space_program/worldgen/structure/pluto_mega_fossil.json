@@ -1,0 +1,33 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bons_space_program"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "cosmos"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "netherexp"
+    }
+  ],
+  "type": "bons_space_program:level_fossil",
+  "biomes": [
+    "bons_space_program:pluto_nitrogen_plains",
+    "cosmos:plutolands",
+    "bons_space_program:pluto_tholin_highlands"
+  ],
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "beard_thin",
+  "start_pool": "netherexp:mega_fossil",
+  "size": 1,
+  "start_height": {
+    "below_top": 2
+  },
+  "max_distance_from_center": 6,
+  "keep_relief": 3,
+  "use_expansion_hack": false
+}

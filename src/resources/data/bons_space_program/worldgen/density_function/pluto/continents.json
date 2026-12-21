@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:shifted_noise",
+      "noise": "bons_planet_worlds:pluto/continents",
+      "xz_scale": 0.25,
+      "y_scale": 0.0,
+      "shift_x": "bons_space_program:pluto/shift_x",
+      "shift_y": 0.0,
+      "shift_z": "bons_space_program:pluto/shift_z"
+    },
+    "argument2": {
+      "type": "minecraft:mul",
+      "argument1": -1.5,
+      "argument2": {
+        "type": "minecraft:clamp",
+        "input": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:mul",
+            "argument1": -12.500000000000007,
+            "argument2": "bons_space_program:pluto/s7/basin"
+          },
+          "argument2": 12.250000000000007
+        },
+        "min": 0.0,
+        "max": 1.0
+      }
+    }
+  }
+}

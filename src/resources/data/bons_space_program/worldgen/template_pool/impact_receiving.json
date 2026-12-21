@@ -1,0 +1,1 @@
+{"name":"bons_space_program:impact_receiving","fallback":"minecraft:empty","elements":[{"weight":1,"element":{"element_type":"minecraft:single_pool_element","location":"bons_space_program:impact_receiving","processors":"minecraft:empty","projection":"rigid"}}]}

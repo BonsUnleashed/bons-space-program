@@ -1,0 +1,31 @@
+{
+  "type": "create:mixing",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "ingredients": [
+    {
+      "fluidTag": "forge:methane",
+      "amount": 250
+    },
+    {
+      "fluid": "minecraft:water",
+      "amount": 250,
+      "nbt": {}
+    }
+  ],
+  "results": [
+    {
+      "fluid": "mekanism:hydrogen",
+      "amount": 500
+    }
+  ],
+  "heatRequirement": "heated"
+}

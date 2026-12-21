@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:clamp",
+    "input": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:mul",
+        "argument1": -4.0,
+        "argument2": "bons_space_program:venus/s7a7/massif_d"
+      },
+      "argument2": 5.2
+    },
+    "min": 0.0,
+    "max": 1.0
+  }
+}

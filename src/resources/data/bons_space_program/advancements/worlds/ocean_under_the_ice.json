@@ -1,0 +1,82 @@
+{
+  "parent": "bons_space_program:worlds/under_the_ice",
+  "display": {
+    "icon": {
+      "item": "minecraft:heart_of_the_sea"
+    },
+    "title": {
+      "translate": "advancements.bons_space_program.ocean_under_the_ice.title"
+    },
+    "description": {
+      "translate": "advancements.bons_space_program.ocean_under_the_ice.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "drill": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bons_space_program:s9_europa_drill_shaft"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "probe": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bons_space_program:s9_europa_probe_wreck"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "lab": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bons_space_program:s9_europa_vent_lab"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "drill"
+    ],
+    [
+      "probe"
+    ],
+    [
+      "lab"
+    ]
+  ],
+  "rewards": {
+    "experience": 250
+  }
+}

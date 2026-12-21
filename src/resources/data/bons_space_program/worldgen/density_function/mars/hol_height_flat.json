@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:min",
+    "argument1": "bons_space_program:mars/s7_h_pre",
+    "argument2": "bons_space_program:mars/s7_a3_hp"
+  }
+}

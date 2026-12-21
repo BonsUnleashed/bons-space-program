@@ -1,0 +1,29 @@
+{
+  "type": "biomancy:bio_brewing",
+  "reactant": {
+    "item": "biomancy:organic_matter"
+  },
+  "ingredients": [
+    {
+      "item": "bons_space_program:pelagic_culture"
+    },
+    {
+      "item": "biomancy:organic_compound"
+    },
+    {
+      "item": "biomancy:gelling_agent"
+    }
+  ],
+  "nutrientsCost": 8,
+  "processingTime": 240,
+  "result": {
+    "item": "bons_space_program:pearl_roe",
+    "count": 4
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "biomancy"
+    }
+  ]
+}

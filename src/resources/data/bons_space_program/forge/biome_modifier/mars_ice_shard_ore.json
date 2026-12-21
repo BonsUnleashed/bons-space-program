@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "cosmos:martianlands",
+  "features": "bons_space_program:mars_ice_shard_ore",
+  "step": "underground_ores"
+}

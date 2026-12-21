@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "bons_space_program:boron",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:flowing_boron",
+      "required": false
+    }
+  ]
+}

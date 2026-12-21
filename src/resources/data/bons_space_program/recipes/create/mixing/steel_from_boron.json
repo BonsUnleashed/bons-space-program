@@ -1,0 +1,33 @@
+{
+  "type": "create:mixing",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "ad_astra"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "bons_space_program:boron_bucket"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "fluidTag": "forge:boron",
+      "amount": 25
+    }
+  ],
+  "results": [
+    {
+      "item": "ad_astra:steel_ingot",
+      "count": 1
+    }
+  ],
+  "heatRequirement": "heated"
+}

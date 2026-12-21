@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:max",
+  "argument1": {
+    "type": "minecraft:mul",
+    "argument1": 4.0,
+    "argument2": {
+      "type": "minecraft:add",
+      "argument1": "bons_space_program:mercury/s7a6/pits",
+      "argument2": -1.0
+    }
+  },
+  "argument2": {
+    "type": "minecraft:y_clamped_gradient",
+    "from_y": 64,
+    "to_y": 80,
+    "from_value": 1.0,
+    "to_value": -1.0
+  }
+}

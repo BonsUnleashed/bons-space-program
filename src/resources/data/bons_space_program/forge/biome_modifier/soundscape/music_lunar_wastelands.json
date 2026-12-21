@@ -1,0 +1,12 @@
+{
+  "type": "bons_space_program:planet_biome",
+  "biomes": "ad_astra:lunar_wastelands",
+  "effects": {
+    "music": {
+      "sound": "cosmos:cosmos",
+      "min_delay": 12000,
+      "max_delay": 24000,
+      "replace_current_music": false
+    }
+  }
+}

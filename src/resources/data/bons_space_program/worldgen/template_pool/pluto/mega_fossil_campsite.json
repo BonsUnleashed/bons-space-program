@@ -1,0 +1,48 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "netherexp"
+    }
+  ],
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 15,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "bons_space_program:pluto/netherexp/mega_fossil/camp_1",
+        "processors": "netherexp:mega_fossil"
+      }
+    },
+    {
+      "weight": 15,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "bons_space_program:pluto/netherexp/mega_fossil/camp_2",
+        "processors": "netherexp:mega_fossil"
+      }
+    },
+    {
+      "weight": 15,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "bons_space_program:pluto/netherexp/mega_fossil/camp_3",
+        "processors": "netherexp:mega_fossil"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "bons_space_program:pluto/netherexp/mega_fossil/camp_4",
+        "processors": "netherexp:beast_skull"
+      }
+    }
+  ],
+  "name": "bons_space_program:pluto/mega_fossil_campsite"
+}

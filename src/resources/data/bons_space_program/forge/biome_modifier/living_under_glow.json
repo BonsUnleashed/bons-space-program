@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "cosmos:frostylands",
+    "bons_space_program:europa_chaos"
+  ],
+  "features": [
+    "bons_space_program:living/under_glow"
+  ],
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,67 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:mul",
+      "argument1": 4.0,
+      "argument2": "bons_space_program:jupiter/band"
+    },
+    "argument2": {
+      "type": "bons_space_program:landmark",
+      "seed_noise": "bons_space_program:landform_seed",
+      "salt": 7161,
+      "output": "height",
+      "landmarks": [
+        {
+          "x": 2400.0,
+          "z": -1800.0,
+          "radius": 1500.0,
+          "aspect": 1.875,
+          "rotation": 20.0,
+          "warp": 0.05,
+          "warp_scale": 400.0,
+          "profile": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.16,
+              0.0
+            ],
+            [
+              0.3,
+              40.0
+            ],
+            [
+              0.6,
+              90.0
+            ],
+            [
+              0.78,
+              150.0
+            ],
+            [
+              0.95,
+              150.0
+            ],
+            [
+              1.05,
+              60.0
+            ],
+            [
+              1.2,
+              0.0
+            ]
+          ],
+          "spiral": {
+            "arms": 2,
+            "amplitude": 0.5,
+            "twist": 4.0
+          }
+        }
+      ]
+    }
+  }
+}

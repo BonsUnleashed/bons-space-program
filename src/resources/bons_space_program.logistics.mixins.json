@@ -1,0 +1,29 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "bons.spaceprogram.logistics.mixin",
+  "plugin": "bons.spaceprogram.logistics.mixin.Plugin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "StationConstructMixin",
+    "PlanetRecordsMixin",
+    "PlanetApiStarSystemMixin",
+    "PlanetOrbitPlanetMixin",
+    "PlanetsMenuStationMixin",
+    "StationLandingHeightMixin",
+    "RocketCargoMixin",
+    "LanderCargoMixin",
+    "CosmicWarpMixin",
+    "ChunkSaveInvoker",
+    "ServerLevelEntitiesAccessor",
+    "EntitySectionsInvoker",
+    "DataFileInvoker",
+    "SurfaceBiomesMixin"
+  ],
+  "client": [
+    "client.PlanetsScreenStationButtonMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

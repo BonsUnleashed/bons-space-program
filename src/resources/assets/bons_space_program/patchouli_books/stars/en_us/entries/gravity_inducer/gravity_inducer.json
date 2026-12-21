@@ -1,0 +1,28 @@
+{
+    "name": "Gravity Inducer",
+    "icon": "bons_space_program:gravity_inducer_block",
+    "category": "bons_space_program:blocks",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Placed on a ship, it pulls loose items, mobs and other creatures aboard down onto the deck, so they do not drift away in zero gravity. It does not pull players: wear $(l:magnetic_boots/magnetic_boots)Magnet Boots$(/l) for that."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:ad_astra/gravity_inducer",
+            "text": "With Ad Astra parts."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:mekanism/gravity_inducer",
+            "text": "With Mekanism parts.",
+            "flag": "mod:mekanism"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:gravity_inducer_block",
+            "flag": "mod:create",
+            "text": "With Create parts."
+        }
+    ]
+}

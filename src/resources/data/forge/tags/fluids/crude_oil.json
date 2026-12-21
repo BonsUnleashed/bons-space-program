@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cosmos:crude_oil",
+      "required": false
+    },
+    {
+      "id": "cosmos:flowing_crude_oil",
+      "required": false
+    }
+  ]
+}

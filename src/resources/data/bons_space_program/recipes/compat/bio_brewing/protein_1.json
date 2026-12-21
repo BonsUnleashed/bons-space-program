@@ -1,0 +1,30 @@
+{
+  "type": "biomancy:bio_brewing",
+  "reactant": {
+    "item": "bloblings_genesis:rawblobcut"
+  },
+  "ingredients": [
+    {
+      "item": "biomancy:organic_compound"
+    },
+    {
+      "item": "biomancy:hormone_secretion"
+    }
+  ],
+  "nutrientsCost": 4,
+  "processingTime": 200,
+  "result": {
+    "item": "bons_space_program:cultured_protein",
+    "count": 2
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bloblings_genesis"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "biomancy"
+    }
+  ]
+}

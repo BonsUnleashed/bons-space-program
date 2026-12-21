@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "bons_space_program:mars_brine_sea",
+      "required": false
+    }
+  ]
+}

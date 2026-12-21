@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "#bons_space_program:planet/dark_earth",
+    "bons_space_program:jupiter_belt",
+    "bons_space_program:jupiter_storm",
+    "bons_space_program:saturn_belt",
+    "bons_space_program:saturn_storm",
+    "bons_space_program:uranus_belt",
+    "bons_space_program:neptune_belt",
+    "bons_space_program:neptune_storm",
+    "bons_space_program:j1407b_belt"
+  ]
+}

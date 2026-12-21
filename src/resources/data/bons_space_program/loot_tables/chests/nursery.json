@@ -1,0 +1,66 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "bons_space_program:cinder_sample",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "bons_space_program:aetheric_sample",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "bons_space_program:optional/biomancy/regenerative_fluid",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 2
+            }
+          ],
+          "expand": false
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{title:\"Containment Failure\",author:\"Helix Research\",pages:[\"{\\\"text\\\": \\\"The first culture dissolved its feeding grate. The second began repairing wounds whenever it struck living tissue.\\\"}\",\"{\\\"text\\\": \\\"Hemophages recover a little health on a successful bite. Caustic cultures leave a short-lived poison. Keep room to retreat; do not fight among the broken tanks.\\\"}\",\"{\\\"text\\\": \\\"There were four viable subjects at evacuation. There is no operating cradle left to replace them.\\\"}\"]}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

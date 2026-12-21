@@ -1,0 +1,112 @@
+{
+  "parent": "bons_space_program:space_program/first_flight",
+  "display": {
+    "icon": {
+      "item": "bons_space_program:gas_scoop"
+    },
+    "title": {
+      "translate": "advancements.bons_space_program.fuel_stop.title"
+    },
+    "description": {
+      "translate": "advancements.bons_space_program.fuel_stop.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "deck_jupiter": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bons_space_program:s9_fuel_deck_jupiter"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "deck_saturn": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bons_space_program:s9_fuel_deck_saturn"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "deck_uranus": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bons_space_program:s9_fuel_deck_uranus"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "deck_neptune": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bons_space_program:s9_fuel_deck_neptune"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "deck_j1407b": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bons_space_program:s9_fuel_deck_j1407b"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "deck_j1407b",
+      "deck_jupiter",
+      "deck_neptune",
+      "deck_saturn",
+      "deck_uranus"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}

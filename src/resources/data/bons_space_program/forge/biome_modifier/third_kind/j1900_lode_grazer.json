@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#bons_space_program:third_kind/j1900_lode_grazer",
+  "spawners": [
+    {
+      "type": "bons_space_program:lode_grazer",
+      "weight": 8,
+      "minCount": 3,
+      "maxCount": 5
+    }
+  ]
+}

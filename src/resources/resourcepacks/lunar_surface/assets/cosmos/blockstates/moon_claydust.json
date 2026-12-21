@@ -1,0 +1,21 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "cosmos:block/moon_claydust"
+   },
+   {
+    "model": "cosmos:block/moon_claydust",
+    "y": 90
+   },
+   {
+    "model": "cosmos:block/moon_claydust",
+    "y": 180
+   },
+   {
+    "model": "cosmos:block/moon_claydust",
+    "y": 270
+   }
+  ]
+ }
+}

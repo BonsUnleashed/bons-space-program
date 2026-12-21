@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "bons_space_program:block/living/meteoric_iron_a"
+      },
+      {
+        "model": "bons_space_program:block/living/meteoric_iron_b"
+      },
+      {
+        "model": "bons_space_program:block/living/meteoric_iron_c"
+      }
+    ]
+  }
+}

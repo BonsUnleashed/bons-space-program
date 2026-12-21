@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#bons_space_program:third_kind/mars_needlejack",
+  "spawners": [
+    {
+      "type": "bons_space_program:needlejack",
+      "weight": 3,
+      "minCount": 2,
+      "maxCount": 2
+    }
+  ]
+}

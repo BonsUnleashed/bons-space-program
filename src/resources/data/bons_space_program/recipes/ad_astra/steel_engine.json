@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SCS",
+    "SNS",
+    "SFS"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:plates/steel"
+    },
+    "C": {
+      "item": "ad_astra:etrionic_capacitor"
+    },
+    "N": {
+      "item": "ad_astra:steel_engine"
+    },
+    "F": {
+      "item": "cosmos:steel_fueltank"
+    }
+  },
+  "result": {
+    "item": "cosmos:steelengine"
+  }
+}

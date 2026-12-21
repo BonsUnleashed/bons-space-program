@@ -1,0 +1,44 @@
+{
+  "parent": "bons_space_program:space_program/first_flight",
+  "display": {
+    "icon": {
+      "item": "cosmos:raw_nickle"
+    },
+    "title": {
+      "translate": "advancements.bons_space_program.nickel_rush.title"
+    },
+    "description": {
+      "translate": "advancements.bons_space_program.nickel_rush.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "colony": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bons_space_program:s9_nickel_colony"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "colony"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}

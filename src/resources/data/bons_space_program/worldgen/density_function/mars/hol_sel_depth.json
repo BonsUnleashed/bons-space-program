@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:clamp",
+  "input": {
+    "type": "minecraft:mul",
+    "argument1": 0.0078125,
+    "argument2": {
+      "type": "minecraft:min",
+      "argument1": "bons_space_program:mars/hol_below",
+      "argument2": {
+        "type": "minecraft:mul",
+        "argument1": 1000.0,
+        "argument2": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:min",
+            "argument1": "bons_space_program:mars/s7_a3_lid",
+            "argument2": "bons_space_program:mars/s7_ma6_lid"
+          },
+          "argument2": {
+            "type": "minecraft:mul",
+            "argument1": -1.0,
+            "argument2": "bons_space_program:mars/hol_y"
+          }
+        }
+      }
+    }
+  },
+  "min": 0.0,
+  "max": 2.0
+}

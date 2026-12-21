@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:clamp",
+    "input": {
+      "type": "minecraft:add",
+      "argument1": "bons_space_program:j1900/a8/dune_sea",
+      "argument2": "bons_space_program:j1900/a8/plains"
+    },
+    "min": 0.0,
+    "max": 1.0
+  }
+}

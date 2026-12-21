@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "bons_space_program:landmark",
+    "seed_noise": "bons_space_program:landform_seed",
+    "salt": 19004,
+    "output": "distance",
+    "landmarks": [
+      {
+        "x": -650.0,
+        "z": -150.0,
+        "radius": 800.0,
+        "warp": 0.12,
+        "warp_scale": 300.0,
+        "profile": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0
+          ]
+        ]
+      }
+    ]
+  }
+}

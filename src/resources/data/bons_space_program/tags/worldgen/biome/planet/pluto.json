@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "bons_space_program:pluto_nitrogen_plains",
+    "bons_space_program:pluto_tholin_highlands",
+    {
+      "id": "cosmos:plutolands",
+      "required": false
+    }
+  ]
+}

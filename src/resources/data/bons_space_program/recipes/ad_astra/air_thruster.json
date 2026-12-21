@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " F ",
+    "IRI",
+    " I "
+  ],
+  "key": {
+    "F": {
+      "item": "ad_astra:fan"
+    },
+    "I": {
+      "tag": "forge:plates/iron"
+    },
+    "R": {
+      "item": "ad_astra:steel_rod"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:air_thruster_block"
+  }
+}

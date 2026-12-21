@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mekanism:hydrogen",
+      "required": false
+    },
+    {
+      "id": "#forge:hydrogen",
+      "required": false
+    }
+  ]
+}

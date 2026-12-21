@@ -1,0 +1,14 @@
+{
+  "type": "bons_space_program:crater_field",
+  "seed_noise": "bons_space_program:landform_seed",
+  "salt": 5402,
+  "output": "distance",
+  "cell": 5500.0,
+  "density": 0.35,
+  "radius_min": 450.0,
+  "radius_max": 700.0,
+  "size_exponent": 1.2,
+  "profile": {
+    "reach": 1.4
+  }
+}

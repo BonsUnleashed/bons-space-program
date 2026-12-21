@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "N N",
+    "NXN",
+    "N N"
+  ],
+  "key": {
+    "N": {
+      "tag": "forge:plates/nickel"
+    },
+    "X": {
+      "item": "cosmos:t_3_thruster"
+    }
+  },
+  "result": {
+    "item": "cosmos:t_4_thruster",
+    "count": 1
+  }
+}

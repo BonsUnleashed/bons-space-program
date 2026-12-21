@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:simple_random_selector",
+  "config": {
+    "features": [
+      "bons_space_program:living/ash_pitcher_0",
+      "bons_space_program:living/ash_pitcher_1",
+      "bons_space_program:living/ash_pitcher_2"
+    ]
+  }
+}

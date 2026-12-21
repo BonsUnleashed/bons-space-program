@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "bons_space_program:sulphur_crystal"
+  },
+  "result": "cosmos:sulpher_dust",
+  "count": 1
+}

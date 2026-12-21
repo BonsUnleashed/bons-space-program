@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "bons_space_program:s9_fuel_deck_j1407b",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 111,
+    "separation": 45,
+    "salt": 162569248
+  }
+}

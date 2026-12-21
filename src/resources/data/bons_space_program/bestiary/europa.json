@@ -1,0 +1,64 @@
+{
+  "format": 1,
+  "written": "Bons Europa Life 1.0.0 (Ad Astra sweep L4), generated from its spawn modifiers",
+  "worlds": [
+    {
+      "dimension": "cosmos:europa_lands",
+      "name": "Europa",
+      "system": "Sol",
+      "species": [
+        {
+          "entity": "bons_space_program:glimmerfin",
+          "biomes": [
+            "bons_space_program:europa_ocean",
+            "bons_space_program:europa_vents",
+            "cosmos:frostylands",
+            "bons_space_program:europa_chaos"
+          ],
+          "status": "live",
+          "note": "schools under the ice"
+        },
+        {
+          "entity": "bons_space_program:rime_drifter",
+          "biomes": [
+            "bons_space_program:europa_ocean",
+            "bons_space_program:europa_vents",
+            "cosmos:frostylands",
+            "bons_space_program:europa_chaos"
+          ],
+          "status": "live",
+          "note": "drifting jelly, stinging tendrils"
+        },
+        {
+          "entity": "bons_space_program:tidewing",
+          "biomes": [
+            "bons_space_program:europa_ocean",
+            "bons_space_program:europa_vents",
+            "cosmos:frostylands",
+            "bons_space_program:europa_chaos"
+          ],
+          "status": "live",
+          "note": "gliding manta, open water"
+        },
+        {
+          "entity": "bons_space_program:ventcrawler",
+          "biomes": [
+            "bons_space_program:europa_vents",
+            "bons_space_program:europa_ocean"
+          ],
+          "status": "live",
+          "note": "sea floor and hydrothermal vents"
+        },
+        {
+          "entity": "bons_space_program:hollow_lurker",
+          "biomes": [
+            "bons_space_program:europa_ocean",
+            "bons_space_program:europa_vents"
+          ],
+          "status": "live",
+          "note": "rare deep-water ambusher (one per 5-10 minutes per world at most)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"type":"bons_space_program:set_spawns","biomes":["ad_astra:glacio_ice_peaks","ad_astra:glacio_snowy_barrens"],"spawners":[{"type":"bons_space_program:firn_auger","weight":12,"minCount":2,"maxCount":4}]}

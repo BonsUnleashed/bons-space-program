@@ -1,0 +1,27 @@
+{
+  "type": "bons_space_program:planet_biome",
+  "biomes": [
+    "cosmos:saturn_gas_lands",
+    "bons_space_program:saturn_belt",
+    "bons_space_program:saturn_storm"
+  ],
+  "effects": {
+    "ambient_sound": {
+      "sound_id": "bons_space_program:ambient.saturn.loop"
+    },
+    "mood_sound": {
+      "sound": {
+        "sound_id": "bons_space_program:fauna.saturn.song"
+      },
+      "tick_delay": 4800,
+      "block_search_extent": 8,
+      "offset": 20.0
+    },
+    "additions_sound": {
+      "sound": {
+        "sound_id": "bons_space_program:ambient.saturn.additions"
+      },
+      "tick_chance": 0.005
+    }
+  }
+}

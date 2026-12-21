@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:infernal_venus_barrens",
+      "required": false
+    },
+    {
+      "id": "ad_astra:venus_wastelands",
+      "required": false
+    },
+    {
+      "id": "cosmos:ashed_lands",
+      "required": false
+    },
+    {
+      "id": "cosmos:scorching_lands",
+      "required": false
+    }
+  ]
+}

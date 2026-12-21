@@ -1,0 +1,35 @@
+{
+  "type": "biomancy:bio_forging",
+  "bio_forge_tab": "biomancy:tools",
+  "ingredients": [
+    {
+      "item": "bons_space_program:cinder_matrix",
+      "count": 2
+    },
+    {
+      "item": "bons_space_program:precision_lattice",
+      "count": 4
+    },
+    {
+      "item": "bons_space_program:stabilizer",
+      "count": 4
+    },
+    {
+      "item": "bons_space_program:archive_fragment"
+    },
+    {
+      "item": "biomancy:creator_mix",
+      "count": 8
+    }
+  ],
+  "nutrientsCost": 300,
+  "result": {
+    "item": "bons_space_program:thornback_serum"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "biomancy"
+    }
+  ]
+}

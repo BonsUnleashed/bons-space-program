@@ -1,0 +1,17 @@
+{
+  "type": "bons_space_program:sea_floor_site",
+  "start_pool": "bons_space_program:europa/vent_lab",
+  "size": 1,
+  "max_distance_from_center": 80,
+  "biomes": "#bons_space_program:has_structure/s9_europa_vent_lab",
+  "step": "top_layer_modification",
+  "terrain_adaptation": "beard_box",
+  "min_y": -52,
+  "max_y": 60,
+  "floor_offset": 0,
+  "probe_y": -30,
+  "seek_radius": 48,
+  "seek_step": 8,
+  "biome_at_floor": true,
+  "spawn_overrides": {}
+}

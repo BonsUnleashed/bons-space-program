@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "bons_space_program:block/glimmer_lantern"
+    },
+    "hanging=true": {
+      "model": "bons_space_program:block/glimmer_lantern_hanging"
+    }
+  }
+}

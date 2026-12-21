@@ -1,0 +1,31 @@
+{
+  "feature": "bons_space_program:s7/moon_boulder_medium",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 4
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "WORLD_SURFACE_WG"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_blocks",
+        "offset": [
+          0,
+          -1,
+          0
+        ],
+        "blocks": "ad_astra:moon_cobblestone"
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

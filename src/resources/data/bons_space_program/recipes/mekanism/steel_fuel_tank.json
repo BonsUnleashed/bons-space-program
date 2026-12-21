@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "pattern": [
+    "SPS",
+    "STS",
+    "SPS"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:plates/steel"
+    },
+    "P": {
+      "item": "mekanism:basic_mechanical_pipe"
+    },
+    "T": {
+      "item": "mekanism:basic_fluid_tank"
+    }
+  },
+  "result": {
+    "item": "cosmos:steel_fueltank"
+  }
+}

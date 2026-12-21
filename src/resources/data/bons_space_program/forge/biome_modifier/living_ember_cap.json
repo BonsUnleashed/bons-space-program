@@ -1,0 +1,13 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "cosmos:ashed_lands",
+    "cosmos:scorching_lands",
+    "ad_astra:venus_wastelands",
+    "ad_astra:infernal_venus_barrens"
+  ],
+  "features": [
+    "bons_space_program:living/ember_cap"
+  ],
+  "step": "vegetal_decoration"
+}

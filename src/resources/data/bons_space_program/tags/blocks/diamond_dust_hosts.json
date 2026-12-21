@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "cosmos:vapour", "required": false},
+    {"id": "cosmos:nitrogen", "required": false},
+    {"id": "cosmos:ammonia", "required": false}
+  ]
+}

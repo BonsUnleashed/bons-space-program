@@ -1,0 +1,35 @@
+{
+  "template": "ad_astra:village/moon/lunarian_village/entrance",
+  "from_module": "sites",
+  "block_entities": [],
+  "entities": [],
+  "placed_entities": [],
+  "attachments": [
+    {
+      "template": "bons_space_program:beacon/lunarian_village_mast",
+      "offset": [
+        0,
+        27,
+        0
+      ]
+    },
+    {
+      "template": "bons_space_program:last_shift/desk/entrance0",
+      "offset": [
+        1,
+        1,
+        5
+      ]
+    }
+  ],
+  "mast": {
+    "blocks": 35,
+    "size": [
+      7,
+      19,
+      7
+    ],
+    "palette": 10,
+    "offset_y": 27
+  }
+}

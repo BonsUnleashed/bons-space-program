@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:mul",
+  "argument1": "bons_space_program:moon/s7/mare",
+  "argument2": {
+    "type": "bons_space_program:crater_field",
+    "seed_noise": "bons_space_program:landform_seed",
+    "salt": 5205,
+    "output": "height",
+    "cell": 1500.0,
+    "density": 0.5,
+    "radius_min": 150.0,
+    "radius_max": 300.0,
+    "size_exponent": 1.5,
+    "profile": {
+      "depth": 0.0,
+      "rim": 0.02,
+      "complex_at": 1000000000.0,
+      "reach": 1.25,
+      "ejecta_power": 6.0
+    }
+  }
+}

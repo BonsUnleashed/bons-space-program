@@ -1,0 +1,8 @@
+{
+  "type": "bons_space_program:set_pool_element_processors",
+  "template_pool": [
+    "ad_astra:run_venus_tower/side_venus_tower_start"
+  ],
+  "processor_list": "bons_space_program:venus_retheme",
+  "append": true
+}

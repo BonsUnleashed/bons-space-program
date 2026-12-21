@@ -1,0 +1,78 @@
+{
+  "type": "bons_space_program:delegating",
+  "delegate": {
+    "type": "minecraft:jigsaw",
+    "start_pool": "bons_space_program:s9/dark_earth_shore_outpost",
+    "size": 1,
+    "max_distance_from_center": 80,
+    "biomes": "#bons_space_program:has_structure/s9_dark_earth_shore_outpost",
+    "step": "top_layer_modification",
+    "terrain_adaptation": "none",
+    "start_height": {
+      "absolute": -9
+    },
+    "use_expansion_hack": false,
+    "spawn_overrides": {},
+    "project_start_to_heightmap": "WORLD_SURFACE_WG"
+  },
+  "spawn_condition": {
+    "type": "bons_space_program:all_of",
+    "conditions": [
+      {
+        "type": "bons_space_program:sample_density",
+        "density_function": {
+          "type": "bons_space_program:landmark",
+          "seed": 0,
+          "output": "distance",
+          "landmarks": [
+            {
+              "x": 0.0,
+              "z": 0.0,
+              "radius": 600.0,
+              "profile": [
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  0.0
+                ]
+              ]
+            }
+          ]
+        },
+        "min_inclusive": 2.0
+      },
+      {
+        "type": "bons_space_program:grid",
+        "radius": 48,
+        "distance_between_points": 24,
+        "allowed_count": [
+          5,
+          18
+        ],
+        "condition": {
+          "type": "bons_space_program:in_biome",
+          "biomes": "bons_space_program:dark_earth_mirror_fens"
+        }
+      },
+      {
+        "type": "bons_space_program:grid",
+        "radius": 48,
+        "distance_between_points": 24,
+        "allowed_count": [
+          4,
+          25
+        ],
+        "condition": {
+          "type": "bons_space_program:in_biome",
+          "biomes": [
+            "bons_space_program:dark_earth_duskmeadow",
+            "bons_space_program:dark_earth_lantern_wood"
+          ]
+        }
+      }
+    ]
+  }
+}

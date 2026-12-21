@@ -1,0 +1,66 @@
+{
+  "type": "minecraft:add",
+  "argument1": {
+    "type": "bons_space_program:crater_field",
+    "seed_noise": "bons_space_program:landform_seed",
+    "salt": 5202,
+    "output": "height",
+    "cell": 2000.0,
+    "density": 0.55,
+    "radius_min": 100.0,
+    "radius_max": 250.0,
+    "size_exponent": 1.6,
+    "profile": {
+      "floor": 0.55,
+      "terraces": 2,
+      "terrace_mix": 0.45,
+      "peak": 0.35,
+      "peak_width": 0.12,
+      "reach": 3.0
+    },
+    "rays": {
+      "fraction": 0.33,
+      "count_min": 9,
+      "count_max": 15,
+      "length": 6.0,
+      "sharpness": 6.0
+    }
+  },
+  "argument2": {
+    "type": "minecraft:mul",
+    "argument1": {
+      "type": "minecraft:add",
+      "argument1": 1.0,
+      "argument2": {
+        "type": "minecraft:mul",
+        "argument1": -0.65,
+        "argument2": "bons_space_program:moon/s7/mare"
+      }
+    },
+    "argument2": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "bons_space_program:crater_field",
+        "seed_noise": "bons_space_program:landform_seed",
+        "salt": 5203,
+        "output": "height",
+        "cell": 300.0,
+        "density": 0.6,
+        "radius_min": 15.0,
+        "radius_max": 75.0,
+        "size_exponent": 1.9
+      },
+      "argument2": {
+        "type": "bons_space_program:crater_field",
+        "seed_noise": "bons_space_program:landform_seed",
+        "salt": 5204,
+        "output": "height",
+        "cell": 60.0,
+        "density": 0.7,
+        "radius_min": 4.0,
+        "radius_max": 15.0,
+        "size_exponent": 2.2
+      }
+    }
+  }
+}

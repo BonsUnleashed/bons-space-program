@@ -1,0 +1,32 @@
+{
+    "name": "Magnet Block",
+    "icon": "bons_space_program:magnet_block",
+    "category": "bons_space_program:blocks",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "A docking magnet: its north pole is the face it points to, its south pole the back. Two magnets within 6 blocks, on two ships or on a ship and the ground, push or pull each other: matching poles push apart, opposite poles pull together."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Redstone sets its strength: 15 is full, 8 is off, and no signal is full strength reversed. Use a pair to pull a small ship onto a dock and hold it there."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:ad_astra/magnet_block",
+            "text": "With Ad Astra parts."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:mekanism/magnet_block",
+            "text": "With Mekanism parts.",
+            "flag": "mod:mekanism"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:magnet_block",
+            "flag": "mod:create",
+            "text": "With Create parts."
+        }
+    ]
+}

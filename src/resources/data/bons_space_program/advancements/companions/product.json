@@ -1,0 +1,41 @@
+{
+  "parent": "bons_space_program:companions/trust",
+  "display": {
+    "icon": {
+      "item": "bons_space_program:silk_skein"
+    },
+    "title": {
+      "translate": "advancements.bons_space_program.companions.product.title"
+    },
+    "description": {
+      "translate": "advancements.bons_space_program.companions.product.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "kept": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "bons_space_program:silk_skein",
+              "bons_space_program:censer_resin",
+              "bons_space_program:haze_jelly",
+              "bons_space_program:shed_glass",
+              "bons_space_program:brine_salt"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "kept"
+    ]
+  ]
+}

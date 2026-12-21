@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#bons_space_program:third_kind/glacio_veilwing",
+  "spawners": [
+    {
+      "type": "bons_space_program:veilwing",
+      "weight": 3,
+      "minCount": 1,
+      "maxCount": 2
+    }
+  ]
+}

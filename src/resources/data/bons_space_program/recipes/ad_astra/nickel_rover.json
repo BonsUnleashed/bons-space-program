@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "XFX",
+    "WEW"
+  ],
+  "key": {
+    "X": {
+      "tag": "forge:plates/nickel"
+    },
+    "F": {
+      "item": "ad_astra:engine_frame"
+    },
+    "W": {
+      "item": "ad_astra:wheel"
+    },
+    "E": {
+      "item": "cosmos:steelengine"
+    }
+  },
+  "result": {
+    "item": "cosmos:nickel_rover_spawn_egg"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "bons_space_program:bands",
+  "azimuth": 120.0,
+  "period": 1500.0,
+  "shape": "linear",
+  "phase": -0.7667075347795338
+}

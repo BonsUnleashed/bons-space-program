@@ -1,0 +1,78 @@
+{
+  "type": "minecraft:mul",
+  "argument1": {
+    "type": "minecraft:mul",
+    "argument1": {
+      "type": "minecraft:mul",
+      "argument1": {
+        "type": "minecraft:clamp",
+        "input": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:mul",
+            "argument1": -0.04,
+            "argument2": {
+              "type": "bons_space_program:lineaments",
+              "seed_noise": "bons_space_program:landform_seed",
+              "salt": 19009,
+              "cell": 2200.0,
+              "density": 0.55,
+              "length_min": 1500.0,
+              "length_max": 4200.0,
+              "azimuth": 0.0,
+              "spread": 180.0,
+              "curvature": 0.0012,
+              "reach": 40.0,
+              "output": "distance"
+            }
+          },
+          "argument2": 1.2
+        },
+        "min": 0.0,
+        "max": 1.0
+      },
+      "argument2": {
+        "type": "bons_space_program:lineaments",
+        "seed_noise": "bons_space_program:landform_seed",
+        "salt": 19009,
+        "cell": 2200.0,
+        "density": 0.55,
+        "length_min": 1500.0,
+        "length_max": 4200.0,
+        "azimuth": 0.0,
+        "spread": 180.0,
+        "curvature": 0.0012,
+        "reach": 40.0,
+        "output": "taper"
+      }
+    },
+    "argument2": {
+      "type": "minecraft:clamp",
+      "input": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:mul",
+          "argument1": -6.666666666666666,
+          "argument2": "bons_space_program:dark_earth/c_noise"
+        },
+        "argument2": 3.0
+      },
+      "min": 0.0,
+      "max": 1.0
+    }
+  },
+  "argument2": {
+    "type": "minecraft:clamp",
+    "input": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:mul",
+        "argument1": 1.6666666666666665,
+        "argument2": "bons_space_program:dark_earth/s7/arrival_d"
+      },
+      "argument2": -1.9999999999999998
+    },
+    "min": 0.0,
+    "max": 1.0
+  }
+}

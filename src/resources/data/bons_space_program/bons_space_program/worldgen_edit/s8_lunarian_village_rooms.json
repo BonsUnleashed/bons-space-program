@@ -1,0 +1,33 @@
+{
+  "type": "bons_space_program:add_template_pool_elements",
+  "template_pool": "ad_astra:lunarian_village/room_or_hallway",
+  "elements": [
+    {
+      "weight": 100,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "bons_space_program:lunarian_village/cartographer",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 100,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "bons_space_program:lunarian_village/oxygen_garden",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 100,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "bons_space_program:lunarian_village/suit_workshop",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

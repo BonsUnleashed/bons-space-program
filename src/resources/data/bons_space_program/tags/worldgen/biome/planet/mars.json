@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "bons_space_program:martian_lowlands",
+    {
+      "id": "cosmos:martianlands",
+      "required": false
+    }
+  ]
+}

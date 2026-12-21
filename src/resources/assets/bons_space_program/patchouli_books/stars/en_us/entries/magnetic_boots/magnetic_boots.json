@@ -1,0 +1,28 @@
+{
+    "name": "Magnetic boots",
+    "icon": "bons_space_program:magnet_boot",
+    "category": "bons_space_program:items",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Magnetic boots. Pulls you towards blocks below, useful as artificial gravity in space."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:ad_astra/magnet_boots",
+            "text": "With Ad Astra parts."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:mekanism/magnet_boots",
+            "text": "With Mekanism parts.",
+            "flag": "mod:mekanism"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:magnet_boots",
+            "flag": "mod:create",
+            "text": "With Create parts."
+        }
+    ]
+}

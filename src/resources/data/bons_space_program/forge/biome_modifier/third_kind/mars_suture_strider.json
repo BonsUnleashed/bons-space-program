@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#bons_space_program:third_kind/mars_suture_strider",
+  "spawners": [
+    {
+      "type": "bons_space_program:suture_strider",
+      "weight": 6,
+      "minCount": 3,
+      "maxCount": 5
+    }
+  ]
+}

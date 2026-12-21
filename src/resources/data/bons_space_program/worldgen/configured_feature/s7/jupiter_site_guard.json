@@ -1,0 +1,46 @@
+{
+  "type": "bons_space_program:site_guard",
+  "config": {
+    "structures": [
+      "bons_space_program:s9_cloud_balloon_jupiter",
+      "bons_space_program:s9_fuel_deck_jupiter",
+      "bons_space_program:storm_temple"
+    ],
+    "margin": 4,
+    "terrain_min_y": 8,
+    "terrain_zone": "pieces",
+    "plant_zone": "box",
+    "whole_blobs": false,
+    "terrain": [
+      "cosmos:helium",
+      "cosmos:hydrogen",
+      "cosmos:ammonia",
+      "bons_space_program:jupiter_cloud",
+      "bons_space_program:jupiter_deep_cloud",
+      "bons_space_program:jupiter_storm_cloud"
+    ],
+    "blobs": [
+      "bons_space_program:spore_colony",
+      "bons_space_program:jupiter_reef"
+    ],
+    "hanging": [
+      "bons_space_program:tassel_strand",
+      "bons_space_program:tassel_strand_tip",
+      "bons_space_program:drift_tassel"
+    ],
+    "standing": [
+      "bons_space_program:bladder_stalk",
+      "bons_space_program:bladder"
+    ],
+    "protect": [
+      {
+        "structure": "bons_space_program:s9_cloud_balloon_jupiter",
+        "template": "bons_space_program:s9/cloud_balloon_jupiter"
+      },
+      {
+        "structure": "bons_space_program:s9_fuel_deck_jupiter",
+        "template": "bons_space_program:s9/fuel_deck_jupiter"
+      }
+    ]
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "type": "bons_space_program:shared",
+  "argument": {
+    "type": "minecraft:flat_cache",
+    "argument": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:add",
+              "argument1": {
+                "type": "minecraft:add",
+                "argument1": 70.0,
+                "argument2": {
+                  "type": "minecraft:spline",
+                  "spline": {
+                    "coordinate": "bons_space_program:mars/continents",
+                    "points": [
+                      {
+                        "location": -1.0,
+                        "value": -34.0,
+                        "derivative": 0.0
+                      },
+                      {
+                        "location": -0.45,
+                        "value": -30.0,
+                        "derivative": 0.0
+                      },
+                      {
+                        "location": -0.25,
+                        "value": -14.0,
+                        "derivative": 50.0
+                      },
+                      {
+                        "location": 0.0,
+                        "value": 0.0,
+                        "derivative": 50.0
+                      },
+                      {
+                        "location": 0.3,
+                        "value": 14.0,
+                        "derivative": 30.0
+                      },
+                      {
+                        "location": 0.65,
+                        "value": 26.0,
+                        "derivative": 20.0
+                      },
+                      {
+                        "location": 1.0,
+                        "value": 34.0,
+                        "derivative": 0.0
+                      }
+                    ]
+                  }
+                }
+              },
+              "argument2": {
+                "type": "minecraft:mul",
+                "argument1": {
+                  "type": "minecraft:clamp",
+                  "input": {
+                    "type": "minecraft:mul",
+                    "argument1": 3.0,
+                    "argument2": {
+                      "type": "minecraft:add",
+                      "argument1": "bons_space_program:mars/continents",
+                      "argument2": 0.2
+                    }
+                  },
+                  "min": 0.0,
+                  "max": 1.0
+                },
+                "argument2": {
+                  "type": "minecraft:mul",
+                  "argument1": {
+                    "type": "minecraft:spline",
+                    "spline": {
+                      "coordinate": "bons_space_program:mars/erosion",
+                      "points": [
+                        {
+                          "location": -1.0,
+                          "value": 24.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": 0.0,
+                          "value": 12.0,
+                          "derivative": -10.0
+                        },
+                        {
+                          "location": 1.0,
+                          "value": 3.0,
+                          "derivative": 0.0
+                        }
+                      ]
+                    }
+                  },
+                  "argument2": "bons_space_program:mars/peaks"
+                }
+              }
+            },
+            "argument2": "bons_space_program:mars/canyons"
+          },
+          "argument2": {
+            "type": "minecraft:spline",
+            "spline": {
+              "coordinate": {
+                "type": "minecraft:noise",
+                "noise": "bons_planet_worlds:mars/volcano",
+                "xz_scale": 0.5,
+                "y_scale": 0.0
+              },
+              "points": [
+                {
+                  "location": 0.3,
+                  "value": 0.0,
+                  "derivative": 0.0
+                },
+                {
+                  "location": 0.45,
+                  "value": 10.0,
+                  "derivative": 150.0
+                },
+                {
+                  "location": 0.58,
+                  "value": 70.0,
+                  "derivative": 450.0
+                },
+                {
+                  "location": 0.66,
+                  "value": 108.0,
+                  "derivative": 60.0
+                },
+                {
+                  "location": 0.69,
+                  "value": 112.0,
+                  "derivative": 0.0
+                },
+                {
+                  "location": 0.73,
+                  "value": 96.0,
+                  "derivative": 0.0
+                }
+              ]
+            }
+          }
+        },
+        "argument2": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:spline",
+            "spline": {
+              "coordinate": {
+                "type": "minecraft:mul",
+                "argument1": {
+                  "type": "ad_astra:craters",
+                  "scale": 0.7
+                },
+                "argument2": {
+                  "type": "minecraft:clamp",
+                  "input": {
+                    "type": "minecraft:mul",
+                    "argument1": 2.5,
+                    "argument2": {
+                      "type": "minecraft:add",
+                      "argument1": -0.1,
+                      "argument2": {
+                        "type": "minecraft:noise",
+                        "noise": "bons_planet_worlds:mars/mask",
+                        "xz_scale": 0.5,
+                        "y_scale": 0.0
+                      }
+                    }
+                  },
+                  "min": 0.0,
+                  "max": 1.0
+                }
+              },
+              "points": [
+                {
+                  "location": 0.0,
+                  "value": 0.0,
+                  "derivative": 0.0
+                },
+                {
+                  "location": 0.012,
+                  "value": 1.1428571428571428,
+                  "derivative": 0.0
+                },
+                {
+                  "location": 0.035,
+                  "value": 3.0476190476190474,
+                  "derivative": 0.0
+                },
+                {
+                  "location": 0.08,
+                  "value": 0.0,
+                  "derivative": -45.71428571428571
+                },
+                {
+                  "location": 0.25,
+                  "value": -9.142857142857142,
+                  "derivative": -22.857142857142854
+                },
+                {
+                  "location": 0.6,
+                  "value": -14.476190476190474,
+                  "derivative": 0.0
+                },
+                {
+                  "location": 1.0,
+                  "value": -16.0,
+                  "derivative": 0.0
+                }
+              ]
+            }
+          },
+          "argument2": {
+            "type": "minecraft:spline",
+            "spline": {
+              "coordinate": {
+                "type": "minecraft:mul",
+                "argument1": {
+                  "type": "ad_astra:craters",
+                  "scale": 0.3
+                },
+                "argument2": {
+                  "type": "minecraft:clamp",
+                  "input": {
+                    "type": "minecraft:mul",
+                    "argument1": 2.5,
+                    "argument2": {
+                      "type": "minecraft:add",
+                      "argument1": -0.1,
+                      "argument2": {
+                        "type": "minecraft:noise",
+                        "noise": "bons_planet_worlds:mars/mask",
+                        "xz_scale": 0.5,
+                        "y_scale": 0.0
+                      }
+                    }
+                  },
+                  "min": 0.0,
+                  "max": 1.0
+                }
+              },
+              "points": [
+                {
+                  "location": 0.0,
+                  "value": 0.0,
+                  "derivative": 0.0
+                },
+                {
+                  "location": 0.012,
+                  "value": 0.42857142857142855,
+                  "derivative": 0.0
+                },
+                {
+                  "location": 0.035,
+                  "value": 1.1428571428571428,
+                  "derivative": 0.0
+                },
+                {
+                  "location": 0.08,
+                  "value": 0.0,
+                  "derivative": -17.142857142857142
+                },
+                {
+                  "location": 0.25,
+                  "value": -3.4285714285714284,
+                  "derivative": -8.571428571428571
+                },
+                {
+                  "location": 0.6,
+                  "value": -5.428571428571428,
+                  "derivative": 0.0
+                },
+                {
+                  "location": 1.0,
+                  "value": -6.0,
+                  "derivative": 0.0
+                }
+              ]
+            }
+          }
+        }
+      },
+      "argument2": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:add",
+              "argument1": "bons_space_program:mars/s7_dunes",
+              "argument2": "bons_space_program:mars/s7_tube_trench"
+            },
+            "argument2": "bons_space_program:mars/s7_ice_plateau"
+          },
+          "argument2": "bons_space_program:mars/s7_ice_trough"
+        },
+        "argument2": "bons_space_program:mars/s7_ma6_craters"
+      }
+    }
+  }
+}

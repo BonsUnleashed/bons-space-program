@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "cosmos:ashed_lands",
+    "cosmos:scorching_lands"
+  ],
+  "features": "bons_space_program:venus_calorite_ore",
+  "step": "underground_ores"
+}

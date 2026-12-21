@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "bons_space_program:europa_chaos"
+  ],
+  "features": [
+    "bons_space_program:living/ice_root"
+  ],
+  "step": "vegetal_decoration"
+}

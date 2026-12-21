@@ -1,0 +1,13 @@
+{
+  "type": "forge:remove_features",
+  "biomes": "#bons_space_program:mars_surface",
+  "features": [
+    "minecraft:large_dripstone",
+    "minecraft:dripstone_cluster",
+    "minecraft:pointed_dripstone"
+  ],
+  "steps": [
+    "local_modifications",
+    "underground_decoration"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "type": "biomancy:bio_forging",
+  "bio_forge_tab": "biomancy:tools",
+  "ingredients": [
+    {
+      "type": "biomancy:essence",
+      "item": {
+        "id": "biomancy:essence",
+        "tag": "{essence_data:{entity_type:\"biomancy:flesh_blob\",name:\"entity.biomancy.flesh_blob\"}}"
+      },
+      "predicate_tag": "{essence_data:{entity_type:\"biomancy:flesh_blob\"}}"
+    },
+    {
+      "item": "bons_space_program:pelagic_matrix",
+      "count": 1
+    },
+    {
+      "item": "biomancy:creator_mix",
+      "count": 1
+    },
+    {
+      "item": "bons_space_program:precision_lattice",
+      "count": 1
+    },
+    {
+      "item": "bons_space_program:pelagic_culture",
+      "count": 1
+    }
+  ],
+  "nutrientsCost": 40,
+  "result": {
+    "item": "bons_space_program:brine_button_serum",
+    "count": 1
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "biomancy"
+    }
+  ]
+}

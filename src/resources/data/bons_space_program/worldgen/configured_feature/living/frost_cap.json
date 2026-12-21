@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:simple_random_selector",
+  "config": {
+    "features": [
+      "bons_space_program:living/frost_cap_0",
+      "bons_space_program:living/frost_cap_1"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+    "name": "Flight Card",
+    "icon": "bons_space_program:flight_card",
+    "category": "bons_space_program:items",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Tells an unmanned Ad Astra rocket where its cargo goes. Right-click a $(l:cargo_pad/cargo_pad)Cargo Pad$(/l) with it: that pad is the destination. Sneak and right-click a pad to make it the recovery home. Right-click in the air to see the settings; sneak and right-click in the air to clear them."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Put the card in the rocket with the goods and launch the rocket with redstone. At the top of its flight (y 600) a lander comes down onto the pad. A pad on a Valkyrien Skies ship belongs to that ship and is found wherever the ship is."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "What cannot be delivered comes back: to the recovery home pad if the card has one, else down at the launch site. The player who last used the card is told where the cargo went, at the next login if offline. /spaceprogram cargo lists your shipments."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:flight_card"
+        }
+    ]
+}

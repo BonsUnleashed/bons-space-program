@@ -1,0 +1,38 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "bons_space_program:cultured_protein"
+    },
+    {
+      "item": "bons_space_program:pearl_roe"
+    },
+    {
+      "item": "bloblings_genesis:cookedfullfin"
+    },
+    {
+      "item": "biomancy:gelling_agent"
+    }
+  ],
+  "results": [
+    {
+      "item": "bons_space_program:pelagic_terrine",
+      "count": 2
+    }
+  ],
+  "heatRequirement": "heated",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bloblings_genesis"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "biomancy"
+    }
+  ]
+}

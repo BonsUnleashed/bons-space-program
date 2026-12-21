@@ -1,0 +1,41 @@
+{
+  "type": "biomancy:bio_forging",
+  "bio_forge_tab": "biomancy:tools",
+  "ingredients": [
+    {
+      "type": "biomancy:essence",
+      "item": {
+        "id": "biomancy:essence",
+        "tag": "{essence_data:{entity_type:\"biomancy:primordial_flesh_blob\",name:\"entity.biomancy.primordial_flesh_blob\"}}"
+      },
+      "predicate_tag": "{essence_data:{entity_type:\"biomancy:primordial_flesh_blob\"}}"
+    },
+    {
+      "item": "bons_space_program:aetheric_matrix",
+      "count": 3
+    },
+    {
+      "item": "biomancy:creator_mix",
+      "count": 3
+    },
+    {
+      "item": "bons_space_program:precision_lattice",
+      "count": 3
+    },
+    {
+      "item": "bons_space_program:ark_memory",
+      "count": 1
+    }
+  ],
+  "nutrientsCost": 120,
+  "result": {
+    "item": "bons_space_program:choir_spindle_serum",
+    "count": 1
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "biomancy"
+    }
+  ]
+}

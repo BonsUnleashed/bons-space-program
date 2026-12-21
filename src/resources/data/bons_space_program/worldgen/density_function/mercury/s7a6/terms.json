@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:add",
+  "argument1": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:range_choice",
+          "input": "bons_space_program:mercury/s7a6/basin",
+          "min_inclusive": 0.0,
+          "max_exclusive": 0.97,
+          "when_in_range": {
+            "type": "minecraft:mul",
+            "argument1": "bons_space_program:mercury/s7a6/inside",
+            "argument2": "bons_space_program:mercury/s7a6/floor"
+          },
+          "when_out_of_range": 0.0
+        },
+        "argument2": "bons_space_program:mercury/s7a6/craters"
+      },
+      "argument2": "bons_space_program:mercury/s7a6/rings"
+    },
+    "argument2": "bons_space_program:mercury/s7a6/spokes"
+  },
+  "argument2": "bons_space_program:mercury/s7a6/centre"
+}

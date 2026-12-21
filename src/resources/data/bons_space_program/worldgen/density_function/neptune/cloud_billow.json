@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:mul",
+  "argument1": 2.5,
+  "argument2": {
+    "type": "minecraft:noise",
+    "noise": "bons_space_program:s7/neptune/cloud_billow",
+    "xz_scale": 1.0,
+    "y_scale": 1.3
+  }
+}

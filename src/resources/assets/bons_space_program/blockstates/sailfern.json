@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "bons_space_program:block/living/sailfern_bottom"
+    },
+    "half=upper": {
+      "model": "bons_space_program:block/living/sailfern_top"
+    }
+  }
+}

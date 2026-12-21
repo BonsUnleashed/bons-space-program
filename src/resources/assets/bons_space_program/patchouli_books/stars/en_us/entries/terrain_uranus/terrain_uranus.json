@@ -1,0 +1,16 @@
+{
+    "name": "Uranus",
+    "icon": "minecraft:cyan_wool",
+    "category": "bons_space_program:items",
+    "sortnum": 27,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "A broad teal vapour deck stretches across Uranus, above methane and nitrogen decks. Pale streaks cross the top. Its north-south belts are quieter in shape than those of the other giants, with only a small rise and fall."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Here and there a ragged well, roughly 70 to 200 blocks across, opens through all three decks to the core floor. The lip is thicker than the surrounding cloud. The wells are scattered; they have no single fixed centre."
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "bons_space_program:europa_vents"
+  ],
+  "features": [
+    "bons_space_program:living/black_smokers"
+  ],
+  "step": "top_layer_modification"
+}

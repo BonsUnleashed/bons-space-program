@@ -1,0 +1,33 @@
+{
+  "type": "mekanism:reaction",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "type": "forge:mod_loaded",
+        "modid": "biomancy"
+      }
+    }
+  ],
+  "duration": 200,
+  "itemInput": {
+    "ingredient": {
+      "item": "bons_space_program:aetheric_sample"
+    }
+  },
+  "fluidInput": {
+    "amount": 250,
+    "tag": "minecraft:water"
+  },
+  "gasInput": {
+    "amount": 100,
+    "gas": "mekanism:oxygen"
+  },
+  "itemOutput": {
+    "item": "bons_space_program:aetheric_culture"
+  }
+}

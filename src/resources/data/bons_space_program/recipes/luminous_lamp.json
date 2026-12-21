@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "GGG",
+    "GOG",
+    "GGG"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "O": {
+      "item": "bons_space_program:luminous_organ"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:luminous_lamp",
+    "count": 4
+  }
+}

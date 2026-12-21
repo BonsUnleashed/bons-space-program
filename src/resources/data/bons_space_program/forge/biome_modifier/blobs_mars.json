@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#bons_space_program:planet/mars",
+  "features": [
+    "bons_space_program:mars_stone_blob",
+    "bons_space_program:mars_sand_blob",
+    "bons_space_program:ore/mars_diamond_ore",
+    "bons_space_program:ore/mars_iron_ore"
+  ],
+  "step": "underground_ores"
+}

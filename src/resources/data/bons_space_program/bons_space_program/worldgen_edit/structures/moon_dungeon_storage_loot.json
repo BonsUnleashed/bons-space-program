@@ -1,0 +1,11 @@
+{
+  "type": "bons_space_program:set_pool_element_processors",
+  "template_pool": [
+    "ad_astra:dungeon/moon/room"
+  ],
+  "locations": [
+    "ad_astra:dungeon/moon/storage"
+  ],
+  "processor_list": "bons_space_program:moon_dungeon_storage",
+  "append": true
+}

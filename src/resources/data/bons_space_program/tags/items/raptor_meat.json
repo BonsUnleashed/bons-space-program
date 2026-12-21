@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "adastradelight:raw_martian_raptor_meat",
+      "required": false
+    }
+  ]
+}

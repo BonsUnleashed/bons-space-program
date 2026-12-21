@@ -1,0 +1,26 @@
+{
+  "type": "bons_space_program:planet_biome",
+  "biomes": [
+    "cosmos:uranus_gas_lands",
+    "bons_space_program:uranus_belt"
+  ],
+  "effects": {
+    "ambient_sound": {
+      "sound_id": "bons_space_program:ambient.uranus.loop"
+    },
+    "mood_sound": {
+      "sound": {
+        "sound_id": "bons_space_program:fauna.ice_giant.calls"
+      },
+      "tick_delay": 2400,
+      "block_search_extent": 8,
+      "offset": 16.0
+    },
+    "additions_sound": {
+      "sound": {
+        "sound_id": "bons_space_program:ambient.uranus.additions"
+      },
+      "tick_chance": 0.004306
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "create:mixing",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "ad_astra"
+    }
+  ],
+  "ingredients": [
+    {
+      "fluidTag": "forge:helium",
+      "amount": 250
+    },
+    {
+      "item": "ad_astra:ice_shard"
+    }
+  ],
+  "results": [
+    {
+      "fluid": "ad_astra:cryo_fuel",
+      "amount": 250
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "type": "bons_space_program:planet_biome",
+  "biomes": [
+    "cosmos:snowywastelands",
+    "ad_astra:glacio_snowy_barrens",
+    "ad_astra:glacio_ice_peaks"
+  ],
+  "effects": {
+    "ambient_sound": {
+      "sound_id": "bons_space_program:ambient.glacio.loop"
+    },
+    "mood_sound": {
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000,
+      "block_search_extent": 8,
+      "offset": 2.0
+    },
+    "additions_sound": {
+      "sound": {
+        "sound_id": "bons_space_program:ambient.glacio.additions"
+      },
+      "tick_chance": 0.005972
+    }
+  }
+}

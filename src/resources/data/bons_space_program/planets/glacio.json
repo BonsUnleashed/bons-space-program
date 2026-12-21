@@ -1,0 +1,10 @@
+{
+  "dimension": "cosmos:glacio_lands",
+  "oxygen": true,
+  "temperature": 15,
+  "gravity": 9.807,
+  "solar_power": 0,
+  "solar_system": "ad_astra:proxima_centauri",
+  "orbit": "cosmos:alpha_system",
+  "tier": 4
+}

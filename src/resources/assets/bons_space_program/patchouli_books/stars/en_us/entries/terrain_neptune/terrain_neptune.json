@@ -1,0 +1,16 @@
+{
+    "name": "Neptune",
+    "icon": "minecraft:blue_wool",
+    "category": "bons_space_program:items",
+    "sortnum": 28,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Neptune has three marbled gas decks: vapour below, methane in the middle and ammonia above. Darker belts cross the cloud country. Its Great Dark Spot is a fixed opening through the decks, ringed by thicker cloud."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Find the Great Dark Spot at x 2200, z 1400. The opening is about 580 by 400 blocks, down to an ammonia floor. Three pale companion streaks curve above its southern rim, near y 284, 304 and 324. Near-black fog marks the spot."
+        }
+    ]
+}

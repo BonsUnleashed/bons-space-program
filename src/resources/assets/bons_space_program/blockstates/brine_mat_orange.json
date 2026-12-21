@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "bons_space_program:block/living/brine_mat_orange"
+      },
+      {
+        "model": "bons_space_program:block/living/brine_mat_orange",
+        "y": 90
+      },
+      {
+        "model": "bons_space_program:block/living/brine_mat_orange",
+        "y": 180
+      },
+      {
+        "model": "bons_space_program:block/living/brine_mat_orange",
+        "y": 270
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "item": "bons_space_program:powerful_thruster_block"
+    },
+    "title": {
+      "translate": "advancements.bons_space_program.ship_in_space.title"
+    },
+    "description": {
+      "translate": "advancements.bons_space_program.ship_in_space.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ship_to_space": {
+      "trigger": "bons_space_program:ship_travel",
+      "conditions": {
+        "direction": "to_space"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "ship_to_space"
+    ]
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bons_space_program"
+    }
+  ],
+  "parent": "bons_space_program:space_program/first_flight"
+}

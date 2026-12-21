@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:snow_block",
+    "ad_astra:permafrost",
+    "ad_astra:glacio_stone",
+    "minecraft:packed_ice",
+    "minecraft:blue_ice",
+    "bons_space_program:frost_moss"
+  ]
+}

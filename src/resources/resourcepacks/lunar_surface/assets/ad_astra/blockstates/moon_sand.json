@@ -1,0 +1,21 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "ad_astra:block/moon_sand"
+   },
+   {
+    "model": "ad_astra:block/moon_sand",
+    "y": 90
+   },
+   {
+    "model": "ad_astra:block/moon_sand",
+    "y": 180
+   },
+   {
+    "model": "ad_astra:block/moon_sand",
+    "y": 270
+   }
+  ]
+ }
+}

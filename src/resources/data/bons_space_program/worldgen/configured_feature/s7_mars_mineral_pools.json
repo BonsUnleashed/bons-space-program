@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:waterlogged_vegetation_patch",
+  "config": {
+    "replaceable": "#bons_space_program:s7_mars_vent_ground",
+    "ground_state": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:calcite"
+      }
+    },
+    "vegetation_feature": "minecraft:glow_lichen",
+    "vegetation_chance": 0.0,
+    "surface": "floor",
+    "depth": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 1,
+        "max_inclusive": 2
+      }
+    },
+    "extra_bottom_block_chance": 0.5,
+    "vertical_range": 6,
+    "extra_edge_column_chance": 0.6,
+    "xz_radius": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 3,
+        "max_inclusive": 6
+      }
+    }
+  }
+}

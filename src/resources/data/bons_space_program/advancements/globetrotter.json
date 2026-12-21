@@ -1,0 +1,100 @@
+{
+  "parent": "bons_space_program:coming_home",
+  "display": {
+    "icon": {
+      "item": "ad_astra:glacio_globe"
+    },
+    "title": {
+      "text": "Globetrotter"
+    },
+    "description": {
+      "text": "Collect the Moon, Mars, Venus, Mercury and Glacio globes"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "moon_globe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ad_astra:moon_globe"
+            ]
+          }
+        ]
+      }
+    },
+    "mars_globe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ad_astra:mars_globe"
+            ]
+          }
+        ]
+      }
+    },
+    "venus_globe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ad_astra:venus_globe"
+            ]
+          }
+        ]
+      }
+    },
+    "mercury_globe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ad_astra:mercury_globe"
+            ]
+          }
+        ]
+      }
+    },
+    "glacio_globe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ad_astra:glacio_globe"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "moon_globe"
+    ],
+    [
+      "mars_globe"
+    ],
+    [
+      "venus_globe"
+    ],
+    [
+      "mercury_globe"
+    ],
+    [
+      "glacio_globe"
+    ]
+  ],
+  "rewards": {
+    "experience": 250
+  }
+}

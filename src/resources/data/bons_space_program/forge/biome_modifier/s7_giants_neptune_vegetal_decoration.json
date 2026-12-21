@@ -1,0 +1,15 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "cosmos:neptune_gas_lands",
+    "bons_space_program:neptune_belt",
+    "bons_space_program:neptune_storm"
+  ],
+  "features": [
+    "bons_space_program:s7/neptune_companion_a",
+    "bons_space_program:s7/neptune_companion_b",
+    "bons_space_program:s7/neptune_companion_c",
+    "bons_space_program:s7/neptune_cloud_banks"
+  ],
+  "step": "vegetal_decoration"
+}

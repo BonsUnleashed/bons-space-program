@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cosmos:matian_sand",
+      "required": false
+    },
+    "bons_space_program:blush_snow",
+    "bons_space_program:magnetite_sand",
+    "bons_space_program:metal_frost"
+  ]
+}

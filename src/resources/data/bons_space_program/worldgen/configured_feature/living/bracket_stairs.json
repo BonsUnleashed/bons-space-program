@@ -1,0 +1,18 @@
+{
+  "type": "bons_space_program:shelf_stair",
+  "config": {
+    "shelf": {
+      "Name": "bons_space_program:bracket_fungus",
+      "Properties": {
+        "facing": "north"
+      }
+    },
+    "steps": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 12,
+        "max_inclusive": 40
+      }
+    }
+  }
+}

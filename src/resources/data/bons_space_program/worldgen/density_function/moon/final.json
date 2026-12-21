@@ -1,0 +1,699 @@
+{
+  "type": "minecraft:interpolated",
+  "argument": {
+    "type": "minecraft:min",
+    "argument1": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:mul",
+          "argument1": 0.041666666666666664,
+          "argument2": "bons_space_program:moon/height"
+        },
+        "argument2": {
+          "type": "minecraft:y_clamped_gradient",
+          "from_y": -64,
+          "to_y": 320,
+          "from_value": 2.6666666666666665,
+          "to_value": -13.333333333333334
+        }
+      },
+      "argument2": {
+        "type": "minecraft:mul",
+        "argument1": 0.1,
+        "argument2": {
+          "type": "minecraft:noise",
+          "noise": "bons_planet_worlds:moon/detail",
+          "xz_scale": 1.0,
+          "y_scale": 1.0
+        }
+      }
+    },
+    "argument2": {
+      "type": "minecraft:range_choice",
+      "input": {
+        "type": "minecraft:y_clamped_gradient",
+        "from_y": -64,
+        "to_y": 320,
+        "from_value": -64.0,
+        "to_value": 320.0
+      },
+      "min_inclusive": 10.0,
+      "max_exclusive": 140.0,
+      "when_in_range": {
+        "type": "minecraft:min",
+        "argument1": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:mul",
+              "argument1": 2.5,
+              "argument2": {
+                "type": "minecraft:add",
+                "argument1": {
+                  "type": "minecraft:add",
+                  "argument1": {
+                    "type": "minecraft:square",
+                    "argument": {
+                      "type": "minecraft:mul",
+                      "argument1": 0.1,
+                      "argument2": {
+                        "type": "minecraft:flat_cache",
+                        "argument": {
+                          "type": "minecraft:mul",
+                          "argument1": {
+                            "type": "minecraft:abs",
+                            "argument": {
+                              "type": "minecraft:shifted_noise",
+                              "noise": "bons_space_program:s7/moon_tube",
+                              "xz_scale": 1.0,
+                              "y_scale": 0.0,
+                              "shift_x": 0.0,
+                              "shift_y": 0.0,
+                              "shift_z": 0.0
+                            }
+                          },
+                          "argument2": {
+                            "type": "minecraft:spline",
+                            "spline": {
+                              "coordinate": {
+                                "type": "minecraft:add",
+                                "argument1": {
+                                  "type": "minecraft:square",
+                                  "argument": {
+                                    "type": "minecraft:add",
+                                    "argument1": {
+                                      "type": "minecraft:shifted_noise",
+                                      "noise": "bons_space_program:s7/moon_tube",
+                                      "xz_scale": 1.0,
+                                      "y_scale": 0.0,
+                                      "shift_x": 4.0,
+                                      "shift_y": 0.0,
+                                      "shift_z": 0.0
+                                    },
+                                    "argument2": {
+                                      "type": "minecraft:mul",
+                                      "argument1": -1.0,
+                                      "argument2": {
+                                        "type": "minecraft:shifted_noise",
+                                        "noise": "bons_space_program:s7/moon_tube",
+                                        "xz_scale": 1.0,
+                                        "y_scale": 0.0,
+                                        "shift_x": 0.0,
+                                        "shift_y": 0.0,
+                                        "shift_z": 0.0
+                                      }
+                                    }
+                                  }
+                                },
+                                "argument2": {
+                                  "type": "minecraft:square",
+                                  "argument": {
+                                    "type": "minecraft:add",
+                                    "argument1": {
+                                      "type": "minecraft:shifted_noise",
+                                      "noise": "bons_space_program:s7/moon_tube",
+                                      "xz_scale": 1.0,
+                                      "y_scale": 0.0,
+                                      "shift_x": 0.0,
+                                      "shift_y": 0.0,
+                                      "shift_z": 4.0
+                                    },
+                                    "argument2": {
+                                      "type": "minecraft:mul",
+                                      "argument1": -1.0,
+                                      "argument2": {
+                                        "type": "minecraft:shifted_noise",
+                                        "noise": "bons_space_program:s7/moon_tube",
+                                        "xz_scale": 1.0,
+                                        "y_scale": 0.0,
+                                        "shift_x": 0.0,
+                                        "shift_y": 0.0,
+                                        "shift_z": 0.0
+                                      }
+                                    }
+                                  }
+                                }
+                              },
+                              "points": [
+                                {
+                                  "location": 4e-09,
+                                  "value": 63245.553203367585,
+                                  "derivative": 0.0
+                                },
+                                {
+                                  "location": 6.400000000000001e-09,
+                                  "value": 49999.99999999999,
+                                  "derivative": -3906249999999.999
+                                },
+                                {
+                                  "location": 1.0240000000000003e-08,
+                                  "value": 39528.47075210474,
+                                  "derivative": -1930101110942.6135
+                                },
+                                {
+                                  "location": 1.6384000000000006e-08,
+                                  "value": 31249.999999999996,
+                                  "derivative": -953674316406.2495
+                                },
+                                {
+                                  "location": 2.621440000000001e-08,
+                                  "value": 24705.29422006546,
+                                  "derivative": -471216091538.72394
+                                },
+                                {
+                                  "location": 4.194304000000002e-08,
+                                  "value": 19531.249999999996,
+                                  "derivative": -232830643653.86948
+                                },
+                                {
+                                  "location": 6.710886400000003e-08,
+                                  "value": 15440.808887540912,
+                                  "derivative": -115042991098.32126
+                                },
+                                {
+                                  "location": 1.0737418240000005e-07,
+                                  "value": 12207.031249999998,
+                                  "derivative": -56843418860.807976
+                                },
+                                {
+                                  "location": 1.717986918400001e-07,
+                                  "value": 9650.505554713069,
+                                  "derivative": -28086667748.613586
+                                },
+                                {
+                                  "location": 2.748779069440002e-07,
+                                  "value": 7629.394531249998,
+                                  "derivative": -13877787807.814444
+                                },
+                                {
+                                  "location": 4.398046511104003e-07,
+                                  "value": 6031.565971695667,
+                                  "derivative": -6857096618.313862
+                                },
+                                {
+                                  "location": 7.036874417766405e-07,
+                                  "value": 4768.371582031248,
+                                  "derivative": -3388131789.0171976
+                                },
+                                {
+                                  "location": 1.1258999068426247e-06,
+                                  "value": 3769.728732309792,
+                                  "derivative": -1674095854.0805328
+                                },
+                                {
+                                  "location": 1.8014398509481998e-06,
+                                  "value": 2980.23223876953,
+                                  "derivative": -827180612.5530268
+                                },
+                                {
+                                  "location": 2.88230376151712e-06,
+                                  "value": 2356.0804576936202,
+                                  "derivative": -408714808.12513
+                                },
+                                {
+                                  "location": 4.611686018427392e-06,
+                                  "value": 1862.6451492309563,
+                                  "derivative": -201948391.73657876
+                                },
+                                {
+                                  "location": 7.378697629483827e-06,
+                                  "value": 1472.5502860585125,
+                                  "derivative": -99783888.7024243
+                                },
+                                {
+                                  "location": 1.1805916207174124e-05,
+                                  "value": 1164.1532182693477,
+                                  "derivative": -49303806.57631317
+                                },
+                                {
+                                  "location": 1.88894659314786e-05,
+                                  "value": 920.3439287865702,
+                                  "derivative": -24361300.952740308
+                                },
+                                {
+                                  "location": 3.022314549036576e-05,
+                                  "value": 727.5957614183422,
+                                  "derivative": -12037062.152420206
+                                },
+                                {
+                                  "location": 4.835703278458522e-05,
+                                  "value": 575.2149554916064,
+                                  "derivative": -5947583.240415113
+                                },
+                                {
+                                  "location": 7.737125245533635e-05,
+                                  "value": 454.7473508864639,
+                                  "derivative": -2938735.877055714
+                                },
+                                {
+                                  "location": 0.00012379400392853817,
+                                  "value": 359.509347182254,
+                                  "derivative": -1452046.6895544706
+                                },
+                                {
+                                  "location": 0.0001980704062856611,
+                                  "value": 284.2170943040399,
+                                  "derivative": 0.0
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "argument2": {
+                    "type": "minecraft:square",
+                    "argument": {
+                      "type": "minecraft:mul",
+                      "argument1": 0.125,
+                      "argument2": {
+                        "type": "minecraft:add",
+                        "argument1": {
+                          "type": "minecraft:y_clamped_gradient",
+                          "from_y": -64,
+                          "to_y": 320,
+                          "from_value": -64.0,
+                          "to_value": 320.0
+                        },
+                        "argument2": {
+                          "type": "minecraft:mul",
+                          "argument1": -1.0,
+                          "argument2": {
+                            "type": "minecraft:flat_cache",
+                            "argument": {
+                              "type": "minecraft:add",
+                              "argument1": 35.0,
+                              "argument2": {
+                                "type": "minecraft:mul",
+                                "argument1": 8.0,
+                                "argument2": {
+                                  "type": "minecraft:noise",
+                                  "noise": "bons_space_program:s7/moon_tube_y",
+                                  "xz_scale": 1.0,
+                                  "y_scale": 0.0
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "argument2": -1.0
+              }
+            },
+            "argument2": {
+              "type": "minecraft:mul",
+              "argument1": 10.0,
+              "argument2": {
+                "type": "minecraft:add",
+                "argument1": 1.0,
+                "argument2": {
+                  "type": "minecraft:mul",
+                  "argument1": -1.0,
+                  "argument2": {
+                    "type": "minecraft:flat_cache",
+                    "argument": {
+                      "type": "minecraft:clamp",
+                      "input": {
+                        "type": "minecraft:mul",
+                        "argument1": -25.0,
+                        "argument2": {
+                          "type": "minecraft:add",
+                          "argument1": "bons_space_program:moon/continents",
+                          "argument2": 0.26
+                        }
+                      },
+                      "min": 0.0,
+                      "max": 1.0
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "argument2": {
+            "type": "minecraft:spline",
+            "spline": {
+              "coordinate": {
+                "type": "minecraft:add",
+                "argument1": "bons_space_program:moon/height",
+                "argument2": {
+                  "type": "minecraft:mul",
+                  "argument1": -1.0,
+                  "argument2": {
+                    "type": "minecraft:y_clamped_gradient",
+                    "from_y": -64,
+                    "to_y": 320,
+                    "from_value": -64.0,
+                    "to_value": 320.0
+                  }
+                }
+              },
+              "points": [
+                {
+                  "location": -400.0,
+                  "value": 8.0,
+                  "derivative": 0.0
+                },
+                {
+                  "location": 12.0,
+                  "value": 8.0,
+                  "derivative": 0.0
+                },
+                {
+                  "location": 20.0,
+                  "value": 0.0,
+                  "derivative": 0.0
+                },
+                {
+                  "location": 900.0,
+                  "value": 0.0,
+                  "derivative": 0.0
+                }
+              ]
+            }
+          }
+        },
+        "argument2": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:max",
+            "argument1": {
+              "type": "minecraft:mul",
+              "argument1": 8.0,
+              "argument2": {
+                "type": "minecraft:add",
+                "argument1": {
+                  "type": "minecraft:flat_cache",
+                  "argument": {
+                    "type": "bons_space_program:crater_field",
+                    "seed_noise": "bons_space_program:landform_seed",
+                    "salt": 7301,
+                    "cell": 64.0,
+                    "density": 0.9,
+                    "radius_min": 12.5,
+                    "radius_max": 20.0,
+                    "size_exponent": 1.6,
+                    "jitter": 1.0,
+                    "search": 1,
+                    "output": "distance",
+                    "mask": {
+                      "type": "minecraft:clamp",
+                      "input": {
+                        "type": "minecraft:add",
+                        "argument1": 2.0,
+                        "argument2": {
+                          "type": "minecraft:mul",
+                          "argument1": -0.16666666666666666,
+                          "argument2": {
+                            "type": "minecraft:mul",
+                            "argument1": {
+                              "type": "minecraft:abs",
+                              "argument": {
+                                "type": "minecraft:shifted_noise",
+                                "noise": "bons_space_program:s7/moon_tube",
+                                "xz_scale": 1.0,
+                                "y_scale": 0.0,
+                                "shift_x": 0.0,
+                                "shift_y": 0.0,
+                                "shift_z": 0.0
+                              }
+                            },
+                            "argument2": {
+                              "type": "minecraft:spline",
+                              "spline": {
+                                "coordinate": {
+                                  "type": "minecraft:add",
+                                  "argument1": {
+                                    "type": "minecraft:square",
+                                    "argument": {
+                                      "type": "minecraft:add",
+                                      "argument1": {
+                                        "type": "minecraft:shifted_noise",
+                                        "noise": "bons_space_program:s7/moon_tube",
+                                        "xz_scale": 1.0,
+                                        "y_scale": 0.0,
+                                        "shift_x": 4.0,
+                                        "shift_y": 0.0,
+                                        "shift_z": 0.0
+                                      },
+                                      "argument2": {
+                                        "type": "minecraft:mul",
+                                        "argument1": -1.0,
+                                        "argument2": {
+                                          "type": "minecraft:shifted_noise",
+                                          "noise": "bons_space_program:s7/moon_tube",
+                                          "xz_scale": 1.0,
+                                          "y_scale": 0.0,
+                                          "shift_x": 0.0,
+                                          "shift_y": 0.0,
+                                          "shift_z": 0.0
+                                        }
+                                      }
+                                    }
+                                  },
+                                  "argument2": {
+                                    "type": "minecraft:square",
+                                    "argument": {
+                                      "type": "minecraft:add",
+                                      "argument1": {
+                                        "type": "minecraft:shifted_noise",
+                                        "noise": "bons_space_program:s7/moon_tube",
+                                        "xz_scale": 1.0,
+                                        "y_scale": 0.0,
+                                        "shift_x": 0.0,
+                                        "shift_y": 0.0,
+                                        "shift_z": 4.0
+                                      },
+                                      "argument2": {
+                                        "type": "minecraft:mul",
+                                        "argument1": -1.0,
+                                        "argument2": {
+                                          "type": "minecraft:shifted_noise",
+                                          "noise": "bons_space_program:s7/moon_tube",
+                                          "xz_scale": 1.0,
+                                          "y_scale": 0.0,
+                                          "shift_x": 0.0,
+                                          "shift_y": 0.0,
+                                          "shift_z": 0.0
+                                        }
+                                      }
+                                    }
+                                  }
+                                },
+                                "points": [
+                                  {
+                                    "location": 4e-09,
+                                    "value": 63245.553203367585,
+                                    "derivative": 0.0
+                                  },
+                                  {
+                                    "location": 6.400000000000001e-09,
+                                    "value": 49999.99999999999,
+                                    "derivative": -3906249999999.999
+                                  },
+                                  {
+                                    "location": 1.0240000000000003e-08,
+                                    "value": 39528.47075210474,
+                                    "derivative": -1930101110942.6135
+                                  },
+                                  {
+                                    "location": 1.6384000000000006e-08,
+                                    "value": 31249.999999999996,
+                                    "derivative": -953674316406.2495
+                                  },
+                                  {
+                                    "location": 2.621440000000001e-08,
+                                    "value": 24705.29422006546,
+                                    "derivative": -471216091538.72394
+                                  },
+                                  {
+                                    "location": 4.194304000000002e-08,
+                                    "value": 19531.249999999996,
+                                    "derivative": -232830643653.86948
+                                  },
+                                  {
+                                    "location": 6.710886400000003e-08,
+                                    "value": 15440.808887540912,
+                                    "derivative": -115042991098.32126
+                                  },
+                                  {
+                                    "location": 1.0737418240000005e-07,
+                                    "value": 12207.031249999998,
+                                    "derivative": -56843418860.807976
+                                  },
+                                  {
+                                    "location": 1.717986918400001e-07,
+                                    "value": 9650.505554713069,
+                                    "derivative": -28086667748.613586
+                                  },
+                                  {
+                                    "location": 2.748779069440002e-07,
+                                    "value": 7629.394531249998,
+                                    "derivative": -13877787807.814444
+                                  },
+                                  {
+                                    "location": 4.398046511104003e-07,
+                                    "value": 6031.565971695667,
+                                    "derivative": -6857096618.313862
+                                  },
+                                  {
+                                    "location": 7.036874417766405e-07,
+                                    "value": 4768.371582031248,
+                                    "derivative": -3388131789.0171976
+                                  },
+                                  {
+                                    "location": 1.1258999068426247e-06,
+                                    "value": 3769.728732309792,
+                                    "derivative": -1674095854.0805328
+                                  },
+                                  {
+                                    "location": 1.8014398509481998e-06,
+                                    "value": 2980.23223876953,
+                                    "derivative": -827180612.5530268
+                                  },
+                                  {
+                                    "location": 2.88230376151712e-06,
+                                    "value": 2356.0804576936202,
+                                    "derivative": -408714808.12513
+                                  },
+                                  {
+                                    "location": 4.611686018427392e-06,
+                                    "value": 1862.6451492309563,
+                                    "derivative": -201948391.73657876
+                                  },
+                                  {
+                                    "location": 7.378697629483827e-06,
+                                    "value": 1472.5502860585125,
+                                    "derivative": -99783888.7024243
+                                  },
+                                  {
+                                    "location": 1.1805916207174124e-05,
+                                    "value": 1164.1532182693477,
+                                    "derivative": -49303806.57631317
+                                  },
+                                  {
+                                    "location": 1.88894659314786e-05,
+                                    "value": 920.3439287865702,
+                                    "derivative": -24361300.952740308
+                                  },
+                                  {
+                                    "location": 3.022314549036576e-05,
+                                    "value": 727.5957614183422,
+                                    "derivative": -12037062.152420206
+                                  },
+                                  {
+                                    "location": 4.835703278458522e-05,
+                                    "value": 575.2149554916064,
+                                    "derivative": -5947583.240415113
+                                  },
+                                  {
+                                    "location": 7.737125245533635e-05,
+                                    "value": 454.7473508864639,
+                                    "derivative": -2938735.877055714
+                                  },
+                                  {
+                                    "location": 0.00012379400392853817,
+                                    "value": 359.509347182254,
+                                    "derivative": -1452046.6895544706
+                                  },
+                                  {
+                                    "location": 0.0001980704062856611,
+                                    "value": 284.2170943040399,
+                                    "derivative": 0.0
+                                  }
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "min": 0.0,
+                      "max": 1.0
+                    }
+                  }
+                },
+                "argument2": -1.0
+              }
+            },
+            "argument2": {
+              "type": "minecraft:mul",
+              "argument1": 0.5,
+              "argument2": {
+                "type": "minecraft:add",
+                "argument1": {
+                  "type": "minecraft:add",
+                  "argument1": {
+                    "type": "minecraft:flat_cache",
+                    "argument": {
+                      "type": "minecraft:add",
+                      "argument1": 35.0,
+                      "argument2": {
+                        "type": "minecraft:mul",
+                        "argument1": 8.0,
+                        "argument2": {
+                          "type": "minecraft:noise",
+                          "noise": "bons_space_program:s7/moon_tube_y",
+                          "xz_scale": 1.0,
+                          "y_scale": 0.0
+                        }
+                      }
+                    }
+                  },
+                  "argument2": -5.0
+                },
+                "argument2": {
+                  "type": "minecraft:mul",
+                  "argument1": -1.0,
+                  "argument2": {
+                    "type": "minecraft:y_clamped_gradient",
+                    "from_y": -64,
+                    "to_y": 320,
+                    "from_value": -64.0,
+                    "to_value": 320.0
+                  }
+                }
+              }
+            }
+          },
+          "argument2": {
+            "type": "minecraft:mul",
+            "argument1": 10.0,
+            "argument2": {
+              "type": "minecraft:add",
+              "argument1": 1.0,
+              "argument2": {
+                "type": "minecraft:mul",
+                "argument1": -1.0,
+                "argument2": {
+                  "type": "minecraft:flat_cache",
+                  "argument": {
+                    "type": "minecraft:clamp",
+                    "input": {
+                      "type": "minecraft:mul",
+                      "argument1": -25.0,
+                      "argument2": {
+                        "type": "minecraft:add",
+                        "argument1": "bons_space_program:moon/continents",
+                        "argument2": 0.26
+                      }
+                    },
+                    "min": 0.0,
+                    "max": 1.0
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "when_out_of_range": 2.0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#bons_space_program:third_kind/saturn_cathedral_ray",
+  "spawners": [
+    {
+      "type": "bons_space_program:cathedral_ray",
+      "weight": 2,
+      "minCount": 1,
+      "maxCount": 1
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#bons_space_program:third_kind/glacio_censerling",
+  "spawners": [
+    {
+      "type": "bons_space_program:censerling",
+      "weight": 5,
+      "minCount": 3,
+      "maxCount": 5
+    }
+  ]
+}

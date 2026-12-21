@@ -1,0 +1,68 @@
+{
+  "has_precipitation": false,
+  "temperature": 2.0,
+  "downfall": 0.0,
+  "effects": {
+    "fog_color": 15117444,
+    "sky_color": 15117444,
+    "water_color": 4159204,
+    "water_fog_color": 329011,
+    "particle": {
+      "options": {
+        "type": "bons_space_program:mars_dust"
+      },
+      "probability": 0.006
+    },
+    "music": {
+      "sound": "minecraft:music.overworld.desert",
+      "min_delay": 12000,
+      "max_delay": 24000,
+      "replace_current_music": false
+    },
+    "mood_sound": {
+      "block_search_extent": 8,
+      "offset": 2.0,
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000
+    }
+  },
+  "spawners": {
+    "monster": [],
+    "creature": [],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {
+    "air": [
+      "bons_space_program:planet_caves",
+      "bons_space_program:planet_caves_deep",
+      "bons_space_program:lava_tubes",
+      "bons_space_program:planet_canyon"
+    ]
+  },
+  "features": [
+    [],
+    [
+      "bons_space_program:mars_oil_lake"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+      "bons_space_program:mars_ice_lens",
+      "bons_space_program:mars_permafrost_layer"
+    ],
+    [],
+    [],
+    [
+      "bons_space_program:mars_boulders"
+    ],
+    []
+  ]
+}

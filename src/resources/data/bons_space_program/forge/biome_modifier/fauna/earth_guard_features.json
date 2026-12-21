@@ -1,0 +1,9 @@
+{
+  "type": "forge:remove_features",
+  "biomes": {
+    "type": "forge:not",
+    "value": "#bons_space_program:fauna/planet_zone"
+  },
+  "features": "#bons_space_program:fauna/earth_switch_off",
+  "steps": "underground_ores"
+}

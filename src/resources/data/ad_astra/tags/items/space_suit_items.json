@@ -1,0 +1,53 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cosmos:steel_suit_helmet",
+      "required": false
+    },
+    {
+      "id": "cosmos:steel_suit_chestplate",
+      "required": false
+    },
+    {
+      "id": "cosmos:steel_suit_leggings",
+      "required": false
+    },
+    {
+      "id": "cosmos:steel_suit_boots",
+      "required": false
+    },
+    {
+      "id": "cosmos:titanium_suit_helmet",
+      "required": false
+    },
+    {
+      "id": "cosmos:titanium_suit_chestplate",
+      "required": false
+    },
+    {
+      "id": "cosmos:titanium_suit_leggings",
+      "required": false
+    },
+    {
+      "id": "cosmos:titanium_suit_boots",
+      "required": false
+    },
+    {
+      "id": "cosmos:nickel_suit_helmet",
+      "required": false
+    },
+    {
+      "id": "cosmos:nickel_suit_chestplate",
+      "required": false
+    },
+    {
+      "id": "cosmos:nickel_suit_leggings",
+      "required": false
+    },
+    {
+      "id": "cosmos:nickel_suit_boots",
+      "required": false
+    }
+  ]
+}

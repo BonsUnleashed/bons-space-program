@@ -1,0 +1,21 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "bons.spaceprogram.fauna.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "BicDarkVortexRuleMixin",
+    "BicFallenChaosKnightRuleMixin",
+    "BicLifestealerRuleMixin",
+    "BicNightmareStalkerRuleMixin",
+    "BicNoKrampusMixin",
+    "BicNoMaggotsMixin",
+    "BicNoSeasonalGearMixin",
+    "CosmicCodWaterSpawnMixin",
+    "CosmicCodWaterLifeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "plugin": "bons.spaceprogram.fauna.mixin.Plugin"
+}

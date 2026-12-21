@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "cosmos:uranus_gas_lands",
+    "bons_space_program:uranus_belt"
+  ],
+  "features": [
+    "bons_space_program:s7/uranus_cloud_banks"
+  ],
+  "step": "vegetal_decoration"
+}

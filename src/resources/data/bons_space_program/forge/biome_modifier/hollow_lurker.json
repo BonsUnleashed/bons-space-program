@@ -1,0 +1,8 @@
+{
+  "type": "bons_space_program:configured_spawns",
+  "biomes": "#bons_space_program:deep_water",
+  "entity": "bons_space_program:hollow_lurker",
+  "weight_key": "hollow_lurker",
+  "min_count": 1,
+  "max_count": 1
+}

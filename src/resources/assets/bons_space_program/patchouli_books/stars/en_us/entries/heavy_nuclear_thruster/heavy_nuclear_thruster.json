@@ -1,0 +1,19 @@
+{
+  "name": "Heavy Nuclear Thruster",
+  "icon": "bons_space_program:heavy_nuclear_thruster_block",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A 3×3×3 engine on steam: 30,000 kN at full signal on 20,000 mB of steam per tick, which is what one fission fuel assembly makes at full burn. Give it its own reactor loop. In POSITION mode it pushes at its middle; GLOBAL mode is kinder to big ships."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Place it against a hull: its push face sits on the block you click. Steam goes into any of its 27 blocks; water comes back out of every side except the exhaust. Any block takes the redstone signal and a computer. Breaking any block of it breaks the whole engine."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:heavy_nuclear_thruster"
+    }
+  ]
+}

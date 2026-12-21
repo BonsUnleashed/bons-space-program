@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#bons_space_program:planet/gas_giants",
+      "required": false
+    }
+  ]
+}

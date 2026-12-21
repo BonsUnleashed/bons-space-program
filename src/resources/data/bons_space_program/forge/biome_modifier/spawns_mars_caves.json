@@ -1,0 +1,1 @@
+{"type":"forge:add_spawns","biomes":"#bons_space_program:mars_raptor_caves","spawners":[{"type":"bons_space_program:scarlet_cleaver","weight":100,"minCount":1,"maxCount":3}]}

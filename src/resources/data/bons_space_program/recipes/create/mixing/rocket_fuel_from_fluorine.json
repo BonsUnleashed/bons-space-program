@@ -1,0 +1,30 @@
+{
+  "type": "create:mixing",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "ad_astra"
+    }
+  ],
+  "ingredients": [
+    {
+      "fluidTag": "forge:fluorine",
+      "amount": 250
+    },
+    {
+      "fluidTag": "forge:hydrogen",
+      "amount": 250
+    }
+  ],
+  "results": [
+    {
+      "fluid": "ad_astra:fuel",
+      "amount": 500
+    }
+  ],
+  "heatRequirement": "heated"
+}

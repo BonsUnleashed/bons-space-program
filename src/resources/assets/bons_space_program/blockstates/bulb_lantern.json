@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "bons_space_program:block/living/bulb_lantern"
+    },
+    "hanging=true": {
+      "model": "bons_space_program:block/living/bulb_lantern_hanging"
+    }
+  }
+}

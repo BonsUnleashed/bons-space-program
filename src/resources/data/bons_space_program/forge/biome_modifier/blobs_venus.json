@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#bons_space_program:planet/venus",
+  "features": [
+    "bons_space_program:venus_stone_blob",
+    "bons_space_program:venus_sand_blob",
+    "bons_space_program:ore/venus_coal_ore",
+    "bons_space_program:ore/venus_diamond_ore",
+    "bons_space_program:ore/venus_gold_ore"
+  ],
+  "step": "underground_ores"
+}

@@ -1,0 +1,18 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "bons.spaceprogram.planets.mixin",
+  "plugin": "bons.spaceprogram.planets.mixin.Plugin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "CollisionSphereMixin",
+    "BrineSeaMixin"
+  ],
+  "client": [
+    "client.CubeBatchMixin",
+    "client.RenderMintContextMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

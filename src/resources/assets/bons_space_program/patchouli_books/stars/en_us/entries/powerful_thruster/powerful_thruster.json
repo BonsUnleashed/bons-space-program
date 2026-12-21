@@ -1,0 +1,32 @@
+{
+    "name": "Powerful Thruster",
+    "icon": "bons_space_program:powerful_thruster_block",
+    "category": "bons_space_program:blocks",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "La crème de la crème: the strongest one-block thruster. Only the Heavy Nuclear Thruster, a 3×3×3 engine on steam, pushes harder."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "450 kN at full signal. It needs no energy: it burns oxygen, 10 mB per tick at full signal, and twice as much hydrogen. Pipe both in."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:ad_astra/powerful_thruster",
+            "text": "With Ad Astra parts."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:mekanism/powerful_thruster",
+            "text": "With Mekanism parts.",
+            "flag": "mod:mekanism"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:powerful_thruster",
+            "flag": "mod:create",
+            "text": "With Create parts."
+        }
+    ]
+}

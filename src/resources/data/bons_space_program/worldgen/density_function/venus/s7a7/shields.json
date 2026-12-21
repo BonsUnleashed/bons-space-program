@@ -1,0 +1,111 @@
+{
+  "type": "minecraft:range_choice",
+  "input": "bons_space_program:venus/s7a7/shields_d",
+  "min_inclusive": 0.0,
+  "max_exclusive": 1.08,
+  "when_in_range": {
+    "type": "minecraft:mul",
+    "argument1": {
+      "type": "minecraft:mul",
+      "argument1": {
+        "type": "minecraft:spline",
+        "spline": {
+          "coordinate": {
+            "type": "bons_space_program:crater_field",
+            "seed_noise": "bons_space_program:landform_seed",
+            "salt": 5402,
+            "output": "radius",
+            "cell": 5500.0,
+            "density": 0.35,
+            "radius_min": 450.0,
+            "radius_max": 700.0,
+            "size_exponent": 1.2,
+            "profile": {
+              "reach": 1.4
+            }
+          },
+          "points": [
+            {
+              "location": 450.0,
+              "value": 90.0,
+              "derivative": 0.0
+            },
+            {
+              "location": 700.0,
+              "value": 140.0,
+              "derivative": 0.0
+            }
+          ]
+        }
+      },
+      "argument2": {
+        "type": "minecraft:spline",
+        "spline": {
+          "coordinate": "bons_space_program:venus/s7a7/shields_d",
+          "points": [
+            {
+              "location": 0.0,
+              "value": 0.86,
+              "derivative": 0.0
+            },
+            {
+              "location": 0.05,
+              "value": 0.86,
+              "derivative": 0.0
+            },
+            {
+              "location": 0.075,
+              "value": 1.0,
+              "derivative": 0.0
+            },
+            {
+              "location": 0.2,
+              "value": 0.9,
+              "derivative": -1.0
+            },
+            {
+              "location": 0.45,
+              "value": 0.62,
+              "derivative": -1.2
+            },
+            {
+              "location": 0.7,
+              "value": 0.32,
+              "derivative": -1.1
+            },
+            {
+              "location": 0.9,
+              "value": 0.1,
+              "derivative": -0.8
+            },
+            {
+              "location": 1.0,
+              "value": 0.02,
+              "derivative": -0.4
+            },
+            {
+              "location": 1.08,
+              "value": 0.0,
+              "derivative": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "argument2": {
+      "type": "minecraft:add",
+      "argument1": 1.0,
+      "argument2": {
+        "type": "minecraft:mul",
+        "argument1": 0.06,
+        "argument2": {
+          "type": "minecraft:noise",
+          "noise": "bons_space_program:s7/venus_flank_rough",
+          "xz_scale": 1.0,
+          "y_scale": 0.0
+        }
+      }
+    }
+  },
+  "when_out_of_range": 0.0
+}

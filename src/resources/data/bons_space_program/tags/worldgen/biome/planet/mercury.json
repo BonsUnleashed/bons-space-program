@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cosmos:cobbled_wastelands",
+      "required": false
+    }
+  ]
+}

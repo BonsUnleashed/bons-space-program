@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": "cosmos:cobbled_wastelands",
+  "features": [
+    "bons_space_program:s7/mercury_hollow"
+  ],
+  "step": "lakes"
+}

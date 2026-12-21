@@ -1,0 +1,20 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "brainrotprotocol"
+    }
+  ],
+  "structures": [
+    {
+      "structure": "bons_space_program:j1900_tung_tung_sahur",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 125,
+    "separation": 100,
+    "salt": 108157809
+  }
+}

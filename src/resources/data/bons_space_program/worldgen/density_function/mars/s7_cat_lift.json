@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:spline",
+    "spline": {
+      "coordinate": "bons_space_program:mars/s7_hol_province",
+      "points": [
+        {
+          "location": -1.0,
+          "value": 20.0,
+          "derivative": 0.0
+        },
+        {
+          "location": -0.37,
+          "value": 20.0,
+          "derivative": 0.0
+        },
+        {
+          "location": -0.27,
+          "value": 0.0,
+          "derivative": 0.0
+        },
+        {
+          "location": 1.0,
+          "value": 0.0,
+          "derivative": 0.0
+        }
+      ]
+    }
+  }
+}

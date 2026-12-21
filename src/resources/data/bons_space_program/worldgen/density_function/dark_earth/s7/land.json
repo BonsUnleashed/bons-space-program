@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:add",
+          "argument1": "bons_space_program:dark_earth/s7/land_c",
+          "argument2": "bons_space_program:dark_earth/s7/rise_h"
+        },
+        "argument2": "bons_space_program:dark_earth/s7/watcher_h"
+      },
+      "argument2": "bons_space_program:dark_earth/s7/eye_h"
+    },
+    "argument2": "bons_space_program:dark_earth/s7/pools"
+  }
+}

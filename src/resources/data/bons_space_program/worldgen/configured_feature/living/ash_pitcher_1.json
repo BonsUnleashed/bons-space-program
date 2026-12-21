@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:huge_fungus",
+  "config": {
+    "valid_base_block": {
+      "Name": "cosmos:sulphuric_sand"
+    },
+    "stem_state": {
+      "Name": "bons_space_program:ash_pitcher_stem",
+      "Properties": {
+        "axis": "y"
+      }
+    },
+    "hat_state": {
+      "Name": "bons_space_program:ash_pitcher_cap"
+    },
+    "decor_state": {
+      "Name": "bons_space_program:ash_pitcher_pod"
+    },
+    "replaceable_blocks": {
+      "type": "minecraft:matching_block_tag",
+      "tag": "minecraft:replaceable"
+    },
+    "planted": false
+  }
+}

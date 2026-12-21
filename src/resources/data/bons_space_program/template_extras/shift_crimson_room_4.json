@@ -1,0 +1,13 @@
+{
+  "template": "ad_astra:crimson_room_4",
+  "attachments": [
+    {
+      "template": "bons_space_program:last_shift/desk/crimson_room_40",
+      "offset": [
+        6,
+        2,
+        3
+      ]
+    }
+  ]
+}

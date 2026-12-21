@@ -1,0 +1,66 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "bons_space_program:pelagic_sample",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "bons_space_program:aetheric_sample",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "bons_space_program:optional/biomancy/exotic_dust",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
+            }
+          ],
+          "expand": false
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{title:\"Cold Storage Log\",author:\"Helix Research\",pages:[\"{\\\"text\\\": \\\"The pumps stopped. The condensation did not. We still hear movement below the inspection gantry.\\\"}\",\"{\\\"text\\\": \\\"Cryocytes slow their prey on contact. Keep the dry walkway clear and avoid being cornered beside a reservoir.\\\"}\",\"{\\\"text\\\": \\\"These cultures came from the same meteor shipments as the nursery. This is storage, not a different branch of biology.\\\"}\"]}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

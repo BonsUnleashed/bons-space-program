@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:jigsaw",
+  "start_pool": "bons_space_program:s9/cloud_balloon_jupiter",
+  "size": 1,
+  "max_distance_from_center": 80,
+  "biomes": "#bons_space_program:has_structure/s9_cloud_balloon_jupiter",
+  "step": "top_layer_modification",
+  "terrain_adaptation": "none",
+  "start_height": {
+    "absolute": 135
+  },
+  "use_expansion_hack": false,
+  "spawn_overrides": {}
+}

@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "bons_space_program:gas_scoop"
+    },
+    "title": {
+      "translate": "advancements.bons_space_program.gas_harvest.title"
+    },
+    "description": {
+      "translate": "advancements.bons_space_program.gas_harvest.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "scoop": {
+      "trigger": "bons_space_program:gas_harvest"
+    }
+  },
+  "requirements": [
+    [
+      "scoop"
+    ]
+  ],
+  "parent": "bons_space_program:space_program/root"
+}

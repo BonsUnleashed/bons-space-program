@@ -1,0 +1,16 @@
+{
+    "name": "Venus",
+    "icon": "minecraft:blackstone",
+    "category": "bons_space_program:items",
+    "sortnum": 22,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Venus has deep acid basins, islands and winding channels below banded plateau cliffs. Pancake domes stand alone or in chains. A 16 km survey around the origin found acid at sea level over about 10% of the area."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Traveller's coordinates, x, z: the great shield at (-1300, 900), with dark flows and lava pools in its caldera; the ringed corona at (1100, -800); the folded massif at (-300, -2700), climbing to about y 300 with metal frost on its highest ridges."
+        }
+    ]
+}

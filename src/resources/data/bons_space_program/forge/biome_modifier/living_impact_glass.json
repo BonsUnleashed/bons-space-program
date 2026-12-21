@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "cosmos:earth_moon_land",
+    "bons_space_program:lunar_maria"
+  ],
+  "features": [
+    "bons_space_program:living/impact_glass"
+  ],
+  "step": "vegetal_decoration"
+}

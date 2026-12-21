@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "bons_space_program:bladder",
+    "bons_space_program:bladder_stalk",
+    "bons_space_program:drift_tassel",
+    "bons_space_program:spore_colony",
+    "bons_space_program:tassel_strand",
+    "bons_space_program:tassel_strand_tip"
+  ]
+}

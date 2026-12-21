@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:max",
+    "argument1": "bons_space_program:dark_earth/s7/river_w",
+    "argument2": "bons_space_program:dark_earth/s7/stream_w"
+  }
+}

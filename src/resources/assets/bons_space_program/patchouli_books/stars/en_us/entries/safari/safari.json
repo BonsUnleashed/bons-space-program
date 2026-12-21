@@ -1,0 +1,23 @@
+{
+  "name": "Native Animals",
+  "icon": "bons_space_program:bellback_spawn_egg",
+  "category": "bons_space_program:wildlife",
+  "priority": true,
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The living worlds have animals of their own. Each world has an entry in this chapter: where its animals live, how they behave, what they leave and how to tame the ones that can be kept.$(br2)$(l:taming/taming)Taming$(/l) and $(l:companions/companions)Keeping Companions$(/l) cover life with a tamed animal."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "What they leave",
+      "text": "Animals of the Cinder family leave Cultured Protein. The Pelagic family leaves Pelagic Pearl Roe or a Marbled Culture Cut, the Aetheric family Aetheric Aroma Culture.$(br2)Large animals leave more."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Samples",
+      "text": "When you make the kill yourself, there is a small chance of the family's Meteor Sample: 5 in 100 from a small animal, 10 from a medium one, 15 from a large one."
+    }
+  ]
+}

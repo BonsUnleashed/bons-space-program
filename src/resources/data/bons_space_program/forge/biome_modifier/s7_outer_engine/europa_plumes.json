@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "cosmos:frostylands",
+    "bons_space_program:europa_chaos",
+    "bons_space_program:europa_ocean"
+  ],
+  "features": "bons_space_program:s7/europa_plume",
+  "step": "surface_structures"
+}

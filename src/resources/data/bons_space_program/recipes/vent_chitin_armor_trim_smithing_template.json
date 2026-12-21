@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#S#",
+    "#C#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:diamond"
+    },
+    "S": {
+      "item": "bons_space_program:vent_chitin_armor_trim_smithing_template"
+    },
+    "C": {
+      "item": "bons_space_program:vent_chitin_block"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:vent_chitin_armor_trim_smithing_template",
+    "count": 2
+  },
+  "show_notification": true
+}

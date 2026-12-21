@@ -1,0 +1,16 @@
+{
+    "name": "Mercury",
+    "icon": "minecraft:basalt",
+    "category": "bons_space_program:items",
+    "sortnum": 21,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Dark terraces and long curved scarps cross Mercury. Large craters have flat floors and peaks; some have pale rays. Small white hollows dot the rock; deep narrow pits on the high terraces hold ice. Dry caves open above the lava shore."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "At x 996, z 575 lies a basin 3,000 blocks across. Its dark floor tilts toward a lava sea against the far ring. Radial troughs run from the central crater. Broken mountain rings surround it; scattered lava ponds remain beyond the basin."
+        }
+    ]
+}

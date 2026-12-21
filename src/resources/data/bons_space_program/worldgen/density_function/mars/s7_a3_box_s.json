@@ -1,0 +1,152 @@
+{
+  "type": "bons_space_program:shared",
+  "argument": {
+    "type": "minecraft:min",
+    "argument1": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:square",
+          "argument": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "bons_space_program:bands",
+              "azimuth": 90.0,
+              "period": 1000.0,
+              "phase": 0.0,
+              "shape": "linear"
+            },
+            "argument2": -2.9
+          }
+        },
+        "argument2": {
+          "type": "minecraft:square",
+          "argument": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "bons_space_program:bands",
+              "azimuth": 180.0,
+              "period": 1000.0,
+              "phase": 0.0,
+              "shape": "linear"
+            },
+            "argument2": -2.8
+          }
+        }
+      },
+      "argument2": -7.540001864083299
+    },
+    "argument2": {
+      "type": "minecraft:min",
+      "argument1": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:square",
+            "argument": {
+              "type": "minecraft:add",
+              "argument1": {
+                "type": "bons_space_program:bands",
+                "azimuth": 90.0,
+                "period": 1000.0,
+                "phase": 0.0,
+                "shape": "linear"
+              },
+              "argument2": -6.4
+            }
+          },
+          "argument2": {
+            "type": "minecraft:square",
+            "argument": {
+              "type": "minecraft:add",
+              "argument1": {
+                "type": "bons_space_program:bands",
+                "azimuth": 180.0,
+                "period": 1000.0,
+                "phase": 0.0,
+                "shape": "linear"
+              },
+              "argument2": -4.15
+            }
+          }
+        },
+        "argument2": -0.7849586951800555
+      },
+      "argument2": {
+        "type": "minecraft:min",
+        "argument1": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:square",
+              "argument": {
+                "type": "minecraft:add",
+                "argument1": {
+                  "type": "bons_space_program:bands",
+                  "azimuth": 90.0,
+                  "period": 1000.0,
+                  "phase": 0.0,
+                  "shape": "linear"
+                },
+                "argument2": -7.15
+              }
+            },
+            "argument2": {
+              "type": "minecraft:square",
+              "argument": {
+                "type": "minecraft:add",
+                "argument1": {
+                  "type": "bons_space_program:bands",
+                  "azimuth": 180.0,
+                  "period": 1000.0,
+                  "phase": 0.0,
+                  "shape": "linear"
+                },
+                "argument2": -3.05
+              }
+            }
+          },
+          "argument2": -0.7849586951800555
+        },
+        "argument2": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:square",
+              "argument": {
+                "type": "minecraft:add",
+                "argument1": {
+                  "type": "bons_space_program:bands",
+                  "azimuth": 90.0,
+                  "period": 1000.0,
+                  "phase": 0.0,
+                  "shape": "linear"
+                },
+                "argument2": -7.9
+              }
+            },
+            "argument2": {
+              "type": "minecraft:square",
+              "argument": {
+                "type": "minecraft:add",
+                "argument1": {
+                  "type": "bons_space_program:bands",
+                  "azimuth": 180.0,
+                  "period": 1000.0,
+                  "phase": 0.0,
+                  "shape": "linear"
+                },
+                "argument2": -1.95
+              }
+            }
+          },
+          "argument2": -0.7849586951800555
+        }
+      }
+    }
+  }
+}

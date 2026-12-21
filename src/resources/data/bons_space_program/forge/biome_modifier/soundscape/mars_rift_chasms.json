@@ -1,0 +1,25 @@
+{
+  "type": "bons_space_program:planet_biome",
+  "biomes": [
+    "bons_space_program:mars_rift_chasms"
+  ],
+  "effects": {
+    "ambient_sound": {
+      "sound_id": "bons_space_program:ambient.mars_rift_chasms.loop"
+    },
+    "mood_sound": {
+      "sound": {
+        "sound_id": "bons_space_program:ambient.mars_rift_chasms.mood"
+      },
+      "tick_delay": 6000,
+      "block_search_extent": 8,
+      "offset": 2.0
+    },
+    "additions_sound": {
+      "sound": {
+        "sound_id": "bons_space_program:ambient.mars_rift_chasms.additions"
+      },
+      "tick_chance": 0.009143
+    }
+  }
+}

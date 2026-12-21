@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:multiface_growth",
+  "config": {
+    "block": "bons_space_program:nickel_lichen",
+    "search_range": 20,
+    "can_place_on_floor": true,
+    "can_place_on_wall": true,
+    "can_place_on_ceiling": false,
+    "chance_of_spreading": 0.5,
+    "can_be_placed_on": [
+      "cosmos:nickle_block",
+      "cosmos:raw_nickel_stone",
+      "minecraft:raw_iron_block",
+      "minecraft:smooth_basalt",
+      "minecraft:tuff"
+    ]
+  }
+}

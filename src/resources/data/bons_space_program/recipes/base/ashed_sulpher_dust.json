@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "cosmos:ashed_sulpher_stone"
+  },
+  "result": "cosmos:ashed_sulpher_dust",
+  "count": 1
+}

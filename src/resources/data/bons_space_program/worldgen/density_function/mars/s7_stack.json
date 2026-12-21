@@ -1,0 +1,1169 @@
+{
+  "type": "minecraft:min",
+  "argument1": {
+    "type": "minecraft:min",
+    "argument1": {
+      "type": "minecraft:max",
+      "argument1": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:add",
+              "argument1": {
+                "type": "minecraft:add",
+                "argument1": {
+                  "type": "minecraft:add",
+                  "argument1": {
+                    "type": "minecraft:mul",
+                    "argument1": 5.0,
+                    "argument2": {
+                      "type": "minecraft:add",
+                      "argument1": "bons_space_program:mars/s7_cat_t",
+                      "argument2": {
+                        "type": "minecraft:mul",
+                        "argument1": -1.0,
+                        "argument2": {
+                          "type": "minecraft:noise",
+                          "noise": "bons_planet_worlds:mars/hol_cave",
+                          "xz_scale": 1.0,
+                          "y_scale": 1.25
+                        }
+                      }
+                    }
+                  },
+                  "argument2": {
+                    "type": "minecraft:spline",
+                    "spline": {
+                      "coordinate": "bons_space_program:mars/hol_y",
+                      "points": [
+                        {
+                          "location": -192.0,
+                          "value": 6.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": -160.0,
+                          "value": 6.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": -150.0,
+                          "value": 0.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": 320.0,
+                          "value": 0.0,
+                          "derivative": 0.0
+                        }
+                      ]
+                    }
+                  }
+                },
+                "argument2": {
+                  "type": "minecraft:spline",
+                  "spline": {
+                    "coordinate": {
+                      "type": "minecraft:add",
+                      "argument1": {
+                        "type": "minecraft:add",
+                        "argument1": "bons_space_program:mars/hol_y",
+                        "argument2": {
+                          "type": "minecraft:mul",
+                          "argument1": -1.0,
+                          "argument2": "bons_space_program:mars/hol_ceil_off"
+                        }
+                      },
+                      "argument2": {
+                        "type": "minecraft:mul",
+                        "argument1": -1.0,
+                        "argument2": "bons_space_program:mars/s7_cat_lift"
+                      }
+                    },
+                    "points": [
+                      {
+                        "location": -400.0,
+                        "value": 0.0,
+                        "derivative": 0.0
+                      },
+                      {
+                        "location": -32.0,
+                        "value": 0.0,
+                        "derivative": 0.0
+                      },
+                      {
+                        "location": -20.0,
+                        "value": 6.0,
+                        "derivative": 0.0
+                      },
+                      {
+                        "location": 400.0,
+                        "value": 6.0,
+                        "derivative": 0.0
+                      }
+                    ]
+                  }
+                }
+              },
+              "argument2": {
+                "type": "minecraft:mul",
+                "argument1": 0.12,
+                "argument2": {
+                  "type": "minecraft:max",
+                  "argument1": {
+                    "type": "minecraft:add",
+                    "argument1": "bons_space_program:mars/hol_floor_y",
+                    "argument2": {
+                      "type": "minecraft:mul",
+                      "argument1": -1.0,
+                      "argument2": "bons_space_program:mars/hol_y"
+                    }
+                  },
+                  "argument2": 0.0
+                }
+              }
+            },
+            "argument2": {
+              "type": "minecraft:spline",
+              "spline": {
+                "coordinate": "bons_space_program:mars/hol_below",
+                "points": [
+                  {
+                    "location": -400.0,
+                    "value": 8.0,
+                    "derivative": 0.0
+                  },
+                  {
+                    "location": 18.0,
+                    "value": 8.0,
+                    "derivative": 0.0
+                  },
+                  {
+                    "location": 34.0,
+                    "value": 0.0,
+                    "derivative": 0.0
+                  },
+                  {
+                    "location": 900.0,
+                    "value": 0.0,
+                    "derivative": 0.0
+                  }
+                ]
+              }
+            }
+          },
+          "argument2": "bons_space_program:mars/hol_rough_once"
+        },
+        "argument2": {
+          "type": "minecraft:spline",
+          "spline": {
+            "coordinate": "bons_space_program:mars/hol_y",
+            "points": [
+              {
+                "location": -192.0,
+                "value": 0.0,
+                "derivative": 0.0
+              },
+              {
+                "location": -136.0,
+                "value": 0.0,
+                "derivative": 0.0
+              },
+              {
+                "location": -128.0,
+                "value": 0.35,
+                "derivative": 0.0
+              },
+              {
+                "location": -120.0,
+                "value": 0.0,
+                "derivative": 0.0
+              },
+              {
+                "location": -112.0,
+                "value": 0.0,
+                "derivative": 0.0
+              },
+              {
+                "location": -104.0,
+                "value": 0.35,
+                "derivative": 0.0
+              },
+              {
+                "location": -96.0,
+                "value": 0.0,
+                "derivative": 0.0
+              },
+              {
+                "location": -88.0,
+                "value": 0.0,
+                "derivative": 0.0
+              },
+              {
+                "location": -80.0,
+                "value": 0.35,
+                "derivative": 0.0
+              },
+              {
+                "location": -72.0,
+                "value": 0.0,
+                "derivative": 0.0
+              },
+              {
+                "location": -64.0,
+                "value": 0.0,
+                "derivative": 0.0
+              },
+              {
+                "location": -56.0,
+                "value": 0.35,
+                "derivative": 0.0
+              },
+              {
+                "location": -48.0,
+                "value": 0.0,
+                "derivative": 0.0
+              },
+              {
+                "location": 320.0,
+                "value": 0.0,
+                "derivative": 0.0
+              }
+            ]
+          }
+        }
+      },
+      "argument2": {
+        "type": "minecraft:mul",
+        "argument1": 10.0,
+        "argument2": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:noise",
+            "noise": "bons_planet_worlds:mars/hol_pillar",
+            "xz_scale": 1.0,
+            "y_scale": 0.04
+          },
+          "argument2": -0.62
+        }
+      }
+    },
+    "argument2": {
+      "type": "minecraft:min",
+      "argument1": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:add",
+              "argument1": {
+                "type": "minecraft:mul",
+                "argument1": 5.0,
+                "argument2": {
+                  "type": "minecraft:add",
+                  "argument1": "bons_space_program:mars/s7_deep_t",
+                  "argument2": {
+                    "type": "minecraft:mul",
+                    "argument1": -1.0,
+                    "argument2": {
+                      "type": "minecraft:noise",
+                      "noise": "bons_planet_worlds:mars/hol_deep",
+                      "xz_scale": 0.8,
+                      "y_scale": 1.2
+                    }
+                  }
+                }
+              },
+              "argument2": {
+                "type": "minecraft:spline",
+                "spline": {
+                  "coordinate": "bons_space_program:mars/hol_y",
+                  "points": [
+                    {
+                      "location": -192.0,
+                      "value": 6.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": -188.0,
+                      "value": 6.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": -182.0,
+                      "value": 0.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": 320.0,
+                      "value": 0.0,
+                      "derivative": 0.0
+                    }
+                  ]
+                }
+              }
+            },
+            "argument2": {
+              "type": "minecraft:spline",
+              "spline": {
+                "coordinate": {
+                  "type": "minecraft:add",
+                  "argument1": "bons_space_program:mars/hol_y",
+                  "argument2": {
+                    "type": "minecraft:mul",
+                    "argument1": -1.0,
+                    "argument2": {
+                      "type": "minecraft:mul",
+                      "argument1": 0.5,
+                      "argument2": "bons_space_program:mars/hol_ceil_off"
+                    }
+                  }
+                },
+                "points": [
+                  {
+                    "location": -400.0,
+                    "value": 0.0,
+                    "derivative": 0.0
+                  },
+                  {
+                    "location": -142.0,
+                    "value": 0.0,
+                    "derivative": 0.0
+                  },
+                  {
+                    "location": -132.0,
+                    "value": 6.0,
+                    "derivative": 0.0
+                  },
+                  {
+                    "location": 400.0,
+                    "value": 6.0,
+                    "derivative": 0.0
+                  }
+                ]
+              }
+            }
+          },
+          "argument2": {
+            "type": "minecraft:mul",
+            "argument1": "bons_space_program:mars/hol_brine_w",
+            "argument2": {
+              "type": "minecraft:mul",
+              "argument1": -3.0,
+              "argument2": {
+                "type": "minecraft:spline",
+                "spline": {
+                  "coordinate": {
+                    "type": "minecraft:add",
+                    "argument1": "bons_space_program:mars/hol_y",
+                    "argument2": {
+                      "type": "minecraft:mul",
+                      "argument1": 0.5,
+                      "argument2": "bons_space_program:mars/hol_basin_off"
+                    }
+                  },
+                  "points": [
+                    {
+                      "location": -400.0,
+                      "value": 0.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": -181.0,
+                      "value": 0.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": -177.0,
+                      "value": 1.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": -163.0,
+                      "value": 1.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": -155.0,
+                      "value": 0.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": 400.0,
+                      "value": 0.0,
+                      "derivative": 0.0
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "argument2": "bons_space_program:mars/hol_rough_once"
+      },
+      "argument2": {
+        "type": "minecraft:min",
+        "argument1": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:mul",
+              "argument1": 2.5,
+              "argument2": {
+                "type": "minecraft:add",
+                "argument1": {
+                  "type": "minecraft:add",
+                  "argument1": {
+                    "type": "minecraft:square",
+                    "argument": {
+                      "type": "minecraft:mul",
+                      "argument1": 12.0,
+                      "argument2": "bons_space_program:mars/hol_tube_path"
+                    }
+                  },
+                  "argument2": {
+                    "type": "minecraft:square",
+                    "argument": {
+                      "type": "minecraft:mul",
+                      "argument1": 0.1,
+                      "argument2": {
+                        "type": "minecraft:add",
+                        "argument1": "bons_space_program:mars/hol_y",
+                        "argument2": {
+                          "type": "minecraft:mul",
+                          "argument1": -1.0,
+                          "argument2": "bons_space_program:mars/hol_tube_elev"
+                        }
+                      }
+                    }
+                  }
+                },
+                "argument2": -1.0
+              }
+            },
+            "argument2": {
+              "type": "minecraft:spline",
+              "spline": {
+                "coordinate": "bons_space_program:mars/hol_below",
+                "points": [
+                  {
+                    "location": -400.0,
+                    "value": 8.0,
+                    "derivative": 0.0
+                  },
+                  {
+                    "location": 12.0,
+                    "value": 8.0,
+                    "derivative": 0.0
+                  },
+                  {
+                    "location": 20.0,
+                    "value": 0.0,
+                    "derivative": 0.0
+                  },
+                  {
+                    "location": 900.0,
+                    "value": 0.0,
+                    "derivative": 0.0
+                  }
+                ]
+              }
+            }
+          },
+          "argument2": "bons_space_program:mars/hol_rough_once"
+        },
+        "argument2": {
+          "type": "minecraft:min",
+          "argument1": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:mul",
+              "argument1": 2.5,
+              "argument2": {
+                "type": "minecraft:add",
+                "argument1": {
+                  "type": "minecraft:add",
+                  "argument1": {
+                    "type": "minecraft:square",
+                    "argument": {
+                      "type": "minecraft:mul",
+                      "argument1": 14.0,
+                      "argument2": "bons_space_program:mars/hol_tube2_path"
+                    }
+                  },
+                  "argument2": {
+                    "type": "minecraft:square",
+                    "argument": {
+                      "type": "minecraft:mul",
+                      "argument1": 0.125,
+                      "argument2": {
+                        "type": "minecraft:add",
+                        "argument1": "bons_space_program:mars/hol_y",
+                        "argument2": {
+                          "type": "minecraft:mul",
+                          "argument1": -1.0,
+                          "argument2": "bons_space_program:mars/hol_tube2_elev"
+                        }
+                      }
+                    }
+                  }
+                },
+                "argument2": -1.0
+              }
+            },
+            "argument2": "bons_space_program:mars/hol_rough_once"
+          },
+          "argument2": {
+            "type": "minecraft:min",
+            "argument1": {
+              "type": "minecraft:max",
+              "argument1": {
+                "type": "minecraft:max",
+                "argument1": {
+                  "type": "minecraft:max",
+                  "argument1": {
+                    "type": "minecraft:max",
+                    "argument1": {
+                      "type": "minecraft:max",
+                      "argument1": {
+                        "type": "minecraft:max",
+                        "argument1": {
+                          "type": "minecraft:add",
+                          "argument1": {
+                            "type": "minecraft:mul",
+                            "argument1": 2.0,
+                            "argument2": {
+                              "type": "minecraft:add",
+                              "argument1": {
+                                "type": "minecraft:square",
+                                "argument": {
+                                  "type": "minecraft:mul",
+                                  "argument1": 45.0,
+                                  "argument2": "bons_space_program:mars/hol_chasm_path"
+                                }
+                              },
+                              "argument2": -1.0
+                            }
+                          },
+                          "argument2": {
+                            "type": "minecraft:mul",
+                            "argument1": 2.4,
+                            "argument2": "bons_space_program:mars/hol_rough_once"
+                          }
+                        },
+                        "argument2": {
+                          "type": "minecraft:mul",
+                          "argument1": 12.0,
+                          "argument2": {
+                            "type": "minecraft:add",
+                            "argument1": "bons_space_program:mars/s7_chasm_open",
+                            "argument2": {
+                              "type": "minecraft:mul",
+                              "argument1": -1.0,
+                              "argument2": "bons_space_program:mars/hol_chasm_mask"
+                            }
+                          }
+                        }
+                      },
+                      "argument2": {
+                        "type": "minecraft:spline",
+                        "spline": {
+                          "coordinate": "bons_space_program:mars/hol_y",
+                          "points": [
+                            {
+                              "location": -192.0,
+                              "value": 4.0,
+                              "derivative": 0.0
+                            },
+                            {
+                              "location": -176.0,
+                              "value": 4.0,
+                              "derivative": 0.0
+                            },
+                            {
+                              "location": -166.0,
+                              "value": -4.0,
+                              "derivative": 0.0
+                            },
+                            {
+                              "location": 6.0,
+                              "value": -4.0,
+                              "derivative": 0.0
+                            },
+                            {
+                              "location": 16.0,
+                              "value": 4.0,
+                              "derivative": 0.0
+                            },
+                            {
+                              "location": 320.0,
+                              "value": 4.0,
+                              "derivative": 0.0
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "argument2": {
+                      "type": "minecraft:spline",
+                      "spline": {
+                        "coordinate": "bons_space_program:mars/hol_below",
+                        "points": [
+                          {
+                            "location": -400.0,
+                            "value": 4.0,
+                            "derivative": 0.0
+                          },
+                          {
+                            "location": 20.0,
+                            "value": 4.0,
+                            "derivative": 0.0
+                          },
+                          {
+                            "location": 30.0,
+                            "value": -4.0,
+                            "derivative": 0.0
+                          },
+                          {
+                            "location": 900.0,
+                            "value": -4.0,
+                            "derivative": 0.0
+                          }
+                        ]
+                      }
+                    }
+                  },
+                  "argument2": {
+                    "type": "minecraft:min",
+                    "argument1": {
+                      "type": "minecraft:mul",
+                      "argument1": {
+                        "type": "minecraft:spline",
+                        "spline": {
+                          "coordinate": "bons_space_program:mars/hol_y",
+                          "points": [
+                            {
+                              "location": -144.0,
+                              "value": -1.0,
+                              "derivative": 0.0
+                            },
+                            {
+                              "location": -136.0,
+                              "value": 1.0,
+                              "derivative": 0.0
+                            },
+                            {
+                              "location": -128.0,
+                              "value": -1.0,
+                              "derivative": 0.0
+                            }
+                          ]
+                        }
+                      },
+                      "argument2": {
+                        "type": "minecraft:add",
+                        "argument1": 1.0,
+                        "argument2": {
+                          "type": "minecraft:mul",
+                          "argument1": 2.0,
+                          "argument2": {
+                            "type": "minecraft:square",
+                            "argument": {
+                              "type": "minecraft:mul",
+                              "argument1": 45.0,
+                              "argument2": "bons_space_program:mars/hol_chasm_path"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "argument2": {
+                      "type": "minecraft:mul",
+                      "argument1": 10.0,
+                      "argument2": {
+                        "type": "minecraft:add",
+                        "argument1": "bons_space_program:mars/s7_bridge_patch",
+                        "argument2": -0.3
+                      }
+                    }
+                  }
+                },
+                "argument2": {
+                  "type": "minecraft:min",
+                  "argument1": {
+                    "type": "minecraft:mul",
+                    "argument1": {
+                      "type": "minecraft:spline",
+                      "spline": {
+                        "coordinate": "bons_space_program:mars/hol_y",
+                        "points": [
+                          {
+                            "location": -96.0,
+                            "value": -1.0,
+                            "derivative": 0.0
+                          },
+                          {
+                            "location": -88.0,
+                            "value": 1.0,
+                            "derivative": 0.0
+                          },
+                          {
+                            "location": -80.0,
+                            "value": -1.0,
+                            "derivative": 0.0
+                          }
+                        ]
+                      }
+                    },
+                    "argument2": {
+                      "type": "minecraft:add",
+                      "argument1": 1.0,
+                      "argument2": {
+                        "type": "minecraft:mul",
+                        "argument1": 2.0,
+                        "argument2": {
+                          "type": "minecraft:square",
+                          "argument": {
+                            "type": "minecraft:mul",
+                            "argument1": 45.0,
+                            "argument2": "bons_space_program:mars/hol_chasm_path"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "argument2": {
+                    "type": "minecraft:mul",
+                    "argument1": 10.0,
+                    "argument2": {
+                      "type": "minecraft:add",
+                      "argument1": "bons_space_program:mars/s7_bridge_patch",
+                      "argument2": -0.4
+                    }
+                  }
+                }
+              },
+              "argument2": {
+                "type": "minecraft:min",
+                "argument1": {
+                  "type": "minecraft:mul",
+                  "argument1": {
+                    "type": "minecraft:spline",
+                    "spline": {
+                      "coordinate": "bons_space_program:mars/hol_y",
+                      "points": [
+                        {
+                          "location": -48.0,
+                          "value": -1.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": -40.0,
+                          "value": 1.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": -32.0,
+                          "value": -1.0,
+                          "derivative": 0.0
+                        }
+                      ]
+                    }
+                  },
+                  "argument2": {
+                    "type": "minecraft:add",
+                    "argument1": 1.0,
+                    "argument2": {
+                      "type": "minecraft:mul",
+                      "argument1": 2.0,
+                      "argument2": {
+                        "type": "minecraft:square",
+                        "argument": {
+                          "type": "minecraft:mul",
+                          "argument1": 45.0,
+                          "argument2": "bons_space_program:mars/hol_chasm_path"
+                        }
+                      }
+                    }
+                  }
+                },
+                "argument2": {
+                  "type": "minecraft:mul",
+                  "argument1": 10.0,
+                  "argument2": {
+                    "type": "minecraft:add",
+                    "argument1": "bons_space_program:mars/s7_bridge_patch",
+                    "argument2": -0.5
+                  }
+                }
+              }
+            },
+            "argument2": {
+              "type": "minecraft:min",
+              "argument1": {
+                "type": "minecraft:max",
+                "argument1": {
+                  "type": "minecraft:max",
+                  "argument1": {
+                    "type": "minecraft:max",
+                    "argument1": {
+                      "type": "minecraft:max",
+                      "argument1": {
+                        "type": "minecraft:max",
+                        "argument1": {
+                          "type": "minecraft:max",
+                          "argument1": {
+                            "type": "minecraft:add",
+                            "argument1": {
+                              "type": "minecraft:mul",
+                              "argument1": 2.0,
+                              "argument2": {
+                                "type": "minecraft:add",
+                                "argument1": {
+                                  "type": "minecraft:square",
+                                  "argument": {
+                                    "type": "minecraft:mul",
+                                    "argument1": 45.0,
+                                    "argument2": "bons_space_program:mars/s7_rift_path"
+                                  }
+                                },
+                                "argument2": -1.0
+                              }
+                            },
+                            "argument2": {
+                              "type": "minecraft:mul",
+                              "argument1": 2.4,
+                              "argument2": "bons_space_program:mars/hol_rough_once"
+                            }
+                          },
+                          "argument2": {
+                            "type": "minecraft:mul",
+                            "argument1": 12.0,
+                            "argument2": {
+                              "type": "minecraft:add",
+                              "argument1": 0.5,
+                              "argument2": {
+                                "type": "minecraft:mul",
+                                "argument1": -1.0,
+                                "argument2": "bons_space_program:mars/s7_rift"
+                              }
+                            }
+                          }
+                        },
+                        "argument2": {
+                          "type": "minecraft:spline",
+                          "spline": {
+                            "coordinate": "bons_space_program:mars/hol_y",
+                            "points": [
+                              {
+                                "location": -192.0,
+                                "value": 4.0,
+                                "derivative": 0.0
+                              },
+                              {
+                                "location": -176.0,
+                                "value": 4.0,
+                                "derivative": 0.0
+                              },
+                              {
+                                "location": -166.0,
+                                "value": -4.0,
+                                "derivative": 0.0
+                              },
+                              {
+                                "location": 6.0,
+                                "value": -4.0,
+                                "derivative": 0.0
+                              },
+                              {
+                                "location": 16.0,
+                                "value": 4.0,
+                                "derivative": 0.0
+                              },
+                              {
+                                "location": 320.0,
+                                "value": 4.0,
+                                "derivative": 0.0
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      "argument2": {
+                        "type": "minecraft:spline",
+                        "spline": {
+                          "coordinate": "bons_space_program:mars/hol_below",
+                          "points": [
+                            {
+                              "location": -400.0,
+                              "value": 4.0,
+                              "derivative": 0.0
+                            },
+                            {
+                              "location": 20.0,
+                              "value": 4.0,
+                              "derivative": 0.0
+                            },
+                            {
+                              "location": 30.0,
+                              "value": -4.0,
+                              "derivative": 0.0
+                            },
+                            {
+                              "location": 900.0,
+                              "value": -4.0,
+                              "derivative": 0.0
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "argument2": {
+                      "type": "minecraft:min",
+                      "argument1": {
+                        "type": "minecraft:mul",
+                        "argument1": {
+                          "type": "minecraft:spline",
+                          "spline": {
+                            "coordinate": "bons_space_program:mars/hol_y",
+                            "points": [
+                              {
+                                "location": -144.0,
+                                "value": -1.0,
+                                "derivative": 0.0
+                              },
+                              {
+                                "location": -136.0,
+                                "value": 1.0,
+                                "derivative": 0.0
+                              },
+                              {
+                                "location": -128.0,
+                                "value": -1.0,
+                                "derivative": 0.0
+                              }
+                            ]
+                          }
+                        },
+                        "argument2": {
+                          "type": "minecraft:add",
+                          "argument1": 1.0,
+                          "argument2": {
+                            "type": "minecraft:mul",
+                            "argument1": 2.0,
+                            "argument2": {
+                              "type": "minecraft:square",
+                              "argument": {
+                                "type": "minecraft:mul",
+                                "argument1": 45.0,
+                                "argument2": "bons_space_program:mars/s7_rift_path"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "argument2": {
+                        "type": "minecraft:mul",
+                        "argument1": 10.0,
+                        "argument2": {
+                          "type": "minecraft:add",
+                          "argument1": "bons_space_program:mars/s7_bridge_patch",
+                          "argument2": -0.3
+                        }
+                      }
+                    }
+                  },
+                  "argument2": {
+                    "type": "minecraft:min",
+                    "argument1": {
+                      "type": "minecraft:mul",
+                      "argument1": {
+                        "type": "minecraft:spline",
+                        "spline": {
+                          "coordinate": "bons_space_program:mars/hol_y",
+                          "points": [
+                            {
+                              "location": -96.0,
+                              "value": -1.0,
+                              "derivative": 0.0
+                            },
+                            {
+                              "location": -88.0,
+                              "value": 1.0,
+                              "derivative": 0.0
+                            },
+                            {
+                              "location": -80.0,
+                              "value": -1.0,
+                              "derivative": 0.0
+                            }
+                          ]
+                        }
+                      },
+                      "argument2": {
+                        "type": "minecraft:add",
+                        "argument1": 1.0,
+                        "argument2": {
+                          "type": "minecraft:mul",
+                          "argument1": 2.0,
+                          "argument2": {
+                            "type": "minecraft:square",
+                            "argument": {
+                              "type": "minecraft:mul",
+                              "argument1": 45.0,
+                              "argument2": "bons_space_program:mars/s7_rift_path"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "argument2": {
+                      "type": "minecraft:mul",
+                      "argument1": 10.0,
+                      "argument2": {
+                        "type": "minecraft:add",
+                        "argument1": "bons_space_program:mars/s7_bridge_patch",
+                        "argument2": -0.4
+                      }
+                    }
+                  }
+                },
+                "argument2": {
+                  "type": "minecraft:min",
+                  "argument1": {
+                    "type": "minecraft:mul",
+                    "argument1": {
+                      "type": "minecraft:spline",
+                      "spline": {
+                        "coordinate": "bons_space_program:mars/hol_y",
+                        "points": [
+                          {
+                            "location": -48.0,
+                            "value": -1.0,
+                            "derivative": 0.0
+                          },
+                          {
+                            "location": -40.0,
+                            "value": 1.0,
+                            "derivative": 0.0
+                          },
+                          {
+                            "location": -32.0,
+                            "value": -1.0,
+                            "derivative": 0.0
+                          }
+                        ]
+                      }
+                    },
+                    "argument2": {
+                      "type": "minecraft:add",
+                      "argument1": 1.0,
+                      "argument2": {
+                        "type": "minecraft:mul",
+                        "argument1": 2.0,
+                        "argument2": {
+                          "type": "minecraft:square",
+                          "argument": {
+                            "type": "minecraft:mul",
+                            "argument1": 45.0,
+                            "argument2": "bons_space_program:mars/s7_rift_path"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "argument2": {
+                    "type": "minecraft:mul",
+                    "argument1": 10.0,
+                    "argument2": {
+                      "type": "minecraft:add",
+                      "argument1": "bons_space_program:mars/s7_bridge_patch",
+                      "argument2": -0.5
+                    }
+                  }
+                }
+              },
+              "argument2": {
+                "type": "minecraft:add",
+                "argument1": {
+                  "type": "minecraft:add",
+                  "argument1": {
+                    "type": "minecraft:mul",
+                    "argument1": 2.5,
+                    "argument2": {
+                      "type": "minecraft:add",
+                      "argument1": {
+                        "type": "minecraft:add",
+                        "argument1": {
+                          "type": "minecraft:square",
+                          "argument": {
+                            "type": "minecraft:mul",
+                            "argument1": 18.0,
+                            "argument2": "bons_space_program:mars/s7_descent_path"
+                          }
+                        },
+                        "argument2": {
+                          "type": "minecraft:square",
+                          "argument": {
+                            "type": "minecraft:mul",
+                            "argument1": 0.14285714285714285,
+                            "argument2": {
+                              "type": "minecraft:add",
+                              "argument1": "bons_space_program:mars/hol_y",
+                              "argument2": {
+                                "type": "minecraft:mul",
+                                "argument1": -1.0,
+                                "argument2": "bons_space_program:mars/s7_descent_elev"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "argument2": -1.0
+                    }
+                  },
+                  "argument2": {
+                    "type": "minecraft:spline",
+                    "spline": {
+                      "coordinate": "bons_space_program:mars/hol_below",
+                      "points": [
+                        {
+                          "location": -400.0,
+                          "value": 8.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": 12.0,
+                          "value": 8.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": 20.0,
+                          "value": 0.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": 900.0,
+                          "value": 0.0,
+                          "derivative": 0.0
+                        }
+                      ]
+                    }
+                  }
+                },
+                "argument2": "bons_space_program:mars/hol_rough_once"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "argument2": "bons_space_program:s7/ho6_cavity"
+}

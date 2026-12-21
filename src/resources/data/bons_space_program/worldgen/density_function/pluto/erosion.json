@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:shifted_noise",
+    "noise": "bons_planet_worlds:pluto/erosion",
+    "xz_scale": 0.25,
+    "y_scale": 0.0,
+    "shift_x": "bons_space_program:pluto/shift_x",
+    "shift_y": 0.0,
+    "shift_z": "bons_space_program:pluto/shift_z"
+  }
+}

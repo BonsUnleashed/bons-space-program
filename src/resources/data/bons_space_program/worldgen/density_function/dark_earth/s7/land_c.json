@@ -1,0 +1,217 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:spline",
+    "spline": {
+      "coordinate": "bons_space_program:dark_earth/continents",
+      "points": [
+        {
+          "location": -1.0,
+          "value": 26.0,
+          "derivative": 17.777778
+        },
+        {
+          "location": -0.55,
+          "value": 34.0,
+          "derivative": 25.806452
+        },
+        {
+          "location": -0.38,
+          "value": 42.0,
+          "derivative": 60.0
+        },
+        {
+          "location": -0.3,
+          "value": 49.0,
+          "derivative": 108.0
+        },
+        {
+          "location": -0.255,
+          "value": 55.5,
+          "derivative": 106.25
+        },
+        {
+          "location": -0.22,
+          "value": {
+            "coordinate": "bons_space_program:dark_earth/s7/islet_field",
+            "points": [
+              {
+                "location": -400.0,
+                "value": -342.5,
+                "derivative": 1.0
+              },
+              {
+                "location": 400.0,
+                "value": 457.5,
+                "derivative": 1.0
+              }
+            ]
+          },
+          "derivative": 47.826087
+        },
+        {
+          "location": -0.14,
+          "value": {
+            "coordinate": "bons_space_program:dark_earth/s7/islet_field",
+            "points": [
+              {
+                "location": -400.0,
+                "value": -339.0,
+                "derivative": 1.0
+              },
+              {
+                "location": 400.0,
+                "value": 461.0,
+                "derivative": 1.0
+              }
+            ]
+          },
+          "derivative": 43.636364
+        },
+        {
+          "location": -0.11,
+          "value": 62.3,
+          "derivative": 50.0
+        },
+        {
+          "location": -0.09,
+          "value": 63.5,
+          "derivative": 46.25
+        },
+        {
+          "location": -0.03,
+          "value": {
+            "coordinate": "bons_space_program:dark_earth/s7/hill_field",
+            "points": [
+              {
+                "location": -400.0,
+                "value": -334.0,
+                "derivative": 1.0
+              },
+              {
+                "location": 400.0,
+                "value": 466.0,
+                "derivative": 1.0
+              }
+            ]
+          },
+          "derivative": 34.210526
+        },
+        {
+          "location": 0.1,
+          "value": {
+            "coordinate": "bons_space_program:dark_earth/s7/hill_field",
+            "points": [
+              {
+                "location": -400.0,
+                "value": -330.0,
+                "derivative": 1.0
+              },
+              {
+                "location": 400.0,
+                "value": 470.0,
+                "derivative": 1.0
+              }
+            ]
+          },
+          "derivative": 36.363636
+        },
+        {
+          "location": 0.3,
+          "value": {
+            "coordinate": "bons_space_program:dark_earth/s7/hill_field",
+            "points": [
+              {
+                "location": -400.0,
+                "value": -322.0,
+                "derivative": 1.0
+              },
+              {
+                "location": 400.0,
+                "value": 478.0,
+                "derivative": 1.0
+              }
+            ]
+          },
+          "derivative": 62.857143
+        },
+        {
+          "location": 0.45,
+          "value": {
+            "coordinate": "bons_space_program:dark_earth/s7/hill_field",
+            "points": [
+              {
+                "location": -400.0,
+                "value": -308.0,
+                "derivative": 1.0
+              },
+              {
+                "location": 400.0,
+                "value": 492.0,
+                "derivative": 1.0
+              }
+            ]
+          },
+          "derivative": 160.0
+        },
+        {
+          "location": 0.55,
+          "value": {
+            "coordinate": "bons_space_program:dark_earth/s7/shard_field",
+            "points": [
+              {
+                "location": -400.0,
+                "value": -282.0,
+                "derivative": 1.0
+              },
+              {
+                "location": 400.0,
+                "value": 518.0,
+                "derivative": 1.0
+              }
+            ]
+          },
+          "derivative": 212.0
+        },
+        {
+          "location": 0.7,
+          "value": {
+            "coordinate": "bons_space_program:dark_earth/s7/high_field",
+            "points": [
+              {
+                "location": -400.0,
+                "value": -255.0,
+                "derivative": 1.0
+              },
+              {
+                "location": 400.0,
+                "value": 545.0,
+                "derivative": 1.0
+              }
+            ]
+          },
+          "derivative": 93.333333
+        },
+        {
+          "location": 1.0,
+          "value": {
+            "coordinate": "bons_space_program:dark_earth/s7/high_field",
+            "points": [
+              {
+                "location": -400.0,
+                "value": -240.0,
+                "derivative": 1.0
+              },
+              {
+                "location": 400.0,
+                "value": 560.0,
+                "derivative": 1.0
+              }
+            ]
+          },
+          "derivative": 50.0
+        }
+      ]
+    }
+  }
+}

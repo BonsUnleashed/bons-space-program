@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:clamp",
+    "input": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:mul",
+        "argument1": 6.666666666666666,
+        "argument2": {
+          "type": "minecraft:mul",
+          "argument1": 1.0,
+          "argument2": "bons_space_program:j1900/continents"
+        }
+      },
+      "argument2": -1.9999999999999998
+    },
+    "min": 0.0,
+    "max": 1.0
+  }
+}

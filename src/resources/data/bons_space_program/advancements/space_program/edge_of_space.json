@@ -1,0 +1,79 @@
+{
+  "display": {
+    "icon": {
+      "item": "ad_astra:space_helmet"
+    },
+    "title": {
+      "translate": "advancements.bons_space_program.edge_of_space.title"
+    },
+    "description": {
+      "translate": "advancements.bons_space_program.edge_of_space.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "y_990": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "dimension": "minecraft:overworld",
+                "position": {
+                  "y": {
+                    "min": 990.0
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "left_earth": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "from": "minecraft:overworld",
+        "to": "cosmos:solar_system"
+      }
+    },
+    "rocket_y_590": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "dimension": "minecraft:overworld",
+                "position": {
+                  "y": {
+                    "min": 590.0
+                  }
+                }
+              },
+              "vehicle": {
+                "type": "#bons_space_program:ad_astra_rockets"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "y_990",
+      "left_earth",
+      "rocket_y_590"
+    ]
+  ],
+  "parent": "bons_space_program:space_program/liftoff"
+}

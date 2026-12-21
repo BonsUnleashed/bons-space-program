@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "item": "ad_astra:cryo_fuel_bucket"
+    },
+    "title": {
+      "translate": "advancements.bons_space_program.cryo_fuel.title"
+    },
+    "description": {
+      "translate": "advancements.bons_space_program.cryo_fuel.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "cryo_bucket": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ad_astra:cryo_fuel_bucket"
+            ]
+          }
+        ]
+      }
+    },
+    "cryo_launch": {
+      "trigger": "bons_space_program:rocket_launch",
+      "conditions": {
+        "efficient_fuel": "true"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "cryo_bucket",
+      "cryo_launch"
+    ]
+  ],
+  "parent": "bons_space_program:space_program/root"
+}

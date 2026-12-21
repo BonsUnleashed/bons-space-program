@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": "cosmos:earth_moon_land",
+  "features": [
+    "bons_space_program:moon_ice_lens",
+    "bons_space_program:moon_permafrost_layer"
+  ],
+  "step": "underground_ores"
+}

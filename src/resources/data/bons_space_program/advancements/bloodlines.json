@@ -1,0 +1,40 @@
+{
+  "advancements": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "biomancy"
+        }
+      ],
+      "advancement": {
+        "display": {
+          "icon": {
+            "item": "bons_space_program:carapace_serum"
+          },
+          "title": "A New Bloodline",
+          "description": "Brew a Carapace Strain Serum.",
+          "frame": "task",
+          "show_toast": true,
+          "announce_to_chat": false,
+          "hidden": false
+        },
+        "criteria": {
+          "obtain": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "bons_space_program:carapace_serum"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "parent": "bons_space_program:living_culture"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"type":"create:mixing","ingredients":[{"item":"bons_space_program:pearl_roe"},{"item":"bons_space_program:ancestral_medium"},{"item":"minecraft:dried_kelp"}],"results":[{"item":"bons_space_program:pearl_caviar","count":2}],"conditions":[{"type":"forge:mod_loaded","modid":"create"}]}

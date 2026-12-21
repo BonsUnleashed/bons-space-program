@@ -1,0 +1,60 @@
+{
+    "name": "Neptune",
+    "icon": "bons_space_program:spindrift_spawn_egg",
+    "category": "bons_space_program:wildlife",
+    "sortnum": 16,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Three native animals float over the decks of Neptune: a swarm, the herd that feeds on it, and the hunter of the herd."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bons_space_program:spindrift_spawn_egg",
+            "title": "Spindrift",
+            "link_recipe": false,
+            "text": "Not one animal but a swarm of glowing motes, afloat in the open air over the decks. It scatters from anything that moves fast within 6 blocks. Larger animals feed on it and do it no harm."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Tame$(), it is a support: an empty hand gives you Resistance for 30 seconds.$(br2)$(l)Taming$(): Aetheric Culture, 3 hearts. Sneak to come close.$(br2)$(l)Leaves$(): Aetheric Aroma Culture. To a hunter, rarely an Aetheric Meteor Sample."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Kept",
+            "text": "Fed, once a day it leaves Glowstone Dust, after time aloft.$(br2)See $(l)Keeping Companions$()."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bons_space_program:haze_comb_spawn_egg",
+            "title": "Haze Comb",
+            "link_recipe": false,
+            "text": "A frosted living balloon. Herds drift over the decks and feed on Spindrift. When a Glass Harrier comes within 20 blocks, the herd bunches together."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Tame$(), it is a floating carrier with 9 slots: an empty hand opens it.$(br2)$(l)Taming$(): Pelagic Culture, 5 hearts. Sneak to come close.$(br2)$(l)Leaves$(): Pelagic Pearl Roe. To a hunter, rarely a Pelagic Meteor Sample."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Kept",
+            "text": "Fed, once a day it leaves Haze Jelly, after half a minute aloft or in the rain.$(br2)See $(l)Keeping Companions$()."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bons_space_program:glass_harrier_spawn_egg",
+            "title": "Glass Harrier",
+            "link_recipe": false,
+            "text": "A hovering shard of living membrane. It hunts wild Haze Combs with darts."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Tame$(), it is a marksman: what its dart hits glows for 5 seconds.$(br2)$(l)Taming$(): Aetheric Culture, 5 hearts.$(br2)$(l)Leaves$(): Aetheric Aroma Culture. To a hunter, rarely an Aetheric Meteor Sample."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Kept",
+            "text": "Fed, once a day it leaves two Shed Glass, after time on the wing or a hunt.$(br2)See $(l)Keeping Companions$()."
+        }
+    ]
+}

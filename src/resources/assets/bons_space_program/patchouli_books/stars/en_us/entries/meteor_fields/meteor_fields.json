@@ -1,0 +1,19 @@
+{
+    "name": "Meteor Fields",
+    "icon": "bons_space_program:cinder_nodule",
+    "category": "bons_space_program:items",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Meteor fields drift between the planets of all four star systems: clusters of floating rock up to two hundred blocks across, a few thousand blocks apart. None lies close to a planet, a star or the point where ships arrive in a system.$(br2)Near a field, the action bar shows its kind and how far away it is."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Each field is built around one kind of rock, like the meteors that fall on Earth: aetheric (calcite and amethyst, with some diamond), cinder (blackstone and magma, with gold and redstone) or pelagic (tuff and ice, with lapis and copper). Iron rocks drift in every field. Their nodules give the same samples as on Earth."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Nothing lives in a meteor field. Ships collide with its rocks as with any ground."
+        }
+    ]
+}

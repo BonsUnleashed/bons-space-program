@@ -1,0 +1,36 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanismgenerators"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "DTD",
+    "PVP"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:ingots/lead"
+    },
+    "D": {
+      "item": "mekanism:pressure_disperser"
+    },
+    "T": {
+      "item": "minecraft:iron_block"
+    },
+    "V": {
+      "item": "mekanismgenerators:turbine_vent"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:nuclear_thruster_block",
+    "count": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "bons_space_program:mars_skylight_pits"
+  ],
+  "features": [
+    "bons_space_program:living/sun_mat"
+  ],
+  "step": "top_layer_modification"
+}

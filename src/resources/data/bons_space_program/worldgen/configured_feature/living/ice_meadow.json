@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:multiface_growth",
+  "config": {
+    "block": "bons_space_program:ice_meadow",
+    "search_range": 20,
+    "can_place_on_floor": false,
+    "can_place_on_wall": false,
+    "can_place_on_ceiling": true,
+    "chance_of_spreading": 0.7,
+    "can_be_placed_on": [
+      "cosmos:highly_compressed_ice",
+      "minecraft:blue_ice",
+      "minecraft:ice",
+      "minecraft:packed_ice",
+      "minecraft:snow_block"
+    ]
+  }
+}

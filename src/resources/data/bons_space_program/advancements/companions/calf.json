@@ -1,0 +1,42 @@
+{
+  "parent": "bons_space_program:companions/trust",
+  "display": {
+    "icon": {
+      "item": "bons_space_program:cradleback_spawn_egg"
+    },
+    "title": {
+      "translate": "advancements.bons_space_program.companions.calf.title"
+    },
+    "description": {
+      "translate": "advancements.bons_space_program.companions.calf.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "bred": {
+      "trigger": "minecraft:bred_animals",
+      "conditions": {
+        "child": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "#bons_space_program:companions/menagerie"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "bred"
+    ]
+  ],
+  "rewards": {
+    "experience": 50
+  }
+}

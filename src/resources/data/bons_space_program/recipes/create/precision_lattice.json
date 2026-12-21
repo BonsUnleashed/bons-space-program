@@ -1,0 +1,1 @@
+{"type":"create:pressing","ingredients":[{"item":"create:precision_mechanism"}],"results":[{"item":"bons_space_program:precision_lattice","count":4}],"conditions":[{"type":"forge:mod_loaded","modid":"create"}]}

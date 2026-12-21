@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#bons_space_program:third_kind/mars_knuckleback",
+  "spawners": [
+    {
+      "type": "bons_space_program:knuckleback",
+      "weight": 8,
+      "minCount": 3,
+      "maxCount": 6
+    }
+  ]
+}

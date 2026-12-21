@@ -1,0 +1,7 @@
+{
+  "asset_id": "bons_space_program:vent_chitin",
+  "description": {
+    "translate": "trim_pattern.bons_space_program.vent_chitin"
+  },
+  "template_item": "bons_space_program:vent_chitin_armor_trim_smithing_template"
+}

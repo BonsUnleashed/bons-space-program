@@ -1,0 +1,21 @@
+{
+  "name": "J-1407b",
+  "icon": "minecraft:pink_wool",
+  "category": "bons_space_program:items",
+  "sortnum": 32,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Above the boron and argon decks lies a broad fluorine pavement. Long straight rifts cut it in three directions, and wide gulfs interrupt it. Latitude bands change the deck's height and colour; other gases streak its surface."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The pavement is about five blocks thick, with rifts roughly 8 to 20 blocks wide and kilometres long. Ring ice sits in shallow dents: packed-ice lenses with blue cores and ice boulders on top. Through a rift you can see the lower deck or the core."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Below the rifts",
+      "text": "Look below the fluorine pavement for boron. A powered $(l:gas_scoop/gas_scoop)Gas Scoop$(/l) collects it up to three blocks ahead. Mix 25 mB with an iron ingot in a heated Create basin for steel."
+    }
+  ]
+}

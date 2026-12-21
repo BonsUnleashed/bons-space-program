@@ -1,0 +1,9 @@
+{
+  "dimension": "cosmos:b_1400_centauri",
+  "oxygen": true,
+  "temperature": 15,
+  "gravity": 9.807,
+  "solar_power": 32,
+  "solar_system": "cosmos:b_1400_centauri",
+  "tier": 4
+}

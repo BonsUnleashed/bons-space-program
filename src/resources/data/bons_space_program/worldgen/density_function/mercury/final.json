@@ -1,0 +1,116 @@
+{
+  "type": "minecraft:interpolated",
+  "argument": {
+    "type": "minecraft:min",
+    "argument1": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:mul",
+          "argument1": 0.041666666666666664,
+          "argument2": "bons_space_program:mercury/height"
+        },
+        "argument2": {
+          "type": "minecraft:y_clamped_gradient",
+          "from_y": -64,
+          "to_y": 320,
+          "from_value": 2.6666666666666665,
+          "to_value": -13.333333333333334
+        }
+      },
+      "argument2": {
+        "type": "minecraft:mul",
+        "argument1": {
+          "type": "minecraft:add",
+          "argument1": 0.09,
+          "argument2": {
+            "type": "minecraft:mul",
+            "argument1": 0.3,
+            "argument2": {
+              "type": "minecraft:cache_2d",
+              "argument": {
+                "type": "minecraft:mul",
+                "argument1": {
+                  "type": "minecraft:spline",
+                  "spline": {
+                    "coordinate": {
+                      "type": "minecraft:add",
+                      "argument1": {
+                        "type": "bons_space_program:lineaments",
+                        "seed_noise": "bons_space_program:landform_seed",
+                        "salt": 7101,
+                        "cell": 2600.0,
+                        "density": 0.55,
+                        "length_min": 3000.0,
+                        "length_max": 6000.0,
+                        "azimuth": 15.0,
+                        "spread": 50.0,
+                        "curvature": 0.0004,
+                        "reach": 1100.0,
+                        "output": "signed"
+                      },
+                      "argument2": {
+                        "type": "minecraft:mul",
+                        "argument1": 18.0,
+                        "argument2": {
+                          "type": "minecraft:noise",
+                          "noise": "bons_space_program:s7/mercury_scarp_lobes",
+                          "xz_scale": 1.0,
+                          "y_scale": 0.0
+                        }
+                      }
+                    },
+                    "points": [
+                      {
+                        "location": -16.0,
+                        "value": 0.0,
+                        "derivative": 0.0
+                      },
+                      {
+                        "location": -6.0,
+                        "value": 1.0,
+                        "derivative": 0.0
+                      },
+                      {
+                        "location": 6.0,
+                        "value": 1.0,
+                        "derivative": 0.0
+                      },
+                      {
+                        "location": 16.0,
+                        "value": 0.0,
+                        "derivative": 0.0
+                      }
+                    ]
+                  }
+                },
+                "argument2": {
+                  "type": "bons_space_program:lineaments",
+                  "seed_noise": "bons_space_program:landform_seed",
+                  "salt": 7101,
+                  "cell": 2600.0,
+                  "density": 0.55,
+                  "length_min": 3000.0,
+                  "length_max": 6000.0,
+                  "azimuth": 15.0,
+                  "spread": 50.0,
+                  "curvature": 0.0004,
+                  "reach": 1100.0,
+                  "output": "taper"
+                }
+              }
+            }
+          }
+        },
+        "argument2": {
+          "type": "minecraft:noise",
+          "noise": "bons_planet_worlds:mercury/detail",
+          "xz_scale": 1.0,
+          "y_scale": 1.0
+        }
+      }
+    },
+    "argument2": "bons_space_program:mercury/s7a6/pit_carve"
+  }
+}

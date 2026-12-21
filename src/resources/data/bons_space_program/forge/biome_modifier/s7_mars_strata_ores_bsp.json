@@ -1,0 +1,18 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "cosmos:martianlands",
+    "bons_space_program:martian_lowlands",
+    "bons_space_program:mars_skylight_pits",
+    "bons_space_program:mars_lava_tubes",
+    "bons_space_program:mars_aeronos_cathedral",
+    "bons_space_program:mars_rift_chasms",
+    "bons_space_program:mars_brine_sea",
+    "bons_space_program:mars_vent_gardens"
+  ],
+  "features": [
+    "bons_space_program:ore/s7_strata/mars_ice_shard_ore",
+    "bons_space_program:ore/s7_strata/mars_ostrum_ore"
+  ],
+  "step": "underground_ores"
+}

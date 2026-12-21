@@ -1,0 +1,32 @@
+{
+  "type": "bons_space_program:colony",
+  "config": {
+    "state": {
+      "Name": "bons_space_program:hive_mass"
+    },
+    "size": 24,
+    "blobs": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 1,
+        "max_inclusive": 3
+      }
+    },
+    "spread": 3,
+    "vertical_spread": 1,
+    "strand": {
+      "Name": "bons_space_program:cathedral_tendril"
+    },
+    "strand_tip": {
+      "Name": "bons_space_program:tendril_bulb"
+    },
+    "strand_chance": 0.2,
+    "strand_length": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 3,
+        "max_inclusive": 12
+      }
+    }
+  }
+}

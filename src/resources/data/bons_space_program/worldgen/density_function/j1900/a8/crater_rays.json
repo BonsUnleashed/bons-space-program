@@ -1,0 +1,34 @@
+{
+  "type": "bons_space_program:crater_field",
+  "seed_noise": "bons_space_program:landform_seed",
+  "salt": 5601,
+  "output": "rays",
+  "jitter": 1.0,
+  "search": 1,
+  "cell": 640.0,
+  "density": 0.5,
+  "radius_min": 60.0,
+  "radius_max": 190.0,
+  "size_exponent": 1.8,
+  "profile": {
+    "depth": 0.4,
+    "depth_exp": 0.3,
+    "rim": 0.09,
+    "rim_exp": 0.45,
+    "complex_at": 30.0,
+    "floor": 0.55,
+    "terraces": 3,
+    "terrace_mix": 0.4,
+    "peak": 0.45,
+    "peak_width": 0.12,
+    "ejecta_power": 3.0,
+    "reach": 3.0
+  },
+  "rays": {
+    "fraction": 0.4,
+    "count_min": 9,
+    "count_max": 15,
+    "length": 5.0,
+    "sharpness": 6.0
+  }
+}

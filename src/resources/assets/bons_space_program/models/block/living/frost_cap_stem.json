@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "bons_space_program:block/living/frost_cap_stem_end",
+    "side": "bons_space_program:block/living/frost_cap_stem_side"
+  }
+}

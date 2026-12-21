@@ -1,0 +1,177 @@
+{
+  "type": "minecraft:mul",
+  "argument1": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "bons_space_program:crater_field",
+          "seed_noise": "bons_space_program:landform_seed",
+          "salt": 5308,
+          "output": "height",
+          "cell": 1100.0,
+          "density": 0.6,
+          "radius_min": 80.0,
+          "radius_max": 240.0,
+          "size_exponent": 1.6,
+          "profile": {
+            "depth": 0.4,
+            "depth_exp": 0.45,
+            "floor": 0.5,
+            "terraces": 3,
+            "terrace_mix": 0.4,
+            "peak": 0.4,
+            "peak_width": 0.12,
+            "reach": 3.0
+          },
+          "rays": {
+            "fraction": 0.35,
+            "count_min": 9,
+            "count_max": 15,
+            "length": 8.0,
+            "sharpness": 5.0
+          }
+        },
+        "argument2": {
+          "type": "bons_space_program:crater_field",
+          "seed_noise": "bons_space_program:landform_seed",
+          "salt": 5309,
+          "output": "height",
+          "cell": 200.0,
+          "density": 0.7,
+          "radius_min": 14.0,
+          "radius_max": 70.0,
+          "size_exponent": 1.9,
+          "mask": {
+            "type": "minecraft:clamp",
+            "input": {
+              "type": "minecraft:mul",
+              "argument1": 2.5,
+              "argument2": {
+                "type": "minecraft:add",
+                "argument1": 0.15,
+                "argument2": {
+                  "type": "minecraft:noise",
+                  "noise": "bons_planet_worlds:mercury/mask",
+                  "xz_scale": 0.5,
+                  "y_scale": 0.0
+                }
+              }
+            },
+            "min": 0.0,
+            "max": 1.0
+          }
+        }
+      },
+      "argument2": {
+        "type": "bons_space_program:crater_field",
+        "seed_noise": "bons_space_program:landform_seed",
+        "salt": 5310,
+        "output": "height",
+        "cell": 60.0,
+        "density": 0.65,
+        "radius_min": 4.0,
+        "radius_max": 14.0,
+        "size_exponent": 2.2,
+        "mask": {
+          "type": "minecraft:clamp",
+          "input": {
+            "type": "minecraft:mul",
+            "argument1": 2.5,
+            "argument2": {
+              "type": "minecraft:add",
+              "argument1": 0.15,
+              "argument2": {
+                "type": "minecraft:noise",
+                "noise": "bons_planet_worlds:mercury/mask",
+                "xz_scale": 0.5,
+                "y_scale": 0.0
+              }
+            }
+          },
+          "min": 0.0,
+          "max": 1.0
+        }
+      }
+    },
+    "argument2": {
+      "type": "bons_space_program:crater_field",
+      "seed_noise": "bons_space_program:landform_seed",
+      "salt": 5313,
+      "output": "height",
+      "cell": 95.0,
+      "density": 0.9,
+      "radius_min": 24.0,
+      "radius_max": 44.0,
+      "size_exponent": 1.0,
+      "profile": {
+        "depth": 0.75,
+        "depth_exp": 0.5
+      },
+      "mask": {
+        "type": "minecraft:mul",
+        "argument1": {
+          "type": "minecraft:clamp",
+          "input": {
+            "type": "minecraft:mul",
+            "argument1": 2.5,
+            "argument2": {
+              "type": "minecraft:add",
+              "argument1": 0.15,
+              "argument2": {
+                "type": "minecraft:noise",
+                "noise": "bons_planet_worlds:mercury/mask",
+                "xz_scale": 0.5,
+                "y_scale": 0.0
+              }
+            }
+          },
+          "min": 0.0,
+          "max": 1.0
+        },
+        "argument2": {
+          "type": "minecraft:mul",
+          "argument1": {
+            "type": "minecraft:clamp",
+            "input": {
+              "type": "minecraft:add",
+              "argument1": {
+                "type": "minecraft:mul",
+                "argument1": 24.99999999999998,
+                "argument2": "bons_space_program:mercury/s7a6/continents_raw"
+              },
+              "argument2": 11.499999999999991
+            },
+            "min": 0.0,
+            "max": 1.0
+          },
+          "argument2": {
+            "type": "minecraft:clamp",
+            "input": {
+              "type": "minecraft:add",
+              "argument1": {
+                "type": "minecraft:mul",
+                "argument1": -24.999999999999996,
+                "argument2": "bons_space_program:mercury/s7a6/continents_raw"
+              },
+              "argument2": -2.5
+            },
+            "min": 0.0,
+            "max": 1.0
+          }
+        }
+      }
+    }
+  },
+  "argument2": {
+    "type": "minecraft:add",
+    "argument1": 1.0,
+    "argument2": {
+      "type": "minecraft:mul",
+      "argument1": -0.75,
+      "argument2": "bons_space_program:mercury/s7a6/inside"
+    }
+  }
+}

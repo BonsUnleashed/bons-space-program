@@ -1,0 +1,25 @@
+{
+  "type": "create:compacting",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "ingredients": [
+    {
+      "fluidTag": "forge:nitrogen",
+      "amount": 250
+    },
+    {
+      "fluid": "minecraft:water",
+      "amount": 1000,
+      "nbt": {}
+    }
+  ],
+  "results": [
+    {
+      "item": "minecraft:blue_ice"
+    }
+  ]
+}

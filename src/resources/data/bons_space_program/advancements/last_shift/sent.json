@@ -1,0 +1,12 @@
+{
+  "criteria": {
+    "dispatch": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "loot": [
+      "bons_space_program:rewards/last_shift/sent"
+    ]
+  }
+}

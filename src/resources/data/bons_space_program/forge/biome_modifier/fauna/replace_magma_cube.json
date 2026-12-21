@@ -1,0 +1,1 @@
+{"type":"bons_space_program:set_spawns","biomes":["ad_astra:mercury_deltas"],"spawners":[{"type":"bons_space_program:cinder_bouncer","weight":100,"minCount":1,"maxCount":3}]}

@@ -1,0 +1,269 @@
+{
+  "display": {
+    "icon": {
+      "item": "ad_astra:white_flag"
+    },
+    "title": {
+      "translate": "advancements.bons_space_program.flags.title"
+    },
+    "description": {
+      "translate": "advancements.bons_space_program.flags.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "flag_earth_moon": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "dimension": "cosmos:earth_moon",
+              "block": {
+                "tag": "ad_astra:flags"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "flag_marslands": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "dimension": "cosmos:marslands",
+              "block": {
+                "tag": "ad_astra:flags"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "flag_venuslands": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "dimension": "cosmos:venuslands",
+              "block": {
+                "tag": "ad_astra:flags"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "flag_mercury_wasteland": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "dimension": "cosmos:mercury_wasteland",
+              "block": {
+                "tag": "ad_astra:flags"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "flag_europa_lands": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "dimension": "cosmos:europa_lands",
+              "block": {
+                "tag": "ad_astra:flags"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "flag_jupiterlands": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "dimension": "cosmos:jupiterlands",
+              "block": {
+                "tag": "ad_astra:flags"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "flag_saturn_lands": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "dimension": "cosmos:saturn_lands",
+              "block": {
+                "tag": "ad_astra:flags"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "flag_uranus_lands": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "dimension": "cosmos:uranus_lands",
+              "block": {
+                "tag": "ad_astra:flags"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "flag_neptune_lands": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "dimension": "cosmos:neptune_lands",
+              "block": {
+                "tag": "ad_astra:flags"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "flag_plutowastelands": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "dimension": "cosmos:plutowastelands",
+              "block": {
+                "tag": "ad_astra:flags"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "flag_glacio_lands": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "dimension": "cosmos:glacio_lands",
+              "block": {
+                "tag": "ad_astra:flags"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "flag_j_1900": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "dimension": "cosmos:j_1900",
+              "block": {
+                "tag": "ad_astra:flags"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "flag_j_1407blands": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "dimension": "cosmos:j_1407blands",
+              "block": {
+                "tag": "ad_astra:flags"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "flag_earth_moon"
+    ],
+    [
+      "flag_marslands"
+    ],
+    [
+      "flag_venuslands"
+    ],
+    [
+      "flag_mercury_wasteland"
+    ],
+    [
+      "flag_europa_lands"
+    ],
+    [
+      "flag_jupiterlands"
+    ],
+    [
+      "flag_saturn_lands"
+    ],
+    [
+      "flag_uranus_lands"
+    ],
+    [
+      "flag_neptune_lands"
+    ],
+    [
+      "flag_plutowastelands"
+    ],
+    [
+      "flag_glacio_lands"
+    ],
+    [
+      "flag_j_1900"
+    ],
+    [
+      "flag_j_1407blands"
+    ]
+  ],
+  "parent": "bons_space_program:space_program/first_flight"
+}

@@ -1,0 +1,62 @@
+{
+  "parent": "bons_space_program:space_program/root",
+  "display": {
+    "icon": {
+      "item": "minecraft:painting"
+    },
+    "title": {
+      "text": "The Other Side of the Disc"
+    },
+    "description": {
+      "text": "Read three bearings on Dark Earth. Use /spaceprogram survey to see your notes."
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ring": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bons_space_program:s9_dark_earth_herdstone_ring"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "wood": {
+      "trigger": "minecraft:impossible"
+    },
+    "reflection": {
+      "trigger": "minecraft:impossible"
+    },
+    "watcher": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "ring",
+      "wood"
+    ],
+    [
+      "reflection"
+    ],
+    [
+      "watcher"
+    ]
+  ],
+  "rewards": {
+    "loot": [
+      "bons_space_program:rewards/disc_panorama"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cosmos:ashed_lands",
+      "required": false
+    },
+    {
+      "id": "cosmos:scorching_lands",
+      "required": false
+    }
+  ]
+}

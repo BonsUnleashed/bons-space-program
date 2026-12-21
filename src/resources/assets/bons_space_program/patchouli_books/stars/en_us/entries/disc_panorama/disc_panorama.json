@@ -1,0 +1,15 @@
+{
+  "name": "The Other Side of the Disc",
+  "icon": "minecraft:painting",
+  "category": "bons_space_program:items",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "At Far Shore the first survey ended with half a drawing. Finish it with a spyglass and the direction on your debug screen. No shader is required.$(br2)Face south in the Mirror Fens. Angle the spyglass a little below the horizon to trace the reflection."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Step into a Herdstone Ring, or face east with the spyglass in the Lantern Wood. In the northern Shardback highlands turn north and raise the glass toward the Watcher. The order is yours.$(br2)Check $(l)/spaceprogram survey$() and leave four by two blocks of wall free for the panorama."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "advancements": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "biomancy"
+        }
+      ],
+      "advancement": {
+        "display": {
+          "icon": {
+            "item": "bons_space_program:bellback_serum"
+          },
+          "title": "Into the Blue",
+          "description": "Forge the Bellback Genesis Serum.",
+          "frame": "task",
+          "show_toast": true,
+          "announce_to_chat": false,
+          "hidden": false
+        },
+        "criteria": {
+          "obtain": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+              "items": [
+                {
+                  "items": [
+                    "bons_space_program:bellback_serum"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "parent": "bons_space_program:helix_archive"
+      }
+    }
+  ]
+}

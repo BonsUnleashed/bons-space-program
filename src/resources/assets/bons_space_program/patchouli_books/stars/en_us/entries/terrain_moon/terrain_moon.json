@@ -1,0 +1,16 @@
+{
+    "name": "The Moon",
+    "icon": "minecraft:smooth_basalt",
+    "category": "bons_space_program:items",
+    "sortnum": 20,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Five dark basalt seas lie among cratered highlands. Their floors carry ghost rings, wrinkle ridges and winding rilles; pits open into lava tubes. Beyond the ring mountains are craters of many sizes, dust and boulder fields. The surface has no wildlife or plants."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "The seas are 1,200 to 2,500 blocks across. Their centres, as x, z:$(br2)(700, -500); (-3200, 1800); (2600, 3400); (-1800, -3600); (4800, -1200).$(br2)The origin lies inside the first sea, near its mountain ring."
+        }
+    ]
+}

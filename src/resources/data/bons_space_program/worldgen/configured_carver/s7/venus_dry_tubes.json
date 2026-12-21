@@ -1,0 +1,52 @@
+{
+  "type": "minecraft:cave",
+  "config": {
+    "probability": 0.03,
+    "y": {
+      "type": "minecraft:uniform",
+      "min_inclusive": {
+        "absolute": 95
+      },
+      "max_inclusive": {
+        "absolute": 120
+      }
+    },
+    "yScale": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 0.1,
+        "max_exclusive": 0.5
+      }
+    },
+    "lava_level": {
+      "above_bottom": -2032
+    },
+    "replaceable": "#bons_space_program:carvable",
+    "horizontal_radius_multiplier": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 2.2,
+        "max_exclusive": 3.4
+      }
+    },
+    "vertical_radius_multiplier": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 0.5,
+        "max_exclusive": 0.8
+      }
+    },
+    "floor_level": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": -0.9,
+        "max_exclusive": -0.6
+      }
+    },
+    "debug_settings": {
+      "air_state": {
+        "Name": "minecraft:air"
+      }
+    }
+  }
+}

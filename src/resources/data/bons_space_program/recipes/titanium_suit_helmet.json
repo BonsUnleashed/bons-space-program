@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "PUP"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/titanium"
+    },
+    "U": {
+      "item": "cosmos:steel_suit_helmet"
+    }
+  },
+  "result": {
+    "item": "cosmos:titanium_suit_helmet",
+    "count": 1
+  }
+}

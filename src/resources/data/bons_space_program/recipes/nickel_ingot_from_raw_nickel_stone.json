@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "cosmos:raw_nickel_stone"
+  },
+  "result": "cosmos:nickle_ingot",
+  "experience": 0.7,
+  "cookingtime": 100
+}

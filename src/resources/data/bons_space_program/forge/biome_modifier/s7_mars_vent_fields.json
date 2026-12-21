@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": "bons_space_program:mars_vent_gardens",
+  "features": [
+    "bons_space_program:s7_mars_vent_chimneys",
+    "bons_space_program:s7_mars_mineral_pools"
+  ],
+  "step": "vegetal_decoration"
+}

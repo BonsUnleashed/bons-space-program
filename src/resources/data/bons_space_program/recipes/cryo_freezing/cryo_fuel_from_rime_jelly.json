@@ -1,0 +1,18 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "ad_astra"
+    }
+  ],
+  "type": "ad_astra:cryo_freezing",
+  "cookingtime": 100,
+  "energy": 40,
+  "ingredient": {
+    "item": "bons_space_program:rime_jelly"
+  },
+  "result": {
+    "fluid": "ad_astra:cryo_fuel",
+    "millibuckets": 100
+  }
+}

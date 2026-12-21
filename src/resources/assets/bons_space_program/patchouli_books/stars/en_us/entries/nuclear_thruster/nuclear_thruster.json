@@ -1,0 +1,23 @@
+{
+  "name": "Nuclear Thruster",
+  "icon": "bons_space_program:nuclear_thruster_block",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Runs on Mekanism steam instead of energy: 300 kN at full signal on 200 mB of steam per tick. Feed it from a fission reactor port set to output coolant, or through a pressurized tube."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Every mB of steam leaves it as 1 mB of water, pushed into pipes or tanks beside it: pipe it back into the reactor and the loop is closed. Water nothing takes is vented as exhaust. Nuclear thrusters side by side share signal and steam, like other thrusters."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mind the reactor: with the thrusters quiet, its steam has nowhere to go and the core heats up. Keep a turbine on the same steam line, or let a logic adapter stop the reactor."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:nuclear_thruster"
+    }
+  ]
+}

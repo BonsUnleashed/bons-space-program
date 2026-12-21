@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:blackstone",
+    "minecraft:basalt",
+    "minecraft:magma_block",
+    "minecraft:smooth_basalt",
+    "minecraft:ochre_froglight",
+    "ad_astra:mars_stone",
+    "cosmos:matian_sand",
+    "ad_astra:conglomerate",
+    "minecraft:tuff"
+  ]
+}

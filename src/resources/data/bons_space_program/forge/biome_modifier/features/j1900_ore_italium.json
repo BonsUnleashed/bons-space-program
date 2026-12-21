@@ -1,0 +1,24 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bons_space_program"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "cosmos"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "brainrotprotocol"
+    }
+  ],
+  "type": "forge:add_features",
+  "biomes": [
+    "cosmos:nickel_wastelands",
+    "cosmos:nickle_yard",
+    "bons_space_program:meteoric_iron_fields"
+  ],
+  "features": "bons_space_program:j1900_ore_italium",
+  "step": "underground_ores"
+}

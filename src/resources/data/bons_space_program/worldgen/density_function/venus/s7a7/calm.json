@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:clamp",
+  "input": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:mul",
+      "argument1": 199.99999999999983,
+      "argument2": "bons_space_program:venus/s7a7/shield_d"
+    },
+    "argument2": -12.79999999999999
+  },
+  "min": 0.0,
+  "max": 1.0
+}

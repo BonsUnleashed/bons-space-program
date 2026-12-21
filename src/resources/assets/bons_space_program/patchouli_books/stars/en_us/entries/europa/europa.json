@@ -1,0 +1,31 @@
+{
+    "name": "Europa's Ocean",
+    "icon": "bons_space_program:glimmerfin_bucket",
+    "category": "bons_space_program:items",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Under Europa's ridged ice lies an ocean, with keels overhead and domed air pockets. Glimmerfin swim in schools: cook them, or catch one in a water bucket. They drop glimmer scales; three scales, an iron nugget and a glass pane make a Glimmer Lantern."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Rime Drifters are drifting jellies with stinging tendrils. Rime jelly makes a slime ball, or cryo fuel in the Ad Astra Cryo Freezer.$(br2)Tidewings glide in open water. Their membrane mends elytra like phantom membrane."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Ventcrawlers live on the sea floor and at the vents. They drop vent chitin (nine make a block), sulphur crust (two with coal make gunpowder) and, rarely, the Vent Chitin armour trim template."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "The Hollow Lurker is a rare ambusher of the deep water. Its fangs make the Lurker Fang Dagger, and its luminous organ with eight glass makes four Luminous Lamps."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:glimmer_lantern"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Paired ridges flank open leads; chaos country holds tilted ice rafts. Rare curtains of ice spray rise above the leads. On the sea floor, vents follow raised ridges: about 23% of a 16 km survey around the origin. The plumes lift nothing."
+        }
+    ]
+}

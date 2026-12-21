@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "cosmos:ashed_lands",
+    "cosmos:scorching_lands",
+    "ad_astra:venus_wastelands"
+  ],
+  "features": [
+    "bons_space_program:living/ash_pitcher"
+  ],
+  "step": "vegetal_decoration"
+}

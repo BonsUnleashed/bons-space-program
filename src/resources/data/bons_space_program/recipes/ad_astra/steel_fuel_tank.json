@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SRS",
+    "STS",
+    "SRS"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:plates/steel"
+    },
+    "R": {
+      "item": "ad_astra:steel_rod"
+    },
+    "T": {
+      "item": "ad_astra:steel_tank"
+    }
+  },
+  "result": {
+    "item": "cosmos:steel_fueltank"
+  }
+}

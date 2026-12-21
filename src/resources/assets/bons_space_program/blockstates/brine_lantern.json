@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "bons_space_program:block/living/brine_lantern",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "bons_space_program:block/living/brine_lantern",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "bons_space_program:block/living/brine_lantern",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "bons_space_program:block/living/brine_lantern",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "bons_space_program:block/living/brine_lantern"
+    },
+    "facing=west": {
+      "model": "bons_space_program:block/living/brine_lantern",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

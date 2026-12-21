@@ -1,0 +1,15 @@
+{
+  "name": "The Last Dive on Europa",
+  "icon": "minecraft:nautilus_shell",
+  "category": "bons_space_program:items",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)One breath later$()$(br2)Below the ice a lost probe is still sending the same few seconds of sound. What was answering it? Swim into the probe wreck, visit a station or drill shaft, and descend to a vent lab. The sites can be visited in any order."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Read the recovered fragments with $(l)/spaceprogram survey$(). After reaching a lab, float within three blocks of a Smoker Vent for five seconds. Keep your feet in the water. Return the recording to a jukebox to hear the ice answer."
+    }
+  ]
+}

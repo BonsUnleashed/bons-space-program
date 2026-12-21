@@ -1,0 +1,58 @@
+{
+  "template": "ad_astra:warped_watch_tower",
+  "from_module": "planetlife",
+  "block_entities": [
+    {
+      "pos": [
+        2,
+        19,
+        3
+      ],
+      "nbt": "{back_text:{filtered_messages:[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"],has_glowing_text:0b,color:\"black\",messages:[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]},Color:\"black\",Text4:\"{\\\"text\\\":\\\"\\\"}\",Text3:\"{\\\"text\\\":\\\"\\\"}\",Text2:\"{\\\"text\\\":\\\"\\\"}\",Text1:\"{\\\"text\\\":\\\"\\\"}\",front_text:{filtered_messages:[\"{\\\"text\\\":\\\"Alarm\\\"}\",\"{\\\"text\\\":\\\"one press:\\\"}\",\"{\\\"text\\\":\\\"acid storm\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"],has_glowing_text:0b,color:\"black\",messages:[\"{\\\"text\\\":\\\"Alarm\\\"}\",\"{\\\"text\\\":\\\"one press:\\\"}\",\"{\\\"text\\\":\\\"acid storm\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]},is_waxed:1b}"
+    },
+    {
+      "pos": [
+        3,
+        20,
+        2
+      ],
+      "nbt": "{back_text:{filtered_messages:[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"],has_glowing_text:0b,color:\"black\",messages:[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]},Color:\"black\",Text4:\"{\\\"text\\\":\\\"\\\"}\",Text3:\"{\\\"text\\\":\\\"\\\"}\",Text2:\"{\\\"text\\\":\\\"\\\"}\",Text1:\"{\\\"text\\\":\\\"\\\"}\",front_text:{filtered_messages:[\"{\\\"text\\\":\\\"Signal\\\"}\",\"{\\\"text\\\":\\\"to the\\\"}\",\"{\\\"text\\\":\\\"village\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"],has_glowing_text:0b,color:\"black\",messages:[\"{\\\"text\\\":\\\"Signal\\\"}\",\"{\\\"text\\\":\\\"to the\\\"}\",\"{\\\"text\\\":\\\"village\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]},is_waxed:1b}"
+    },
+    {
+      "pos": [
+        2,
+        21,
+        3
+      ],
+      "nbt": "{back_text:{filtered_messages:[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"],has_glowing_text:0b,color:\"black\",messages:[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]},Color:\"black\",Text4:\"{\\\"text\\\":\\\"\\\"}\",Text3:\"{\\\"text\\\":\\\"\\\"}\",Text2:\"{\\\"text\\\":\\\"\\\"}\",Text1:\"{\\\"text\\\":\\\"\\\"}\",front_text:{filtered_messages:[\"{\\\"text\\\":\\\"Alarm\\\"}\",\"{\\\"text\\\":\\\"two presses:\\\"}\",\"{\\\"text\\\":\\\"raiders\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"],has_glowing_text:0b,color:\"black\",messages:[\"{\\\"text\\\":\\\"Alarm\\\"}\",\"{\\\"text\\\":\\\"two presses:\\\"}\",\"{\\\"text\\\":\\\"raiders\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]},is_waxed:1b}"
+    },
+    {
+      "pos": [
+        3,
+        22,
+        2
+      ],
+      "nbt": "{back_text:{filtered_messages:[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"],has_glowing_text:0b,color:\"black\",messages:[\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]},Color:\"black\",Text4:\"{\\\"text\\\":\\\"\\\"}\",Text3:\"{\\\"text\\\":\\\"\\\"}\",Text2:\"{\\\"text\\\":\\\"\\\"}\",Text1:\"{\\\"text\\\":\\\"\\\"}\",front_text:{filtered_messages:[\"{\\\"text\\\":\\\"Lookout\\\"}\",\"{\\\"text\\\":\\\"watch the\\\"}\",\"{\\\"text\\\":\\\"yellow sky\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"],has_glowing_text:0b,color:\"black\",messages:[\"{\\\"text\\\":\\\"Lookout\\\"}\",\"{\\\"text\\\":\\\"watch the\\\"}\",\"{\\\"text\\\":\\\"yellow sky\\\"}\",\"{\\\"text\\\":\\\"\\\"}\"]},is_waxed:1b}"
+    }
+  ],
+  "entities": [],
+  "placed_entities": [],
+  "attachments": [
+    {
+      "template": "bons_space_program:last_shift/desk/warped_watch_tower0",
+      "offset": [
+        3,
+        5,
+        3
+      ]
+    },
+    {
+      "template": "bons_space_program:last_shift/desk/warped_watch_tower1",
+      "offset": [
+        6,
+        24,
+        1
+      ]
+    }
+  ]
+}

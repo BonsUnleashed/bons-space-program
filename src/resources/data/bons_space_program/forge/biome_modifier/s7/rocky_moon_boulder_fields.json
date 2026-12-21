@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": "cosmos:earth_moon_land",
+  "features": [
+    "bons_space_program:s7/moon_boulder_large",
+    "bons_space_program:s7/moon_boulder_medium",
+    "bons_space_program:s7/moon_boulder_small"
+  ],
+  "step": "vegetal_decoration"
+}

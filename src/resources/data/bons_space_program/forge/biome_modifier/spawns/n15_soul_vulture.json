@@ -1,0 +1,1 @@
+{"type":"forge:add_spawns","biomes":["bons_space_program:pluto_nitrogen_plains","cosmos:plutolands","bons_space_program:pluto_tholin_highlands"],"spawners":[{"type":"bons_space_program:hoarfrost_condor","weight":20,"minCount":1,"maxCount":2}],"forge:conditions":[{"type":"forge:mod_loaded","modid":"bons_space_program"},{"type":"forge:mod_loaded","modid":"cosmos"}]}

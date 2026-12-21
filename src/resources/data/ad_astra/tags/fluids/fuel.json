@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#forge:kerosene",
+      "required": false
+    },
+    {
+      "id": "#forge:gasoline",
+      "required": false
+    },
+    {
+      "id": "#forge:lpg",
+      "required": false
+    }
+  ]
+}

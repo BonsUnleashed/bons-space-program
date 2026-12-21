@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "cosmos:ashed_lands",
+  "features": "bons_space_program:venus_sulphur_geode",
+  "step": "underground_decoration"
+}

@@ -1,0 +1,126 @@
+{
+    "name": "Europa",
+    "icon": "bons_space_program:glimmerfin_spawn_egg",
+    "category": "bons_space_program:wildlife",
+    "sortnum": 13,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Nine animals are native to Europa: eight in the ocean under the ice, one on the ice itself."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bons_space_program:glimmerfin_spawn_egg",
+            "title": "Glimmerfin",
+            "link_recipe": false,
+            "text": "Small fish in schools just under the ice ceiling. When one sees a Hollow Lurker it warns the school, and the school scatters."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Cook them, or catch one in a water bucket.$(br2)They drop glimmer scales: three scales, an iron nugget and a glass pane make a Glimmer Lantern."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bons_space_program:rime_drifter_spawn_egg",
+            "title": "Rime Drifter",
+            "link_recipe": false,
+            "text": "A drifting jelly of the open water. Its tendrils sting: Slowness, frost and a little freeze damage."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Rime jelly makes a slime ball, or cryo fuel in the Ad Astra Cryo Freezer."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bons_space_program:tidewing_spawn_egg",
+            "title": "Tidewing",
+            "link_recipe": false,
+            "text": "A gliding ray of the open water. It turns in wide circles and sings."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Its membrane mends elytra like phantom membrane."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bons_space_program:ventcrawler_spawn_egg",
+            "title": "Ventcrawler",
+            "link_recipe": false,
+            "text": "A crab of the sea floor and the vents. After a scare it walks back to its feeding patch. Strike one and its neighbours join the fight."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "It drops vent chitin (nine make a block), sulphur crust (two with coal make gunpowder) and, rarely, the Vent Chitin armour trim template."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bons_space_program:hollow_lurker_spawn_egg",
+            "title": "Hollow Lurker",
+            "link_recipe": false,
+            "text": "Europa's rare ambusher of the deep water. It stalks a diver, coils with a roar, then lunges."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Its fangs make the Lurker Fang Dagger, and its luminous organ with eight glass makes four Luminous Lamps."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bons_space_program:bellback_spawn_egg",
+            "title": "Bellback Leviathan",
+            "link_recipe": false,
+            "text": "A swimming mount with scalloped, glowing fins. Pods live in the open ocean under the ice."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Taming$(): feed it kelp. Each kelp heals it, and a wild one accepts you 1 time in 3.$(br2)Saddle it to ride; its rider breathes under water. Prismarine crystals breed it."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bons_space_program:brine_button_spawn_egg",
+            "title": "Brine Button",
+            "link_recipe": false,
+            "text": "A pocket-sized swimmer of the ocean and the vents, in shoals."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Tame$(), it is a dive companion: an empty hand gives you Water Breathing for a minute.$(br2)$(l)Taming$(): Pelagic Culture, 3 hearts. Sneak to come close.$(br2)$(l)Leaves$(): Pelagic Pearl Roe. To a hunter, rarely a Pelagic Meteor Sample."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Kept",
+            "text": "Fed, once a day it leaves Pelagic Pearl Roe, after a swim or helping you breathe.$(br2)See $(l)Keeping Companions$()."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bons_space_program:marrow_lantern_spawn_egg",
+            "title": "Marrow Lantern",
+            "link_recipe": false,
+            "text": "A floating, glowing healer of the ocean. It heals a hurt Bellback within 8 blocks."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Tame$(), it is a healer: when you are hurt, an empty hand gives you Regeneration.$(br2)$(l)Taming$(): Pelagic Culture, 8 hearts. Sneak to come close.$(br2)$(l)Leaves$(): Pelagic Pearl Roe. To a hunter, rarely a Pelagic Meteor Sample."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Kept",
+            "text": "Fed, once a day it leaves Pelagic Pearl Roe, after it heals or floats in water.$(br2)See $(l)Keeping Companions$()."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bons_space_program:silt_pilgrim_spawn_egg",
+            "title": "Silt Pilgrim",
+            "link_recipe": false,
+            "text": "A patient baggage animal for a world of ice and water. Small groups walk the ice, and it can swim. It is the one animal of Europa's surface, and a rare sight."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Tame$(), it is a carrier with 18 slots: an empty hand opens it.$(br2)$(l)Taming$(): Pelagic Culture, 5 hearts. Sneak to come close.$(br2)$(l)Leaves$(): Marbled Culture Cut. To a hunter, rarely a Pelagic Meteor Sample."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Kept",
+            "text": "Fed, once a day it leaves Brine Salt, after time in water or on ice.$(br2)See $(l)Keeping Companions$()."
+        }
+    ]
+}

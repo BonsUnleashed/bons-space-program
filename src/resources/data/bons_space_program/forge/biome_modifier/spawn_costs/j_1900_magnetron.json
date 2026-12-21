@@ -1,0 +1,17 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "netherexp"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "alexscaves"
+    }
+  ],
+  "type": "netherexp:spawn_costs",
+  "biomes": "#bons_space_program:fauna/j_1900",
+  "entity_type": "alexscaves:magnetron",
+  "charge": 1.0,
+  "energy_budget": 0.1
+}

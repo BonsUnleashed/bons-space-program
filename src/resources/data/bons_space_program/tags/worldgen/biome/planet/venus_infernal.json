@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "ad_astra:infernal_venus_barrens",
+    {
+      "id": "cosmos:scorching_lands",
+      "required": false
+    }
+  ]
+}

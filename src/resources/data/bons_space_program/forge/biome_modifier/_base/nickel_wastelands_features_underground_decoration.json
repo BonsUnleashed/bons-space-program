@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "cosmos:nickel_wastelands",
+  "features": "bons_space_program:nickel_geode",
+  "step": "underground_decoration"
+}

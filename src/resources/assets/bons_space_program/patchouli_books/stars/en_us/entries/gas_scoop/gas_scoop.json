@@ -1,0 +1,27 @@
+{
+    "name": "Gas Scoop",
+    "icon": "bons_space_program:gas_scoop",
+    "category": "bons_space_program:blocks",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Place it while looking toward the gas: the intake faces the way you look. On a gas world it turns the gas up to 3 blocks ahead into liquid, with a base rate of 10 mB per tick for 32 FE per tick. Yield varies by gas. It also works on a ship flying through the clouds."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Pipe the liquid out of any other side; feed energy into any side. An empty-hand right-click or Jade shows its status and the gas ahead.$(br2)Jupiter: hydrogen, helium, ammonia. Saturn: hydrogen, fluorine, boron. Uranus: methane, nitrogen, icy vapour (water). Neptune: methane, ammonia, icy vapour. J-1407b: argon, fluorine, boron."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Steel from the clouds$()$(br2)On Saturn or J-1407b collect boron. At standard settings it gives 13 mB every five ticks. Two full cycles supply the 25 mB needed with one iron ingot in a heated Create basin for one Ad Astra steel ingot. Drain the old fluid before changing gas."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "With Create, in a basin (JEI shows each recipe): methane makes rocket fuel, more with oxygen; hydrogen and fluorine make rocket fuel; helium and an ice shard make cryo fuel; nitrogen and water make blue ice; argon and redstone make glowstone; ammonia pressed into bone meal makes more."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:gas_scoop"
+        }
+    ]
+}

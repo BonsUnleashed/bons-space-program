@@ -1,0 +1,30 @@
+{
+  "template": "ad_astra:dungeon/moon/boss_room",
+  "from_module": "fauna",
+  "block_entities": [],
+  "entities": [
+    {
+      "id": "legendary_monsters:shulker_mimic",
+      "if_mod": "legendary_monsters",
+      "pos": [
+        30.5,
+        2.0,
+        17.5
+      ],
+      "yaw": 90.0,
+      "pitch": 0.0,
+      "nbt": "{is_Sleep:1b,phase:1,Rotation:[90.0f,0.0f],PersistenceRequired:1b}"
+    }
+  ],
+  "placed_entities": [],
+  "attachments": [
+    {
+      "template": "bons_space_program:last_shift/desk/boss_room0",
+      "offset": [
+        2,
+        2,
+        14
+      ]
+    }
+  ]
+}

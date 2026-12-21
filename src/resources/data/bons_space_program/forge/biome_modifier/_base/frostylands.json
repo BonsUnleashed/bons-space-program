@@ -1,0 +1,19 @@
+{
+  "type": "bons_space_program:planet_biome",
+  "biomes": "cosmos:frostylands",
+  "effects": {
+    "music": {
+      "sound": "minecraft:music.overworld.frozen_peaks",
+      "min_delay": 12000,
+      "max_delay": 24000,
+      "replace_current_music": false
+    },
+    "sky_color": 0,
+    "particle": {
+      "options": {
+        "type": "minecraft:snowflake"
+      },
+      "probability": 0.003
+    }
+  }
+}

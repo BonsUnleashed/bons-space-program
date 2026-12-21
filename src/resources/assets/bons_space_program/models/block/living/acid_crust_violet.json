@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "bons_space_program:block/living/acid_crust_violet"
+  }
+}

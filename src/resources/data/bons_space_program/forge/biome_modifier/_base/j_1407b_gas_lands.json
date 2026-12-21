@@ -1,0 +1,15 @@
+{
+  "type": "bons_space_program:planet_biome",
+  "biomes": [
+    "cosmos:j_1407b_gas_lands",
+    "bons_space_program:j1407b_belt"
+  ],
+  "effects": {
+    "music": {
+      "sound": "minecraft:music.overworld.deep_dark",
+      "min_delay": 12000,
+      "max_delay": 24000,
+      "replace_current_music": false
+    }
+  }
+}

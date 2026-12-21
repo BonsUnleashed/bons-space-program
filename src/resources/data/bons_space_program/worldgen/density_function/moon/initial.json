@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:add",
+  "argument1": {
+    "type": "minecraft:mul",
+    "argument1": 0.041666666666666664,
+    "argument2": "bons_space_program:moon/height"
+  },
+  "argument2": {
+    "type": "minecraft:y_clamped_gradient",
+    "from_y": -64,
+    "to_y": 320,
+    "from_value": 2.6666666666666665,
+    "to_value": -13.333333333333334
+  }
+}

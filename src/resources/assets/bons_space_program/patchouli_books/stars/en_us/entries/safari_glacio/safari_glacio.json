@@ -1,0 +1,71 @@
+{
+    "name": "Glacio",
+    "icon": "bons_space_program:censerling_spawn_egg",
+    "category": "bons_space_program:wildlife",
+    "sortnum": 17,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Four animals are native to Glacio. They share its snowfields with rams, deer and other herds, which this guide leaves to their own books."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bons_space_program:censerling_spawn_egg",
+            "title": "Censerling",
+            "link_recipe": false,
+            "text": "A tiny walking vessel that opens like a bell. It lives on Glacio's permafrost and frost moss and nowhere else."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Tame$(), it is a support: an empty hand gives you Resistance for 30 seconds.$(br2)$(l)Taming$(): Aetheric Culture, 3 hearts. Sneak to come close.$(br2)$(l)Leaves$(): Aetheric Aroma Culture. To a hunter, rarely an Aetheric Meteor Sample."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Kept",
+            "text": "Fed, once a day it leaves Censer Resin, near aurora bells.$(br2)See $(l)Keeping Companions$()."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bons_space_program:loomkeeper_spawn_egg",
+            "title": "Loomkeeper",
+            "link_recipe": false,
+            "text": "A walking cabinet. A wild one walks to any item lying within 6 blocks and puts it away inside itself. What it took falls out when it dies."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Tame$(), it is a carrier with 9 slots: an empty hand opens it.$(br2)$(l)Taming$(): Pelagic Culture, 5 hearts. Sneak to come close.$(br2)$(l)Leaves$(): Pelagic Pearl Roe. To a hunter, rarely a Pelagic Meteor Sample."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Kept",
+            "text": "Fed, once a day it leaves a Silk Skein, when its cabinet holds a hoard.$(br2)See $(l)Keeping Companions$()."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bons_space_program:veilkit_spawn_egg",
+            "title": "Veilkit",
+            "link_recipe": false,
+            "text": "A tiny listener that wears its senses like a folded veil. It lives anywhere on Glacio, on the snow or in a cave, by day or night."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Tame$(), it is a scout: an empty hand sets it on your shoulder, and it warns you of hostile creatures within 8 blocks.$(br2)$(l)Taming$(): Aetheric Culture, 3 hearts. Sneak to come close.$(br2)$(l)Leaves$(): Aetheric Aroma Culture. To a hunter, rarely an Aetheric Meteor Sample."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Kept",
+            "text": "Fed, once a day it leaves Aetheric Aroma Culture, after a minute on your shoulder.$(br2)See $(l)Keeping Companions$()."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bons_space_program:veilwing_spawn_egg",
+            "title": "Veilwing Seraph",
+            "link_recipe": false,
+            "text": "A masked, moth-like flyer with four swept wings. It walks, and about once a minute it takes off for a short flight. A wild one hunts animals smaller than itself and, rarely, a player."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Taming$(): drop rabbit's feet near a wild one. It eats them, and after four to eight it accepts you.$(br2)Saddle it to fly. Rabbit stew breeds it."
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "bons_space_program:europa_ocean"
+  ],
+  "features": [
+    "bons_space_program:living/silt_feather"
+  ],
+  "step": "vegetal_decoration"
+}

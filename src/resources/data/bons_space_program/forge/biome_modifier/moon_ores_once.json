@@ -1,0 +1,12 @@
+{
+  "type": "forge:remove_features",
+  "biomes": "#bons_space_program:planet/moon",
+  "features": [
+    "cosmos:frozen_titaniumore",
+    "cosmos:siliconedmoonclay"
+  ],
+  "steps": [
+    "raw_generation",
+    "lakes"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "bons_space_program:meteoric_iron_fields",
+    {
+      "id": "cosmos:nickel_wastelands",
+      "required": false
+    },
+    {
+      "id": "cosmos:nickle_yard",
+      "required": false
+    }
+  ]
+}

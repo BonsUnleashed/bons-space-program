@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:diamond_horse_armor",
+    {
+      "id": "iceandfire:diamond_hippogryph_armor",
+      "required": false
+    }
+  ]
+}

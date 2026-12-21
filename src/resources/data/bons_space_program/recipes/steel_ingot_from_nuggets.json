@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "NNN",
+    "NNN",
+    "NNN"
+  ],
+  "key": {
+    "N": {
+      "item": "cosmos:steel_nugget"
+    }
+  },
+  "result": {
+    "item": "cosmos:steel_ingot",
+    "count": 1
+  }
+}

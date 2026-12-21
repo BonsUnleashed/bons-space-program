@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "cosmos:uranus_gas_lands",
+    "bons_space_program:uranus_belt"
+  ],
+  "features": [
+    "bons_space_program:living/sky_reef_uranus"
+  ],
+  "step": "top_layer_modification"
+}

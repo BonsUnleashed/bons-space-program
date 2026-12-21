@@ -1,0 +1,112 @@
+{
+  "parent": "bons_space_program:worlds/fuel_stop",
+  "display": {
+    "icon": {
+      "item": "minecraft:map"
+    },
+    "title": {
+      "translate": "advancements.bons_space_program.cloud_band.title"
+    },
+    "description": {
+      "translate": "advancements.bons_space_program.cloud_band.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "jupiter_balloon": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bons_space_program:s9_cloud_balloon_jupiter"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "saturn_skimmer": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bons_space_program:s9_cloud_skimmer_saturn"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "uranus_balloon": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bons_space_program:s9_cloud_balloon_uranus"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "neptune_skimmer": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bons_space_program:s9_cloud_skimmer_neptune"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "j1407b_balloon": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bons_space_program:s9_cloud_balloon_j1407b"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "j1407b_balloon",
+      "jupiter_balloon",
+      "neptune_skimmer",
+      "saturn_skimmer",
+      "uranus_balloon"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}

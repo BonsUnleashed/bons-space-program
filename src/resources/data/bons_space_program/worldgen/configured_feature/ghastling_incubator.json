@@ -1,0 +1,60 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "happyghastmod"
+    }
+  ],
+  "type": "minecraft:simple_block",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "weight": 1,
+          "data": {
+            "Name": "happyghastmod:ghastling_incubator",
+            "Properties": {
+              "facing": "north",
+              "incubation_stage": "dried",
+              "waterlogged": "false"
+            }
+          }
+        },
+        {
+          "weight": 1,
+          "data": {
+            "Name": "happyghastmod:ghastling_incubator",
+            "Properties": {
+              "facing": "east",
+              "incubation_stage": "dried",
+              "waterlogged": "false"
+            }
+          }
+        },
+        {
+          "weight": 1,
+          "data": {
+            "Name": "happyghastmod:ghastling_incubator",
+            "Properties": {
+              "facing": "south",
+              "incubation_stage": "dried",
+              "waterlogged": "false"
+            }
+          }
+        },
+        {
+          "weight": 1,
+          "data": {
+            "Name": "happyghastmod:ghastling_incubator",
+            "Properties": {
+              "facing": "west",
+              "incubation_stage": "dried",
+              "waterlogged": "false"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

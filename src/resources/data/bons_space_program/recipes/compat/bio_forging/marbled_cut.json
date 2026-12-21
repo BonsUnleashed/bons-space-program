@@ -1,0 +1,40 @@
+{
+  "type": "biomancy:bio_forging",
+  "bio_forge_tab": "biomancy:components",
+  "ingredients": [
+    {
+      "type": "biomancy:essence",
+      "item": {
+        "id": "biomancy:essence",
+        "tag": "{essence_data:{entity_type:\"bloblings_genesis:blob\",name:\"entity.bloblings_genesis.blob\"}}"
+      },
+      "predicate_tag": "{essence_data:{entity_type:\"bloblings_genesis:blob\"}}"
+    },
+    {
+      "item": "bons_space_program:cultured_protein",
+      "count": 4
+    },
+    {
+      "item": "bons_space_program:cinder_culture"
+    },
+    {
+      "item": "biomancy:nutrient_paste",
+      "count": 2
+    }
+  ],
+  "nutrientsCost": 10,
+  "result": {
+    "item": "bons_space_program:marbled_cut",
+    "count": 4
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bloblings_genesis"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "biomancy"
+    }
+  ]
+}

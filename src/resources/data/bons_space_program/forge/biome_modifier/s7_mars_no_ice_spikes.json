@@ -1,0 +1,8 @@
+{
+  "type": "forge:remove_features",
+  "biomes": "ad_astra:martian_polar_caps",
+  "features": [
+    "minecraft:ice_spike",
+    "minecraft:ice_patch"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:multiface_growth",
+  "config": {
+    "block": "bons_space_program:ash_lichen",
+    "search_range": 20,
+    "can_place_on_floor": true,
+    "can_place_on_wall": true,
+    "can_place_on_ceiling": false,
+    "chance_of_spreading": 0.5,
+    "can_be_placed_on": [
+      "ad_astra:venus_sand",
+      "ad_astra:venus_sandstone",
+      "ad_astra:venus_stone",
+      "cosmos:ashed_sulpher_stone",
+      "cosmos:sulpher_stone",
+      "cosmos:sulphuric_sand",
+      "minecraft:basalt",
+      "minecraft:blackstone"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:clamp",
+    "input": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:mul",
+        "argument1": -5.000000000000001,
+        "argument2": "bons_space_program:dark_earth/s7/bay_d"
+      },
+      "argument2": 5.000000000000001
+    },
+    "min": 0.0,
+    "max": 1.0
+  }
+}

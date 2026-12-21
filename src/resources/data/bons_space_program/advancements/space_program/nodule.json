@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "item": "cosmos:steel_space_nodule"
+    },
+    "title": {
+      "translate": "advancements.bons_space_program.nodule.title"
+    },
+    "description": {
+      "translate": "advancements.bons_space_program.nodule.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "nodule": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "cosmos:steel_space_nodule"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "nodule"
+    ]
+  ],
+  "parent": "bons_space_program:space_program/root"
+}

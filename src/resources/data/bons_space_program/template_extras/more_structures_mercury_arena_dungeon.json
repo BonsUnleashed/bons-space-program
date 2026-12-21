@@ -1,0 +1,31 @@
+{
+  "template": "ad_astra_more_structures:mercury_arena_dungeon",
+  "from_module": "planetlife",
+  "block_entities": [],
+  "entities": [],
+  "placed_entities": [
+    {
+      "type": "minecraft:blaze",
+      "persistent": true
+    }
+  ],
+  "attachments": [
+    {
+      "template": "bons_space_program:last_shift/desk/mercury_arena_dungeon0",
+      "offset": [
+        17,
+        1,
+        8
+      ]
+    },
+    {
+      "template": "bons_space_program:last_shift/desk/mercury_arena_dungeon1",
+      "offset": [
+        16,
+        1,
+        14
+      ]
+    }
+  ],
+  "if_mod": "ad_astra_more_structures"
+}

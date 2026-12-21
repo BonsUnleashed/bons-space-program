@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#bons_space_program:planet/glacio",
+      "required": false
+    },
+    {
+      "id": "ad_astra:glacio_snowy_barrens",
+      "required": false
+    },
+    {
+      "id": "ad_astra:glacio_ice_peaks",
+      "required": false
+    }
+  ]
+}

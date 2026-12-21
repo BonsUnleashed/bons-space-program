@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "bons_space_program:astral_bento"
+    },
+    "title": "An Unusual Table",
+    "description": "Prepare an Astral Bento.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "bons_space_program:astral_bento"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "bons_space_program:living_culture"
+}

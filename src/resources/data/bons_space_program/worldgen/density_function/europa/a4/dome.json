@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:cache_2d",
+  "argument": {
+    "type": "minecraft:min",
+    "argument1": {
+      "type": "bons_space_program:crater_field",
+      "seed_noise": "bons_space_program:landform_seed",
+      "salt": 5502,
+      "cell": 256.0,
+      "density": 0.5,
+      "radius_min": 8.0,
+      "radius_max": 16.0,
+      "size_exponent": 1.6,
+      "jitter": 1.0,
+      "search": 1,
+      "output": "height",
+      "profile": {
+        "depth": -0.56,
+        "depth_exp": 1.0,
+        "rim": 0.0,
+        "rim_exp": 1.0,
+        "complex_at": 1000.0,
+        "floor": 0.55,
+        "terraces": 0,
+        "terrace_mix": 0.0,
+        "peak": 0.0,
+        "peak_width": 0.13,
+        "ejecta_power": 3.0,
+        "reach": 1.15
+      }
+    },
+    "argument2": {
+      "type": "minecraft:max",
+      "argument1": {
+        "type": "minecraft:add",
+        "argument1": "bons_space_program:europa/shell_top",
+        "argument2": -43.5
+      },
+      "argument2": 0.0
+    }
+  }
+}

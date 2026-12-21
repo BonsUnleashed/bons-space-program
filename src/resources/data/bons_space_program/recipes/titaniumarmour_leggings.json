@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "XXX",
+    "X X",
+    "X X"
+  ],
+  "key": {
+    "X": {
+      "item": "cosmos:titanium_ingot"
+    }
+  },
+  "result": {
+    "item": "cosmos:titaniumarmour_leggings",
+    "count": 1
+  }
+}

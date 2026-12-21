@@ -1,0 +1,72 @@
+{
+  "type": "minecraft:range_choice",
+  "input": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:y_clamped_gradient",
+      "from_y": -64,
+      "to_y": 736,
+      "from_value": -272.0,
+      "to_value": 528.0
+    },
+    "argument2": {
+      "type": "minecraft:mul",
+      "argument1": -1.0,
+      "argument2": "bons_space_program:neptune/lift"
+    }
+  },
+  "min_inclusive": -20.5,
+  "max_exclusive": 20.5,
+  "when_in_range": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:min",
+          "argument1": 0.6,
+          "argument2": {
+            "type": "minecraft:add",
+            "argument1": 0.9999999999999999,
+            "argument2": {
+              "type": "minecraft:mul",
+              "argument1": -0.09999999999999999,
+              "argument2": {
+                "type": "minecraft:abs",
+                "argument": {
+                  "type": "minecraft:add",
+                  "argument1": {
+                    "type": "minecraft:y_clamped_gradient",
+                    "from_y": -64,
+                    "to_y": 736,
+                    "from_value": -272.0,
+                    "to_value": 528.0
+                  },
+                  "argument2": {
+                    "type": "minecraft:mul",
+                    "argument1": -1.0,
+                    "argument2": "bons_space_program:neptune/lift"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "argument2": {
+          "type": "minecraft:mul",
+          "argument1": 0.8,
+          "argument2": {
+            "type": "minecraft:noise",
+            "noise": "bons_planet_worlds:neptune/deck3",
+            "xz_scale": 0.5,
+            "y_scale": 0.25
+          }
+        }
+      },
+      "argument2": -0.66
+    },
+    "argument2": "bons_space_program:neptune/cover"
+  },
+  "when_out_of_range": -1.0
+}

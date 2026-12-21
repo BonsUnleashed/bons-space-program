@@ -1,0 +1,935 @@
+{
+  "type": "minecraft:random_patch",
+  "config": {
+    "tries": 80,
+    "xz_spread": 2,
+    "y_spread": 0,
+    "feature": {
+      "feature": {
+        "type": "minecraft:simple_random_selector",
+        "config": {
+          "features": [
+            {
+              "feature": {
+                "type": "minecraft:block_column",
+                "config": {
+                  "direction": "down",
+                  "allowed_placement": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:snow_block",
+                      "minecraft:powder_snow",
+                      "ad_astra:permafrost",
+                      "ad_astra:glacio_stone",
+                      "minecraft:packed_ice",
+                      "minecraft:blue_ice",
+                      "bons_space_program:frost_moss",
+                      "bons_space_program:blush_snow"
+                    ]
+                  },
+                  "prioritize_tip": false,
+                  "layers": [
+                    {
+                      "height": 1,
+                      "provider": {
+                        "type": "minecraft:simple_state_provider",
+                        "state": {
+                          "Name": "minecraft:air"
+                        }
+                      }
+                    },
+                    {
+                      "height": 1,
+                      "provider": {
+                        "type": "minecraft:simple_state_provider",
+                        "state": {
+                          "Name": "minecraft:water",
+                          "Properties": {
+                            "level": "0"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "height": 1,
+                      "provider": {
+                        "type": "minecraft:simple_state_provider",
+                        "state": {
+                          "Name": "minecraft:ochre_froglight",
+                          "Properties": {
+                            "axis": "y"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "placement": [
+                {
+                  "type": "minecraft:environment_scan",
+                  "direction_of_search": "down",
+                  "max_steps": 4,
+                  "target_condition": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:snow_block",
+                      "minecraft:powder_snow",
+                      "ad_astra:permafrost",
+                      "ad_astra:glacio_stone",
+                      "minecraft:packed_ice",
+                      "minecraft:blue_ice",
+                      "bons_space_program:frost_moss",
+                      "bons_space_program:blush_snow"
+                    ]
+                  },
+                  "allowed_search_condition": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:air",
+                      "minecraft:snow"
+                    ]
+                  }
+                },
+                {
+                  "type": "minecraft:random_offset",
+                  "xz_spread": 0,
+                  "y_spread": 1
+                }
+              ]
+            },
+            {
+              "feature": {
+                "type": "minecraft:block_column",
+                "config": {
+                  "direction": "down",
+                  "allowed_placement": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:snow_block",
+                      "minecraft:powder_snow",
+                      "ad_astra:permafrost",
+                      "ad_astra:glacio_stone",
+                      "minecraft:packed_ice",
+                      "minecraft:blue_ice",
+                      "bons_space_program:frost_moss",
+                      "bons_space_program:blush_snow"
+                    ]
+                  },
+                  "prioritize_tip": false,
+                  "layers": [
+                    {
+                      "height": 1,
+                      "provider": {
+                        "type": "minecraft:simple_state_provider",
+                        "state": {
+                          "Name": "minecraft:air"
+                        }
+                      }
+                    },
+                    {
+                      "height": 1,
+                      "provider": {
+                        "type": "minecraft:simple_state_provider",
+                        "state": {
+                          "Name": "minecraft:water",
+                          "Properties": {
+                            "level": "0"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "height": 1,
+                      "provider": {
+                        "type": "minecraft:simple_state_provider",
+                        "state": {
+                          "Name": "minecraft:ochre_froglight",
+                          "Properties": {
+                            "axis": "y"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "placement": [
+                {
+                  "type": "minecraft:environment_scan",
+                  "direction_of_search": "down",
+                  "max_steps": 4,
+                  "target_condition": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:snow_block",
+                      "minecraft:powder_snow",
+                      "ad_astra:permafrost",
+                      "ad_astra:glacio_stone",
+                      "minecraft:packed_ice",
+                      "minecraft:blue_ice",
+                      "bons_space_program:frost_moss",
+                      "bons_space_program:blush_snow"
+                    ]
+                  },
+                  "allowed_search_condition": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:air",
+                      "minecraft:snow"
+                    ]
+                  }
+                },
+                {
+                  "type": "minecraft:random_offset",
+                  "xz_spread": 0,
+                  "y_spread": 1
+                }
+              ]
+            },
+            {
+              "feature": {
+                "type": "minecraft:block_column",
+                "config": {
+                  "direction": "down",
+                  "allowed_placement": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:snow_block",
+                      "minecraft:powder_snow",
+                      "ad_astra:permafrost",
+                      "ad_astra:glacio_stone",
+                      "minecraft:packed_ice",
+                      "minecraft:blue_ice",
+                      "bons_space_program:frost_moss",
+                      "bons_space_program:blush_snow"
+                    ]
+                  },
+                  "prioritize_tip": false,
+                  "layers": [
+                    {
+                      "height": 1,
+                      "provider": {
+                        "type": "minecraft:simple_state_provider",
+                        "state": {
+                          "Name": "minecraft:air"
+                        }
+                      }
+                    },
+                    {
+                      "height": 1,
+                      "provider": {
+                        "type": "minecraft:simple_state_provider",
+                        "state": {
+                          "Name": "minecraft:water",
+                          "Properties": {
+                            "level": "0"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "height": 1,
+                      "provider": {
+                        "type": "minecraft:simple_state_provider",
+                        "state": {
+                          "Name": "minecraft:ochre_froglight",
+                          "Properties": {
+                            "axis": "y"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "placement": [
+                {
+                  "type": "minecraft:environment_scan",
+                  "direction_of_search": "down",
+                  "max_steps": 4,
+                  "target_condition": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:snow_block",
+                      "minecraft:powder_snow",
+                      "ad_astra:permafrost",
+                      "ad_astra:glacio_stone",
+                      "minecraft:packed_ice",
+                      "minecraft:blue_ice",
+                      "bons_space_program:frost_moss",
+                      "bons_space_program:blush_snow"
+                    ]
+                  },
+                  "allowed_search_condition": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:air",
+                      "minecraft:snow"
+                    ]
+                  }
+                },
+                {
+                  "type": "minecraft:random_offset",
+                  "xz_spread": 0,
+                  "y_spread": 1
+                }
+              ]
+            },
+            {
+              "feature": {
+                "type": "minecraft:block_column",
+                "config": {
+                  "direction": "down",
+                  "allowed_placement": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:snow_block",
+                      "minecraft:powder_snow",
+                      "ad_astra:permafrost",
+                      "ad_astra:glacio_stone",
+                      "minecraft:packed_ice",
+                      "minecraft:blue_ice",
+                      "bons_space_program:frost_moss",
+                      "bons_space_program:blush_snow"
+                    ]
+                  },
+                  "prioritize_tip": false,
+                  "layers": [
+                    {
+                      "height": 1,
+                      "provider": {
+                        "type": "minecraft:simple_state_provider",
+                        "state": {
+                          "Name": "minecraft:air"
+                        }
+                      }
+                    },
+                    {
+                      "height": 1,
+                      "provider": {
+                        "type": "minecraft:simple_state_provider",
+                        "state": {
+                          "Name": "minecraft:water",
+                          "Properties": {
+                            "level": "0"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "height": 1,
+                      "provider": {
+                        "type": "minecraft:simple_state_provider",
+                        "state": {
+                          "Name": "minecraft:ochre_froglight",
+                          "Properties": {
+                            "axis": "y"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "placement": [
+                {
+                  "type": "minecraft:environment_scan",
+                  "direction_of_search": "down",
+                  "max_steps": 4,
+                  "target_condition": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:snow_block",
+                      "minecraft:powder_snow",
+                      "ad_astra:permafrost",
+                      "ad_astra:glacio_stone",
+                      "minecraft:packed_ice",
+                      "minecraft:blue_ice",
+                      "bons_space_program:frost_moss",
+                      "bons_space_program:blush_snow"
+                    ]
+                  },
+                  "allowed_search_condition": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:air",
+                      "minecraft:snow"
+                    ]
+                  }
+                },
+                {
+                  "type": "minecraft:random_offset",
+                  "xz_spread": 0,
+                  "y_spread": 1
+                }
+              ]
+            },
+            {
+              "feature": {
+                "type": "minecraft:block_column",
+                "config": {
+                  "direction": "down",
+                  "allowed_placement": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:snow_block",
+                      "minecraft:powder_snow",
+                      "ad_astra:permafrost",
+                      "ad_astra:glacio_stone",
+                      "minecraft:packed_ice",
+                      "minecraft:blue_ice",
+                      "bons_space_program:frost_moss",
+                      "bons_space_program:blush_snow"
+                    ]
+                  },
+                  "prioritize_tip": false,
+                  "layers": [
+                    {
+                      "height": 1,
+                      "provider": {
+                        "type": "minecraft:simple_state_provider",
+                        "state": {
+                          "Name": "minecraft:air"
+                        }
+                      }
+                    },
+                    {
+                      "height": 1,
+                      "provider": {
+                        "type": "minecraft:simple_state_provider",
+                        "state": {
+                          "Name": "minecraft:water",
+                          "Properties": {
+                            "level": "0"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "height": 1,
+                      "provider": {
+                        "type": "minecraft:simple_state_provider",
+                        "state": {
+                          "Name": "minecraft:ochre_froglight",
+                          "Properties": {
+                            "axis": "y"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "placement": [
+                {
+                  "type": "minecraft:environment_scan",
+                  "direction_of_search": "down",
+                  "max_steps": 4,
+                  "target_condition": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:snow_block",
+                      "minecraft:powder_snow",
+                      "ad_astra:permafrost",
+                      "ad_astra:glacio_stone",
+                      "minecraft:packed_ice",
+                      "minecraft:blue_ice",
+                      "bons_space_program:frost_moss",
+                      "bons_space_program:blush_snow"
+                    ]
+                  },
+                  "allowed_search_condition": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:air",
+                      "minecraft:snow"
+                    ]
+                  }
+                },
+                {
+                  "type": "minecraft:random_offset",
+                  "xz_spread": 0,
+                  "y_spread": 1
+                }
+              ]
+            },
+            {
+              "feature": {
+                "type": "minecraft:block_column",
+                "config": {
+                  "direction": "down",
+                  "allowed_placement": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:snow_block",
+                      "minecraft:powder_snow",
+                      "ad_astra:permafrost",
+                      "ad_astra:glacio_stone",
+                      "minecraft:packed_ice",
+                      "minecraft:blue_ice",
+                      "bons_space_program:frost_moss",
+                      "bons_space_program:blush_snow"
+                    ]
+                  },
+                  "prioritize_tip": false,
+                  "layers": [
+                    {
+                      "height": 1,
+                      "provider": {
+                        "type": "minecraft:simple_state_provider",
+                        "state": {
+                          "Name": "minecraft:air"
+                        }
+                      }
+                    },
+                    {
+                      "height": 1,
+                      "provider": {
+                        "type": "minecraft:simple_state_provider",
+                        "state": {
+                          "Name": "minecraft:water",
+                          "Properties": {
+                            "level": "0"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "height": 1,
+                      "provider": {
+                        "type": "minecraft:simple_state_provider",
+                        "state": {
+                          "Name": "minecraft:ochre_froglight",
+                          "Properties": {
+                            "axis": "y"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "placement": [
+                {
+                  "type": "minecraft:environment_scan",
+                  "direction_of_search": "down",
+                  "max_steps": 4,
+                  "target_condition": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:snow_block",
+                      "minecraft:powder_snow",
+                      "ad_astra:permafrost",
+                      "ad_astra:glacio_stone",
+                      "minecraft:packed_ice",
+                      "minecraft:blue_ice",
+                      "bons_space_program:frost_moss",
+                      "bons_space_program:blush_snow"
+                    ]
+                  },
+                  "allowed_search_condition": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:air",
+                      "minecraft:snow"
+                    ]
+                  }
+                },
+                {
+                  "type": "minecraft:random_offset",
+                  "xz_spread": 0,
+                  "y_spread": 1
+                }
+              ]
+            },
+            {
+              "feature": {
+                "type": "minecraft:simple_block",
+                "config": {
+                  "to_place": {
+                    "type": "minecraft:weighted_state_provider",
+                    "entries": [
+                      {
+                        "weight": 3,
+                        "data": {
+                          "Name": "bons_space_program:rime_tuft"
+                        }
+                      },
+                      {
+                        "weight": 1,
+                        "data": {
+                          "Name": "bons_space_program:aurora_bell",
+                          "Properties": {
+                            "facing": "up",
+                            "waterlogged": "false"
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              "placement": [
+                {
+                  "type": "minecraft:random_offset",
+                  "xz_spread": {
+                    "type": "minecraft:uniform",
+                    "value": {
+                      "min_inclusive": -5,
+                      "max_inclusive": 5
+                    }
+                  },
+                  "y_spread": 0
+                },
+                {
+                  "type": "minecraft:environment_scan",
+                  "direction_of_search": "down",
+                  "max_steps": 6,
+                  "target_condition": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:snow_block",
+                      "minecraft:powder_snow",
+                      "ad_astra:permafrost",
+                      "ad_astra:glacio_stone",
+                      "minecraft:packed_ice",
+                      "minecraft:blue_ice",
+                      "bons_space_program:frost_moss",
+                      "bons_space_program:blush_snow"
+                    ]
+                  },
+                  "allowed_search_condition": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:air",
+                      "minecraft:snow"
+                    ]
+                  }
+                },
+                {
+                  "type": "minecraft:random_offset",
+                  "xz_spread": 0,
+                  "y_spread": 1
+                }
+              ]
+            },
+            {
+              "feature": {
+                "type": "minecraft:simple_block",
+                "config": {
+                  "to_place": {
+                    "type": "minecraft:weighted_state_provider",
+                    "entries": [
+                      {
+                        "weight": 3,
+                        "data": {
+                          "Name": "bons_space_program:rime_tuft"
+                        }
+                      },
+                      {
+                        "weight": 2,
+                        "data": {
+                          "Name": "bons_space_program:frost_moss"
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              "placement": [
+                {
+                  "type": "minecraft:random_offset",
+                  "xz_spread": {
+                    "type": "minecraft:uniform",
+                    "value": {
+                      "min_inclusive": -5,
+                      "max_inclusive": 5
+                    }
+                  },
+                  "y_spread": 0
+                },
+                {
+                  "type": "minecraft:environment_scan",
+                  "direction_of_search": "down",
+                  "max_steps": 6,
+                  "target_condition": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:snow_block",
+                      "minecraft:powder_snow",
+                      "ad_astra:permafrost",
+                      "ad_astra:glacio_stone",
+                      "minecraft:packed_ice",
+                      "minecraft:blue_ice",
+                      "bons_space_program:frost_moss",
+                      "bons_space_program:blush_snow"
+                    ]
+                  },
+                  "allowed_search_condition": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:air",
+                      "minecraft:snow"
+                    ]
+                  }
+                },
+                {
+                  "type": "minecraft:random_offset",
+                  "xz_spread": 0,
+                  "y_spread": 1
+                }
+              ]
+            },
+            {
+              "feature": {
+                "type": "minecraft:simple_block",
+                "config": {
+                  "to_place": {
+                    "type": "minecraft:weighted_state_provider",
+                    "entries": [
+                      {
+                        "weight": 3,
+                        "data": {
+                          "Name": "bons_space_program:rime_tuft"
+                        }
+                      },
+                      {
+                        "weight": 1,
+                        "data": {
+                          "Name": "bons_space_program:aurora_bell",
+                          "Properties": {
+                            "facing": "up",
+                            "waterlogged": "false"
+                          }
+                        }
+                      },
+                      {
+                        "weight": 2,
+                        "data": {
+                          "Name": "bons_space_program:frost_moss"
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              "placement": [
+                {
+                  "type": "minecraft:random_offset",
+                  "xz_spread": {
+                    "type": "minecraft:uniform",
+                    "value": {
+                      "min_inclusive": -5,
+                      "max_inclusive": 5
+                    }
+                  },
+                  "y_spread": 0
+                },
+                {
+                  "type": "minecraft:environment_scan",
+                  "direction_of_search": "down",
+                  "max_steps": 6,
+                  "target_condition": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:snow_block",
+                      "minecraft:powder_snow",
+                      "ad_astra:permafrost",
+                      "ad_astra:glacio_stone",
+                      "minecraft:packed_ice",
+                      "minecraft:blue_ice",
+                      "bons_space_program:frost_moss",
+                      "bons_space_program:blush_snow"
+                    ]
+                  },
+                  "allowed_search_condition": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:air",
+                      "minecraft:snow"
+                    ]
+                  }
+                },
+                {
+                  "type": "minecraft:random_offset",
+                  "xz_spread": 0,
+                  "y_spread": 1
+                }
+              ]
+            },
+            {
+              "feature": {
+                "type": "minecraft:simple_block",
+                "config": {
+                  "to_place": {
+                    "type": "minecraft:weighted_state_provider",
+                    "entries": [
+                      {
+                        "weight": 2,
+                        "data": {
+                          "Name": "bons_space_program:frost_moss"
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              "placement": [
+                {
+                  "type": "minecraft:random_offset",
+                  "xz_spread": {
+                    "type": "minecraft:uniform",
+                    "value": {
+                      "min_inclusive": -5,
+                      "max_inclusive": 5
+                    }
+                  },
+                  "y_spread": 0
+                },
+                {
+                  "type": "minecraft:environment_scan",
+                  "direction_of_search": "down",
+                  "max_steps": 6,
+                  "target_condition": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:snow_block",
+                      "minecraft:powder_snow",
+                      "ad_astra:permafrost",
+                      "ad_astra:glacio_stone",
+                      "minecraft:packed_ice",
+                      "minecraft:blue_ice",
+                      "bons_space_program:frost_moss",
+                      "bons_space_program:blush_snow"
+                    ]
+                  },
+                  "allowed_search_condition": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:air",
+                      "minecraft:snow"
+                    ]
+                  }
+                },
+                {
+                  "type": "minecraft:random_offset",
+                  "xz_spread": 0,
+                  "y_spread": 1
+                }
+              ]
+            },
+            {
+              "feature": {
+                "type": "minecraft:simple_block",
+                "config": {
+                  "to_place": {
+                    "type": "minecraft:weighted_state_provider",
+                    "entries": [
+                      {
+                        "weight": 3,
+                        "data": {
+                          "Name": "bons_space_program:rime_tuft"
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              "placement": [
+                {
+                  "type": "minecraft:random_offset",
+                  "xz_spread": {
+                    "type": "minecraft:uniform",
+                    "value": {
+                      "min_inclusive": -5,
+                      "max_inclusive": 5
+                    }
+                  },
+                  "y_spread": 0
+                },
+                {
+                  "type": "minecraft:environment_scan",
+                  "direction_of_search": "down",
+                  "max_steps": 6,
+                  "target_condition": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:snow_block",
+                      "minecraft:powder_snow",
+                      "ad_astra:permafrost",
+                      "ad_astra:glacio_stone",
+                      "minecraft:packed_ice",
+                      "minecraft:blue_ice",
+                      "bons_space_program:frost_moss",
+                      "bons_space_program:blush_snow"
+                    ]
+                  },
+                  "allowed_search_condition": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:air",
+                      "minecraft:snow"
+                    ]
+                  }
+                },
+                {
+                  "type": "minecraft:random_offset",
+                  "xz_spread": 0,
+                  "y_spread": 1
+                }
+              ]
+            },
+            {
+              "feature": "bons_space_program:living/frost_cap",
+              "placement": [
+                {
+                  "type": "minecraft:random_offset",
+                  "xz_spread": {
+                    "type": "minecraft:uniform",
+                    "value": {
+                      "min_inclusive": -5,
+                      "max_inclusive": 5
+                    }
+                  },
+                  "y_spread": 0
+                },
+                {
+                  "type": "minecraft:environment_scan",
+                  "direction_of_search": "down",
+                  "max_steps": 6,
+                  "target_condition": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:snow_block",
+                      "minecraft:powder_snow",
+                      "ad_astra:permafrost",
+                      "ad_astra:glacio_stone",
+                      "minecraft:packed_ice",
+                      "minecraft:blue_ice",
+                      "bons_space_program:frost_moss",
+                      "bons_space_program:blush_snow"
+                    ]
+                  },
+                  "allowed_search_condition": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:air",
+                      "minecraft:snow"
+                    ]
+                  }
+                },
+                {
+                  "type": "minecraft:random_offset",
+                  "xz_spread": 0,
+                  "y_spread": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "placement": []
+    }
+  }
+}

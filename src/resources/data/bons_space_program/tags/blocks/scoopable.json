@@ -1,0 +1,41 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cosmos:hydrogen",
+      "required": false
+    },
+    {
+      "id": "cosmos:helium",
+      "required": false
+    },
+    {
+      "id": "cosmos:methane",
+      "required": false
+    },
+    {
+      "id": "cosmos:ammonia",
+      "required": false
+    },
+    {
+      "id": "cosmos:flourine",
+      "required": false
+    },
+    {
+      "id": "cosmos:nitrogen",
+      "required": false
+    },
+    {
+      "id": "cosmos:argon",
+      "required": false
+    },
+    {
+      "id": "cosmos:vapour",
+      "required": false
+    },
+    {
+      "id": "cosmos:boron",
+      "required": false
+    }
+  ]
+}

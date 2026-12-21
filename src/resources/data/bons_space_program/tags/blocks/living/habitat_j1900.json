@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "bons_space_program:ferro_bloom",
+    "bons_space_program:ferro_spire_tip",
+    "bons_space_program:ferro_stalk",
+    "bons_space_program:nickel_lichen",
+    "bons_space_program:oxidised_nickel",
+    "bons_space_program:rust_crust"
+  ]
+}

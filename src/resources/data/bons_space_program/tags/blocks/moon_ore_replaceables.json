@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cosmos:moon_claydust",
+      "required": false
+    },
+    {
+      "id": "cosmos:compressed_frozen_moon_claydust",
+      "required": false
+    },
+    {
+      "id": "ad_astra:moon_stone",
+      "required": false
+    }
+  ]
+}

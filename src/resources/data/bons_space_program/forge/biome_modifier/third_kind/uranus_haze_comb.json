@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#bons_space_program:third_kind/uranus_haze_comb",
+  "spawners": [
+    {
+      "type": "bons_space_program:haze_comb",
+      "weight": 4,
+      "minCount": 4,
+      "maxCount": 7
+    }
+  ]
+}

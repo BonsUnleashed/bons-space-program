@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "bons_space_program:block/living/frost_cap_stem"
+    },
+    "axis=z": {
+      "model": "bons_space_program:block/living/frost_cap_stem",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "bons_space_program:block/living/frost_cap_stem",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

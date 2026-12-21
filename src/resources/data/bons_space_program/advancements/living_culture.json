@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "item": "bons_space_program:cinder_culture"
+    },
+    "title": "A Viable Culture",
+    "description": "Turn a meteor sample into a viable culture.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "bons_space_program:cinder_culture",
+              "bons_space_program:aetheric_culture",
+              "bons_space_program:pelagic_culture"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "bons_space_program:first_contact"
+}

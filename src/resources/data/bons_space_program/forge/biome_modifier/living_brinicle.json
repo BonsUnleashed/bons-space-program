@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "bons_space_program:europa_ocean",
+    "bons_space_program:europa_vents",
+    "bons_space_program:europa_chaos"
+  ],
+  "features": [
+    "bons_space_program:living/brinicle"
+  ],
+  "step": "top_layer_modification"
+}

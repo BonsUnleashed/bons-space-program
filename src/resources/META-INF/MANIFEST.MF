@@ -1,0 +1,3 @@
+Manifest-Version: 1.0
+MixinConfigs: bons_space_program.ships.mixins.json,bons_space_program.compat.mixins.json,bons_space_program.lifesupport.mixins.json,bons_space_program.planets.mixins.json,bons_space_program.logistics.mixins.json,bons_space_program.fauna.mixins.json,bons_space_program.extras.mixins.json,bons_space_program.havens.mixins.json,bons_space_program.worldedit.mixins.json
+

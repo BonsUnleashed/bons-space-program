@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "ad_astra:tier_1_rocket"
+    },
+    "title": {
+      "translate": "advancements.bons_space_program.root.title"
+    },
+    "description": {
+      "translate": "advancements.bons_space_program.root.description"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false,
+    "background": "minecraft:textures/block/black_concrete.png"
+  },
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "requirements": [
+    [
+      "tick"
+    ]
+  ],
+  "rewards": {
+    "loot": [
+      "bons_space_program:rewards/explorers_manual"
+    ]
+  }
+}

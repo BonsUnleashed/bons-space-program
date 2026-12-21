@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "netherdepthsupgrade:lava_pufferfish",
+      "required": false
+    }
+  ]
+}

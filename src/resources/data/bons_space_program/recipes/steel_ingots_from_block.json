@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "cosmos:steel_block"
+    }
+  ],
+  "result": {
+    "item": "cosmos:steel_ingot",
+    "count": 9
+  }
+}

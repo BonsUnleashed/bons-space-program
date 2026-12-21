@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "pattern": [
+    "IPI",
+    "KCK",
+    "IEI"
+  ],
+  "key": {
+    "I": {
+      "tag": "forge:ingots/steel"
+    },
+    "P": {
+      "item": "mekanism:basic_mechanical_pipe"
+    },
+    "K": {
+      "item": "mekanism:basic_fluid_tank"
+    },
+    "C": {
+      "tag": "forge:circuits/basic"
+    },
+    "E": {
+      "item": "mekanism:electric_pump"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:fuel_injector"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cosmos:nickel_suit_helmet",
+      "required": false
+    },
+    {
+      "id": "cosmos:nickel_suit_chestplate",
+      "required": false
+    },
+    {
+      "id": "cosmos:nickel_suit_leggings",
+      "required": false
+    },
+    {
+      "id": "cosmos:nickel_suit_boots",
+      "required": false
+    }
+  ]
+}

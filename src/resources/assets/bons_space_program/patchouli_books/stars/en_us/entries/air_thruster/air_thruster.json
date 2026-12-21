@@ -1,0 +1,28 @@
+{
+    "name": "Air Thruster",
+    "icon": "bons_space_program:air_thruster_block",
+    "category": "bons_space_program:blocks",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "A propeller thruster for flying in air: 7.5 kN at full signal for 32 FE per tick. In thin air and in space it takes water instead, up to 4 mB per tick, so keep a tank of water aboard."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:ad_astra/air_thruster",
+            "text": "With Ad Astra parts."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:mekanism/air_thruster",
+            "text": "With Mekanism parts.",
+            "flag": "mod:mekanism"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:air_thruster",
+            "flag": "mod:create",
+            "text": "With Create parts."
+        }
+    ]
+}

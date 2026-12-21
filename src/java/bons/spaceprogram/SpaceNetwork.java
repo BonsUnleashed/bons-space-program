@@ -1,0 +1,31 @@
+package bons.spaceprogram;
+
+import net.minecraft.resources.ResourceLocation;
+import net.minecraftforge.network.NetworkRegistry;
+import net.minecraftforge.network.simple.SimpleChannel;
+
+/**
+ * The mod's one network channel. Messages, in registration order: the magnetic boots key (client to server), a planet's
+ * dust storm strength and the gravity bubble flag (server to client), 2.6.10: a mount rider's control keys (client to
+ * server). Server and client run the same jar.
+ */
+public final class SpaceNetwork {
+    private static final String PROTOCOL = "1";
+    public static final SimpleChannel CHANNEL = NetworkRegistry.newSimpleChannel(new ResourceLocation(BonsSpaceProgram.MOD_ID, "main"),
+            () -> PROTOCOL, PROTOCOL::equals, PROTOCOL::equals);
+    private static int next;
+
+    private SpaceNetwork() {
+    }
+
+    /** The next free message index. */
+    public static int nextId() {
+        return next++;
+    }
+
+    static void register() {
+        bons.spaceprogram.ships.Network.register();
+        bons.spaceprogram.compat.CompatNetwork.register();
+        bons.spaceprogram.thirdkind.MountNet.register();
+    }
+}

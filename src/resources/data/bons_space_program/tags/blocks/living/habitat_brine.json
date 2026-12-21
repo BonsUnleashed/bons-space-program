@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "bons_space_program:brine_lantern",
+    "bons_space_program:brine_mat_cyan",
+    "bons_space_program:brine_mat_green",
+    "bons_space_program:brine_mat_orange",
+    "bons_space_program:brine_mat_yellow"
+  ]
+}

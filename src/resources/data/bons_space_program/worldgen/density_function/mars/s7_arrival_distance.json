@@ -1,0 +1,23 @@
+{
+  "type": "bons_space_program:landmark",
+  "seed_noise": "bons_space_program:landform_seed",
+  "salt": 7402,
+  "output": "distance",
+  "landmarks": [
+    {
+      "x": 0,
+      "z": 0,
+      "radius": 400,
+      "profile": [
+        [
+          0,
+          0.0
+        ],
+        [
+          1,
+          0.0
+        ]
+      ]
+    }
+  ]
+}

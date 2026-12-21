@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "bons_space_program:glimmerfin",
+    "bons_space_program:rime_drifter",
+    "bons_space_program:ventcrawler",
+    "bons_space_program:tidewing",
+    "bons_space_program:hollow_lurker",
+    {
+      "id": "bons_space_program:censerling",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:loomkeeper",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:veilkit",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:veilwing",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:mul",
+      "argument1": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:add",
+              "argument1": {
+                "type": "minecraft:add",
+                "argument1": {
+                  "type": "minecraft:add",
+                  "argument1": 2.5,
+                  "argument2": {
+                    "type": "minecraft:mul",
+                    "argument1": 1.2,
+                    "argument2": {
+                      "type": "minecraft:noise",
+                      "noise": "bons_space_program:s7/j1407b/swell",
+                      "xz_scale": 1.0,
+                      "y_scale": 0.0
+                    }
+                  }
+                },
+                "argument2": {
+                  "type": "minecraft:mul",
+                  "argument1": 1.2,
+                  "argument2": {
+                    "type": "minecraft:clamp",
+                    "input": {
+                      "type": "minecraft:mul",
+                      "argument1": 0.16666666666666666,
+                      "argument2": {
+                        "type": "minecraft:add",
+                        "argument1": {
+                          "type": "minecraft:add",
+                          "argument1": "bons_space_program:j1407b/rift1_half",
+                          "argument2": 9.0
+                        },
+                        "argument2": {
+                          "type": "minecraft:mul",
+                          "argument1": -1.0,
+                          "argument2": "bons_space_program:j1407b/rift1_distance"
+                        }
+                      }
+                    },
+                    "min": 0.0,
+                    "max": 1.0
+                  }
+                }
+              },
+              "argument2": {
+                "type": "minecraft:mul",
+                "argument1": 1.2,
+                "argument2": {
+                  "type": "minecraft:clamp",
+                  "input": {
+                    "type": "minecraft:mul",
+                    "argument1": 0.16666666666666666,
+                    "argument2": {
+                      "type": "minecraft:add",
+                      "argument1": {
+                        "type": "minecraft:add",
+                        "argument1": "bons_space_program:j1407b/rift2_half",
+                        "argument2": 9.0
+                      },
+                      "argument2": {
+                        "type": "minecraft:mul",
+                        "argument1": -1.0,
+                        "argument2": "bons_space_program:j1407b/rift2_distance"
+                      }
+                    }
+                  },
+                  "min": 0.0,
+                  "max": 1.0
+                }
+              }
+            },
+            "argument2": {
+              "type": "minecraft:mul",
+              "argument1": 1.2,
+              "argument2": {
+                "type": "minecraft:clamp",
+                "input": {
+                  "type": "minecraft:mul",
+                  "argument1": 0.16666666666666666,
+                  "argument2": {
+                    "type": "minecraft:add",
+                    "argument1": {
+                      "type": "minecraft:add",
+                      "argument1": "bons_space_program:j1407b/rift3_half",
+                      "argument2": 9.0
+                    },
+                    "argument2": {
+                      "type": "minecraft:mul",
+                      "argument1": -1.0,
+                      "argument2": "bons_space_program:j1407b/rift3_distance"
+                    }
+                  }
+                },
+                "min": 0.0,
+                "max": 1.0
+              }
+            }
+          },
+          "argument2": {
+            "type": "minecraft:clamp",
+            "input": {
+              "type": "bons_space_program:crater_field",
+              "seed_noise": "bons_space_program:landform_seed",
+              "salt": 7131,
+              "cell": 110.0,
+              "density": 0.5,
+              "radius_min": 6.0,
+              "radius_max": 13.0,
+              "size_exponent": 1.5,
+              "jitter": 1.0,
+              "search": 1,
+              "output": "height",
+              "profile": {
+                "depth": 0.22,
+                "rim": 0.1,
+                "complex_at": 64.0,
+                "ejecta_power": 3.0,
+                "reach": 2.0
+              }
+            },
+            "min": -1.5,
+            "max": 1.2
+          }
+        },
+        "argument2": {
+          "type": "minecraft:mul",
+          "argument1": 0.42,
+          "argument2": {
+            "type": "minecraft:mul",
+            "argument1": {
+              "type": "bons_space_program:crater_field",
+              "seed_noise": "bons_space_program:landform_seed",
+              "salt": 7131,
+              "cell": 110.0,
+              "density": 0.5,
+              "radius_min": 6.0,
+              "radius_max": 13.0,
+              "size_exponent": 1.5,
+              "jitter": 1.0,
+              "search": 1,
+              "output": "radius",
+              "profile": {
+                "depth": 0.22,
+                "rim": 0.1,
+                "complex_at": 64.0,
+                "ejecta_power": 3.0,
+                "reach": 2.0
+              }
+            },
+            "argument2": {
+              "type": "minecraft:clamp",
+              "input": {
+                "type": "minecraft:mul",
+                "argument1": -3.0303030303030303,
+                "argument2": {
+                  "type": "minecraft:add",
+                  "argument1": "bons_space_program:j1407b/ringfall_distance",
+                  "argument2": -0.55
+                }
+              },
+              "min": 0.0,
+              "max": 1.0
+            }
+          }
+        }
+      },
+      "argument2": "bons_space_program:j1407b/plate_exist"
+    },
+    "argument2": {
+      "type": "minecraft:mul",
+      "argument1": -3.0,
+      "argument2": {
+        "type": "minecraft:add",
+        "argument1": 1.0,
+        "argument2": {
+          "type": "minecraft:mul",
+          "argument1": -1.0,
+          "argument2": "bons_space_program:j1407b/plate_exist"
+        }
+      }
+    }
+  }
+}

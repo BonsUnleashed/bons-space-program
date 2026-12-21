@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "bons_space_program:meteoric_iron_fields",
+  "features": "bons_space_program:s7/j1900_magnetite_columns",
+  "step": "surface_structures"
+}

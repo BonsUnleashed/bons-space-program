@@ -1,0 +1,13 @@
+{
+  "template": "ad_astra:dungeon/moon/storage",
+  "attachments": [
+    {
+      "template": "bons_space_program:last_shift/desk/storage0",
+      "offset": [
+        10,
+        2,
+        6
+      ]
+    }
+  ]
+}

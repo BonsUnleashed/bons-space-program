@@ -1,0 +1,28 @@
+{
+  "type": "biomancy:bio_brewing",
+  "reactant": {
+    "item": "biomancy:genetic_compound"
+  },
+  "ingredients": [
+    {
+      "item": "bons_space_program:cinder_culture"
+    },
+    {
+      "item": "biomancy:tough_fibers"
+    },
+    {
+      "item": "biomancy:hormone_secretion"
+    }
+  ],
+  "nutrientsCost": 12,
+  "processingTime": 300,
+  "result": {
+    "item": "bons_space_program:carapace_serum"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "biomancy"
+    }
+  ]
+}

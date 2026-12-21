@@ -1,0 +1,1 @@
+{"type":"bons_space_program:add_spawns","structures":"#bons_space_program:third_kind/abandoned_base_primordial_flesh_blob","spawners":[{"type":"bons_space_program:husk_colony","weight":10,"minCount":1,"maxCount":2}]}

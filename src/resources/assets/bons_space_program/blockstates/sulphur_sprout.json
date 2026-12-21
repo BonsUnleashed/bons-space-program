@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "browsed=false": {
+      "model": "bons_space_program:block/living/sulphur_sprout"
+    },
+    "browsed=true": {
+      "model": "bons_space_program:block/living/sulphur_sprout_browsed"
+    }
+  }
+}

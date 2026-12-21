@@ -1,0 +1,30 @@
+{
+  "type": "biomancy:decomposing",
+  "ingredient": {
+    "item": "biomancy:flesh_bits"
+  },
+  "nutrientsCost": 2,
+  "processingTime": 160,
+  "results": [
+    {
+      "item": "biomancy:flesh_bits",
+      "countRange": {
+        "type": "constant",
+        "value": 6
+      }
+    },
+    {
+      "item": "biomancy:elastic_fibers",
+      "countRange": {
+        "type": "constant",
+        "value": 2
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "biomancy"
+    }
+  ]
+}

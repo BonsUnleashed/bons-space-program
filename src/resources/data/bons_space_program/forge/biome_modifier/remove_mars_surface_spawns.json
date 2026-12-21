@@ -1,0 +1,7 @@
+{
+  "type": "forge:remove_spawns",
+  "biomes": "#bons_space_program:mars_surface",
+  "entity_types": {
+    "type": "forge:any"
+  }
+}

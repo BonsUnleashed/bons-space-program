@@ -1,0 +1,57 @@
+{
+  "type": "cosmos:j_1900",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "biomes": [
+        {
+          "biome": "cosmos:nickel_wastelands",
+          "parameters": {
+            "temperature": 0.0,
+            "humidity": [
+              -0.25,
+              0.25
+            ],
+            "continentalness": 0.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "cosmos:nickle_yard",
+          "parameters": {
+            "temperature": 0.0,
+            "humidity": [
+              -1.0,
+              -0.25
+            ],
+            "continentalness": 0.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "bons_space_program:meteoric_iron_fields",
+          "parameters": {
+            "temperature": 0.0,
+            "humidity": [
+              0.25,
+              1.0
+            ],
+            "continentalness": 0.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        }
+      ]
+    },
+    "settings": "bons_space_program:j1900"
+  }
+}

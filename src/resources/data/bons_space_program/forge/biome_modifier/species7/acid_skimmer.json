@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#bons_space_program:species7/acid_skimmer",
+  "spawners": [
+    {
+      "type": "bons_space_program:acid_skimmer",
+      "weight": 6,
+      "minCount": 3,
+      "maxCount": 3
+    }
+  ]
+}

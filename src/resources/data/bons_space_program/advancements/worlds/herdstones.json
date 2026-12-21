@@ -1,0 +1,44 @@
+{
+  "parent": "bons_space_program:worlds/far_shore",
+  "display": {
+    "icon": {
+      "item": "minecraft:glow_berries"
+    },
+    "title": {
+      "translate": "advancements.bons_space_program.herdstones.title"
+    },
+    "description": {
+      "translate": "advancements.bons_space_program.herdstones.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ring": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "bons_space_program:s9_dark_earth_herdstone_ring"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "ring"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}

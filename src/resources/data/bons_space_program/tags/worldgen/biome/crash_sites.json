@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#bons_space_program:sites/planet/moon",
+      "required": false
+    },
+    {
+      "id": "#bons_space_program:sites/planet/mars",
+      "required": false
+    },
+    {
+      "id": "#bons_space_program:sites/planet/venus",
+      "required": false
+    },
+    {
+      "id": "#bons_space_program:sites/planet/mercury",
+      "required": false
+    },
+    {
+      "id": "#bons_space_program:sites/planet/glacio",
+      "required": false
+    },
+    {
+      "id": "#bons_space_program:sites/planet/europa",
+      "required": false
+    },
+    {
+      "id": "#bons_space_program:sites/planet/pluto",
+      "required": false
+    },
+    {
+      "id": "#bons_space_program:sites/planet/j_1900",
+      "required": false
+    }
+  ]
+}

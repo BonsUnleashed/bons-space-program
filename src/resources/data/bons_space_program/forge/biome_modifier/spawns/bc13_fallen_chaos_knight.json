@@ -1,0 +1,29 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bons_space_program"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "born_in_chaos_v1"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "cosmos"
+    }
+  ],
+  "type": "forge:add_spawns",
+  "biomes": [
+    "cosmos:plutolands",
+    "bons_space_program:pluto_tholin_highlands"
+  ],
+  "spawners": [
+    {
+      "type": "born_in_chaos_v1:fallen_chaos_knight",
+      "weight": 2,
+      "minCount": 1,
+      "maxCount": 1
+    }
+  ]
+}

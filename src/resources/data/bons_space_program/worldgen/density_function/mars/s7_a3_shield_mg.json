@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:range_choice",
+  "input": "bons_space_program:mars/s7_a3_box_s",
+  "min_inclusive": -1000000.0,
+  "max_exclusive": 0.0,
+  "when_in_range": "bons_space_program:mars/s7_a3_shield_m",
+  "when_out_of_range": 0.0
+}

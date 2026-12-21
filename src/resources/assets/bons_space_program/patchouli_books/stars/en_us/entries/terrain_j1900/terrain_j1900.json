@@ -1,0 +1,16 @@
+{
+    "name": "J-1900",
+    "icon": "minecraft:raw_iron_block",
+    "category": "bons_space_program:items",
+    "sortnum": 31,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "J-1900 has nickel hills, iron plains, black magnetite dunes and rust-capped mesas. Banded cliffs rise toward y 260. Large craters have dark metal floors; low basins hold level sheets of frozen metal, with hills as islands."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Four iron volcanoes stand at x, z:$(br2)(900, -700); (-2300, 1500); (2800, 2300); (-900, -3300).$(br2)Their dark cones rise 60 to 95 blocks above the base, with frozen metal tongues down the flanks and red light inside the summit pits."
+        }
+    ]
+}

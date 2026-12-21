@@ -1,0 +1,27 @@
+{
+  "feature": "bons_space_program:living/sky_reef_j1407b",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 6
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "min_inclusive": {
+          "absolute": 45
+        },
+        "max_inclusive": {
+          "absolute": 280
+        }
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

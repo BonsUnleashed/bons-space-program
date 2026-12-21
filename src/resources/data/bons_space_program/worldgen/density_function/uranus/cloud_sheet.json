@@ -1,0 +1,202 @@
+{
+  "type": "minecraft:range_choice",
+  "input": {
+    "type": "minecraft:y_clamped_gradient",
+    "from_y": -64,
+    "to_y": 736,
+    "from_value": -64.0,
+    "to_value": 736.0
+  },
+  "min_inclusive": 110,
+  "max_exclusive": 736,
+  "when_in_range": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:clamp",
+        "input": {
+          "type": "minecraft:mul",
+          "argument1": 12.0,
+          "argument2": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:noise",
+              "noise": "bons_space_program:s7/uranus/cloud_cover_hi",
+              "xz_scale": 1.0,
+              "y_scale": 0.0
+            },
+            "argument2": -0.04
+          }
+        },
+        "min": -10.0,
+        "max": 8.0
+      },
+      "argument2": {
+        "type": "minecraft:mul",
+        "argument1": 18.0,
+        "argument2": {
+          "type": "minecraft:add",
+          "argument1": 1.0,
+          "argument2": {
+            "type": "minecraft:mul",
+            "argument1": -1.0,
+            "argument2": {
+              "type": "minecraft:square",
+              "argument": {
+                "type": "minecraft:add",
+                "argument1": 1.0,
+                "argument2": {
+                  "type": "minecraft:mul",
+                  "argument1": -1.0,
+                  "argument2": {
+                    "type": "minecraft:min",
+                    "argument1": {
+                      "type": "minecraft:clamp",
+                      "input": {
+                        "type": "minecraft:mul",
+                        "argument1": 5.0,
+                        "argument2": {
+                          "type": "minecraft:add",
+                          "argument1": {
+                            "type": "minecraft:noise",
+                            "noise": "bons_space_program:s7/uranus/cloud_cover_hi",
+                            "xz_scale": 1.0,
+                            "y_scale": 0.0
+                          },
+                          "argument2": -0.2
+                        }
+                      },
+                      "min": 0.0,
+                      "max": 1.0
+                    },
+                    "argument2": {
+                      "type": "minecraft:clamp",
+                      "input": {
+                        "type": "minecraft:mul",
+                        "argument1": 2.857142857142857,
+                        "argument2": {
+                          "type": "minecraft:noise",
+                          "noise": "bons_space_program:s7/uranus/cloud_tower_hi",
+                          "xz_scale": 1.0,
+                          "y_scale": 0.0
+                        }
+                      },
+                      "min": 0.0,
+                      "max": 1.0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "argument2": {
+      "type": "minecraft:mul",
+      "argument1": 3.0,
+      "argument2": {
+        "type": "minecraft:noise",
+        "noise": "bons_space_program:s7/uranus/cloud_roll_hi",
+        "xz_scale": 1.0,
+        "y_scale": 0.0
+      }
+    }
+  },
+  "when_out_of_range": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:clamp",
+        "input": {
+          "type": "minecraft:mul",
+          "argument1": 12.0,
+          "argument2": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:noise",
+              "noise": "bons_space_program:s7/uranus/cloud_cover_lo",
+              "xz_scale": 1.0,
+              "y_scale": 0.0
+            },
+            "argument2": -0.04
+          }
+        },
+        "min": -10.0,
+        "max": 8.0
+      },
+      "argument2": {
+        "type": "minecraft:mul",
+        "argument1": 18.0,
+        "argument2": {
+          "type": "minecraft:add",
+          "argument1": 1.0,
+          "argument2": {
+            "type": "minecraft:mul",
+            "argument1": -1.0,
+            "argument2": {
+              "type": "minecraft:square",
+              "argument": {
+                "type": "minecraft:add",
+                "argument1": 1.0,
+                "argument2": {
+                  "type": "minecraft:mul",
+                  "argument1": -1.0,
+                  "argument2": {
+                    "type": "minecraft:min",
+                    "argument1": {
+                      "type": "minecraft:clamp",
+                      "input": {
+                        "type": "minecraft:mul",
+                        "argument1": 5.0,
+                        "argument2": {
+                          "type": "minecraft:add",
+                          "argument1": {
+                            "type": "minecraft:noise",
+                            "noise": "bons_space_program:s7/uranus/cloud_cover_lo",
+                            "xz_scale": 1.0,
+                            "y_scale": 0.0
+                          },
+                          "argument2": -0.2
+                        }
+                      },
+                      "min": 0.0,
+                      "max": 1.0
+                    },
+                    "argument2": {
+                      "type": "minecraft:clamp",
+                      "input": {
+                        "type": "minecraft:mul",
+                        "argument1": 2.857142857142857,
+                        "argument2": {
+                          "type": "minecraft:noise",
+                          "noise": "bons_space_program:s7/uranus/cloud_tower_lo",
+                          "xz_scale": 1.0,
+                          "y_scale": 0.0
+                        }
+                      },
+                      "min": 0.0,
+                      "max": 1.0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "argument2": {
+      "type": "minecraft:mul",
+      "argument1": 3.0,
+      "argument2": {
+        "type": "minecraft:noise",
+        "noise": "bons_space_program:s7/uranus/cloud_roll_lo",
+        "xz_scale": 1.0,
+        "y_scale": 0.0
+      }
+    }
+  }
+}

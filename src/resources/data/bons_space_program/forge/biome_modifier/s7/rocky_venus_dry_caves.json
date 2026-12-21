@@ -1,0 +1,13 @@
+{
+  "type": "bons_space_program:planet_biome",
+  "biomes": [
+    "cosmos:ashed_lands",
+    "ad_astra:venus_wastelands"
+  ],
+  "carvers": {
+    "add": [
+      "bons_space_program:s7/venus_dry_caves",
+      "bons_space_program:s7/venus_dry_tubes"
+    ]
+  }
+}

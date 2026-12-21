@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:max",
+  "argument1": {
+    "type": "minecraft:min",
+    "argument1": "bons_space_program:mars/final",
+    "argument2": "bons_space_program:mars/hol_caves"
+  },
+  "argument2": "bons_space_program:mars/hol_brine_floor"
+}

@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cosmos:martianlands",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:martian_lowlands",
+      "required": false
+    },
+    {
+      "id": "ad_astra:martian_wastelands",
+      "required": false
+    },
+    {
+      "id": "ad_astra:martian_canyon_creek",
+      "required": false
+    },
+    {
+      "id": "ad_astra:martian_polar_caps",
+      "required": false
+    }
+  ]
+}

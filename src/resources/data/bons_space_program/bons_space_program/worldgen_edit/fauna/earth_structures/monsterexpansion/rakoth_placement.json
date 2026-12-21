@@ -1,0 +1,13 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "monsterexpansion"
+    }
+  ],
+  "type": "bons_space_program:remove_structure_set_entries",
+  "structure_set": "monsterexpansion:rakoth_placement",
+  "structures": [
+    "monsterexpansion:rakoth_structure"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "type": "bons_space_program:planet_biome",
+  "biomes": [
+    "bons_space_program:dark_earth_lantern_wood"
+  ],
+  "effects": {
+    "ambient_sound": {
+      "sound_id": "bons_space_program:ambient.dark_earth_wood.loop"
+    },
+    "mood_sound": {
+      "sound": {
+        "sound_id": "bons_space_program:fauna.dark_earth_wood.gloamstalker"
+      },
+      "tick_delay": 2400,
+      "block_search_extent": 8,
+      "offset": 14.0
+    },
+    "additions_sound": {
+      "sound": {
+        "sound_id": "bons_space_program:ambient.dark_earth_wood.additions"
+      },
+      "tick_chance": 0.004111
+    }
+  }
+}

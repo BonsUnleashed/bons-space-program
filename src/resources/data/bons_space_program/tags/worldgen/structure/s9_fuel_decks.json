@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "bons_space_program:s9_fuel_deck_jupiter",
+    "bons_space_program:s9_fuel_deck_saturn",
+    "bons_space_program:s9_fuel_deck_uranus",
+    "bons_space_program:s9_fuel_deck_neptune",
+    "bons_space_program:s9_fuel_deck_j1407b"
+  ]
+}

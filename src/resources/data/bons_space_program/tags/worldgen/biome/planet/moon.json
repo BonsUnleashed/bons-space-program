@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "bons_space_program:lunar_maria",
+    {
+      "id": "cosmos:earth_moon_land",
+      "required": false
+    }
+  ]
+}

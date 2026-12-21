@@ -1,0 +1,21 @@
+{
+  "name": "Saturn",
+  "icon": "minecraft:yellow_wool",
+  "category": "bons_space_program:items",
+  "sortnum": 26,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Saturn has five cloud tiers, thinning upward. Their centres lie near y 24, 104, 208, 280 and 344; the bands lift and lower them. Fine gas streaks cross the decks, and round skylights pierce all five tiers at once."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "For the hexagon, travel north to x 0, z -6500. Six cloud walls, each about 600 blocks long, surround a pit through every tier. Blue ice covers its floor far below. Dark blue fog marks the hexagon; belts have their own darker haze."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Boron streaks",
+      "text": "Look among the hydrogen and fluorine for boron. Point a powered $(l:gas_scoop/gas_scoop)Gas Scoop$(/l) directly into it. If the tank contains another fluid, drain it before switching. Two full cycles at the standard rate supply enough for steel."
+    }
+  ]
+}

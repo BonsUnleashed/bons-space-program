@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "browsed=false": {
+      "model": "bons_space_program:block/living/sporeling"
+    },
+    "browsed=true": {
+      "model": "bons_space_program:block/living/sporeling_browsed"
+    }
+  }
+}

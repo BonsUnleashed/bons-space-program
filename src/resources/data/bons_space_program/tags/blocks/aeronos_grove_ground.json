@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:red_sand",
+      "required": false
+    },
+    {
+      "id": "minecraft:granite",
+      "required": false
+    },
+    {
+      "id": "cosmos:matian_sand",
+      "required": false
+    },
+    {
+      "id": "cosmos:sulpher_stone",
+      "required": false
+    },
+    {
+      "id": "ad_astra:mars_sand",
+      "required": false
+    }
+  ]
+}

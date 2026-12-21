@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "pattern": [
+    "TAT",
+    "KBK",
+    "TCT"
+  ],
+  "key": {
+    "T": {
+      "tag": "forge:plates/titanium"
+    },
+    "A": {
+      "tag": "forge:circuits/advanced"
+    },
+    "K": {
+      "item": "mekanism:basic_chemical_tank"
+    },
+    "B": {
+      "item": "minecraft:iron_block"
+    },
+    "C": {
+      "tag": "forge:circuits/basic"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:powerful_thruster_block"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:mul",
+      "argument1": 4.0,
+      "argument2": "bons_space_program:saturn/band"
+    },
+    "argument2": {
+      "type": "bons_space_program:landmark",
+      "seed_noise": "bons_space_program:landform_seed",
+      "salt": 7171,
+      "output": "height",
+      "landmarks": [
+        {
+          "x": 0.0,
+          "z": -6500.0,
+          "radius": 600.0,
+          "sides": 6,
+          "rotation": 0.0,
+          "smooth": false,
+          "profile": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.86,
+              0.0
+            ],
+            [
+              0.9,
+              80.0
+            ],
+            [
+              1.0,
+              80.0
+            ],
+            [
+              1.06,
+              0.0
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

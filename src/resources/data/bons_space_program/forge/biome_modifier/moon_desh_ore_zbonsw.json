@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "bons_space_program:lunar_maria"
+  ],
+  "features": "bons_space_program:moon_desh_ore",
+  "step": "underground_ores"
+}

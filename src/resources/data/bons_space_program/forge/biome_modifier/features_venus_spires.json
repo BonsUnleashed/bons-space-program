@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#bons_space_program:planet/venus_infernal",
+  "features": [
+    "bons_space_program:venus_spire_small",
+    "bons_space_program:venus_spire_large"
+  ],
+  "step": "local_modifications"
+}

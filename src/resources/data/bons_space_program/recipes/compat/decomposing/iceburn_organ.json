@@ -1,0 +1,34 @@
+{
+  "type": "biomancy:decomposing",
+  "ingredient": {
+    "item": "bloblings_genesis:iceburnorgan"
+  },
+  "nutrientsCost": 2,
+  "processingTime": 160,
+  "results": [
+    {
+      "item": "biomancy:exotic_dust",
+      "countRange": {
+        "type": "constant",
+        "value": 4
+      }
+    },
+    {
+      "item": "biomancy:regenerative_fluid",
+      "countRange": {
+        "type": "constant",
+        "value": 2
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bloblings_genesis"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "biomancy"
+    }
+  ]
+}

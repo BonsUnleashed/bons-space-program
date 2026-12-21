@@ -1,0 +1,6 @@
+{
+	"parent": "bons_space_program:block/rocket_assembler",
+	"textures": {
+		"side": "bons_space_program:block/rocket_assembler_side_yellow"
+	}
+}

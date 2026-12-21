@@ -1,0 +1,34 @@
+{
+  "type": "biomancy:decomposing",
+  "ingredient": {
+    "item": "bloblings:snagglequill"
+  },
+  "nutrientsCost": 2,
+  "processingTime": 160,
+  "results": [
+    {
+      "item": "biomancy:bone_fragments",
+      "countRange": {
+        "type": "constant",
+        "value": 3
+      }
+    },
+    {
+      "item": "biomancy:tough_fibers",
+      "countRange": {
+        "type": "constant",
+        "value": 2
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bloblings"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "biomancy"
+    }
+  ]
+}

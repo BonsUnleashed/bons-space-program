@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PUP",
+    "P P"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/titanium"
+    },
+    "U": {
+      "item": "cosmos:steel_suit_boots"
+    }
+  },
+  "result": {
+    "item": "cosmos:titanium_suit_boots",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cosmos:neptune_gas_lands",
+      "required": false
+    },
+    "bons_space_program:neptune_belt",
+    "bons_space_program:neptune_storm"
+  ]
+}

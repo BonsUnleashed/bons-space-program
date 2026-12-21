@@ -1,0 +1,1 @@
+{"type":"create:mixing","ingredients":[{"item":"bons_space_program:marbled_cut"},{"item":"bons_space_program:aroma_culture"},{"item":"minecraft:carrot"}],"results":[{"item":"bons_space_program:marbled_roast","count":2}],"heatRequirement":"heated","conditions":[{"type":"forge:mod_loaded","modid":"create"}]}

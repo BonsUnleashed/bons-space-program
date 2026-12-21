@@ -1,0 +1,104 @@
+{
+  "type": "minecraft:range_choice",
+  "input": "bons_space_program:mars/s7_a3_trunk_e",
+  "min_inclusive": -600.0,
+  "max_exclusive": 250.0,
+  "when_in_range": {
+    "type": "minecraft:mul",
+    "argument1": {
+      "type": "minecraft:mul",
+      "argument1": 0.3,
+      "argument2": {
+        "type": "bons_space_program:crater_field",
+        "seed_noise": "bons_space_program:landform_seed",
+        "salt": 7605,
+        "jitter": 1.0,
+        "search": 1,
+        "output": "radius",
+        "profile": {
+          "reach": 1.05
+        },
+        "mask": {
+          "type": "minecraft:mul",
+          "argument1": {
+            "type": "minecraft:clamp",
+            "input": {
+              "type": "minecraft:add",
+              "argument1": {
+                "type": "minecraft:mul",
+                "argument1": -0.03333333333333333,
+                "argument2": {
+                  "type": "minecraft:abs",
+                  "argument": "bons_space_program:mars/s7_a3_trunk_e"
+                }
+              },
+              "argument2": 2.3333333333333335
+            },
+            "min": 0.0,
+            "max": 1.0
+          },
+          "argument2": "bons_space_program:mars/s7_a3_mouth"
+        },
+        "cell": 360.0,
+        "density": 1.0,
+        "radius_min": 90.0,
+        "radius_max": 170.0,
+        "size_exponent": 1.5
+      }
+    },
+    "argument2": {
+      "type": "minecraft:square",
+      "argument": {
+        "type": "minecraft:clamp",
+        "input": {
+          "type": "minecraft:add",
+          "argument1": 1.0,
+          "argument2": {
+            "type": "minecraft:mul",
+            "argument1": -1.0,
+            "argument2": {
+              "type": "bons_space_program:crater_field",
+              "seed_noise": "bons_space_program:landform_seed",
+              "salt": 7605,
+              "jitter": 1.0,
+              "search": 1,
+              "output": "distance",
+              "profile": {
+                "reach": 1.05
+              },
+              "mask": {
+                "type": "minecraft:mul",
+                "argument1": {
+                  "type": "minecraft:clamp",
+                  "input": {
+                    "type": "minecraft:add",
+                    "argument1": {
+                      "type": "minecraft:mul",
+                      "argument1": -0.03333333333333333,
+                      "argument2": {
+                        "type": "minecraft:abs",
+                        "argument": "bons_space_program:mars/s7_a3_trunk_e"
+                      }
+                    },
+                    "argument2": 2.3333333333333335
+                  },
+                  "min": 0.0,
+                  "max": 1.0
+                },
+                "argument2": "bons_space_program:mars/s7_a3_mouth"
+              },
+              "cell": 360.0,
+              "density": 1.0,
+              "radius_min": 90.0,
+              "radius_max": 170.0,
+              "size_exponent": 1.5
+            }
+          }
+        },
+        "min": 0.0,
+        "max": 1.0
+      }
+    }
+  },
+  "when_out_of_range": 0.0
+}

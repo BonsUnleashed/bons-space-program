@@ -1,0 +1,17 @@
+{
+  "type": "bons_space_program:add_loot_table",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "netherdepthsupgrade:gameplay/lava_fishing/fish"
+    },
+    {
+      "condition": "minecraft:location_check",
+      "predicate": {
+        "dimension": "cosmos:mercury_wasteland"
+      }
+    }
+  ],
+  "loot_table": "bons_space_program:inject/netherdepthsupgrade/mercury_lava_fish",
+  "replace": true
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "bons_space_program:block/living/dark_earth_fen_spire_bottom"
+    },
+    "half=upper": {
+      "model": "bons_space_program:block/living/dark_earth_fen_spire_top"
+    }
+  }
+}

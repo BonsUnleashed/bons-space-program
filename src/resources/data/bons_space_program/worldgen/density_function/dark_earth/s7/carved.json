@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:add",
+    "argument1": "bons_space_program:dark_earth/s7/land",
+    "argument2": {
+      "type": "minecraft:mul",
+      "argument1": {
+        "type": "minecraft:mul",
+        "argument1": -1.0,
+        "argument2": "bons_space_program:dark_earth/s7/channel"
+      },
+      "argument2": {
+        "type": "minecraft:max",
+        "argument1": {
+          "type": "minecraft:add",
+          "argument1": "bons_space_program:dark_earth/s7/land",
+          "argument2": -60.0
+        },
+        "argument2": 0.0
+      }
+    }
+  }
+}

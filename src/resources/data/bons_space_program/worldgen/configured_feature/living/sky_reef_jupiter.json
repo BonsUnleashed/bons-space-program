@@ -1,0 +1,39 @@
+{
+  "type": "bons_space_program:colony",
+  "config": {
+    "state": {
+      "Name": "bons_space_program:jupiter_reef"
+    },
+    "size": 40,
+    "blobs": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 4,
+        "max_inclusive": 7
+      }
+    },
+    "spread": 8,
+    "vertical_spread": 3,
+    "strand": {
+      "Name": "bons_space_program:tassel_strand"
+    },
+    "strand_tip": {
+      "Name": "bons_space_program:tassel_strand_tip"
+    },
+    "strand_chance": 0.35,
+    "strand_length": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 10,
+        "max_inclusive": 30
+      }
+    },
+    "face": {
+      "Name": "bons_space_program:drift_tassel",
+      "Properties": {
+        "up": "true"
+      }
+    },
+    "face_chance": 0.3
+  }
+}

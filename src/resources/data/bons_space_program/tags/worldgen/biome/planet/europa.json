@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "bons_space_program:europa_chaos",
+    "bons_space_program:europa_ocean",
+    "bons_space_program:europa_vents",
+    {
+      "id": "cosmos:frostylands",
+      "required": false
+    }
+  ]
+}

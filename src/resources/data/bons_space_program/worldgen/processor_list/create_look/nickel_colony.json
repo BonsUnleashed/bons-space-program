@@ -1,0 +1,20 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "processors": [
+    {
+      "processor_type": "bons_space_program:block_swap",
+      "blocks": {
+        "minecraft:deepslate_bricks": "create:cut_tuff_bricks",
+        "ad_astra:iron_factory_block": "create:industrial_iron_block",
+        "minecraft:gray_stained_glass": "create:industrial_iron_window",
+        "minecraft:polished_deepslate": "create:polished_cut_tuff",
+        "ad_astra:steel_factory_block": "create:weathered_iron_block"
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "XXX",
+    "X X"
+  ],
+  "key": {
+    "X": {
+      "item": "cosmos:nickle_ingot"
+    }
+  },
+  "result": {
+    "item": "cosmos:nickelarmour_helmet",
+    "count": 1
+  }
+}

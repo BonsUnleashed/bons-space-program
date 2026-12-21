@@ -1,0 +1,108 @@
+{
+  "name": "The Martian Hollows",
+  "icon": "bons_space_program:suture_strider_spawn_egg",
+  "category": "bons_space_program:wildlife",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The surface of Mars is lifeless. The six animals in this chapter live below it, in the Hollows: the Aeronos Cathedrals, the lava tubes, the rift chasms, the brine sea and the vent gardens."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bons_space_program:suture_strider_spawn_egg",
+      "title": "Suture Strider",
+      "link_recipe": false,
+      "text": "The tallest animal of the Hollows, on long stilt legs. Herds live in the Aeronos Cathedrals and the lava tubes and browse the giant aeronos caps."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Tame$(), it is a land mount: ride it with an empty hand, no saddle.$(br2)$(l)Taming$(): Cinder Culture, 8 hearts. Sneak to come close.$(br2)$(l)Leaves$(): Cultured Protein. To a hunter, rarely a Cinder Meteor Sample."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Kept",
+      "text": "Fed, once a day it leaves Cultured Protein, after a minute carrying you.$(br2)See $(l)Keeping Companions$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bons_space_program:ravel_hound_spawn_egg",
+      "title": "Ravel Hound",
+      "link_recipe": false,
+      "text": "Six legs and a ribbon of muscle. Packs in the Aeronos Cathedrals and the lava tubes hunt Martian raptors, and Strider calves when there are any."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Tame$(), it is a fast fighter at your side.$(br2)$(l)Taming$(): Cinder Culture, 5 hearts.$(br2)$(l)Leaves$(): Cultured Protein. To a hunter, rarely a Cinder Meteor Sample."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Kept",
+      "text": "Fed, once a day it leaves Cultured Protein, after a hunt or time on guard.$(br2)See $(l)Keeping Companions$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bons_space_program:rift_hopper_spawn_egg",
+      "title": "Rift Hopper",
+      "link_recipe": false,
+      "text": "A compact animal built around one great spring. Bands live in the Aeronos Cathedrals and the rift chasms and browse the aeronos caps."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Tame$(), it is a mount: ride it with an empty hand, and hold jump to charge a long leap.$(br2)$(l)Taming$(): Cinder Culture, 5 hearts. Sneak to come close.$(br2)$(l)Leaves$(): Cultured Protein. To a hunter, rarely a Cinder Meteor Sample."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Kept",
+      "text": "Fed, once a day it leaves Cultured Protein, after carrying you or a leap.$(br2)See $(l)Keeping Companions$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bons_space_program:cradleback_spawn_egg",
+      "title": "Cradleback",
+      "link_recipe": false,
+      "text": "A walking sealed vault. Herds live around the brine sea, on its calcite and tuff."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Tame$(), it is a carrier with 27 slots: an empty hand opens it.$(br2)$(l)Taming$(): Pelagic Culture, 8 hearts. Sneak to come close.$(br2)$(l)Leaves$(): Marbled Culture Cut. To a hunter, rarely a Pelagic Meteor Sample."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Kept",
+      "text": "Fed, once a day it leaves two Brine Salt, after wading in or beside water.$(br2)See $(l)Keeping Companions$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bons_space_program:knuckleback_spawn_egg",
+      "title": "Knuckleback",
+      "link_recipe": false,
+      "text": "A thumb-sized armoured dome of the vent gardens. It walks to the ochre vent lights and licks them, and it curls into a knot when a Needlejack comes within 4 blocks."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Tame$(), it is a pocket guard. Curled up, it takes a quarter of the damage.$(br2)$(l)Taming$(): Cinder Culture, 3 hearts.$(br2)$(l)Leaves$(): Cultured Protein. To a hunter, rarely a Cinder Meteor Sample."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Kept",
+      "text": "Fed, once a day it leaves Bone Meal, near ochre froglights or after time on guard.$(br2)See $(l)Keeping Companions$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bons_space_program:needlejack_spawn_egg",
+      "title": "Needlejack",
+      "link_recipe": false,
+      "text": "A cat-sized spring of muscle and quills. Pairs stalk the vent gardens and hunt wild Knucklebacks."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Tame$(), it is a skirmisher that leaps into its attack.$(br2)$(l)Taming$(): Cinder Culture, 3 hearts.$(br2)$(l)Leaves$(): Cultured Protein. To a hunter, rarely a Cinder Meteor Sample."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Kept",
+      "text": "Fed, once a day it leaves Arrows, its shed quills, after a fight or time on guard.$(br2)See $(l)Keeping Companions$()."
+    }
+  ]
+}

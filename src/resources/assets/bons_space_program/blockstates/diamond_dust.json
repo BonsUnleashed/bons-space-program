@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "layers=1": {
+      "model": "bons_space_program:block/living/diamond_dust_layer1"
+    },
+    "layers=2": {
+      "model": "bons_space_program:block/living/diamond_dust_layer2"
+    },
+    "layers=3": {
+      "model": "bons_space_program:block/living/diamond_dust_layer3"
+    },
+    "layers=4": {
+      "model": "bons_space_program:block/living/diamond_dust_layer4"
+    },
+    "layers=5": {
+      "model": "bons_space_program:block/living/diamond_dust_layer5"
+    },
+    "layers=6": {
+      "model": "bons_space_program:block/living/diamond_dust_layer6"
+    },
+    "layers=7": {
+      "model": "bons_space_program:block/living/diamond_dust_layer7"
+    },
+    "layers=8": {
+      "model": "bons_space_program:block/living/diamond_dust_layer8"
+    }
+  }
+}

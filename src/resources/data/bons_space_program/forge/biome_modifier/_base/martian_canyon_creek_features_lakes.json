@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "ad_astra:martian_canyon_creek",
+  "features": "bons_space_program:mars_oil_lake",
+  "step": "lakes"
+}

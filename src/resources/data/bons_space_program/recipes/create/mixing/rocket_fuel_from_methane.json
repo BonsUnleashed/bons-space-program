@@ -1,0 +1,26 @@
+{
+  "type": "create:mixing",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "ad_astra"
+    }
+  ],
+  "ingredients": [
+    {
+      "fluidTag": "forge:methane",
+      "amount": 500
+    }
+  ],
+  "results": [
+    {
+      "fluid": "ad_astra:fuel",
+      "amount": 500
+    }
+  ],
+  "heatRequirement": "heated"
+}

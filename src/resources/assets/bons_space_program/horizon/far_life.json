@@ -1,0 +1,112 @@
+{
+ "cell": 64,
+ "columns": 16,
+ "width": 1024,
+ "height": 1024,
+ "species": {
+  "bons_space_program:cathedral_ray": {
+   "row": 0,
+   "frames": 2,
+   "dirs": 8,
+   "size": 7.763,
+   "base": 0.3019,
+   "flyer": true
+  },
+  "bons_space_program:jovian_bell": {
+   "row": 1,
+   "frames": 2,
+   "dirs": 8,
+   "size": 9.042,
+   "base": 0.6237,
+   "flyer": true
+  },
+  "bons_space_program:haze_comb": {
+   "row": 2,
+   "frames": 2,
+   "dirs": 8,
+   "size": 4.152,
+   "base": 0.3194,
+   "flyer": true
+  },
+  "bons_space_program:spindrift": {
+   "row": 3,
+   "frames": 2,
+   "dirs": 8,
+   "size": 3.123,
+   "base": 0.2923,
+   "flyer": true
+  },
+  "bons_space_program:glass_harrier": {
+   "row": 4,
+   "frames": 2,
+   "dirs": 8,
+   "size": 3.141,
+   "base": 0.3523,
+   "flyer": true
+  },
+  "bons_space_program:veilwing": {
+   "row": 5,
+   "frames": 2,
+   "dirs": 8,
+   "size": 8.47,
+   "base": 0.3182,
+   "flyer": true
+  },
+  "bons_space_program:bastion_maw": {
+   "row": 6,
+   "frames": 2,
+   "dirs": 8,
+   "size": 3.988,
+   "base": 0.0968,
+   "flyer": false
+  },
+  "bons_space_program:choir_spindle": {
+   "row": 7,
+   "frames": 2,
+   "dirs": 8,
+   "size": 3.45,
+   "base": 0.08,
+   "flyer": false
+  },
+  "bons_space_program:thornback": {
+   "row": 8,
+   "frames": 2,
+   "dirs": 8,
+   "size": 7.144,
+   "base": 0.08,
+   "flyer": false
+  },
+  "bons_space_program:lode_grazer": {
+   "row": 9,
+   "frames": 2,
+   "dirs": 8,
+   "size": 2.472,
+   "base": 0.08,
+   "flyer": false
+  },
+  "bons_space_program:pavement_crawler": {
+   "row": 10,
+   "frames": 2,
+   "dirs": 8,
+   "size": 2.881,
+   "base": 0.0815,
+   "flyer": false
+  },
+  "bons_space_program:silt_pilgrim": {
+   "row": 11,
+   "frames": 2,
+   "dirs": 8,
+   "size": 3.163,
+   "base": 0.0825,
+   "flyer": false
+  },
+  "bons_space_program:sky_leviathan": {
+   "row": 12,
+   "frames": 2,
+   "dirs": 8,
+   "size": 58.195,
+   "base": 0.4662,
+   "flyer": true
+  }
+ }
+}

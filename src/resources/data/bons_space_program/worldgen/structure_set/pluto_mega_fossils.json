@@ -1,0 +1,32 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bons_space_program"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "cosmos"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "netherexp"
+    }
+  ],
+  "structures": [
+    {
+      "structure": "bons_space_program:pluto_mega_fossil",
+      "weight": 6
+    },
+    {
+      "structure": "bons_space_program:pluto_mega_fossil_campsite",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 24,
+    "separation": 8,
+    "salt": 203055431
+  }
+}

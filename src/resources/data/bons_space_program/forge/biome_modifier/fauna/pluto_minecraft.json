@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#bons_space_program:fauna/pluto",
+  "spawners": [
+    {
+      "type": "minecraft:stray",
+      "weight": 80,
+      "minCount": 2,
+      "maxCount": 4
+    }
+  ]
+}

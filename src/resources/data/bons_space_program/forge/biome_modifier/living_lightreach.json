@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "bons_space_program:mars_skylight_pits"
+  ],
+  "features": [
+    "bons_space_program:living/lightreach"
+  ],
+  "step": "vegetal_decoration"
+}

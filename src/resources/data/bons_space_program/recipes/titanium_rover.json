@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TCT",
+    "WEW"
+  ],
+  "key": {
+    "C": {
+      "item": "create:brass_casing"
+    },
+    "E": {
+      "item": "cosmos:steelengine"
+    },
+    "T": {
+      "tag": "forge:plates/titanium"
+    },
+    "W": {
+      "item": "create:large_cogwheel"
+    }
+  },
+  "result": {
+    "item": "cosmos:titanium_rover_spawn_egg",
+    "count": 1
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}

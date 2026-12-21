@@ -1,0 +1,109 @@
+{
+  "type": "minecraft:add",
+  "argument1": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:add",
+        "argument1": 72.0,
+        "argument2": {
+          "type": "minecraft:mul",
+          "argument1": -20.0,
+          "argument2": "bons_space_program:mercury/s7a6/tilt"
+        }
+      },
+      "argument2": {
+        "type": "minecraft:mul",
+        "argument1": -10.0,
+        "argument2": {
+          "type": "minecraft:clamp",
+          "input": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:mul",
+              "argument1": 2.5,
+              "argument2": "bons_space_program:mercury/s7a6/tilt"
+            },
+            "argument2": -1.125
+          },
+          "min": 0.0,
+          "max": 1.0
+        }
+      }
+    },
+    "argument2": {
+      "type": "minecraft:mul",
+      "argument1": 4.0,
+      "argument2": {
+        "type": "minecraft:noise",
+        "noise": "bons_space_program:s7/mercury_basin_floor",
+        "xz_scale": 1.0,
+        "y_scale": 0.0
+      }
+    }
+  },
+  "argument2": {
+    "type": "minecraft:mul",
+    "argument1": {
+      "type": "minecraft:mul",
+      "argument1": {
+        "type": "minecraft:mul",
+        "argument1": 4.0,
+        "argument2": {
+          "type": "minecraft:clamp",
+          "input": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:mul",
+              "argument1": -1.0,
+              "argument2": {
+                "type": "minecraft:mul",
+                "argument1": 0.027777777777777776,
+                "argument2": {
+                  "type": "bons_space_program:lineaments",
+                  "seed_noise": "bons_space_program:landform_seed",
+                  "salt": 5303,
+                  "output": "distance",
+                  "cell": 800.0,
+                  "density": 0.7,
+                  "length_min": 500.0,
+                  "length_max": 1600.0,
+                  "curvature": 0.0008,
+                  "reach": 36.0
+                }
+              }
+            },
+            "argument2": 1.0
+          },
+          "min": 0.0,
+          "max": 1.0
+        }
+      },
+      "argument2": {
+        "type": "bons_space_program:lineaments",
+        "seed_noise": "bons_space_program:landform_seed",
+        "salt": 5303,
+        "output": "taper",
+        "cell": 800.0,
+        "density": 0.7,
+        "length_min": 500.0,
+        "length_max": 1600.0,
+        "curvature": 0.0008,
+        "reach": 36.0
+      }
+    },
+    "argument2": {
+      "type": "bons_space_program:lineaments",
+      "seed_noise": "bons_space_program:landform_seed",
+      "salt": 5303,
+      "output": "weight",
+      "cell": 800.0,
+      "density": 0.7,
+      "length_min": 500.0,
+      "length_max": 1600.0,
+      "curvature": 0.0008,
+      "reach": 36.0
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "type": "minecraft:disk",
+  "config": {
+    "state_provider": {
+      "fallback": {
+        "type": "minecraft:noise_provider",
+        "seed": 2026112204,
+        "noise": {
+          "firstOctave": 0,
+          "amplitudes": [
+            1.0,
+            0.5
+          ]
+        },
+        "scale": 0.015,
+        "states": [
+          {
+            "Name": "cosmos:raw_nickel_stone"
+          },
+          {
+            "Name": "cosmos:raw_nickel_stone"
+          },
+          {
+            "Name": "cosmos:raw_nickel_stone"
+          },
+          {
+            "Name": "cosmos:raw_nickel_stone"
+          },
+          {
+            "Name": "bons_space_program:oxidised_nickel"
+          },
+          {
+            "Name": "cosmos:raw_nickel_stone"
+          },
+          {
+            "Name": "bons_space_program:oxidised_nickel"
+          },
+          {
+            "Name": "cosmos:raw_nickel_stone"
+          },
+          {
+            "Name": "bons_space_program:oxidised_nickel"
+          },
+          {
+            "Name": "cosmos:raw_nickel_stone"
+          },
+          {
+            "Name": "cosmos:raw_nickel_stone"
+          },
+          {
+            "Name": "cosmos:raw_nickel_stone"
+          },
+          {
+            "Name": "bons_space_program:oxidised_nickel"
+          },
+          {
+            "Name": "cosmos:raw_nickel_stone"
+          },
+          {
+            "Name": "bons_space_program:oxidised_nickel"
+          },
+          {
+            "Name": "cosmos:raw_nickel_stone"
+          },
+          {
+            "Name": "bons_space_program:oxidised_nickel"
+          },
+          {
+            "Name": "cosmos:raw_nickel_stone"
+          },
+          {
+            "Name": "cosmos:raw_nickel_stone"
+          },
+          {
+            "Name": "cosmos:raw_nickel_stone"
+          }
+        ]
+      },
+      "rules": []
+    },
+    "target": {
+      "type": "minecraft:all_of",
+      "predicates": [
+        {
+          "type": "minecraft:matching_blocks",
+          "blocks": [
+            "cosmos:raw_nickel_stone"
+          ]
+        },
+        {
+          "type": "minecraft:matching_blocks",
+          "blocks": [
+            "minecraft:air",
+            "minecraft:cave_air"
+          ],
+          "offset": [
+            0,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 7,
+        "max_inclusive": 8
+      }
+    },
+    "half_height": 4
+  }
+}

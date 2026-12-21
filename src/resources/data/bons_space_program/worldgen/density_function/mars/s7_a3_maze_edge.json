@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:range_choice",
+  "input": "bons_space_program:mars/s7_a3_maze_d",
+  "min_inclusive": -1.0,
+  "max_exclusive": 1.25,
+  "when_in_range": {
+    "type": "bons_space_program:cells",
+    "seed_noise": "bons_space_program:landform_seed",
+    "salt": 7604,
+    "cell": 330.0,
+    "jitter": 0.9,
+    "output": "edge"
+  },
+  "when_out_of_range": 1000.0
+}

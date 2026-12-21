@@ -1,0 +1,28 @@
+{
+    "name": "Thruster Vent",
+    "icon": "bons_space_program:vent_block",
+    "category": "bons_space_program:blocks",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "A grate that a thruster flame passes through. Set vents into the hull in front of the nozzles and the thrusters can fire from inside the ship. The flame still burns and pushes whatever it reaches beyond the vent."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:ad_astra/vent_block",
+            "text": "With Ad Astra parts."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:mekanism/vent_block",
+            "text": "With Mekanism parts.",
+            "flag": "mod:mekanism"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:vent_block",
+            "flag": "mod:create",
+            "text": "With Create parts."
+        }
+    ]
+}

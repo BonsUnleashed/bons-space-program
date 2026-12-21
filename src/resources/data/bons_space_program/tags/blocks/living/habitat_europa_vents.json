@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "bons_space_program:bacterial_mat",
+    "bons_space_program:brinicle",
+    "bons_space_program:brinicle_tip",
+    "bons_space_program:ice_meadow",
+    "bons_space_program:mat_stone",
+    "bons_space_program:smoker_vent",
+    "bons_space_program:tube_plume",
+    "bons_space_program:tube_worm"
+  ]
+}

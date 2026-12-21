@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "bons_space_program:bands",
+    "azimuth": 0.0,
+    "period": 4800.0,
+    "phase": 0.25,
+    "shape": "triangle",
+    "warp": {
+      "type": "minecraft:mul",
+      "argument1": 600.0,
+      "argument2": {
+        "type": "minecraft:noise",
+        "noise": "bons_space_program:s7/j1407b/belt_warp",
+        "xz_scale": 1.0,
+        "y_scale": 0.0
+      }
+    }
+  }
+}

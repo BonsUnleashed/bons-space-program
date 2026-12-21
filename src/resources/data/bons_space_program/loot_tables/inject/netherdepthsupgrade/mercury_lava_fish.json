@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "bons_space_program:optional/netherdepthsupgrade/searing_cod",
+          "expand": true,
+          "weight": 50
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "bons_space_program:optional/netherdepthsupgrade/blazefish",
+          "expand": true,
+          "weight": 15
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "bons_space_program:optional/netherdepthsupgrade/lava_pufferfish",
+          "expand": true,
+          "weight": 13
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "bons_space_program:optional/netherdepthsupgrade/obsidianfish",
+          "expand": true,
+          "weight": 13
+        },
+        {
+          "type": "minecraft:tag",
+          "name": "bons_space_program:optional/netherdepthsupgrade/magmacubefish",
+          "expand": true,
+          "weight": 8
+        }
+      ]
+    }
+  ]
+}

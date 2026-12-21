@@ -1,0 +1,20 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "monsterexpansion"
+    }
+  ],
+  "structures": [
+    {
+      "structure": "bons_space_program:rhyza_arena",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 60,
+    "separation": 20,
+    "salt": 23456789
+  }
+}

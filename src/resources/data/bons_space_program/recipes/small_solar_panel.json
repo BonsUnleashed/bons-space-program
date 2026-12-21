@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "CDC",
+    "PPP"
+  ],
+  "key": {
+    "C": {
+      "item": "cosmos:siliconchip"
+    },
+    "D": {
+      "item": "minecraft:daylight_detector"
+    },
+    "G": {
+      "tag": "forge:glass_panes"
+    },
+    "P": {
+      "tag": "forge:plates/steel"
+    }
+  },
+  "result": {
+    "item": "cosmos:smallsolarpanel",
+    "count": 1
+  }
+}

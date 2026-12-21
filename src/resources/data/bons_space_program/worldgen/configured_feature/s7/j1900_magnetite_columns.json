@@ -1,0 +1,188 @@
+{
+  "type": "minecraft:random_patch",
+  "config": {
+    "tries": 64,
+    "xz_spread": 3,
+    "y_spread": 3,
+    "feature": {
+      "feature": {
+        "type": "minecraft:simple_random_selector",
+        "config": {
+          "features": [
+            {
+              "feature": {
+                "type": "minecraft:block_column",
+                "config": {
+                  "layers": [
+                    {
+                      "height": {
+                        "type": "minecraft:clamped_normal",
+                        "value": {
+                          "mean": 7.0,
+                          "deviation": 2.6,
+                          "min_inclusive": 3,
+                          "max_inclusive": 12
+                        }
+                      },
+                      "provider": {
+                        "type": "minecraft:simple_state_provider",
+                        "state": {
+                          "Name": "minecraft:basalt",
+                          "Properties": {
+                            "axis": "y"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "direction": "up",
+                  "allowed_placement": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": "minecraft:air"
+                  },
+                  "prioritize_tip": false
+                }
+              },
+              "placement": []
+            },
+            {
+              "feature": {
+                "type": "minecraft:block_column",
+                "config": {
+                  "layers": [
+                    {
+                      "height": {
+                        "type": "minecraft:clamped_normal",
+                        "value": {
+                          "mean": 7.0,
+                          "deviation": 2.6,
+                          "min_inclusive": 3,
+                          "max_inclusive": 12
+                        }
+                      },
+                      "provider": {
+                        "type": "minecraft:simple_state_provider",
+                        "state": {
+                          "Name": "minecraft:basalt",
+                          "Properties": {
+                            "axis": "y"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "direction": "up",
+                  "allowed_placement": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": "minecraft:air"
+                  },
+                  "prioritize_tip": false
+                }
+              },
+              "placement": []
+            },
+            {
+              "feature": {
+                "type": "minecraft:block_column",
+                "config": {
+                  "layers": [
+                    {
+                      "height": {
+                        "type": "minecraft:clamped_normal",
+                        "value": {
+                          "mean": 7.0,
+                          "deviation": 2.6,
+                          "min_inclusive": 3,
+                          "max_inclusive": 12
+                        }
+                      },
+                      "provider": {
+                        "type": "minecraft:simple_state_provider",
+                        "state": {
+                          "Name": "minecraft:smooth_basalt"
+                        }
+                      }
+                    }
+                  ],
+                  "direction": "up",
+                  "allowed_placement": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": "minecraft:air"
+                  },
+                  "prioritize_tip": false
+                }
+              },
+              "placement": []
+            },
+            {
+              "feature": {
+                "type": "minecraft:block_column",
+                "config": {
+                  "layers": [
+                    {
+                      "height": {
+                        "type": "minecraft:clamped_normal",
+                        "value": {
+                          "mean": 7.0,
+                          "deviation": 2.6,
+                          "min_inclusive": 3,
+                          "max_inclusive": 12
+                        }
+                      },
+                      "provider": {
+                        "type": "minecraft:simple_state_provider",
+                        "state": {
+                          "Name": "minecraft:deepslate",
+                          "Properties": {
+                            "axis": "y"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "direction": "up",
+                  "allowed_placement": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": "minecraft:air"
+                  },
+                  "prioritize_tip": false
+                }
+              },
+              "placement": []
+            }
+          ]
+        }
+      },
+      "placement": [
+        {
+          "type": "minecraft:block_predicate_filter",
+          "predicate": {
+            "type": "minecraft:all_of",
+            "predicates": [
+              {
+                "type": "minecraft:matching_blocks",
+                "blocks": "minecraft:air"
+              },
+              {
+                "type": "minecraft:matching_blocks",
+                "offset": [
+                  0,
+                  -1,
+                  0
+                ],
+                "blocks": [
+                  "minecraft:tuff",
+                  "minecraft:raw_iron_block",
+                  "cosmos:raw_nickel_stone",
+                  "cosmos:nickle_block",
+                  "bons_space_program:meteoric_iron",
+                  "bons_space_program:magnetite_sand"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

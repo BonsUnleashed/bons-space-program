@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:mul",
+    "argument1": "bons_space_program:mars/s7_dune_field",
+    "argument2": {
+      "type": "bons_space_program:dunes",
+      "seed_noise": "bons_space_program:landform_seed",
+      "salt": 7301,
+      "wavelength": 30.0,
+      "height": 9.0,
+      "azimuth": 70.0,
+      "lee": 0.72,
+      "warp": 0.35,
+      "warp_scale": 160.0,
+      "crescent": 0.4,
+      "output": "height"
+    }
+  }
+}

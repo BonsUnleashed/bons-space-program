@@ -1,0 +1,73 @@
+{
+  "display": {
+    "icon": {
+      "item": "ad_astra:glacio_globe"
+    },
+    "title": {
+      "translate": "advancements.bons_space_program.interstellar.title"
+    },
+    "description": {
+      "translate": "advancements.bons_space_program.interstellar.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "reach_alpha_system": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "cosmos:alpha_system"
+      }
+    },
+    "reach_b_1400_centauri": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "cosmos:b_1400_centauri"
+      }
+    },
+    "reach_gaia_bh_1": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "cosmos:gaia_bh_1"
+      }
+    },
+    "reach_glacio_lands": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "cosmos:glacio_lands"
+      }
+    },
+    "reach_j_1900": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "cosmos:j_1900"
+      }
+    },
+    "reach_j_1407blands": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "cosmos:j_1407blands"
+      }
+    },
+    "reach_dark_earth": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "bons_space_program:dark_earth"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "reach_alpha_system",
+      "reach_b_1400_centauri",
+      "reach_gaia_bh_1",
+      "reach_glacio_lands",
+      "reach_j_1407blands",
+      "reach_j_1900",
+      "reach_dark_earth"
+    ]
+  ],
+  "parent": "bons_space_program:space_program/first_warp"
+}

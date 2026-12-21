@@ -1,0 +1,30 @@
+{
+  "type": "bons_space_program:colony",
+  "config": {
+    "state": {
+      "Name": "bons_space_program:spore_colony"
+    },
+    "size": 12,
+    "strand": {
+      "Name": "bons_space_program:tassel_strand"
+    },
+    "strand_tip": {
+      "Name": "bons_space_program:tassel_strand_tip"
+    },
+    "strand_chance": 0.5,
+    "strand_length": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 2,
+        "max_inclusive": 6
+      }
+    },
+    "face": {
+      "Name": "bons_space_program:drift_tassel",
+      "Properties": {
+        "up": "true"
+      }
+    },
+    "face_chance": 0.4
+  }
+}

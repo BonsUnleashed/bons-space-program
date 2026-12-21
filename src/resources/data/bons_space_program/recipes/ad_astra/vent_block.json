@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PVP",
+    "V V",
+    "PVP"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/steel"
+    },
+    "V": {
+      "item": "ad_astra:vent"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:vent_block",
+    "count": 4
+  }
+}

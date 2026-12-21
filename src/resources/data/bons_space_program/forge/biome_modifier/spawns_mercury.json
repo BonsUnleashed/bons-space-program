@@ -1,0 +1,1 @@
+{"type":"forge:add_spawns","biomes":"#bons_space_program:planet/mercury","spawners":[{"type":"bons_space_program:cinder_bouncer","maxCount":3,"minCount":1,"weight":100}]}

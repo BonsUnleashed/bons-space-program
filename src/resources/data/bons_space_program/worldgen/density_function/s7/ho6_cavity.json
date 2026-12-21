@@ -1,0 +1,66 @@
+{
+  "type": "minecraft:range_choice",
+  "input": "bons_space_program:mars/hol_y",
+  "min_inclusive": -100000.0,
+  "max_exclusive": -144.0,
+  "when_in_range": {
+    "type": "minecraft:range_choice",
+    "input": "bons_space_program:s7/ho6_sea",
+    "min_inclusive": 0.0,
+    "max_exclusive": 100000.0,
+    "when_in_range": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:mul",
+            "argument1": 5.0,
+            "argument2": {
+              "type": "minecraft:add",
+              "argument1": "bons_space_program:mars/s7_deep_t",
+              "argument2": {
+                "type": "minecraft:mul",
+                "argument1": -1.0,
+                "argument2": {
+                  "type": "minecraft:noise",
+                  "noise": "bons_planet_worlds:mars/hol_deep",
+                  "xz_scale": 0.8,
+                  "y_scale": 1.2
+                }
+              }
+            }
+          },
+          "argument2": -3.5
+        },
+        "argument2": {
+          "type": "minecraft:spline",
+          "spline": {
+            "coordinate": "bons_space_program:mars/hol_y",
+            "points": [
+              {
+                "location": -192.0,
+                "value": 6.0,
+                "derivative": 0.0
+              },
+              {
+                "location": -189.0,
+                "value": 0.0,
+                "derivative": 0.0
+              },
+              {
+                "location": 0.0,
+                "value": 0.0,
+                "derivative": 0.0
+              }
+            ]
+          }
+        }
+      },
+      "argument2": "bons_space_program:mars/hol_rough_once"
+    },
+    "when_out_of_range": 64.0
+  },
+  "when_out_of_range": 64.0
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "bons_space_program:planet_gauntlet_arena",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:venus_burning_arena",
+      "required": false
+    }
+  ]
+}

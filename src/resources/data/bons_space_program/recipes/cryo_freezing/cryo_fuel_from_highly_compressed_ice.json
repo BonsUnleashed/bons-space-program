@@ -1,0 +1,12 @@
+{
+  "type": "ad_astra:cryo_freezing",
+  "cookingtime": 200,
+  "energy": 40,
+  "ingredient": {
+    "item": "cosmos:highly_compressed_ice"
+  },
+  "result": {
+    "fluid": "ad_astra:cryo_fuel",
+    "millibuckets": 120
+  }
+}

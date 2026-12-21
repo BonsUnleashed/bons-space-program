@@ -1,0 +1,18 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#bons_space_program:fauna/gas_giants",
+  "spawners": [
+    {
+      "type": "minecraft:ghast",
+      "weight": 15,
+      "minCount": 1,
+      "maxCount": 1
+    },
+    {
+      "type": "minecraft:phantom",
+      "weight": 25,
+      "minCount": 1,
+      "maxCount": 3
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "mekanism:oxygen",
+      "required": false
+    },
+    {
+      "id": "#forge:oxygen",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "features": [
+      {
+        "chance": 0.25,
+        "feature": {
+          "feature": "ad_astra:mars_rock",
+          "placement": []
+        }
+      }
+    ],
+    "default": {
+      "feature": "bons_space_program:huge_aeronos_mushroom",
+      "placement": []
+    }
+  }
+}

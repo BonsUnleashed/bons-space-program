@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ILI",
+    "GXG",
+    "IFI"
+  ],
+  "key": {
+    "I": {
+      "tag": "forge:plates/iron"
+    },
+    "L": {
+      "item": "ad_astra:steel_cable"
+    },
+    "G": {
+      "item": "ad_astra:gas_tank"
+    },
+    "X": {
+      "item": "ad_astra:coal_generator"
+    },
+    "F": {
+      "item": "ad_astra:fan"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:fuel_injector"
+  }
+}

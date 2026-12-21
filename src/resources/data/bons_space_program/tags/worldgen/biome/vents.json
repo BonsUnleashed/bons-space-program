@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "bons_space_program:europa_vents",
+      "required": false
+    }
+  ]
+}

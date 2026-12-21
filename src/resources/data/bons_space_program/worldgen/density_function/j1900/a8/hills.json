@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:cache_once",
+  "argument": {
+    "type": "minecraft:min",
+    "argument1": "cosmos:j_1900",
+    "argument2": "cosmos:after_craters"
+  }
+}

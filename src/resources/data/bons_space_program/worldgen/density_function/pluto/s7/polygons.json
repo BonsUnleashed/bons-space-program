@@ -1,0 +1,60 @@
+{
+  "type": "minecraft:mul",
+  "argument1": "bons_space_program:pluto/s7/inside",
+  "argument2": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:mul",
+      "argument1": 2.5,
+      "argument2": {
+        "type": "minecraft:clamp",
+        "input": {
+          "type": "minecraft:add",
+          "argument1": 1.0,
+          "argument2": {
+            "type": "minecraft:mul",
+            "argument1": -0.8,
+            "argument2": {
+              "type": "minecraft:square",
+              "argument": {
+                "type": "bons_space_program:cells",
+                "seed_noise": "bons_space_program:landform_seed",
+                "salt": 5102,
+                "cell": 260.0,
+                "jitter": 0.9,
+                "output": "center"
+              }
+            }
+          }
+        },
+        "min": 0.0,
+        "max": 1.0
+      }
+    },
+    "argument2": {
+      "type": "minecraft:mul",
+      "argument1": -3.0,
+      "argument2": {
+        "type": "minecraft:clamp",
+        "input": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:mul",
+            "argument1": -0.1111111111111111,
+            "argument2": {
+              "type": "bons_space_program:cells",
+              "seed_noise": "bons_space_program:landform_seed",
+              "salt": 5102,
+              "cell": 260.0,
+              "jitter": 0.9,
+              "output": "edge"
+            }
+          },
+          "argument2": 1.0
+        },
+        "min": 0.0,
+        "max": 1.0
+      }
+    }
+  }
+}

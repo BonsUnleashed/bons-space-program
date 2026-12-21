@@ -1,0 +1,28 @@
+{
+    "name": "Cargo Pad",
+    "icon": "bons_space_program:cargo_pad",
+    "category": "bons_space_program:blocks",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "A landing pad for cargo. A cargo lander sent to this pad comes down onto it and empties into its 27 slots; the pad pushes the goods into inventories beside and below it. Right-click to open it like a chest."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Under a roof the lander starts just below the roof. With fewer than 4 free blocks above the pad, or on a ship, the cargo goes straight into the pad. A lander that comes down on water sinks and unloads on the bottom, or onto a pad under the water."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "To send cargo here, right-click the pad with a $(l:flight_card/flight_card)Flight Card$(/l) and put the card in an unmanned Ad Astra rocket with the goods."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Names and routes",
+            "text": "Give a pad a name: rename the pad item in an anvil before placing it, or look at the pad and type $(4)/spaceprogram cargo name Borehole station$(). Cards, notices and the shipment list then say \"Europa · Borehole station\" instead of coordinates.$(br2)$(4)/spaceprogram cargo$() lists your shipments, those that need you first; click an id to see where it is and what to do."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:cargo_pad"
+        }
+    ]
+}

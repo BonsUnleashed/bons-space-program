@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "bons_space_program:lunar_maria"
+  ],
+  "features": "cosmos:siliconedmoonclay",
+  "step": "underground_ores"
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:multiface_growth",
+  "config": {
+    "block": "bons_space_program:velvet_sporebed",
+    "search_range": 20,
+    "can_place_on_floor": true,
+    "can_place_on_wall": false,
+    "can_place_on_ceiling": false,
+    "chance_of_spreading": 0.5,
+    "can_be_placed_on": [
+      "ad_astra:conglomerate",
+      "ad_astra:mars_sand",
+      "ad_astra:mars_stone",
+      "minecraft:basalt",
+      "minecraft:blackstone",
+      "minecraft:calcite",
+      "minecraft:crimson_nylium",
+      "minecraft:gravel",
+      "minecraft:magma_block",
+      "minecraft:smooth_basalt",
+      "minecraft:tuff"
+    ]
+  }
+}

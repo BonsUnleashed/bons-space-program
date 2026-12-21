@@ -1,0 +1,9 @@
+{
+  "type": "forge:none",
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "brainrotprotocol"
+    }
+  ]
+}

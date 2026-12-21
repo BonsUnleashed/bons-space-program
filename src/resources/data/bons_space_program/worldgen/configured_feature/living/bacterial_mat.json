@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:multiface_growth",
+  "config": {
+    "block": "bons_space_program:bacterial_mat",
+    "search_range": 20,
+    "can_place_on_floor": true,
+    "can_place_on_wall": false,
+    "can_place_on_ceiling": false,
+    "chance_of_spreading": 0.5,
+    "can_be_placed_on": [
+      "cosmos:highly_compressed_ice",
+      "minecraft:basalt",
+      "minecraft:blackstone",
+      "minecraft:blue_ice",
+      "minecraft:deepslate",
+      "minecraft:gravel",
+      "minecraft:magma_block",
+      "minecraft:packed_ice",
+      "minecraft:snow_block",
+      "minecraft:tuff"
+    ]
+  }
+}

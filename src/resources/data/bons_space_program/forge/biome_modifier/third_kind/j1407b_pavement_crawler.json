@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#bons_space_program:third_kind/j1407b_pavement_crawler",
+  "spawners": [
+    {
+      "type": "bons_space_program:pavement_crawler",
+      "weight": 2,
+      "minCount": 1,
+      "maxCount": 2
+    }
+  ]
+}

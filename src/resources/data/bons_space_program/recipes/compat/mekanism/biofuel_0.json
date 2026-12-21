@@ -1,0 +1,1 @@
+{"type":"mekanism:crushing","input":{"ingredient":{"item":"bloblings:rawblobcut"}},"output":{"item":"mekanism:bio_fuel","count":4},"conditions":[{"type":"forge:mod_loaded","modid":"bloblings"},{"type":"forge:mod_loaded","modid":"mekanism"}]}

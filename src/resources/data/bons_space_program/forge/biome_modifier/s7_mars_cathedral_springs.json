@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "bons_space_program:mars_aeronos_cathedral",
+  "features": "bons_space_program:s7_mars_lava_spring",
+  "step": "fluid_springs"
+}

@@ -1,0 +1,27 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanismaaa"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "type": "forge:add_features",
+  "biomes": "#bons_space_program:planet/glacio",
+  "features": [
+    "bons_space_program:ore/mekanism/glacio_ore_fluorite_buried",
+    "bons_space_program:ore/mekanism/glacio_ore_fluorite_normal",
+    "bons_space_program:ore/mekanism/glacio_ore_lead_normal",
+    "bons_space_program:ore/mekanism/glacio_ore_osmium_middle",
+    "bons_space_program:ore/mekanism/glacio_ore_osmium_small",
+    "bons_space_program:ore/mekanism/glacio_ore_osmium_upper",
+    "bons_space_program:ore/mekanism/glacio_ore_tin_large",
+    "bons_space_program:ore/mekanism/glacio_ore_tin_small",
+    "bons_space_program:ore/mekanism/glacio_ore_uranium_buried",
+    "bons_space_program:ore/mekanism/glacio_ore_uranium_small"
+  ],
+  "step": "underground_ores"
+}

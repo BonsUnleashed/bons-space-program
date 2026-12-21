@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SFS",
+    "FEF",
+    "SFS"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:plates/steel"
+    },
+    "F": {
+      "item": "ad_astra:rocket_fin"
+    },
+    "E": {
+      "item": "ad_astra:engine_frame"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:drag_inducer_block"
+  }
+}

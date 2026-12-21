@@ -1,0 +1,64 @@
+{
+  "type": "minecraft:interpolated",
+  "argument": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:mul",
+        "argument1": 0.041666666666666664,
+        "argument2": "bons_space_program:mars/height"
+      },
+      "argument2": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:y_clamped_gradient",
+          "from_y": -64,
+          "to_y": 320,
+          "from_value": 2.6666666666666665,
+          "to_value": -13.333333333333334
+        },
+        "argument2": {
+          "type": "minecraft:y_clamped_gradient",
+          "from_y": -192,
+          "to_y": -64,
+          "from_value": 5.333333333333333,
+          "to_value": 0.0
+        }
+      }
+    },
+    "argument2": {
+      "type": "minecraft:range_choice",
+      "input": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:mul",
+          "argument1": {
+            "type": "minecraft:add",
+            "argument1": "bons_space_program:mars/s7_a3_hp",
+            "argument2": {
+              "type": "minecraft:mul",
+              "argument1": -1.0,
+              "argument2": "bons_space_program:mars/hol_y"
+            }
+          },
+          "argument2": "bons_space_program:mars/s7_a3_win_k"
+        },
+        "argument2": "bons_space_program:mars/s7_a3_win_c"
+      },
+      "min_inclusive": -96.0,
+      "max_exclusive": 96.0,
+      "when_in_range": {
+        "type": "minecraft:mul",
+        "argument1": 0.1,
+        "argument2": {
+          "type": "minecraft:noise",
+          "noise": "bons_planet_worlds:mars/detail",
+          "xz_scale": 1.0,
+          "y_scale": 1.0
+        }
+      },
+      "when_out_of_range": 0.0
+    }
+  }
+}

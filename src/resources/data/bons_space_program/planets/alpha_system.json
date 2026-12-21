@@ -1,0 +1,9 @@
+{
+  "dimension": "cosmos:alpha_system",
+  "oxygen": true,
+  "temperature": 15,
+  "gravity": 9.807,
+  "solar_power": 32,
+  "solar_system": "ad_astra:proxima_centauri",
+  "tier": 4
+}

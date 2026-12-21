@@ -1,0 +1,27 @@
+{
+  "type": "biomancy:bio_brewing",
+  "reactant": {
+    "item": "biomancy:mineral_fragment"
+  },
+  "ingredients": [
+    {
+      "item": "biomancy:regenerative_fluid"
+    },
+    {
+      "item": "biomancy:exotic_dust",
+      "count": 2
+    }
+  ],
+  "nutrientsCost": 20,
+  "processingTime": 300,
+  "result": {
+    "item": "bons_space_program:stabilizer",
+    "count": 4
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "biomancy"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "bons_space_program:configured_spawns",
+  "biomes": "#bons_space_program:water_column",
+  "entity": "bons_space_program:rime_drifter",
+  "weight_key": "rime_drifter",
+  "min_count": 1,
+  "max_count": 3
+}

@@ -1,0 +1,62 @@
+{
+  "parent": "bons_space_program:last_shift/mars",
+  "display": {
+    "icon": {
+      "item": "minecraft:golden_axe"
+    },
+    "title": {
+      "text": "Clocked Out"
+    },
+    "description": {
+      "text": "Defeat the Surveyor, Taster, Foreman and Ringer."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "mars": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "ad_astra:martian_raptor",
+          "nbt": "{Tags:[\"bsp_shift_mars\"]}"
+        }
+      }
+    },
+    "venus": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "ad_astra:pygro_brute",
+          "nbt": "{Tags:[\"bsp_shift_venus\"]}"
+        }
+      }
+    },
+    "mercury": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:blaze",
+          "nbt": "{Tags:[\"bsp_shift_mercury\"]}"
+        }
+      }
+    },
+    "glacio": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:stray",
+          "nbt": "{Tags:[\"bsp_shift_glacio\"]}"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 75,
+    "loot": [
+      "bons_space_program:rewards/last_shift/retired"
+    ]
+  }
+}

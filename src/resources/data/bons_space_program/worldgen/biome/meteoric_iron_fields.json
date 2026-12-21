@@ -1,0 +1,55 @@
+{
+  "has_precipitation": false,
+  "temperature": 2.0,
+  "downfall": 0.0,
+  "effects": {
+    "fog_color": -13159,
+    "sky_color": -13159,
+    "water_color": -11902159,
+    "water_fog_color": -12497610,
+    "particle": {
+      "options": {
+        "type": "cosmos:nickle_dust"
+      },
+      "probability": 0.0001
+    },
+    "music": {
+      "sound": "cosmos:cosmos",
+      "min_delay": 12000,
+      "max_delay": 24000,
+      "replace_current_music": false
+    }
+  },
+  "spawners": {
+    "monster": [],
+    "creature": [],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {
+    "air": [
+      "bons_space_program:planet_caves",
+      "bons_space_program:planet_caves_deep"
+    ]
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "bons_space_program:nickel_geode"
+    ],
+    [],
+    [],
+    []
+  ]
+}

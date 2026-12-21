@@ -1,0 +1,14 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "bons_space_program:set_pool_element_processors",
+  "template_pool": [
+    "bons_space_program:s9/nickel_colony"
+  ],
+  "processor_list": "bons_space_program:create_look/nickel_colony",
+  "append": true
+}

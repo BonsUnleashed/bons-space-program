@@ -1,0 +1,13 @@
+{
+  "template": "ad_astra:dungeon/moon/prison",
+  "attachments": [
+    {
+      "template": "bons_space_program:last_shift/desk/prison0",
+      "offset": [
+        2,
+        2,
+        2
+      ]
+    }
+  ]
+}

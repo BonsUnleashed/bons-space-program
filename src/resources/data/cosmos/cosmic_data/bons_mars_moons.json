@@ -1,0 +1,35 @@
+{
+  "attached_dimention_id": "cosmos:marslands",
+  "sky_data": {
+    "phobos": {
+      "type": "object",
+      "texture_id": "bons/phobos",
+      "object_yaw": 15,
+      "object_pitch": 20,
+      "object_roll": 10,
+      "yaw": 20,
+      "pitch": 10,
+      "roll": 60,
+      "yaw_speed": 0,
+      "pitch_speed": 0,
+      "roll_speed": 3.2,
+      "scale": 0.012,
+      "fade": "night"
+    },
+    "deimos": {
+      "type": "object",
+      "texture_id": "bons/deimos",
+      "object_yaw": 15,
+      "object_pitch": 20,
+      "object_roll": 10,
+      "yaw": -35,
+      "pitch": 25,
+      "roll": 200,
+      "yaw_speed": 0,
+      "pitch_speed": 0,
+      "roll_speed": 0.85,
+      "scale": 0.004,
+      "fade": "night"
+    }
+  }
+}

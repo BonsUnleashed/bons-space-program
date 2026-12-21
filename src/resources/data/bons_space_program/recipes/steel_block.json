@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "SSS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "cosmos:steel_ingot"
+    }
+  },
+  "result": {
+    "item": "cosmos:steel_block",
+    "count": 1
+  }
+}

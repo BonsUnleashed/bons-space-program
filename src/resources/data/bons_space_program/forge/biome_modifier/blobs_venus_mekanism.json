@@ -1,0 +1,22 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanismaaa"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "type": "forge:add_features",
+  "biomes": "#bons_space_program:planet/venus",
+  "features": [
+    "bons_space_program:ore/mekanism/venus_ore_fluorite_buried",
+    "bons_space_program:ore/mekanism/venus_ore_fluorite_normal",
+    "bons_space_program:ore/mekanism/venus_ore_lead_normal",
+    "bons_space_program:ore/mekanism/venus_ore_uranium_buried",
+    "bons_space_program:ore/mekanism/venus_ore_uranium_small"
+  ],
+  "step": "underground_ores"
+}

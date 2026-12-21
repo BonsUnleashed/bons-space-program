@@ -1,0 +1,37 @@
+{
+  "feature": "bons_space_program:j1900_ore_italium",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 4
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "min_inclusive": {
+          "absolute": -56
+        },
+        "max_inclusive": {
+          "absolute": 112
+        }
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ],
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "brainrotprotocol"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "cosmos"
+    }
+  ]
+}

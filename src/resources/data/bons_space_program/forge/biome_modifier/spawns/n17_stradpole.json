@@ -1,0 +1,1 @@
+{"type":"forge:add_spawns","biomes":["ad_astra:mercury_deltas"],"spawners":[{"type":"bons_space_program:scoria_skipper","weight":10,"minCount":1,"maxCount":3}],"forge:conditions":[{"type":"forge:mod_loaded","modid":"ad_astra"}]}

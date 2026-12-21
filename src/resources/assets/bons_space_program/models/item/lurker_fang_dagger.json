@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "bons_space_program:item/lurker_fang_dagger"
+  }
+}

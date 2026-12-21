@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ICI",
+    "EFE",
+    "IRI"
+  ],
+  "key": {
+    "I": {
+      "tag": "forge:ingots/steel"
+    },
+    "C": {
+      "item": "ad_astra:etrionic_capacitor"
+    },
+    "E": {
+      "item": "ad_astra:engine_frame"
+    },
+    "F": {
+      "item": "ad_astra:fan"
+    },
+    "R": {
+      "item": "ad_astra:steel_rod"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:gyro"
+  }
+}

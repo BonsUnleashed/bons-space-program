@@ -1,0 +1,28 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "netherexp"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bons_space_program"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "born_in_chaos_v1"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "cosmos"
+    }
+  ],
+  "type": "netherexp:spawn_costs",
+  "biomes": [
+    "cosmos:plutolands",
+    "bons_space_program:pluto_tholin_highlands"
+  ],
+  "entity_type": "born_in_chaos_v1:fallen_chaos_knight",
+  "charge": 1.0,
+  "energy_budget": 0.1
+}

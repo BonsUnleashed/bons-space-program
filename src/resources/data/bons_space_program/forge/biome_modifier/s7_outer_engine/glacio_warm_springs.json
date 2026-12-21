@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "cosmos:snowywastelands",
+    "ad_astra:glacio_snowy_barrens",
+    "ad_astra:glacio_ice_peaks"
+  ],
+  "features": "bons_space_program:s7/glacio_warm_spring",
+  "step": "top_layer_modification"
+}

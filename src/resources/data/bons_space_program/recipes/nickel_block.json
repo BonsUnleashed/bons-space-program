@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "NNN",
+    "NNN",
+    "NNN"
+  ],
+  "key": {
+    "N": {
+      "item": "cosmos:nickle_ingot"
+    }
+  },
+  "result": {
+    "item": "cosmos:nickle_block",
+    "count": 1
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:gravel",
+    "minecraft:tuff",
+    "minecraft:deepslate",
+    "minecraft:basalt",
+    "minecraft:magma_block",
+    "minecraft:blackstone",
+    "minecraft:snow_block",
+    "minecraft:packed_ice",
+    "minecraft:blue_ice",
+    "cosmos:highly_compressed_ice"
+  ]
+}

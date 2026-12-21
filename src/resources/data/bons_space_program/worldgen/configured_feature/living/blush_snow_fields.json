@@ -1,0 +1,67 @@
+{
+  "type": "minecraft:disk",
+  "config": {
+    "state_provider": {
+      "fallback": {
+        "type": "minecraft:noise_threshold_provider",
+        "seed": 2026112206,
+        "noise": {
+          "firstOctave": 0,
+          "amplitudes": [
+            1.0,
+            0.0,
+            0.3
+          ]
+        },
+        "scale": 0.01,
+        "threshold": 0.2,
+        "high_chance": 1.0,
+        "default_state": {
+          "Name": "minecraft:snow_block"
+        },
+        "low_states": [
+          {
+            "Name": "minecraft:snow_block"
+          }
+        ],
+        "high_states": [
+          {
+            "Name": "bons_space_program:blush_snow"
+          }
+        ]
+      },
+      "rules": []
+    },
+    "target": {
+      "type": "minecraft:all_of",
+      "predicates": [
+        {
+          "type": "minecraft:matching_blocks",
+          "blocks": [
+            "minecraft:snow_block"
+          ]
+        },
+        {
+          "type": "minecraft:matching_blocks",
+          "blocks": [
+            "minecraft:air",
+            "minecraft:cave_air"
+          ],
+          "offset": [
+            0,
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 6,
+        "max_inclusive": 8
+      }
+    },
+    "half_height": 3
+  }
+}

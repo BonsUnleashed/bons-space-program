@@ -1,0 +1,118 @@
+{
+  "advancements": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "ad_astra_more_structures"
+        }
+      ],
+      "advancement": {
+        "parent": "bons_space_program:last_shift/moon",
+        "display": {
+          "icon": {
+            "item": "minecraft:leather"
+          },
+          "title": {
+            "text": "Five Missing Bags"
+          },
+          "description": {
+            "text": "Trace the lost mail through all five More Structures dungeons."
+          },
+          "frame": "challenge",
+          "show_toast": true,
+          "announce_to_chat": true,
+          "hidden": true
+        },
+        "criteria": {
+          "moon_tower_dungeon": {
+            "trigger": "minecraft:location",
+            "conditions": {
+              "player": [
+                {
+                  "condition": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "location": {
+                      "structure": "ad_astra_more_structures:moon_tower_dungeon"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "mars_tower_dungeon": {
+            "trigger": "minecraft:location",
+            "conditions": {
+              "player": [
+                {
+                  "condition": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "location": {
+                      "structure": "ad_astra_more_structures:mars_tower_dungeon"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "mercury_arena_dungeon": {
+            "trigger": "minecraft:location",
+            "conditions": {
+              "player": [
+                {
+                  "condition": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "location": {
+                      "structure": "ad_astra_more_structures:mercury_arena_dungeon"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "venus_tree_dungeon": {
+            "trigger": "minecraft:location",
+            "conditions": {
+              "player": [
+                {
+                  "condition": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "location": {
+                      "structure": "ad_astra_more_structures:venus_tree_dungeon"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "glacio_tower_dungeon": {
+            "trigger": "minecraft:location",
+            "conditions": {
+              "player": [
+                {
+                  "condition": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "location": {
+                      "structure": "ad_astra_more_structures:glacio_tower_dungeon"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "rewards": {
+          "experience": 75,
+          "loot": [
+            "bons_space_program:rewards/last_shift/lost_bags"
+          ]
+        }
+      }
+    }
+  ]
+}

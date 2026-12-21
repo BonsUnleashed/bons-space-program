@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "cosmos:sulphuric_sand",
+      "required": false
+    },
+    {
+      "id": "cosmos:sulpher_stone",
+      "required": false
+    },
+    {
+      "id": "cosmos:ashed_sulpher_stone",
+      "required": false
+    },
+    {
+      "id": "ad_astra:venus_stone",
+      "required": false
+    }
+  ]
+}

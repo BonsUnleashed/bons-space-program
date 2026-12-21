@@ -1,0 +1,12 @@
+{
+  "type": "bons_space_program:shared",
+  "argument": {
+    "type": "minecraft:add",
+    "argument1": "bons_space_program:mars/s7_a3_base_s",
+    "argument2": {
+      "type": "minecraft:mul",
+      "argument1": "bons_space_program:mars/s7_a3_lw",
+      "argument2": "bons_space_program:mars/s7_a3_kb"
+    }
+  }
+}

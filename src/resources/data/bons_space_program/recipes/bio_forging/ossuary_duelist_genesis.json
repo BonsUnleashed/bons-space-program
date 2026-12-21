@@ -1,0 +1,41 @@
+{
+  "type": "biomancy:bio_forging",
+  "bio_forge_tab": "biomancy:tools",
+  "ingredients": [
+    {
+      "type": "biomancy:essence",
+      "item": {
+        "id": "biomancy:essence",
+        "tag": "{essence_data:{entity_type:\"biomancy:hungry_flesh_blob\",name:\"entity.biomancy.hungry_flesh_blob\"}}"
+      },
+      "predicate_tag": "{essence_data:{entity_type:\"biomancy:hungry_flesh_blob\"}}"
+    },
+    {
+      "item": "bons_space_program:cinder_matrix",
+      "count": 2
+    },
+    {
+      "item": "biomancy:creator_mix",
+      "count": 2
+    },
+    {
+      "item": "bons_space_program:precision_lattice",
+      "count": 2
+    },
+    {
+      "item": "bons_space_program:archive_fragment",
+      "count": 1
+    }
+  ],
+  "nutrientsCost": 80,
+  "result": {
+    "item": "bons_space_program:ossuary_duelist_serum",
+    "count": 1
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "biomancy"
+    }
+  ]
+}

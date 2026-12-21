@@ -1,0 +1,71 @@
+{
+    "name": "Venus",
+    "icon": "bons_space_program:bastion_maw_spawn_egg",
+    "category": "bons_space_program:wildlife",
+    "sortnum": 10,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Four animals are native to Venus. Fire does not hurt them, and neither does the acid in its air."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bons_space_program:bastion_maw_spawn_egg",
+            "title": "Bastion Maw",
+            "link_recipe": false,
+            "text": "A slow armoured giant of Venus that walks alone. When acid rain falls, the moglers within 16 blocks walk over and stand by it. It hunts nothing and fights whatever strikes it."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Tame$(), it is a heavy guard. Blows to its front lose two thirds of their force, and its hit throws the target back.$(br2)$(l)Taming$(): Cinder Culture, 8 hearts.$(br2)$(l)Leaves$(): Cultured Protein. To a hunter, rarely a Cinder Meteor Sample."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Kept",
+            "text": "Fed, once a day it leaves a Scute, a shed plate, after time on guard or a fight.$(br2)See $(l)Keeping Companions$()."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bons_space_program:choir_spindle_spawn_egg",
+            "title": "Choir Spindle",
+            "link_recipe": false,
+            "text": "A tall tripod of Venus, always alone. It hunts moglers with darts from a distance, and once each dusk it sounds a chord."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Tame$(), it is a guard that shoots darts from range; its culture refills them.$(br2)$(l)Taming$(): Aetheric Culture, 8 hearts.$(br2)$(l)Leaves$(): Aetheric Aroma Culture. To a hunter, rarely an Aetheric Meteor Sample."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Kept",
+            "text": "Fed, once a day it leaves Amethyst Shards, when it sings at dusk.$(br2)See $(l)Keeping Companions$()."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bons_space_program:ossuary_duelist_spawn_egg",
+            "title": "Ossuary Duelist",
+            "link_recipe": false,
+            "text": "A lone walker of Venus whose blade limbs fold into a living scabbard. It hunts nothing and fights whatever strikes it."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Tame$(), it is a close fighter at your side.$(br2)$(l)Taming$(): Cinder Culture, 5 hearts.$(br2)$(l)Leaves$(): Cultured Protein. To a hunter, rarely a Cinder Meteor Sample."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "Kept",
+            "text": "Fed, once a day it leaves Bones, after a fight or time on guard.$(br2)See $(l)Keeping Companions$()."
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "bons_space_program:thornback_spawn_egg",
+            "title": "Thornback Strider",
+            "link_recipe": false,
+            "text": "The six-legged armoured mount of Venus. Herds roam the Ashed Lands and no other part of the planet."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "$(l)Taming$(): as a horse. Mount it with an empty hand until it accepts you, then saddle it.$(br2)Fire does not hurt it, and neither does the acid of Venus."
+        }
+    ]
+}

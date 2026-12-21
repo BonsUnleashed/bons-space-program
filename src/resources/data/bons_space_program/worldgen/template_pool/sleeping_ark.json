@@ -1,0 +1,1 @@
+{"name":"bons_space_program:sleeping_ark","fallback":"minecraft:empty","elements":[{"weight":1,"element":{"element_type":"minecraft:single_pool_element","location":"bons_space_program:sleeping_ark","processors":"minecraft:empty","projection":"rigid"}}]}

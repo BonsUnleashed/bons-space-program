@@ -1,0 +1,28 @@
+{
+    "name": "Drag inducer",
+    "icon": "bons_space_program:drag_inducer_block",
+    "category": "bons_space_program:blocks",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Causes artificial drag to be applied to your ship when powered with redstone. Useful for coming to a complete stop in space."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:ad_astra/drag_inducer",
+            "text": "With Ad Astra parts."
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:mekanism/drag_inducer",
+            "text": "With Mekanism parts.",
+            "flag": "mod:mekanism"
+        },
+        {
+            "type": "patchouli:crafting",
+            "recipe": "bons_space_program:drag_inducer",
+            "flag": "mod:create",
+            "text": "With Create parts."
+        }
+    ]
+}

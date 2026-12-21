@@ -1,0 +1,38 @@
+{
+  "parent": "bons_space_program:space_program/interstellar",
+  "display": {
+    "icon": {
+      "item": "minecraft:spyglass"
+    },
+    "title": {
+      "translate": "advancements.bons_space_program.event_horizon.title"
+    },
+    "description": {
+      "translate": "advancements.bons_space_program.event_horizon.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "entered": {
+      "trigger": "minecraft:impossible"
+    },
+    "archive": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "bons_space_program:chests/gaia/observatory_archive"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "entered",
+      "archive"
+    ]
+  ],
+  "rewards": {
+    "experience": 500
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "bons_space_program:meteor_field",
+  "biomes": "#bons_space_program:has_structure/meteor_field",
+  "step": "underground_decoration",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "y_min": 150,
+  "y_max": 560,
+  "radius_min": 48,
+  "radius_max": 96,
+  "rocks_min": 7,
+  "rocks_max": 16
+}

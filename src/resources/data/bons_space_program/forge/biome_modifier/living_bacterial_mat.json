@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "bons_space_program:europa_vents"
+  ],
+  "features": [
+    "bons_space_program:living/bacterial_mat"
+  ],
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,30 @@
+{
+  "type": "bons_space_program:giant_clouds",
+  "config": {
+    "layers": [
+      {
+        "state": {
+          "Name": "bons_space_program:jupiter_deep_cloud"
+        },
+        "sample_y": 64,
+        "min_y": 46,
+        "max_y": 90
+      },
+      {
+        "state": {
+          "Name": "bons_space_program:jupiter_cloud"
+        },
+        "sample_y": 160,
+        "min_y": 136,
+        "max_y": 184
+      }
+    ],
+    "streaks": [],
+    "clear_xz": 10,
+    "clear_y": 10,
+    "fade": 10,
+    "clear_origin": 24,
+    "storm_clear": 1.06,
+    "streak_storm_clear": 0.0
+  }
+}
