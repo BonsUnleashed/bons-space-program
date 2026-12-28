@@ -13,19 +13,23 @@ Bons Space Program is a whole space game inside Minecraft 1.20.1 Forge. The ship
 - [Wiki](https://github.com/BonsUnleashed/bons-space-program/wiki): a first flight in six steps, every world, every creature, recipes, commands and settings
 - [Releases](https://github.com/BonsUnleashed/bons-space-program/releases): the jar, the source archive and checksums
 
-## What is in it
+![Your ship, your problem](media/page/banner-ships.jpg)
 
-- **Your ship is the rocket.** Any Valkyrien Skies ship can be a spacecraft. A Rocket Assembler turns a hull of blocks into a ship. Air and Powerful thrusters, nuclear thrusters with Mekanism and Mekanism Generators, a gyroscope, a drag inducer, docking magnets, a gravity inducer, magnetic boots and a Bridge Console. A ship keeps every block when it lands, and cabin air travels with it.
+Any Valkyrien Skies ship can be a spacecraft. A Rocket Assembler turns a hull of blocks into a ship. Air and Powerful thrusters, nuclear thrusters with Mekanism and Mekanism Generators, a gyroscope, a drag inducer, docking magnets, a gravity inducer, magnetic boots and a Bridge Console. A ship keeps every block when it lands, and cabin air travels with it.
 
-![A shuttle built from blocks and assembled into a ship, holding above Earth](media/shuttle-earth.jpg)
+![Fourteen worlds, none of them waiting for you](media/page/banner-worlds.jpg)
 
-- **Fourteen worlds.** New terrain for the Moon, Mercury, Venus, Mars and the Martian Hollows under it, Jupiter, Europa, Saturn, Uranus, Neptune, Pluto, Glacio, J-1407b and J-1900, and one new world, Dark Earth. A canyon twenty kilometres long on Mars, a lava sea on Mercury, an ocean under Europa's ice.
+New terrain for the Moon, Mercury, Venus, Mars and the Martian Hollows under it, Jupiter, Europa, Saturn, Uranus, Neptune, Pluto, Glacio, J-1407b and J-1900, and one new world, Dark Earth. A canyon twenty kilometres long on Mars, a lava sea on Mercury, an ocean under Europa's ice.
 
-![Mercury's lava sea under a huge setting Sun](media/mercury-lava-sea.jpg)
+![Nine worlds on the ground: the Moon, Mercury, Venus, Mars, the Martian Hollows, Europa, Pluto, Glacio and J-1900, each with its temperature and gravity](media/page/board-worlds.jpg)
 
-- **Life.** 82 creatures of our own with their own models, voices and behaviour. Herds, hunters, taming, working companions and mounts.
+![It is not empty out there](media/page/banner-life.jpg)
 
-![Under Europa's ice: Marrow Lanterns, Glimmerfins and a Rime Drifter by their own light](media/europa-glow-life.jpg)
+82 creatures of our own with their own models, voices and behaviour. Herds, hunters, taming, working companions and mounts.
+
+![Eight creature scenes: a Thornback Strider on Venus, Flint Wyverns over Mercury, Cathedral Rays under Saturn's rings, Haze Combs over Uranus, a Veilwing Seraph and Moraine Tuskers on Glacio, Pavement Crawlers on J-1407b and Lode Grazers on J-1900](media/page/board-creatures.jpg)
+
+## Also in it
 
 - **Places.** Havens, launch sites, research balloons, fuel decks, a trail under Europa's ice, the six stations of the night post, meteor fields between the planets.
 - **Survival.** Ad Astra's air and temperature in Cosmic Horizons' worlds, space stations, cargo rockets, a gas scoop, planet weather and gravity.
@@ -65,4 +69,4 @@ GPL-3.0-only. See [NOTICE.md](NOTICE.md) for the full credits.
 
 The ships part follows Starlance by Jcm, Brickyboy and Ckupen and its library vtil by zyxkad (both GPL-3.0): its block and item textures, models, Ponder scenes, guide text and translations come from Starlance, and its code was written new. Ad Astra data files are modified under the Terrarium License (MIT for data). To change the worlds of Cosmic Horizons and Ad Astra: More Structures, the jar replaces some of their data files (dimension settings, sky data, structure definitions, loot tables) with its own versions, as a data pack does; it contains none of their code, models, textures or structure templates. Everything else, including the creatures, the terrain, the plants and the sites, is our own work.
 
-Code, data, art and text were made with AI assistance. The pictures are game screenshots.
+Code, data, art and text were made with AI assistance. The pictures are game screenshots; the banners and photo boards are cut from them, with titles and labels added.
