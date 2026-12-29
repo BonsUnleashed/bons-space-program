@@ -1,0 +1,44 @@
+{
+ "name": "Saturno",
+ "icon": "bons_space_program:spindrift_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 14,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Dos animales nativos flotan sobre las cubiertas de nubes de Saturno."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:spindrift_spawn_egg",
+   "title": "Espumaviento",
+   "link_recipe": false,
+   "text": "No es un animal, sino un enjambre de motas luminosas que flota en el aire sobre las cubiertas. Se dispersa ante lo que se mueve deprisa a 6 bloques o menos. Animales mayores se alimentan de él sin dañarlo."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticado$(), es de apoyo: la mano vacía te da Resistencia durante 30 segundos.$(br2)$(l)Domesticar$(): cultivo etéreo, 3 corazones. Agáchate para acercarte.$(br2)$(l)Deja$(): cultivo aromático etéreo. Al cazador, raras veces una muestra de meteorito etéreo."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cuidado",
+   "text": "Alimentado, una vez al día deja polvo de piedra luminosa, tras un rato en el aire.$(br2)Ver $(l)Cuidar compañeros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:cathedral_ray_spawn_egg",
+   "title": "Raya catedral",
+   "link_recipe": false,
+   "text": "Una vela viviente en torno a un hueco resguardado. Deriva sobre las cubiertas de Saturno, se posa en ellas y se alimenta de los enjambres de espumaviento a 16 bloques o menos."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticado$(), es una montura voladora: móntala con la mano vacía, sin silla.$(br2)$(l)Domesticar$(): cultivo etéreo, 8 corazones. Agáchate para acercarte.$(br2)$(l)Deja$(): cultivo aromático etéreo. Al cazador, raras veces una muestra de meteorito etéreo."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cuidado",
+   "text": "Alimentado, una vez al día deja una membrana de fantasma, tras un minuto en el aire.$(br2)Ver $(l)Cuidar compañeros$()."
+  }
+ ]
+}

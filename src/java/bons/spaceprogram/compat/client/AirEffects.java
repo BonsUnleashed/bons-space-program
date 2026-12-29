@@ -59,6 +59,7 @@ public final class AirEffects {
     /** Mod bus, always on the client: the sprite sets of the four air particle types. */
     public static void registerParticles(IEventBus mod) {
         mod.addListener(AirEffects::particles);
+        mod.addListener(FarQuads::shaders);
     }
 
     private static void particles(RegisterParticleProvidersEvent event) {
@@ -73,6 +74,10 @@ public final class AirEffects {
         MinecraftForge.EVENT_BUS.addListener(AirEffects::clientTick);
         // after Cosmic Horizons' own AFTER_SKY pass (a plain @SubscribeEvent, priority NORMAL): its whole sky is drawn by then
         MinecraftForge.EVENT_BUS.addListener(EventPriority.LOW, AirEffects::stage);
+        // 2.8.10 (B3): black behind Cosmic Horizons' stars before it draws them; the fog takes the sky's colour before the
+        // storms and the giants' decks tint it (all LOW or later)
+        MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGH, PlanetSky::backdrop);
+        MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGH, PlanetSky::fogColor);
         // after the dust storm's tint (PlanetWeatherRenderer, LOW): the flash lights the haze it made
         MinecraftForge.EVENT_BUS.addListener(EventPriority.LOWEST, true, SheetLightning::fogColor);
         // 2.6.18 (lane air_big): a front's haze, a storm's haze, the pale coat (after the dust storm's own fog and tint)
@@ -92,6 +97,30 @@ public final class AirEffects {
     /** Oculus with a shader pack in use (asked once per client tick); unknown (its API not reachable) counts as yes. */
     public static boolean shaderPackInUse() {
         return shader;
+    }
+
+    private static String filterOf;
+    private static boolean filter;
+
+    /**
+     * 2.14.0 (T23): whether the pack in use is one with Bons Space Sky's filter (lib/bss/planetCommon.glsl) in it; looked up
+     * once per pack.
+     */
+    static boolean skyFilter() {
+        if (!shader || irisBroken) {
+            return false;
+        }
+        try {
+            String name = (String) Class.forName("net.irisshaders.iris.Iris").getMethod("getCurrentPackName").invoke(null);
+            if (name != null && !name.equals(filterOf)) {
+                filterOf = name;
+                filter = java.nio.file.Files.isRegularFile(net.minecraftforge.fml.loading.FMLPaths.GAMEDIR.get().resolve("shaderpacks").resolve(name)
+                        .resolve("shaders/lib/bss/planetCommon.glsl"));
+            }
+            return name != null && filter;
+        } catch (ReflectiveOperationException | LinkageError | RuntimeException e) {
+            return false;
+        }
     }
 
     private static boolean askOculus() {
@@ -162,6 +191,7 @@ public final class AirEffects {
             return;
         }
         shader = askOculus();
+        PlanetSky.tick(mc, level);   // 2.8.10 (B3)
         violet = CompatConfig.venusVioletLightning() && VENUS.equals(level.m_46472_().m_135782_());
         SheetLightning.tick(mc, level);
         LightningBlooms.tick(mc, level);
@@ -188,6 +218,7 @@ public final class AirEffects {
 
     private static void stage(RenderLevelStageEvent event) {
         if (event.getStage() == RenderLevelStageEvent.Stage.AFTER_SKY) {
+            PlanetSky.draw(event);          // 2.8.10 (B3): the air over Cosmic Horizons' sky; the giants' veil lies on it
             GasGiantVeil.draw(event);
         } else if (event.getStage() == RenderLevelStageEvent.Stage.AFTER_PARTICLES) {
             StormFronts.draw(event);        // 2.6.18 (lane air_big): a storm's front, a squall's dark front
@@ -211,6 +242,7 @@ public final class AirEffects {
         violet = false;
         resetAll();
         SkyClient.reset();
+        PlanetSky.reset();
         AirSignals.reset();
     }
 
@@ -237,10 +269,11 @@ public final class AirEffects {
         String plumes = PlumesAndSprings.report();
         String puffs = SoftPuffs.report();
         String shakes = PlanetShake.report();
+        String planetSky = PlanetSky.report();
         String costs = ticks == 0 ? "" : "air_big ticks " + ticks + " (mean " + (tickNanos / ticks / 1000) + " us), quads " + FarQuads.quads + " in "
                 + FarQuads.draws + " draws, sound loops " + AirSounds.loopsStarted + ", one-shots " + AirSounds.oneShots;
         java.util.List<String> parts = java.util.stream.Stream.of(veil, flashes, motes, blooms, life, sky, fronts, squalls, wind, showers, quakes,
-                devils, charged, lava, vents, vapour, spores, plumes, puffs, shakes, costs).filter(s -> !s.isEmpty()).toList();
+                devils, charged, lava, vents, vapour, spores, plumes, puffs, shakes, planetSky, costs).filter(s -> !s.isEmpty()).toList();
         return String.join("; ", parts);
     }
 }

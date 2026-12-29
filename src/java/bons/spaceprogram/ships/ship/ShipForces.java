@@ -26,6 +26,14 @@ public final class ShipForces implements ShipPhysicsListener {
     private final ThrusterSource.Total thrust = new ThrusterSource.Total();
     /** 2.6.8 (space sweep 5 review S7): one leveller per ship, fed by its LEVEL gyros. */
     private final GyroSource.Leveller leveller = new GyroSource.Leveller();
+    /** 2.10.0: how the helm's gyros hold the ship between two server ticks; they join it like the leveller. */
+    public final bons.spaceprogram.ships.helm.SteadyHand hand = new bons.spaceprogram.ships.helm.SteadyHand();
+    private final org.joml.Vector3d held = new org.joml.Vector3d();
+    private final org.joml.Vector3d heldWorld = new org.joml.Vector3d();
+    /** 2.10.0: the ship's named channels (cockpit blocks, the helm's own demands) and the helm that flies it. */
+    public final bons.spaceprogram.ships.helm.ShipBus bus = new bons.spaceprogram.ships.helm.ShipBus();
+    /** Counts every source put or removed: the helm looks for engines again when it changes. */
+    private final java.util.concurrent.atomic.AtomicInteger changes = new java.util.concurrent.atomic.AtomicInteger();
 
     public static ShipForces of(LoadedServerShip ship) {
         return ship.getOrPutAttachment(ShipForces.class, ShipForces::new);
@@ -42,7 +50,18 @@ public final class ShipForces implements ShipPhysicsListener {
         long key = pos.m_121878_();
         if (sources.get(key) != source) {
             sources.put(key, source);
+            changes.incrementAndGet();
         }
+    }
+
+    /** 2.10.0: see {@link #changes}. */
+    public int changes() {
+        return changes.get();
+    }
+
+    /** 2.10.0: every position something is registered at (server thread). */
+    public void eachPosition(java.util.function.BiConsumer<BlockPos, ForceSource> each) {
+        sources.forEach((key, source) -> each.accept(BlockPos.m_122022_(key), source));
     }
 
     public ForceSource get(BlockPos pos) {
@@ -52,11 +71,13 @@ public final class ShipForces implements ShipPhysicsListener {
     /** Remove whatever is registered at {@code pos}. */
     public void remove(BlockPos pos) {
         sources.remove(pos.m_121878_());
+        changes.incrementAndGet();
     }
 
     /** Remove {@code source} if it is still the one registered at {@code pos}. */
     public void remove(BlockPos pos, ForceSource source) {
         sources.remove(pos.m_121878_(), source);
+        changes.incrementAndGet();
     }
 
     public int size() {
@@ -77,6 +98,7 @@ public final class ShipForces implements ShipPhysicsListener {
         drag.reset();
         thrust.reset();
         leveller.reset();
+        double led = 0.0;
         for (ForceSource source : sources.values()) {
             if (source instanceof ThrusterSource t) {
                 t.addTo(thrust, ship);
@@ -84,6 +106,7 @@ public final class ShipForces implements ShipPhysicsListener {
                 d.addTo(drag);
             } else if (source instanceof GyroSource g) {
                 g.addTo(leveller, ship, dt);
+                led += g.led();
             } else {
                 source.apply(ship, dt);
             }
@@ -91,5 +114,21 @@ public final class ShipForces implements ShipPhysicsListener {
         thrust.limit(ship, dt);
         drag.apply(ship, dt);
         leveller.apply(ship);
+        hold(ship, led, dt);
+    }
+
+    /** 2.10.0: the helm's gyros together, {@code most} N m about each axis (it also watches the ship when it has none). */
+    private void hold(PhysShip ship, double most, double dt) {
+        org.joml.Quaterniondc q = ship.getTransform().getShipToWorldRotation();
+        org.joml.Vector3dc w = ship.getAngularVelocity();
+        hand.torque(q, w, ship.getMomentOfInertia(), most, dt, held);
+        if (held.lengthSquared() <= 0.0) {
+            return;
+        }
+        if (GyroSource.tooFast(w) && q.transform(held, heldWorld).dot(w) >= 0.0) {
+            hand.withheld();
+            return;
+        }
+        ship.applyBodyTorque(held);
     }
 }

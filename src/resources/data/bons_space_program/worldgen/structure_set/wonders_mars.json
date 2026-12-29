@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "bons_space_program:wonder_the_cleft",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 71,
+    "separation": 32,
+    "salt": 1566417420
+  }
+}

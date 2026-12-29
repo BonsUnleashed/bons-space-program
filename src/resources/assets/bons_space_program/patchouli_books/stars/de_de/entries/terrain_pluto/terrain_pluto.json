@@ -1,0 +1,16 @@
+{
+ "name": "Pluto",
+ "icon": "minecraft:blue_ice",
+ "category": "bons_space_program:items",
+ "sortnum": 29,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Die Stickstoffebenen bedecken etwa 27 %% einer 16-km-Vermessung um den Ursprung. Im Herzbecken haben gewölbte Polygone Rinnen aus Blaueis; steile Eisblöcke stehen am Ufer. Rote Hochländer tragen Gletschertäler, dunkle Gürtel und hohe Tholinklingen mit verschneiten Spitzen."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Das Herz hat sein Zentrum bei x 900, z -600 und ist etwa 3.000 Blöcke breit. Der Ursprung liegt darin. Bei x -1800, z 1500 steht ein 1.200 Blöcke breiter Kryovulkan mit tiefem Gipfelschlot und erstarrten Strömen aus Blaueis. Pluto hat keine Pflanzen. Dort jagen Raureifkondore, Frostsplitter und Eiswanderer."
+  }
+ ]
+}

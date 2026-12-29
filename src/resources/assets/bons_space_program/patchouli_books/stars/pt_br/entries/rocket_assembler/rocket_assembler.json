@@ -1,0 +1,32 @@
+{
+ "name": "Montador de foguetes",
+ "icon": "bons_space_program:rocket_assembler",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Construa sua nave na face frontal verde do montador e dê um pulso de redstone em qualquer outro lado. Tudo o que estiver conectado ao bloco à frente vira uma nave do Valkyrien Skies, incluindo máquinas e o conteúdo delas."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "A lâmpada lateral mostra o resultado. Verde: pronto. Amarelo: tente de novo (chunk não carregado, energia insuficiente, outro montador em ação). Vermelho: corrija a construção (nada na frente, a nave encosta no montador, grande demais ou um bloco que não pode ser montado). Com o Jade, olhe para ele para ler o motivo."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/rocket_assembler",
+   "text": "Com peças do Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/rocket_assembler",
+   "text": "Com peças do Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:rocket_assembler",
+   "flag": "mod:create",
+   "text": "Com peças do Create."
+  }
+ ]
+}

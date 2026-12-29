@@ -1,0 +1,71 @@
+{
+ "name": "Vénus",
+ "icon": "bons_space_program:bastion_maw_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 10,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Quatre animaux sont indigènes de Vénus. Le feu ne les blesse pas, et l'acide de son air non plus."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:bastion_maw_spawn_egg",
+   "title": "Gueule-bastion",
+   "link_recipe": false,
+   "text": "Un lent géant cuirassé de Vénus qui marche seul. Quand tombe la pluie acide, les sangliers des fumerolles à moins de 16 blocs viennent se tenir près de lui. Il ne chasse rien et combat tout ce qui le frappe."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Apprivoisée$(), c'est une garde lourde. Les coups portés de face perdent les deux tiers de leur force, et son coup projette la cible en arrière.$(br2)$(l)Apprivoisement$() : culture cendrée, 8 cœurs.$(br2)$(l)Laisse$() : de la protéine de culture. Au chasseur, rarement un échantillon de météore cendré."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gardée",
+   "text": "Nourrie, elle laisse une fois par jour une écaille de tortue, une plaque tombée, après un temps de garde ou un combat.$(br2)Voir $(l)Garder des compagnons$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:choir_spindle_spawn_egg",
+   "title": "Fuseau choral",
+   "link_recipe": false,
+   "text": "Un grand trépied de Vénus, toujours seul. Il chasse de loin les sangliers des fumerolles avec des dards, et fait sonner un accord à chaque crépuscule."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Apprivoisé$(), c'est un garde qui tire des dards à distance ; sa culture les recharge.$(br2)$(l)Apprivoisement$() : culture éthérée, 8 cœurs.$(br2)$(l)Laisse$() : de la culture aromatique éthérée. Au chasseur, rarement un échantillon de météore éthéré."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gardé",
+   "text": "Nourri, il laisse une fois par jour des éclats d'améthyste, quand il chante au crépuscule.$(br2)Voir $(l)Garder des compagnons$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:ossuary_duelist_spawn_egg",
+   "title": "Duelliste d'ossuaire",
+   "link_recipe": false,
+   "text": "Un marcheur solitaire de Vénus dont les membres en lames se replient dans un fourreau vivant. Il ne chasse rien et combat tout ce qui le frappe."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Apprivoisé$(), c'est un combattant au corps à corps à vos côtés.$(br2)$(l)Apprivoisement$() : culture cendrée, 5 cœurs.$(br2)$(l)Laisse$() : de la protéine de culture. Au chasseur, rarement un échantillon de météore cendré."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gardé",
+   "text": "Nourri, il laisse une fois par jour des os, après un combat ou un temps de garde.$(br2)Voir $(l)Garder des compagnons$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:thornback_spawn_egg",
+   "title": "Arpenteur dos-d'épines",
+   "link_recipe": false,
+   "text": "La monture cuirassée à six pattes de Vénus. Des troupeaux parcourent les Terres de cendre et aucune autre partie de la planète."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Apprivoisement$() : comme un cheval. Montez-le avec une main vide jusqu'à ce qu'il vous accepte, puis sellez-le.$(br2)Le feu ne le blesse pas, l'acide de Vénus non plus."
+  }
+ ]
+}

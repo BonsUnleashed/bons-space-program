@@ -1,0 +1,71 @@
+{
+ "name": "Venus",
+ "icon": "bons_space_program:bastion_maw_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 10,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Vier Tiere sind auf der Venus heimisch. Feuer schadet ihnen nicht, ebenso wenig die Säure in ihrer Luft."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:bastion_maw_spawn_egg",
+   "title": "Bollwerkschlund",
+   "link_recipe": false,
+   "text": "Ein langsamer gepanzerter Riese der Venus, der allein umherzieht. Fällt saurer Regen, kommen die Fumarolenkeiler im Umkreis von 16 Blöcken herüber und stellen sich zu ihm. Er jagt nichts und bekämpft, was ihn schlägt."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Gezähmt$() ist er ein schwerer Wächter. Hiebe von vorn verlieren zwei Drittel ihrer Wucht, und sein Treffer schleudert das Ziel zurück.$(br2)$(l)Zähmen$(): Glutkultur, 8 Herzen.$(br2)$(l)Hinterlässt$(): Kultiviertes Protein. Einem Jäger selten eine Glut-Meteorprobe."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gehalten",
+   "text": "Gefüttert hinterlässt er einmal am Tag ein Hornschild, eine abgeworfene Platte, nach Zeit auf Wache oder einem Kampf.$(br2)Siehe $(l)Begleiter halten$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:choir_spindle_spawn_egg",
+   "title": "Chorspindel",
+   "link_recipe": false,
+   "text": "Ein hohes Dreibein der Venus, stets allein. Sie jagt Fumarolenkeiler aus der Ferne mit Pfeilen, und einmal in jeder Dämmerung lässt sie einen Akkord erklingen."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Gezähmt$() ist sie ein Wächter, der aus der Ferne Pfeile schießt; ihre Kultur füllt sie wieder auf.$(br2)$(l)Zähmen$(): Ätherische Kultur, 8 Herzen.$(br2)$(l)Hinterlässt$(): Ätherische Aromakultur. Einem Jäger selten eine Ätherische Meteorprobe."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gehalten",
+   "text": "Gefüttert hinterlässt sie einmal am Tag Amethystscherben, wenn sie in der Dämmerung singt.$(br2)Siehe $(l)Begleiter halten$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:ossuary_duelist_spawn_egg",
+   "title": "Beinhaus-Duellant",
+   "link_recipe": false,
+   "text": "Ein einsamer Wanderer der Venus, dessen Klingenglieder sich zu einer lebenden Scheide falten. Er jagt nichts und bekämpft, was ihn schlägt."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Gezähmt$() ist er ein Nahkämpfer an deiner Seite.$(br2)$(l)Zähmen$(): Glutkultur, 5 Herzen.$(br2)$(l)Hinterlässt$(): Kultiviertes Protein. Einem Jäger selten eine Glut-Meteorprobe."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gehalten",
+   "text": "Gefüttert hinterlässt er einmal am Tag Knochen, nach einem Kampf oder Zeit auf Wache.$(br2)Siehe $(l)Begleiter halten$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:thornback_spawn_egg",
+   "title": "Dornrückenschreiter",
+   "link_recipe": false,
+   "text": "Das sechsbeinige gepanzerte Reittier der Venus. Herden durchstreifen die Aschenlande und keinen anderen Teil des Planeten."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Zähmen$(): wie ein Pferd. Steige mit leerer Hand auf, bis er dich annimmt, und sattle ihn dann.$(br2)Feuer schadet ihm nicht, ebenso wenig die Säure der Venus."
+  }
+ ]
+}

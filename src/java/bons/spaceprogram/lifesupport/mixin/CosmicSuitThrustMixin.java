@@ -2,6 +2,7 @@ package bons.spaceprogram.lifesupport.mixin;
 
 import bons.spaceprogram.lifesupport.CosmicSpace;
 import bons.spaceprogram.lifesupport.LifeConfig;
+import bons.spaceprogram.ships.helm.HelmSeat;
 import earth.terrarium.adastra.common.items.armor.SpaceSuitItem;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
@@ -31,7 +32,7 @@ public abstract class CosmicSuitThrustMixin {
             return;
         }
         Entity vehicle = entity.m_20202_();
-        if (vehicle != null && vehicle.getClass().getName().equals("net.lointain.cosmos.entity.RocketSeatEntity")) {
+        if (vehicle != null && (vehicle.getClass().getName().equals("net.lointain.cosmos.entity.RocketSeatEntity") || vehicle instanceof HelmSeat)) {
             return;
         }
         if (CosmicSpace.isSpace(world, entity)) {

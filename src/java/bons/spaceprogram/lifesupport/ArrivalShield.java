@@ -1,6 +1,7 @@
 package bons.spaceprogram.lifesupport;
 
 import bons.spaceprogram.ships.space.ArrivalListener;
+import bons.spaceprogram.ships.space.InPlay;
 import java.util.HashMap;
 import java.util.Iterator;
 import java.util.Locale;
@@ -35,8 +36,10 @@ import net.minecraftforge.event.entity.player.PlayerEvent;
  *
  * <p>Arrival = another dimension (PlayerChangedDimensionEvent, or any level change seen at a tick end), a login, a respawn.
  * Back in play = the client has accepted the move (ArrivalListener: no teleport pending, not changing dimension) and has sent
- * a movement packet in a later tick (ArrivalPacketMixin): a client sends those only once the chunk under its player is
- * loaded, after the shader build and the loading screen. ArrivalHold waits for the same signal before it lets a ship go.
+ * movement packets without a break since (ArrivalPacketMixin): a client sends those only once the chunk under its player is
+ * loaded. ArrivalHold waits for the same signal before it lets a ship go. 2.14.0 (T21): one packet was enough until then, but
+ * the game sends it before it draws its first picture, so before the shader build: whoever's game stood still for longer than 3 s
+ * after it was without the shield. Now the game has to run (InPlay), and the 3 s begin again when it stands still in them.
  * While shielded, every hit on the player or on what they ride is cancelled (Forge's attack, hurt and damage events at
  * HIGHEST, so Hardcore Revival never sees a lethal one), mobs cannot pick them as their target, and the fall distance stays
  * 0. Damage tagged bypasses_invulnerability (the void, /kill) still applies. The first blocked hit of each damage type in
@@ -54,7 +57,7 @@ public final class ArrivalShield {
         final String why;
         final ResourceKey<Level> level;
         long accepted = -1;
-        long moved = -1;
+        final InPlay game = new InPlay();
         long ready = -1;
         int blocked;
         /** Blocked hits per damage type, in the order first seen: the first of each type is logged with its caller (a
@@ -114,7 +117,7 @@ public final class ArrivalShield {
         if (player != null && !SHIELDS.isEmpty()) {
             Shield s = SHIELDS.get(player.m_20148_());
             if (s != null) {
-                s.moved = player.f_8924_.m_129921_();
+                s.game.moved(player.f_8924_.m_129921_());
             }
         }
     }
@@ -240,8 +243,10 @@ public final class ArrivalShield {
             if (s.accepted < 0 && !awaiting(p)) {
                 s.accepted = now;   // the first tick end after the client accepted the move
             }
-            if (s.ready < 0 && s.accepted >= 0 && s.moved > s.accepted + 1) {
-                s.ready = now;      // a movement packet after the acceptance (the one answering the teleport comes with it)
+            if (s.accepted < 0 || !s.game.runs(s.accepted, now)) {
+                s.ready = -1;       // not in play yet, or it stands still again
+            } else if (s.ready < 0) {
+                s.ready = now;
             }
             p.m_183634_();
             boolean settled = s.ready >= 0 && now - s.ready >= SETTLE_TICKS;

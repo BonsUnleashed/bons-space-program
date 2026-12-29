@@ -1,0 +1,32 @@
+{
+ "name": "Inyector de combustible",
+ "icon": "bons_space_program:fuel_injector",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Lleva combustible líquido hasta él por tubería (tanque de 4000 mB). Quema hasta 20 mB por tick hacia una reserva de 32 000 FE y entrega hasta 8192 FE por tick a cada bloque que toca: primero propulsores de aire y giroscopios, luego otras máquinas."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Energía por mB: combustible criogénico 2048, combustible para cohetes 1126, metano 240, petróleo crudo 205, hidrógeno 80, y los combustibles de otros mods. Un propulsor de aire a señal máxima quema unos 0.03 mB de combustible para cohetes por tick; un giroscopio, unos 0.23.$(br2)Con Clockwork, un conducto de gas unido a él también convierte gas caliente (más de 370 K) en energía."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/fuel_injector",
+   "text": "Con piezas de Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/fuel_injector",
+   "text": "Con piezas de Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:fuel_injector",
+   "flag": "mod:create",
+   "text": "Con piezas de Create (un conducto de Clockwork en vez de la bomba si Clockwork está instalado)."
+  }
+ ]
+}

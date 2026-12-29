@@ -116,7 +116,7 @@ public final class CraterField extends Landforms.Flat {
         Optional<DensityFunction.NoiseHolder> noise = seedNoise.map(visitor::m_213918_);
         // 2.8.7 (bug sweep C1): the mask is read at crater centres, which the chunks around a crater all read; mapped
         // without cache markers it gives every chunk the same, exact answer (Landforms.exact)
-        Optional<DensityFunction> mapped = mask.map(m -> m.m_207456_(Landforms.exact(visitor)));
+        Optional<DensityFunction> mapped = mask.map(m -> Shared.apart(() -> m.m_207456_(Landforms.exact(visitor))));
         if (Landforms.same(seedNoise, noise) && Landforms.same(mask, mapped)) {
             return visitor.m_214017_(this);
         }

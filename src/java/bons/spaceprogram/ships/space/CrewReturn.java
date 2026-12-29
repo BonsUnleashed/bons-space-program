@@ -258,9 +258,33 @@ public final class CrewReturn extends SavedData {
             }
         }
         boolean held = hold(level, ship, loaded, player);
-        player.m_8999_(level, at.x, at.y + 0.05, at.z, place.m_128457_("Yaw"), player.m_146909_());
+        carry(player, level, at.x, at.y + 0.05, at.z, place.m_128457_("Yaw"));
         LOG.info("Bons Space Program [ships]: {} came back aboard {} ({}) in {}{}", player.m_7755_().getString(), ship.getSlug(), shipId,
                 level.m_46472_().m_135782_(), held ? "; the ship stands still until their game has it" : "");
+    }
+
+    /** A returning vehicle's chunk stays loaded until its rider's game has it. */
+    private static final net.minecraft.server.level.TicketType<net.minecraft.world.level.ChunkPos> RETURNING = net.minecraft.server.level.TicketType.m_9465_(
+            "bons_space_program_returning", java.util.Comparator.comparingLong(net.minecraft.world.level.ChunkPos::m_45588_), 20 * 20);
+
+    /**
+     * 2.14.0 (bug sweep W6): puts a player who has just come back somewhere else, together with what they sit on. The game has
+     * mounted them on their saved horse, boat or rover by then, and a teleport takes the player alone: the vehicle with its
+     * cargo stayed at the old place, blocks or thousands of blocks away in empty space. A ship's seat is in the shipyard and
+     * goes with the ship by itself.
+     */
+    public static void carry(ServerPlayer player, ServerLevel level, double x, double y, double z, float yaw) {
+        net.minecraft.world.entity.Entity root = player.m_20201_();
+        if (root == player || VSGameUtilsKt.isBlockInShipyard(player.m_9236_(), root.m_20182_())) {
+            player.m_8999_(level, x, y, z, yaw, player.m_146909_());
+            return;
+        }
+        net.minecraft.world.level.ChunkPos there = new net.minecraft.world.level.ChunkPos(net.minecraft.core.BlockPos.m_274561_(x, y, z));
+        level.m_7726_().m_8387_(RETURNING, there, 2, there);
+        level.m_6325_(there.f_45578_, there.f_45579_);          // an entity put into a chunk that is not loaded is unloaded with it
+        net.minecraft.world.phys.Vec3 shift = new net.minecraft.world.phys.Vec3(x - player.m_20185_(), y - player.m_20186_(), z - player.m_20189_());
+        player.m_146922_(yaw);
+        EntityTravel.move(root, level, root.m_20182_().m_82549_(shift), e -> e.m_20182_().m_82549_(shift), null);
     }
 
     /**
@@ -314,7 +338,7 @@ public final class CrewReturn extends SavedData {
             s.setStatic(true);
             members.add(new ArrivalHold.Member(s.getId(), new Vector3d(s.getTransform().getPositionInWorld()), sv, sw));
         }
-        ArrivalHold.hold(level, members, crew, new ArrayList<>());
+        ArrivalHold.hold(level, members, crew, new ArrayList<>(), it.unimi.dsi.fastutil.longs.LongSets.EMPTY_SET);
         return true;
     }
 }

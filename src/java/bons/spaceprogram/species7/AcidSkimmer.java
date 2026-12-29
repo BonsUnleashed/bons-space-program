@@ -61,7 +61,7 @@ public class AcidSkimmer extends PathfinderMob implements GeoEntity {
 
     public AcidSkimmer(EntityType<? extends AcidSkimmer> type, Level level) {
         super(type, level);
-        this.f_21364_ = 1 + level.f_46441_.m_188503_(3);   // 2.8.7 (bug sweep A3): a creature's 1 to 3, as vanilla's animals
+        this.f_21364_ = 1 + f_19796_.m_188503_(3);   // 2.8.7 (bug sweep A3): a creature's 1 to 3, as vanilla's animals
     }
 
     public static AttributeSupplier.Builder attributes() {
@@ -97,7 +97,7 @@ public class AcidSkimmer extends PathfinderMob implements GeoEntity {
     }
 
     private boolean openAcid(double x, double y, double z) {
-        BlockPos p = BlockPos.m_274561_(x, y, z);
+        BlockPos p = BlockPos.m_274561_(x, y + 0.6, z);   // 2.14.0: it stands inside the acid's block, half way up
         return this.m_9236_().m_8055_(p).m_60795_() && isAcid(this.m_9236_().m_6425_(p.m_7495_()));
     }
 

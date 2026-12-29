@@ -1,0 +1,50 @@
+{
+  "name": "Helm",
+  "icon": "bons_space_program:helm",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A pilot seat with a flight computer. Place it on a ship so that the seat looks forward, then right-click to sit down. It finds every thruster and gyro on the ship by itself and works out which ones to fire. No redstone is needed. Hold Shift to leave the seat."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)W and S: forward and back$(li)A and D: left and right$(li)Space and V: up and down$(li)Mouse: where the ship points$(li)Q and E: roll, in space$(li)Mouse wheel: speed$(li)X: full stop$(li)Left Alt: look around$(li)C: keep going, hands off$(li)Z: free drift, on and off"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Let go of the keys and the ship stops. Where there is gravity it then hovers level, also after you leave the seat. In free drift nothing brakes the ship until you do.$(br2)Near a planet the helm limits your speed to what the engines can still brake."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The helm uses the same fuel and energy as the engines always did. It leaves alone every engine and gyro that has a redstone signal, is run by a computer or is set to a channel, so you can keep those for yourself.$(br2)A ship without a helm works as before."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Warnings",
+      "text": "$(li)Too heavy: the engines that push up cannot carry the ship here and keep it level. Add some, spread them evenly round its middle or take weight off.$(li)Nothing pushes left (or another way): no free engine points that way. In space the ship cannot stop a drift on that side.$(li)Out of fuel or energy: some engines get less than they ask for."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "What a ship needs",
+      "text": "To hover it needs engines that push up, with more push than the ship weighs. For full control add some for every direction, forward and back, left and right, up and down, and at least one gyro. With engines for up only it leans to fly sideways, and slowly. A ship with one big engine can use the Rocket Pilot mode."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/helm",
+      "text": "With Ad Astra parts."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/helm",
+      "text": "With Mekanism parts.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:helm",
+      "flag": "mod:create",
+      "text": "With Create parts."
+    }
+  ]
+}

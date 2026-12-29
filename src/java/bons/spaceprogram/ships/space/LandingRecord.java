@@ -118,11 +118,35 @@ public final class LandingRecord {
     }
 
     public ChunkPos launchPosition(ResourceKey<Level> dimension) {
-        return launchPositions.get(dimension);
+        return guided && dimension.equals(aimWorld) ? aimChunk : launchPositions.get(dimension);
     }
 
     public Map<ResourceKey<Level>, ChunkPos> launchPositions() {
         return Map.copyOf(launchPositions);
+    }
+
+    /**
+     * 2.10.0 (the Navigator): this ship is being taken down by its helm, so it lands where the record says and no landing
+     * menu opens (not saved).
+     */
+    public transient boolean guided;
+    private transient ResourceKey<Level> aimWorld;
+    private transient ChunkPos aimChunk;
+
+    /**
+     * 2.10.0 (the Navigator): the next descent into {@code planet} arrives above {@code chunk} while the helm guides it. Where
+     * the ship last left that planet stays on record for a landing by hand.
+     */
+    public void comeDownAt(ResourceKey<Level> planet, ChunkPos chunk) {
+        aimWorld = planet;
+        aimChunk = chunk;
+    }
+
+    /** The order that guided the ship is over. */
+    public void letGo() {
+        guided = false;
+        aimWorld = null;
+        aimChunk = null;
     }
 
     /** The ship has just left {@code planet} from {@code chunk}. */
@@ -158,6 +182,7 @@ public final class LandingRecord {
         frozenOmega = null;
         pending = null;
         waitingWith = 0L;
+        letGo();
     }
 
     /** Hold the ship still while its commander picks a landing spot; its motion is kept for the jump. */

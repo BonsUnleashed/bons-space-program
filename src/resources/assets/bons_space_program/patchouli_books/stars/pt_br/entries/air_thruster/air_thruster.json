@@ -1,0 +1,28 @@
+{
+ "name": "Propulsor de ar",
+ "icon": "bons_space_program:air_thruster_block",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um propulsor a hélice para voar no ar: 7,5 kN com sinal máximo por 32 FE por tick. No ar rarefeito e no espaço, ele usa água, até 4 mB por tick, então mantenha um tanque de água a bordo."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/air_thruster",
+   "text": "Com peças do Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/air_thruster",
+   "text": "Com peças do Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:air_thruster",
+   "flag": "mod:create",
+   "text": "Com peças do Create."
+  }
+ ]
+}

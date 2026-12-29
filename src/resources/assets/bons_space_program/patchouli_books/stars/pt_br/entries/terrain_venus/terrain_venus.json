@@ -1,0 +1,16 @@
+{
+ "name": "Vênus",
+ "icon": "minecraft:blackstone",
+ "category": "bons_space_program:items",
+ "sortnum": 22,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Vênus tem bacias fundas de ácido, ilhas e canais sinuosos abaixo de penhascos de platô listrados. Domos em panqueca ficam sozinhos ou em cadeias. Um levantamento de 16 km ao redor da origem encontrou ácido no nível do mar em cerca de 10%% da área."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Coordenadas do viajante, x, z: o grande escudo em (-1300, 900), com fluxos escuros e poças de lava na caldeira; a coroa anelar em (1100, -800); o maciço dobrado em (-300, -2700), que sobe até perto de y 300 com geada metálica nas cristas mais altas."
+  }
+ ]
+}

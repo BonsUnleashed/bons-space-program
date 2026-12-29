@@ -1,0 +1,16 @@
+{
+ "name": "Glacio",
+ "icon": "minecraft:packed_ice",
+ "category": "bons_space_program:items",
+ "sortnum": 30,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Les Pics de glace de Glacio couvrent environ 8 %% d'un relevé de 16 km autour de l'origine. Des chaînes alpines s'élèvent de 150 à 230 blocs au-dessus des champs de neige, avec des parois nues et de la glace dans leurs cols. Des cascades gelées pendent aux falaises en gradins."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Des crevasses béantes fendent les glaciers. Les mers gelées ont des couvercles de glace sur une eau sombre, avec du gravier et de l'argile dessous. De petites sources chaudes luisent dans les champs de neige. Les grottes voisines ont des bandes de glace sur leurs parois et leur sol."
+  }
+ ]
+}

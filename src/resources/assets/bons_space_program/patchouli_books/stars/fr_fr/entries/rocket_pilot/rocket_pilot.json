@@ -1,0 +1,30 @@
+{
+ "name": "Pilote de fusée",
+ "icon": "bons_space_program:powerful_thruster_block",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Une deuxième façon de voler depuis le poste de pilotage, pour les vaisseaux à un seul gros moteur et des gyroscopes. Appuyez sur R au poste pour passer à ce mode et en revenir. Vous orientez le vaisseau et réglez les gaz. Rien n'arrête le vaisseau à votre place : il continue sur sa lancée tant que vous ne poussez pas dans l'autre sens."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(li)Espace et V : augmenter et réduire les gaz$(li)X : couper le moteur$(li)W et S : baisser et lever le nez$(li)A et D : tourner à gauche et à droite$(li)Q et E : roulis$(li)H : changer de maintien$(li)Souris : regarder autour$(br2)Lâchez les touches d'inclinaison et le vaisseau garde la direction vers laquelle il pointe."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Maintiens",
+   "text": "L'ordinateur peut garder pour vous le nez sur un repère. H les fait défiler :$(li)Désactivé$(li)Avant : le long de votre trajectoire$(li)Freinage : à l'opposé de votre trajectoire$(li)Cible : vers la planète choisie$(li)Haut : à l'opposé du sol"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Demi-tour et poussée",
+   "text": "Pour vous arrêter, mettez le maintien sur Freinage, attendez que le vaisseau ait fait demi-tour, puis mettez les gaz jusqu'à ce que votre vitesse soit presque nulle. Commencez tôt : un vaisseau rapide met aussi longtemps à s'arrêter qu'il en a mis à accélérer.$(br2)Pour atterrir, descendez en Freinage et ralentissez avant le sol."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "La boule",
+   "text": "La boule en bas de l'écran montre vers où pointe le vaisseau : la moitié claire est le haut, la moitié sombre est le sol. Les repères dessus sont votre trajectoire, la direction de freinage et votre cible."
+  }
+ ]
+}

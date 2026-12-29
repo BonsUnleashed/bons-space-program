@@ -19,11 +19,20 @@
     "VsUnloadedShipHoldMixin",
     "ArrivalPacketMixin",
     "CosmicLandingMixin",
-    "PlanetChunkBiomeMixin"
+    "PlanetChunkBiomeMixin",
+    "AdAstraJetSuitMixin",
+    "VsPacketThreadMixin",
+    "VsDragListMixin",
+    "CrewReachMixin",
+    "CrewDigMixin",
+    "CrewMenuMixin"
   ],
   "client": [
     "client.CosmicRaySwitchMixin",
-    "client.CosmicRenderSwitchMixin"
+    "client.CosmicRenderSwitchMixin",
+    "client.KeyLookupMixin",
+    "client.KeyHeldMixin",
+    "client.CrewAimMixin"
   ],
   "injectors": {
     "defaultRequire": 0

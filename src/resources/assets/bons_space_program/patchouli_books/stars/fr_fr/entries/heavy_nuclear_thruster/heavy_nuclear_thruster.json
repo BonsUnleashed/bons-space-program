@@ -1,0 +1,19 @@
+{
+ "name": "Propulseur nucléaire lourd",
+ "icon": "bons_space_program:heavy_nuclear_thruster_block",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Un moteur 3×3×3 à vapeur : 30 000 kN à plein signal avec 20 000 mB de vapeur par tick, soit ce qu'un assemblage de combustible à fission produit à plein régime. Donnez-lui sa propre boucle de réacteur. En mode POSITION, il pousse en son centre ; le mode GLOBAL ménage les grands vaisseaux."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Posez-le contre une coque : sa face de poussée se place sur le bloc cliqué. La vapeur entre par n'importe lequel de ses 27 blocs ; l'eau ressort par tous les côtés sauf la tuyère. Tout bloc accepte le signal de redstone et un ordinateur. Casser un de ses blocs casse tout le moteur."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:heavy_nuclear_thruster"
+  }
+ ]
+}

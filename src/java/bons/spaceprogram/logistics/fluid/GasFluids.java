@@ -94,7 +94,8 @@ public final class GasFluids {
 
         GasFluidType(Gas g) {
             super(FluidType.Properties.create().descriptionId("fluid_type." + Logistics.MOD_ID + "." + g.name())
-                    .temperature(g.temperature()).density(g.density()).viscosity(g.viscosity()).canExtinguish(false).canHydrate(false)
+                    .temperature(g.temperature()).density(g.density()).viscosity(g.viscosity()).canExtinguish(g.name().equals("nitrogen")).canHydrate(false)   // 2.12.0 (N4)
+                    
                     .canConvertToSource(false).supportsBoating(false).sound(SoundActions.BUCKET_FILL, SoundEvents.f_11781_)
                     .sound(SoundActions.BUCKET_EMPTY, SoundEvents.f_11778_));
             this.color = g.color();

@@ -1,0 +1,16 @@
+{
+ "name": "海王星",
+ "icon": "minecraft:blue_wool",
+ "category": "bons_space_program:items",
+ "sortnum": 28,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "海王星有三层带纹理的气体甲板：下层为水汽，中层为甲烷，上层为氨。较暗的云带横贯云区。它的大暗斑是一个贯穿各甲板的固定开口，外围是更厚的云。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "大暗斑位于 x 2200、z 1400。开口约 580 乘 400 格，直达氨质底层。三条苍白的伴生条纹弯曲于其南缘上方，高度约 y 284、304 和 324。近黑色的雾气标示出该斑。"
+  }
+ ]
+}

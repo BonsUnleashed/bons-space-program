@@ -1,0 +1,32 @@
+{
+ "name": "Port d'amarrage",
+ "icon": "bons_space_program:docking_port",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Relie deux vaisseaux. Posez un port sur chaque coque, l'anneau vers l'extérieur. Quand deux anneaux se touchent presque, face à face et lentement, les ports se verrouillent et attirent les vaisseaux l'un vers l'autre. Les lampes passent de l'ambre au vert. Un port peut aussi se poser au sol."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Faites un clic droit sur un port verrouillé pour le libérer, ou donnez-lui un signal de redstone. Les deux vaisseaux sont aussitôt libres : éloignez-vous lentement.$(br2)Les vaisseaux verrouillés voyagent ensemble. L'ordre Amarrer du navigateur aligne pour vous le vaisseau sur un port libre."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/docking_port",
+   "text": "Avec les pièces d'Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/docking_port",
+   "text": "Avec les pièces de Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:docking_port",
+   "flag": "mod:create",
+   "text": "Avec les pièces de Create."
+  }
+ ]
+}

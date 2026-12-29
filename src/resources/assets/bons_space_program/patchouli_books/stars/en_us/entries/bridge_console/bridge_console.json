@@ -9,6 +9,16 @@
     },
     {
       "type": "patchouli:text",
+      "anchor": "display_row",
+      "text": "Consoles side by side that face the same way share one display. One shows the planet below and your speed. Two add an artificial horizon: the green ring marks where the ship is really going. Three add the route on a map of the system. Four or more add the state of the ship."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "display_turn",
+      "text": "The screen faces you when you place a console. To turn one later, sneak and use it with an empty hand on the side that should be the front. The small globe is turned like the planet outside, and the amber spark beside it is your ship."
+    },
+    {
+      "type": "patchouli:text",
       "text": "The return point follows the landing setting. On departure the console shows the current chunk as a preview. The actual launch fixes the new return point. In space it reports the nearest planet and the remembered chunk or first landing range."
     },
     {

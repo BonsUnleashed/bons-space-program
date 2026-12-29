@@ -105,7 +105,8 @@ public class ColonyFeature extends Feature<ColonyFeature.Config> {
                 at = origin.m_7918_(dx, dy, dz);
             }
             // Feature.place(config, level, generator, random, pos): the path ConfiguredFeature.place takes (ensureCanWrite)
-            if (Feature.f_65731_.m_225028_(ore, level, generator, random, at)) {
+            // 2.14.0: vanilla ore's own blocks, and the height maps know the reef (BoulderFeature)
+            if (LivingFeatures.BOULDER.m_225028_(ore, level, generator, random, at)) {
                 placed = true;
                 minX = Math.min(minX, at.m_123341_() - reach);
                 maxX = Math.max(maxX, at.m_123341_() + reach);
@@ -120,6 +121,13 @@ public class ColonyFeature extends Feature<ColonyFeature.Config> {
         }
         minY = Math.max(minY, level.m_141937_() + 1);
         maxY = Math.min(maxY, level.m_151558_() - 1);
+        // only what this chunk may write: a neighbour's colony can touch the edge of the box two chunks away (2.11.0)
+        int chunkX = origin.m_123341_() & ~15;
+        int chunkZ = origin.m_123343_() & ~15;
+        minX = Math.max(minX, chunkX - 16);
+        maxX = Math.min(maxX, chunkX + 31);
+        minZ = Math.max(minZ, chunkZ - 16);
+        maxZ = Math.min(maxZ, chunkZ + 31);
         BlockPos.MutableBlockPos pos = new BlockPos.MutableBlockPos();
         BlockPos.MutableBlockPos below = new BlockPos.MutableBlockPos();
         for (int x = minX; x <= maxX; x++) {

@@ -1,0 +1,44 @@
+{
+ "name": "Saturne",
+ "icon": "bons_space_program:spindrift_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 14,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Deux animaux indigènes flottent au-dessus des ponts nuageux de Saturne."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:spindrift_spawn_egg",
+   "title": "Embrun",
+   "link_recipe": false,
+   "text": "Non pas un animal mais un essaim de particules lumineuses, flottant à l'air libre au-dessus des ponts. Il se disperse devant tout ce qui se déplace vite à moins de 6 blocs. Des animaux plus grands s'en nourrissent sans lui nuire."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Apprivoisé$(), c'est un soutien : une main vide vous donne Résistance pendant 30 secondes.$(br2)$(l)Apprivoisement$() : culture éthérée, 3 cœurs. Approchez accroupi.$(br2)$(l)Laisse$() : de la culture aromatique éthérée. Au chasseur, rarement un échantillon de météore éthéré."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gardé",
+   "text": "Nourri, il laisse une fois par jour de la poudre lumineuse, après un temps en l'air.$(br2)Voir $(l)Garder des compagnons$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:cathedral_ray_spawn_egg",
+   "title": "Raie cathédrale",
+   "link_recipe": false,
+   "text": "Une voile vivante autour d'un creux abrité. Elle dérive au-dessus des ponts de Saturne, s'y pose et se nourrit des essaims d'embruns à moins de 16 blocs."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Apprivoisée$(), c'est une monture volante : montez-la avec une main vide, sans selle.$(br2)$(l)Apprivoisement$() : culture éthérée, 8 cœurs. Approchez accroupi.$(br2)$(l)Laisse$() : de la culture aromatique éthérée. Au chasseur, rarement un échantillon de météore éthéré."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gardée",
+   "text": "Nourrie, elle laisse une fois par jour une membrane de phantom, après une minute en l'air.$(br2)Voir $(l)Garder des compagnons$()."
+  }
+ ]
+}

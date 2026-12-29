@@ -1,0 +1,16 @@
+{
+ "name": "Der Mond",
+ "icon": "minecraft:smooth_basalt",
+ "category": "bons_space_program:items",
+ "sortnum": 20,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Fünf dunkle Basaltmeere liegen zwischen kraterübersäten Hochländern. Ihre Böden tragen Geisterringe, Runzelrücken und gewundene Rillen; Gruben öffnen sich in Lavaröhren. Jenseits der Ringgebirge liegen Krater vieler Größen, Staub- und Geröllfelder. Die Oberfläche hat weder Tiere noch Pflanzen."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Die Meere sind 1.200 bis 2.500 Blöcke breit. Ihre Zentren als x, z:$(br2)(700, -500); (-3200, 1800); (2600, 3400); (-1800, -3600); (4800, -1200).$(br2)Der Ursprung liegt im ersten Meer, nahe seinem Ringgebirge."
+  }
+ ]
+}

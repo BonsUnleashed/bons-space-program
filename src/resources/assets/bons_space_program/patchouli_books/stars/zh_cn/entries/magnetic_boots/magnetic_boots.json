@@ -1,0 +1,28 @@
+{
+ "name": "磁力靴",
+ "icon": "bons_space_program:magnet_boot",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "磁力靴。将你拉向下方的方块，在太空中可用作人工重力。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/magnet_boots",
+   "text": "使用 Ad Astra 零件时。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/magnet_boots",
+   "text": "使用 Mekanism 零件时。",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:magnet_boots",
+   "flag": "mod:create",
+   "text": "使用 Create 零件时。"
+  }
+ ]
+}

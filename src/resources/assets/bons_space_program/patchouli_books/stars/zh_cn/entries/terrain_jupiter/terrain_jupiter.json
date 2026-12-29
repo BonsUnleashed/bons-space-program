@@ -1,0 +1,16 @@
+{
+ "name": "木星",
+ "icon": "minecraft:white_wool",
+ "category": "bons_space_program:items",
+ "sortnum": 25,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "木星有三层固态气体甲板，夹杂着其他气体的纹理。雷暴云柱从中层甲板升起，在顶层之上铺展成宽阔的云砧。向南或向北行进可穿过更暗、参差的云带和更厚的云区。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "大红斑中心位于 x 2400、z -1800。其椭圆形约跨 3,000 乘 1,600 格。螺旋云墙围绕着一个直径约 480 格、直通深处的风眼。红褐色雾气标示出风暴的范围。"
+  }
+ ]
+}

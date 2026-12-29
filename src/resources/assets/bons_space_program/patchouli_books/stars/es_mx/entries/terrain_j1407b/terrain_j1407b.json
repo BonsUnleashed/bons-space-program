@@ -1,0 +1,21 @@
+{
+ "name": "J-1407b",
+ "icon": "minecraft:pink_wool",
+ "category": "bons_space_program:items",
+ "sortnum": 32,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Sobre las cubiertas de boro y argón yace un amplio pavimento de flúor. Largas grietas rectas lo cortan en tres direcciones y anchos golfos lo interrumpen. Las bandas de latitud cambian la altura y el color de la cubierta; otros gases surcan su superficie."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "El pavimento tiene unos cinco bloques de grosor, con grietas de unos 8 a 20 bloques de ancho y kilómetros de largo. Hielo de anillo reposa en hondonadas: lentes de hielo compacto con núcleos azules y bloques de hielo encima. Por una grieta se ve la cubierta inferior o el núcleo."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Bajo las grietas",
+   "text": "Busca boro bajo el pavimento de flúor. Un $(l:gas_scoop/gas_scoop)colector de gas$(/l) con energía lo recoge hasta tres bloques al frente. Mezcla 25 mB con un lingote de hierro en un cuenco de Create calentado para obtener acero."
+  }
+ ]
+}

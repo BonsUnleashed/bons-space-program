@@ -1,0 +1,24 @@
+{
+ "name": "Atteindre l'espace",
+ "icon": "ad_astra:space_helmet",
+ "category": "bons_space_program:blocks",
+ "sortnum": -1,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Les vaisseaux et les nodules de Cosmic Horizons quittent l'Overworld à y 1 000 et arrivent dans l'espace de Sol. Les fusées Ad Astra partent à y 600 et ouvrent leur menu des planètes."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Dans l'espace, volez près d'une planète pour vous y poser. Un vaisseau se pose là d'où il a décollé la dernière fois sur cette planète ; la première fois, à environ 2 000 blocs du centre de ce monde."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l:terrain_glacio/terrain_glacio)Glacio$(/l) et la $(l:dark_earth/dark_earth)Terre sombre$(/l) ont de l'air. Mars n'en a pas, hormis des poches locales dans les $(l:terrain_hollows/terrain_hollows)Creux$(/l), comme la cathédrale d'Aeronos. Utilisez $(l)/spaceprogram air$() pour vérifier où vous êtes. L'espace n'a pas d'air. Emportez une combinaison complète avec de l'oxygène ou faites tourner un distributeur d'oxygène dans une cabine étanche."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "La température est distincte de l'oxygène. Glacio est glaciale, la Terre sombre est douce. Sur Vénus et Mercure, prévoyez une combinaison résistante à la chaleur. Un toit protège de la pluie acide sur Vénus.$(br2)Un manuel de rechange coûte un livre et un lingot de cuivre."
+  }
+ ]
+}

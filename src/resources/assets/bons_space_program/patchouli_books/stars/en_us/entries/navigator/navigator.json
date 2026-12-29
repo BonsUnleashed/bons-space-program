@@ -1,0 +1,28 @@
+{
+  "name": "Navigator",
+  "icon": "bons_space_program:landing_beacon",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The autopilot of the Helm. Sit at the helm and press N, then pick an order. The ship flies it by itself and you can walk around on board meanwhile. Where there is no gravity the deck holds you as magnetic boots would. Press any flight key at the helm and the ship is yours again at once."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Launch: straight up and out of the atmosphere$(li)Go to a planet: launch if needed, cross space, come down and land$(li)Land here: down onto flat ground below$(li)Land at a beacon: fly to it and set down$(li)Hold: stay on the spot$(li)Dock: line up with a free docking port"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Before it leaves, the navigator checks whether the engines can carry the ship, here and at the other end. If they cannot, it says so and stays.$(br2)It also needs fuel for the whole trip, so look at the gauge first."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Landing Beacon",
+      "text": "Marks a landing pad. Put it in the middle of a flat, open place that is larger than your ship. It appears by name in the list of the navigator.$(br2)Give it a name with a name tag, or rename it in an anvil before you place it."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:landing_beacon"
+    }
+  ]
+}

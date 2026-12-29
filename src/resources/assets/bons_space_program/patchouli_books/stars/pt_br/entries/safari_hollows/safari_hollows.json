@@ -1,0 +1,108 @@
+{
+ "name": "As Cavidades Marcianas",
+ "icon": "bons_space_program:suture_strider_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 11,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "A superfície de Marte não tem vida. Os seis animais deste capítulo vivem abaixo dela, nas Cavidades: as Catedrais de Aeronos, os tubos de lava, os abismos das fendas, o mar de salmoura e os jardins das fontes."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:suture_strider_spawn_egg",
+   "title": "Pernalta-suturado",
+   "link_recipe": false,
+   "text": "O animal mais alto das Cavidades, em longas pernas de pau. Rebanhos vivem nas Catedrais de Aeronos e nos tubos de lava e pastam os chapéus gigantes de aeronos."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domado$(), é uma montaria terrestre: monte com a mão vazia, sem sela.$(br2)$(l)Como domar$(): Cultura de Cinzas, 8 corações. Agache-se para chegar perto.$(br2)$(l)Deixa$(): Proteína cultivada. Para quem caça, raramente uma Amostra de meteoro de cinzas."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sob cuidados",
+   "text": "Alimentado, uma vez por dia deixa Proteína cultivada, depois de um minuto carregando você.$(br2)Veja $(l)Cuidando de companheiros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:ravel_hound_spawn_egg",
+   "title": "Cão-desfiado",
+   "link_recipe": false,
+   "text": "Seis patas e uma fita de músculo. Matilhas nas Catedrais de Aeronos e nos tubos de lava caçam Cutelos-escarlates e filhotes de Pernalta, quando há algum."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domado$(), é um lutador veloz ao seu lado.$(br2)$(l)Como domar$(): Cultura de Cinzas, 5 corações.$(br2)$(l)Deixa$(): Proteína cultivada. Para quem caça, raramente uma Amostra de meteoro de cinzas."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sob cuidados",
+   "text": "Alimentado, uma vez por dia deixa Proteína cultivada, depois de uma caçada ou de um tempo de guarda.$(br2)Veja $(l)Cuidando de companheiros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:rift_hopper_spawn_egg",
+   "title": "Salta-fendas",
+   "link_recipe": false,
+   "text": "Um animal compacto construído em torno de uma grande mola. Bandos vivem nas Catedrais de Aeronos e nos abismos das fendas e pastam os chapéus de aeronos."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domado$(), é uma montaria: monte com a mão vazia e segure o pulo para carregar um salto longo.$(br2)$(l)Como domar$(): Cultura de Cinzas, 5 corações. Agache-se para chegar perto.$(br2)$(l)Deixa$(): Proteína cultivada. Para quem caça, raramente uma Amostra de meteoro de cinzas."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sob cuidados",
+   "text": "Alimentado, uma vez por dia deixa Proteína cultivada, depois de carregar você ou de um salto.$(br2)Veja $(l)Cuidando de companheiros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:cradleback_spawn_egg",
+   "title": "Dorso-berço",
+   "link_recipe": false,
+   "text": "Um cofre selado ambulante. Rebanhos vivem ao redor do mar de salmoura, sobre a calcita e o tufo."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domado$(), é um carregador com 27 espaços: a mão vazia o abre.$(br2)$(l)Como domar$(): Cultura Pelágica, 8 corações. Agache-se para chegar perto.$(br2)$(l)Deixa$(): Corte marmorizado de cultura. Para quem caça, raramente uma Amostra de meteoro pelágico."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sob cuidados",
+   "text": "Alimentado, uma vez por dia deixa dois Sais de salmoura, depois de vadear na água ou ao lado dela.$(br2)Veja $(l)Cuidando de companheiros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:knuckleback_spawn_egg",
+   "title": "Dorso-nodoso",
+   "link_recipe": false,
+   "text": "Uma cúpula blindada do tamanho de um polegar dos jardins das fontes. Anda até as luzes ocres das fontes e as lambe, e se enrola numa bola quando um Salta-agulhas chega a até 4 blocos."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domado$(), é um guarda de bolso. Enrolado, recebe um quarto do dano.$(br2)$(l)Como domar$(): Cultura de Cinzas, 3 corações.$(br2)$(l)Deixa$(): Proteína cultivada. Para quem caça, raramente uma Amostra de meteoro de cinzas."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sob cuidados",
+   "text": "Alimentado, uma vez por dia deixa Farinha de osso, perto de luzes de sapo ocre ou depois de um tempo de guarda.$(br2)Veja $(l)Cuidando de companheiros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:needlejack_spawn_egg",
+   "title": "Salta-agulhas",
+   "link_recipe": false,
+   "text": "Uma mola de músculo e espinhos do tamanho de um gato. Casais espreitam os jardins das fontes e caçam Dorsos-nodosos selvagens."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domado$(), é um escaramuçador que salta para atacar.$(br2)$(l)Como domar$(): Cultura de Cinzas, 3 corações.$(br2)$(l)Deixa$(): Proteína cultivada. Para quem caça, raramente uma Amostra de meteoro de cinzas."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sob cuidados",
+   "text": "Alimentado, uma vez por dia deixa Flechas, seus espinhos caídos, depois de uma luta ou de um tempo de guarda.$(br2)Veja $(l)Cuidando de companheiros$()."
+  }
+ ]
+}

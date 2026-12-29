@@ -1,0 +1,28 @@
+{
+ "name": "货运平台",
+ "icon": "bons_space_program:cargo_pad",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "货物的着陆平台。发往此平台的货运着陆器会降落其上，并将货物卸入 27 个格子；平台会把物品推入旁边和下方的容器。右键像箱子一样打开。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "在屋顶下方时，着陆器从屋顶正下方开始下降。若平台上方空闲方块少于 4 个，或平台在飞船上，货物会直接进入平台。落在水面上的着陆器会下沉，在水底卸货，或卸到水下的平台上。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "要向这里发货，用$(l:flight_card/flight_card)飞行卡$(/l)右键点击平台，再将卡与货物一起放入无人的 Ad Astra 火箭。"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "名称与路线",
+   "text": "给平台起名：放置前在铁砧上重命名平台物品，或看向平台并输入 $(4)/spaceprogram cargo name 钻孔站$()。此后卡片、通知和货运列表会显示“木卫二 · 钻孔站”而非坐标。$(br2)$(4)/spaceprogram cargo$() 列出你的货运，需要你处理的排在最前；点击编号查看它在哪里以及该怎么做。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:cargo_pad"
+  }
+ ]
+}

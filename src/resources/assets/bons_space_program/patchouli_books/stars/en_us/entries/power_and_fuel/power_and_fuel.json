@@ -6,11 +6,11 @@
     "pages": [
         {
             "type": "patchouli:text",
-            "text": "Thrusters push only while they get a redstone signal; a stronger signal gives more thrust. Each kind also needs its own fuel (next page). A Gyroscope draws up to 256 FE per tick (server settings); any Forge Energy source works."
+            "text": "Thrusters push when a $(l:helm/helm)Helm$(/l), a channel, a computer or a redstone signal tells them to; a stronger signal gives more thrust. Each kind also needs its own fuel (next page). A Gyroscope draws up to 256 FE per tick (server settings); any Forge Energy source works."
         },
         {
             "type": "patchouli:text",
-            "text": "The Air Thruster needs 32 FE per tick and air. In thin air and in space it takes water instead, up to 4 mB per tick.$(br2)The Powerful Thruster needs no energy: it burns oxygen, 10 mB per tick at full signal, and twice as much hydrogen. Pipe both in.$(br2)The Nuclear Thrusters run on steam from a fission reactor and give it back as water."
+            "text": "The Air Thruster needs 32 FE per tick and air. In thin air and in space it takes water instead, up to 4 mB per tick.$(br2)The Powerful Thruster needs no energy: it burns oxygen, 10 mB per tick at full signal, and twice as much hydrogen. Pipe both in. Methane and fluorine from a gas scoop work too, at half the amount.$(br2)The Nuclear Thrusters run on steam from a fission reactor and give it back as water."
         },
         {
             "type": "patchouli:text",

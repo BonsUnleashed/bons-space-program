@@ -1,0 +1,44 @@
+{
+ "name": "Jupiter",
+ "icon": "bons_space_program:spindrift_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 12,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Zwei heimische Tiere schweben in der offenen Luft über Jupiters Wolkendecks."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:spindrift_spawn_egg",
+   "title": "Gischtschwarm",
+   "link_recipe": false,
+   "text": "Nicht ein Tier, sondern ein Schwarm leuchtender Stäubchen, der in der offenen Luft über den Decks schwebt. Er weicht vor allem aus, was sich innerhalb von 6 Blöcken schnell bewegt. Größere Tiere fressen von ihm und schaden ihm nicht."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Gezähmt$() ist er ein Unterstützer: Eine leere Hand gibt dir für 30 Sekunden Resistenz.$(br2)$(l)Zähmen$(): Ätherische Kultur, 3 Herzen. Schleichend nähern.$(br2)$(l)Hinterlässt$(): Ätherische Aromakultur. Einem Jäger selten eine Ätherische Meteorprobe."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gehalten",
+   "text": "Gefüttert hinterlässt er einmal am Tag Leuchtsteinstaub, nach Zeit in der Höhe.$(br2)Siehe $(l)Begleiter halten$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:jovian_bell_spawn_egg",
+   "title": "Jupiterglocke",
+   "link_recipe": false,
+   "text": "Eine durchscheinende Glocke mit nachziehenden Tentakeln, die über Jupiters Decks hängt. Sie trifft alles innerhalb von 12 Blöcken mit Blitzen, auch Spieler und Haustiere, und verfolgt niemanden. Sie frisst Gischtschwärme."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Gezähmt$() ist sie ein Wächter, der aus der Ferne mit Blitzen zuschlägt.$(br2)$(l)Zähmen$(): Ätherische Kultur, 8 Herzen. Nimm dich vor ihren Blitzen in Acht.$(br2)$(l)Hinterlässt$(): Ätherische Aromakultur. Einem Jäger selten eine Ätherische Meteorprobe."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gehalten",
+   "text": "Gefüttert hinterlässt sie einmal am Tag Leuchtsteinstaub, nach Zeit in der Höhe oder einem Schlag.$(br2)Siehe $(l)Begleiter halten$()."
+  }
+ ]
+}

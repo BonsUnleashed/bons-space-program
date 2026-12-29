@@ -42,8 +42,9 @@ import org.apache.logging.log4j.Logger;
  *
  * <p>When: at the title screen, no world loaded, once per game session, and only when the fingerprint (the pack, its
  * options file, the pack's files, Oculus' version, the graphics driver, those states, the target list) differs from the
- * one stored after the last complete run (config/bons_space_program-shader-warmup.txt). One world per few frames, a progress
- * line on the title screen meanwhile. A failure stops it for the session (logged); Oculus is reached by reflection.
+ * one stored in config/bons_space_program-shader-warmup.txt. Since 2.14.1 that note is written after every world, so a build
+ * that was cut off goes on where it stopped ({@link WarmupStamp}). One world per few frames, a progress line on the title
+ * screen meanwhile. A failure stops it for the session (logged); Oculus is reached by reflection.
  */
 public final class ShaderWarmup {
     private static final Logger LOG = LogManager.getLogger("Bons Space Program");
@@ -78,10 +79,10 @@ public final class ShaderWarmup {
     /**
      * 2.6.17 (bug sweep D3): starts in a row in which the stamp's failed worlds did not build with this configuration. 2.6.12
      * stamped nothing after a failure, so one world that never built made every start build all eight again (254.7 s of
-     * title-screen pauses on the owner's PC, 2026-11-20); now only the failed ones are tried again, MAX_ATTEMPTS times in all.
+     * title-screen pauses on the owner's PC, 2026-11-20); now only the failed ones are tried again, WarmupStamp.MAX_ATTEMPTS
+     * times in all.
      */
     private static int previousAttempts;
-    private static final int MAX_ATTEMPTS = 2;
 
     private ShaderWarmup() {
     }
@@ -123,7 +124,7 @@ public final class ShaderWarmup {
             // 2.6.17 (D3): shaders switched off meanwhile: Oculus would hand back its vanilla pipeline for every world left,
             // which 2.6.12 logged as "did not build"; the warm-up stops instead, nothing stamped
             if (!shadersOn()) {
-                LOG.info("Bons Space Program [compat]: shader warm-up: shaders were switched off; it stops ({} worlds left, nothing stamped)",
+                LOG.info("Bons Space Program [compat]: shader warm-up: shaders were switched off; it stops ({} worlds left)",
                         todo.size());
                 todo = null;
                 destroyPipeline();
@@ -134,6 +135,8 @@ public final class ShaderWarmup {
             frames = 0;
             if (todo.isEmpty()) {
                 finish();
+            } else {
+                stamp();   // 2.14.1 (T38): this world is done, also when the game is closed during the next one
             }
         } catch (ReflectiveOperationException | LinkageError | RuntimeException ex) {
             broken = true;
@@ -156,7 +159,10 @@ public final class ShaderWarmup {
         g.m_280137_(font,font.m_92834_(text,w-77),(w-70)/2,7,0xffffff);
         g.m_280509_(w-66,2,w-3,20,paused?0xff205751:0xff324152);
         g.m_280137_(font,paused?"Resume [P]":"Pause [P]",w-35,7,0xffffff);
-        g.m_280137_(font,paused?"The rest can build on first visit.":"The screen pauses during each build.",w/2,22,0xc0caca);
+        // 2.14.1 (T38): Windows calls a window that draws nothing for some seconds "not responding" and offers to close it
+        String note=paused?"The rest can build on first visit.":"Windows may say \"not responding\" during a build: just wait. Finished worlds are kept.";
+        if(font.m_92895_(note)>w-8)note="\"Not responding\"? Just wait.";
+        g.m_280137_(font,note,w/2,22,0xc0caca);
     }
 
     private static Object iris(String method) throws ReflectiveOperationException {
@@ -183,48 +189,42 @@ public final class ShaderWarmup {
         packAtStart = packText(name);
         fingerprint = fingerprint(name, worlds);
         Path stamp = FMLPaths.CONFIGDIR.get().resolve(STAMP);
-        List<String> retry = null;
-        previousAttempts = 0;
+        String text = "";
         try {
             if (Files.isRegularFile(stamp)) {
-                String text = Files.readString(stamp);
-                if (text.contains("fingerprint=" + fingerprint)) {
-                    String failed = stampLine(text, "failed=");
-                    if (failed == null || failed.isBlank()) {
-                        LOG.info("Bons Space Program [compat]: shader warm-up: the worlds' shaders were built for this configuration already ({})", name);
-                        return;
-                    }
-                    // 2.6.17 (D3): the worlds that did not build last time, not the whole list again
-                    try {
-                        previousAttempts = Integer.parseInt(String.valueOf(stampLine(text, "attempts=")).trim());
-                    } catch (NumberFormatException e) {
-                        previousAttempts = 1;
-                    }
-                    if (previousAttempts >= MAX_ATTEMPTS) {
-                        LOG.warn("Bons Space Program [compat]: shader warm-up: {} did not build at the last {} starts with this configuration;"
-                                + " not tried again (they build when the player goes there; delete config/{} to try at the title screen)",
-                                failed, previousAttempts, STAMP);
-                        return;
-                    }
-                    retry = new ArrayList<>(java.util.Arrays.asList(failed.split(",")));
-                }
+                text = Files.readString(stamp);
             }
         } catch (java.io.IOException ignored) {
             // unreadable stamp: build again
         }
         // 2.6.9: the list's first worlds (Sol Space, the Moon, Mars) are built last, so that their programs are still in
         // Oculus' 400-entry patch cache when the player goes there in this session (8 worlds are about 630 programs)
-        if (retry != null) {
-            todo = retry;
-        } else {
-            todo = new ArrayList<>(worlds);
-            java.util.Collections.reverse(todo);
+        List<String> all = new ArrayList<>(worlds);
+        java.util.Collections.reverse(all);
+        WarmupStamp.Plan plan = WarmupStamp.plan(text, fingerprint, all);
+        if (plan.kind() == WarmupStamp.Kind.DONE) {
+            LOG.info("Bons Space Program [compat]: shader warm-up: the worlds' shaders were built for this configuration already ({})", name);
+            return;
         }
+        if (plan.kind() == WarmupStamp.Kind.GIVEN_UP) {
+            LOG.warn("Bons Space Program [compat]: shader warm-up: {} did not build at the last {} starts with this configuration;"
+                    + " not tried again (they build when the player goes there; delete config/{} to try at the title screen)",
+                    String.join(",", plan.failed()), plan.rounds(), STAMP);
+            return;
+        }
+        previousAttempts = plan.rounds();
+        FAILED.addAll(plan.failed());
+        todo = new ArrayList<>(plan.todo());
+        String why = switch (plan.kind()) {
+            case RETRY -> "trying again the ones that did not build last time: " + todo;   // 2.6.17 (D3)
+            case RESUME -> "going on where the last start stopped: " + todo;
+            default -> "the configuration changed";
+        };
         total = todo.size();
         clicked=System.nanoTime()+600000000L;
         started = System.nanoTime();
         LOG.info("Bons Space Program [compat]: shader warm-up: building {} worlds' shaders for {} at the title screen ({}; {})",
-                total, name, retry != null ? "trying again the ones that did not build last time: " + retry : "the configuration changed", states());
+                total, name, why, states());
     }
 
     /** 2.6.17 (D3): Oculus' shaders are still switched on (the options screen can switch them off during the warm-up). */
@@ -275,6 +275,22 @@ public final class ShaderWarmup {
         // 2.6.12 (K4): the pack or its settings changed in the options screen while the warm-up ran (it pauses there): what
         // was built is not what the stamp would claim, so nothing is stamped and the next start builds for the new one.
         // Only the pack's part is compared: Oculus' own state notes may change by the builds themselves
+        if (!stamp()) {
+            LOG.info("Bons Space Program [compat]: shader warm-up: done in {} s; the shader configuration changed meanwhile, so it is not"
+                    + " stamped and builds again at the next start", String.format(Locale.ROOT, "%.1f", s));
+            return;
+        }
+        if (!FAILED.isEmpty()) {
+            LOG.warn("Bons Space Program [compat]: shader warm-up: done in {} s, but {} of {} worlds did not build ({}); {}",
+                    String.format(Locale.ROOT, "%.1f", s), FAILED.size(), total, FAILED,
+                    previousAttempts + 1 < WarmupStamp.MAX_ATTEMPTS ? "only those are tried again at the next start" : "they are not tried again with this configuration");
+            return;
+        }
+        LOG.info("Bons Space Program [compat]: shader warm-up: done, {} worlds in {} s", total, String.format(Locale.ROOT, "%.1f", s));
+    }
+
+    /** Notes what is built and what is left; false when the pack in use is no longer the one the build began with (nothing noted). */
+    private static boolean stamp() {
         String now;
         try {
             now = packText(currentPackName());
@@ -282,39 +298,16 @@ public final class ShaderWarmup {
             now = null;
         }
         if (!packAtStart.equals(now)) {
-            LOG.info("Bons Space Program [compat]: shader warm-up: done in {} s; the shader configuration changed meanwhile, so it is not"
-                    + " stamped and builds again at the next start", String.format(Locale.ROOT, "%.1f", s));
-            return;
+            return false;
         }
         // 2.6.17 (D3): failures are stamped too, with this configuration's fingerprint: the next start tries only those again
-        String failedLines = "";
-        if (!FAILED.isEmpty()) {
-            failedLines = "failed=" + String.join(",", FAILED) + "\nattempts=" + (previousAttempts + 1) + "\n";
-        }
         try {
-            Files.writeString(FMLPaths.CONFIGDIR.get().resolve(STAMP), "# Bons Space Program: the worlds' shaders were built at the title "
-                    + "screen for this shader configuration; delete this file to build them again\nfingerprint=" + fingerprint + "\nbuilt="
-                    + java.time.LocalDateTime.now().withNano(0) + "\nstates=" + states() + "\n" + failedLines + TIMES, StandardCharsets.UTF_8);
+            Files.writeString(FMLPaths.CONFIGDIR.get().resolve(STAMP), WarmupStamp.text(fingerprint,
+                    java.time.LocalDateTime.now().withNano(0).toString(), states(), todo, FAILED, previousAttempts, TIMES.toString()), StandardCharsets.UTF_8);
         } catch (java.io.IOException ex) {
             LOG.warn("Bons Space Program [compat]: shader warm-up: could not write {} ({})", STAMP, ex.toString());
         }
-        if (!FAILED.isEmpty()) {
-            LOG.warn("Bons Space Program [compat]: shader warm-up: done in {} s, but {} of {} worlds did not build ({}); {}",
-                    String.format(Locale.ROOT, "%.1f", s), FAILED.size(), total, FAILED,
-                    previousAttempts + 1 < MAX_ATTEMPTS ? "only those are tried again at the next start" : "they are not tried again with this configuration");
-            return;
-        }
-        LOG.info("Bons Space Program [compat]: shader warm-up: done, {} worlds in {} s", total, String.format(Locale.ROOT, "%.1f", s));
-    }
-
-    /** 2.6.17 (D3): the value of a "key=" line of the stamp, or null. */
-    private static String stampLine(String text, String key) {
-        for (String line : text.split("\n")) {
-            if (line.startsWith(key)) {
-                return line.substring(key.length()).trim();
-            }
-        }
-        return null;
+        return true;
     }
 
     /** No world pipeline left behind (Oculus builds the next world's on join). */

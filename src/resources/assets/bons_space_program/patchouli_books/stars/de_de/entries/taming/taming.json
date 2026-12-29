@@ -1,0 +1,33 @@
+{
+ "name": "Zähmen",
+ "icon": "bons_space_program:cinder_culture",
+ "category": "bons_space_program:wildlife",
+ "priority": true,
+ "sortnum": 1,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ein wildes Tier wird mit der Kultur seiner Familie gezähmt: $(l)Glut$(), $(l)Pelagisch$() oder $(l)Ätherisch$(), auf seiner Seite genannt.$(br2)Jede Kultur, die du an ihm benutzt, füllt ein Herz über seinem Kopf. Beim dritten Herz (klein), fünften (mittel) oder achten (groß) gehört es dir, ab und zu auch früher."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Die Annäherung",
+   "text": "Die meisten wilden Tiere fliehen vor einem Spieler, der auf 5 bis 7 Blöcke herankommt. $(l)Schleiche$(), und sie lassen dich nah heran.$(br2)Die kämpfenden Arten fliehen nicht. Sie schlagen auch zurück, und die Jupiterglocke schlägt zuerst zu."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Kulturen",
+   "text": "Eine Kultur wird aus einer Meteorprobe hergestellt. Proben stammen aus Meteorknollen, auf der Erde und in den Meteoritenfeldern, und ab und zu von einem wilden Tier, das du getötet hast.$(br2)Der Zersetzer von Biomancy macht daraus die Kultur. Ohne Biomancy kombiniere die Probe mit Knochenmehl und einem Wassereimer oder nutze ein Create-Becken oder die Druckreaktionskammer von Mekanism."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Ein zahmes Tier",
+   "text": "Es folgt dir. Schleiche und benutze eine leere Hand, um ihm zu sagen, ob es folgen, bleiben oder den Ort bewachen soll.$(br2)Seine Kultur heilt es und füllt seinen Vorrat von 12 auf, den Fernkämpfer und Unterstützer verbrauchen.$(br2)Diese Reittiere brauchen keinen Sattel. Lastentiere öffnen sich wie eine Truhe."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Drei ältere Reittiere",
+   "text": "$(l)Dornrückenschreiter$(): wie ein Pferd durch Aufsteigen gezähmt; er braucht einen Sattel.$(br2)$(l)Glockenrücken-Leviathan$(): mit Seetang gefüttert, nimmt er dich 1 von 3 Mal an.$(br2)$(l)Schleierschwingen-Seraph$(): Wirf Hasenpfoten in seine Nähe; nach vier bis acht nimmt er dich an."
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "name": "Timão",
+ "icon": "bons_space_program:helm",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um assento de piloto com computador de voo. Coloque-o numa nave de modo que o assento olhe para a frente e clique com o botão direito para se sentar. Ele encontra sozinho todos os propulsores e giroscópios da nave e calcula quais acionar. Não precisa de redstone. Segure Shift para sair do assento."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(li)W e S: frente e trás$(li)A e D: esquerda e direita$(li)Espaço e V: subir e descer$(li)Mouse: para onde a nave aponta$(li)Q e E: rolagem, no espaço$(li)Roda do mouse: velocidade$(li)X: parada total$(li)Alt esquerdo: olhar ao redor$(li)C: continuar avançando, sem as mãos$(li)Z: deriva livre, liga e desliga"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Solte as teclas e a nave para. Onde há gravidade, ela então paira nivelada, mesmo depois que você sai do assento. Em deriva livre, nada freia a nave até que você o faça.$(br2)Perto de um planeta, o timão limita sua velocidade ao que os motores ainda conseguem frear."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "O timão usa o mesmo combustível e a mesma energia que os motores sempre usaram. Ele não mexe em nenhum motor ou giroscópio que tenha um sinal de redstone, seja comandado por um computador ou esteja num canal, então você pode reservar esses para si.$(br2)Uma nave sem timão funciona como antes."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Avisos",
+   "text": "$(li)Pesada demais: os motores que empurram para cima não conseguem sustentar a nave aqui e mantê-la nivelada. Adicione alguns, distribua-os por igual em volta do centro ou tire peso.$(li)Nada empurra para a esquerda (ou outra direção): nenhum motor livre aponta para esse lado. No espaço, a nave não consegue parar uma deriva desse lado.$(li)Sem combustível ou energia: alguns motores recebem menos do que pedem."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "O que uma nave precisa",
+   "text": "Para pairar, ela precisa de motores que empurrem para cima, com mais empuxo do que o peso da nave. Para controle total, adicione alguns para cada direção (frente e trás, esquerda e direita, cima e baixo) e pelo menos um giroscópio. Só com motores para cima, ela se inclina para voar de lado, e devagar. Uma nave com um único motor grande pode usar o modo Piloto de foguete."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/helm",
+   "text": "Com peças do Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/helm",
+   "text": "Com peças do Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:helm",
+   "flag": "mod:create",
+   "text": "Com peças do Create."
+  }
+ ]
+}

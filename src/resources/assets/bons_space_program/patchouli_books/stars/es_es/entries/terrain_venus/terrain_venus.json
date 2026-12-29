@@ -1,0 +1,16 @@
+{
+ "name": "Venus",
+ "icon": "minecraft:blackstone",
+ "category": "bons_space_program:items",
+ "sortnum": 22,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Venus tiene profundas cuencas de ácido, islas y canales sinuosos bajo acantilados de mesetas en bandas. Hay domos en forma de tortita, solos o en cadenas. Un reconocimiento de 16 km alrededor del origen halló ácido al nivel del mar en cerca del 10 %% del área."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Coordenadas para viajeros, x, z: el gran escudo en (-1300, 900), con coladas oscuras y lagos de lava en su caldera; la corona anillada en (1100, -800); el macizo plegado en (-300, -2700), que sube hasta cerca de y 300 con escarcha metálica en sus crestas más altas."
+  }
+ ]
+}

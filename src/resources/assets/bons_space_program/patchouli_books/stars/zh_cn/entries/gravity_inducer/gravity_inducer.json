@@ -1,0 +1,28 @@
+{
+ "name": "引力发生器",
+ "icon": "bons_space_program:gravity_inducer_block",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "放置在飞船上时，它将船上散落的物品、生物和其他活物拉向甲板，使它们不会在失重中飘走。它不会拉玩家：为此请穿$(l:magnetic_boots/magnetic_boots)磁力靴$(/l)。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/gravity_inducer",
+   "text": "使用 Ad Astra 零件时。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/gravity_inducer",
+   "text": "使用 Mekanism 零件时。",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:gravity_inducer_block",
+   "flag": "mod:create",
+   "text": "使用 Create 零件时。"
+  }
+ ]
+}

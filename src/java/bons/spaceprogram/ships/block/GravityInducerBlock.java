@@ -31,8 +31,11 @@ public class GravityInducerBlock extends Block implements EntityBlock {
     @Override
     @SuppressWarnings("unchecked")
     public <T extends BlockEntity> BlockEntityTicker<T> m_142354_(Level level, BlockState state, BlockEntityType<T> type) {
-        if (level.f_46443_ || type != ModContent.GRAVITY_INDUCER_BE.get()) {
+        if (type != ModContent.GRAVITY_INDUCER_BE.get()) {
             return null;
+        }
+        if (level.f_46443_) {   // 2.12.0 (N1): it hums
+            return (l, p, s, be) -> bons.spaceprogram.sound.ShipSounds.gravity((GravityInducerBlockEntity) be);
         }
         return (l, p, s, be) -> ((GravityInducerBlockEntity) be).serverTick((ServerLevel) l);
     }

@@ -1,0 +1,16 @@
+{
+ "name": "J-1900",
+ "icon": "minecraft:raw_iron_block",
+ "category": "bons_space_program:items",
+ "sortnum": 31,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "J-1900 tem colinas de níquel, planícies de ferro, dunas negras de magnetita e mesetas com topo de ferrugem. Penhascos listrados sobem até perto de y 260. Grandes crateras têm fundos de metal escuro; bacias baixas guardam lençóis planos de metal congelado, com colinas como ilhas."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Quatro vulcões de ferro ficam em x, z:$(br2)(900, -700); (-2300, 1500); (2800, 2300); (-900, -3300).$(br2)Seus cones escuros sobem de 60 a 95 blocos acima da base, com línguas de metal congelado pelas encostas e luz vermelha nos poços do cume."
+  }
+ ]
+}

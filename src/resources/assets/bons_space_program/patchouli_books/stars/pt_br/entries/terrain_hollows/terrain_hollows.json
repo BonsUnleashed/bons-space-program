@@ -1,0 +1,21 @@
+{
+ "name": "As Cavidades Marcianas",
+ "icon": "minecraft:smooth_basalt",
+ "category": "bons_space_program:items",
+ "sortnum": 24,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Sob Marte, o país das catedrais se abre em salões altos; em outros lugares, a rocha se fecha em tubos e pequenas câmaras. Províncias de fendas têm abismos profundos. Paredes em camadas mostram a escala, com pontes de rocha sobre as fendas e sacadas ao longo das catedrais."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Uma galeria sinuosa desce dos tubos de lava até as margens de salmoura. Poços de luz alcançam algumas catedrais. Os jardins das fontes têm chaminés negras com pontas de magma e poças minerais em degraus. A vida fica nas Cavidades; a superfície de Marte continua nua."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Bolsões de ar",
+   "text": "Não tire o traje. A Catedral de Aeronos tem ar, mas a maior parte de Marte não. Use $(l)/spaceprogram air$() para conferir sua posição exata. Veja $(l:reaching_space/reaching_space)Chegando ao espaço$(/l) para dicas sobre o traje."
+  }
+ ]
+}

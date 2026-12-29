@@ -20,7 +20,7 @@ public final class CompanionWork {
         if(!c.m_21830_(owner)||c.species!=Species.LOOMKEEPER)return false;
         ItemStack held=owner.m_21120_(InteractionHand.MAIN_HAND);
         if(held.m_41619_())return false;
-        CompoundTag t=CompanionData.tag(c);Vec3 p=c.m_20182_();
+        CompoundTag t=CompanionData.tag(c);Vec3 p=CompanionNav.spot(c);   // 2.14.0: aboard a ship, a place of the ship
         t.m_128347_("WorkX",p.f_82479_);t.m_128347_("WorkY",p.f_82480_);t.m_128347_("WorkZ",p.f_82481_);
         t.m_128359_("WorkDim",c.m_9236_().m_46472_().m_135782_().toString());
         ItemStack filter=held.m_41777_();filter.m_41764_(1);t.m_128365_("WorkFilter",filter.m_41739_(new CompoundTag()));
@@ -30,10 +30,11 @@ public final class CompanionWork {
     static void tick(CreatureEntity c){
         if(c.mode()!=CompanionPolicy.WORK||c.species!=Species.LOOMKEEPER||c.isBusy())return;
         CompoundTag t=CompanionData.peek(c);
-        if(t==null||!t.m_128441_("WorkX")||!c.m_9236_().m_46472_().m_135782_().toString().equals(t.m_128461_("WorkDim")))return;
+        if(t==null||!t.m_128441_("WorkX")||!t.m_128441_("WorkDim"))return;
         double x=t.m_128459_("WorkX"),y=t.m_128459_("WorkY"),z=t.m_128459_("WorkZ");
         if(!Double.isFinite(x)||!Double.isFinite(y)||!Double.isFinite(z))return;
-        Vec3 origin=new Vec3(x,y,z);
+        Vec3 origin=CompanionNav.world(c.m_9236_(),new Vec3(x,y,z),t.m_128461_("WorkDim"));
+        if(origin==null)return;
         ItemStack filter=ItemStack.m_41712_(t.m_128469_("WorkFilter"));
         if(filter.m_41619_())return;
         if(!(c.m_269323_() instanceof Player owner)||!owner.m_6084_()||c.m_20280_(owner)>1024)return;

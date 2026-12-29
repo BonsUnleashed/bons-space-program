@@ -1,0 +1,15 @@
+{
+ "name": "O outro lado do Disco",
+ "icon": "minecraft:painting",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Na Margem Distante, o primeiro levantamento terminou com metade de um desenho. Termine-o com uma luneta e a direção na sua tela de depuração. Não é preciso shader.$(br2)Olhe para o sul nos Pântanos Espelhados. Incline a luneta um pouco abaixo do horizonte para traçar o reflexo."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Entre em um Anel das Pedras dos Rebanhos ou olhe para o leste com a luneta no Bosque das Lanternas. Nas terras altas ao norte do Dorso de Estilhaços, vire para o norte e erga a luneta em direção ao Vigia. A ordem é sua.$(br2)Confira $(l)/spaceprogram survey$() e deixe livre um espaço de parede de quatro por dois blocos para o panorama."
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "name": "Venus",
+ "icon": "minecraft:blackstone",
+ "category": "bons_space_program:items",
+ "sortnum": 22,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Die Venus hat tiefe Säurebecken, Inseln und gewundene Kanäle unterhalb gebänderter Plateauklippen. Pfannkuchenkuppeln stehen einzeln oder in Ketten. Eine 16-km-Vermessung um den Ursprung fand Säure auf Meereshöhe auf etwa 10 %% der Fläche."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Koordinaten für Reisende, x, z: der große Schildvulkan bei (-1300, 900), mit dunklen Strömen und Lavateichen in seiner Caldera; die ringförmige Corona bei (1100, -800); das gefaltete Massiv bei (-300, -2700), das bis etwa y 300 aufsteigt, mit Metallreif auf den höchsten Graten."
+  }
+ ]
+}

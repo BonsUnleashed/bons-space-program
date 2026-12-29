@@ -1,0 +1,21 @@
+{
+ "name": "J-1407b",
+ "icon": "minecraft:pink_wool",
+ "category": "bons_space_program:items",
+ "sortnum": 32,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "在硼和氩甲板之上是一片广阔的氟地坪。三个方向的长直裂隙切割着它，宽阔的海湾将其隔断。纬度带改变甲板的高度和颜色；其他气体在其表面划出条纹。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "地坪约五格厚，裂隙宽约 8 至 20 格，长达数公里。环冰积在浅凹中：带蓝色核心的浮冰透镜体，顶上是冰砾。透过裂隙可以看到下层甲板或核心。"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "裂隙之下",
+   "text": "到氟地坪下方寻找硼。通电的$(l:gas_scoop/gas_scoop)气体收集器$(/l)可采集前方最多三格。在加热的 Create 工作盆中将 25 mB 与一个铁锭混合制钢。"
+  }
+ ]
+}

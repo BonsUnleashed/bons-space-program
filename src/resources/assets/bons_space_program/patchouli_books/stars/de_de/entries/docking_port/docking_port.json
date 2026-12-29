@@ -1,0 +1,32 @@
+{
+ "name": "Andockstutzen",
+ "icon": "bons_space_program:docking_port",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Verbindet zwei Schiffe. Setze an jeden Rumpf einen Stutzen mit dem Ring nach außen. Wenn sich zwei Ringe fast berühren, Stirnseite an Stirnseite und langsam, rasten die Stutzen ein und ziehen die Schiffe zusammen. Die Lampen wechseln von Bernstein auf Grün. Ein Stutzen kann auch auf dem Boden stehen."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Rechtsklicke einen eingerasteten Stutzen, um ihn zu lösen, oder gib ihm ein Redstone-Signal. Beide Schiffe sind sofort frei, also flieg langsam davon.$(br2)Verbundene Schiffe reisen zusammen. Der Befehl Andocken des Navigators richtet das Schiff für dich an einem freien Stutzen aus."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/docking_port",
+   "text": "Mit Ad-Astra-Teilen."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/docking_port",
+   "text": "Mit Mekanism-Teilen.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:docking_port",
+   "flag": "mod:create",
+   "text": "Mit Create-Teilen."
+  }
+ ]
+}

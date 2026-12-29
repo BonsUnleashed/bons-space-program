@@ -1,0 +1,21 @@
+{
+ "name": "Las Oquedades Marcianas",
+ "icon": "minecraft:smooth_basalt",
+ "category": "bons_space_program:items",
+ "sortnum": 24,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Bajo Marte, la región de las catedrales se abre en altos salones; en otras partes la roca se cierra en tubos y cámaras pequeñas. Las provincias de grietas tienen simas profundas. Las paredes estratificadas muestran la escala, con puentes de roca sobre las grietas y balcones en las catedrales."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Una galería en espiral desciende desde los tubos de lava hacia las orillas de salmuera. Pozos de luz llegan a algunas catedrales. Los jardines de fumarolas tienen chimeneas negras con puntas de magma y pozas minerales escalonadas. La vida se queda en las Oquedades; la superficie de Marte sigue desnuda."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Bolsas de aire",
+   "text": "No te quites el traje. La Catedral de Aeronos tiene aire, pero casi todo Marte no. Usa $(l)/spaceprogram air$() para comprobar tu posición exacta. Ve $(l:reaching_space/reaching_space)Llegar al espacio$(/l) para consejos sobre trajes."
+  }
+ ]
+}

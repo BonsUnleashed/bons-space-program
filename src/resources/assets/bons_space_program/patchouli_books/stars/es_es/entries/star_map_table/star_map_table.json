@@ -1,0 +1,19 @@
+{
+ "name": "Mesa de mapa estelar",
+ "icon": "bons_space_program:star_map_table",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "La mesa de mapa estelar proyecta el sistema estelar en el que estás. Cada planeta aparece en su dirección real y la chispa ámbar es tu nave. En un planeta, el mapa muestra dónde te encuentras. El mapa permanece alineado con las estrellas mientras la nave gira a su alrededor."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Usa la mesa para alternar entre el sistema entero y las cercanías del planeta más próximo, que se dibujan a escala. Junta varias mesas para un mapa más grande: tres por tres da el mayor."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:star_map_table"
+  }
+ ]
+}

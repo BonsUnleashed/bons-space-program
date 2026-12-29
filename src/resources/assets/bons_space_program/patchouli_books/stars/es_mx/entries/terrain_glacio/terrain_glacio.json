@@ -1,0 +1,16 @@
+{
+ "name": "Glacio",
+ "icon": "minecraft:packed_ice",
+ "category": "bons_space_program:items",
+ "sortnum": 30,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Las cumbres heladas de Glacio cubren cerca del 8 %% de un reconocimiento de 16 km alrededor del origen. Cordilleras alpinas se alzan de 150 a 230 bloques sobre los campos nevados, con paredes de roca desnuda y hielo en sus collados. Cascadas congeladas cuelgan de acantilados escalonados."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Grietas abiertas parten los glaciares. Los mares helados tienen tapas de hielo sobre agua oscura, con grava y arcilla debajo. Pequeñas fuentes termales brillan en la nieve. Las cuevas cercanas tienen tramos de hielo en paredes y suelos."
+  }
+ ]
+}

@@ -48,6 +48,10 @@ public final class ClientSetup {
     @SubscribeEvent
     public static void renderers(EntityRenderersEvent.RegisterRenderers event) {
         event.registerBlockEntityRenderer(ModContent.GYRO_BE.get(), GyroRenderer::new);
+        // 2.8.10 (B8): the bridge's wide display and the star map
+        event.registerBlockEntityRenderer(bons.spaceprogram.ships.space.Bridge.ENTITY.get(), bons.spaceprogram.ships.client.bridge.ConsoleRenderer::new);
+        event.registerBlockEntityRenderer(bons.spaceprogram.ships.space.bridge.StarMapTable.ENTITY.get(),
+                bons.spaceprogram.ships.client.bridge.StarMapRenderer::new);
     }
 
     @SubscribeEvent

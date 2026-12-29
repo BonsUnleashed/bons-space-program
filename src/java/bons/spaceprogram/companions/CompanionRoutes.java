@@ -44,9 +44,14 @@ public final class CompanionRoutes {
     static boolean start(CreatureEntity c){
         CompoundTag t=CompanionData.peek(c);if(t==null)return false;
         BlockPos source=pos(t,"RouteSource"),target=pos(t,"RouteTarget");
-        if(source==null||target==null||source.equals(target)||filter(t).m_41619_()||source.m_123331_(target)>1024)return false;
+        if(source==null||target==null||source.equals(target)||filter(t).m_41619_())return false;
+        // as they lie in the world now: a chest in a ship's hold is kept as a place of the ship, millions of blocks from the pad's
+        Vec3 a=world(c,t,source),b=world(c,t,target);
+        if(a==null||b==null||a.m_82557_(b)>1024)return false;
         c.setMode(CompanionPolicy.WORK);return true;
     }
+    /** Where the courier has to stand for {@code pos}, in the world as it is now; null in another world. */
+    private static Vec3 world(CreatureEntity c,CompoundTag t,BlockPos pos){return CompanionNav.world(c.m_9236_(),new Vec3(pos.m_123341_()+.5,pos.m_123342_(),pos.m_123343_()+.5),t.m_128461_("RouteDim"));}
     private static BlockPos pos(CompoundTag t,String key){return t.m_128441_(key)?NbtUtils.m_129239_(t.m_128469_(key)):null;}
     private static Direction face(CompoundTag t,String key){try{return Direction.valueOf(t.m_128461_(key));}catch(IllegalArgumentException e){return Direction.UP;}}
     private static ItemStack filter(CompoundTag t){ItemStack f=ItemStack.m_41712_(t.m_128469_("RouteFilter"));if(!f.m_41619_())f.m_41764_(1);return f;}
@@ -77,7 +82,7 @@ public final class CompanionRoutes {
         if(c.mode()!=CompanionPolicy.WORK||c.species!=Species.THIMBLEMAW||c.isBusy())return;
         CompoundTag t=CompanionData.peek(c);if(t==null)return;
         BlockPos source=pos(t,"RouteSource"),target=pos(t,"RouteTarget");
-        if(source==null||target==null||!c.m_9236_().m_46472_().m_135782_().toString().equals(t.m_128461_("RouteDim")))return;
+        if(source==null||target==null||world(c,t,source)==null||world(c,t,target)==null)return;
         if(!(c.m_269323_() instanceof Player owner)||c.m_20280_(owner)>1024)return;
         boolean empty=c.cargo.m_7983_();
         BlockPos pos=empty?source:target;
@@ -92,7 +97,8 @@ public final class CompanionRoutes {
         int end=empty?0:1;
         if(owner.m_21205_().m_41619_()&&owner.m_21206_().m_41619_()&&!owner.m_6144_())refused[end]=!claimed(owner,pos,face);
         if(refused[end]){c.m_21573_().m_26573_();return;}
-        Vec3 at=new Vec3(pos.m_123341_()+.5,pos.m_123342_(),pos.m_123343_()+.5);
+        // 2.14.0: a container aboard a ship is in its shipyard, the courier in the world: they never met and nothing was moved
+        Vec3 at=world(c,t,pos);
         if(c.m_20182_().m_82557_(at)>6){CompanionNav.moveLoaded(c,at,.8);return;}
         var block=c.m_9236_().m_7702_(pos);
         if(block==null)return;

@@ -1,0 +1,23 @@
+{
+ "name": "Animales nativos",
+ "icon": "bons_space_program:bellback_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "priority": true,
+ "sortnum": 0,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Los mundos vivos tienen animales propios. Cada mundo tiene una entrada en este capítulo: dónde viven, cómo se comportan, qué dejan y cómo domesticar a los que se pueden cuidar.$(br2)$(l:taming/taming)Domesticar$(/l) y $(l:companions/companions)Cuidar compañeros$(/l) tratan la vida con un animal domesticado."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Lo que dejan",
+   "text": "Los animales de la familia Ceniza dejan proteína cultivada. La familia Pelágica deja Huevas perladas pelágicas o un corte de cultivo veteado; la familia Etérea, cultivo aromático etéreo.$(br2)Los animales grandes dejan más."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Muestras",
+   "text": "Si tú das el golpe final, hay una pequeña probabilidad de obtener la muestra de meteorito de la familia: 5 de 100 en un animal pequeño, 10 en uno mediano y 15 en uno grande."
+  }
+ ]
+}

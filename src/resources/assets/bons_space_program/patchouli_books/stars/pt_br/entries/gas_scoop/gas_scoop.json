@@ -1,0 +1,35 @@
+{
+ "name": "Coletor de gás",
+ "icon": "bons_space_program:gas_scoop",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Coloque-o olhando para o gás: a entrada fica voltada para onde você olha. Num mundo gasoso, ele transforma em líquido o gás até 3 blocos à frente, a uma taxa base de 10 mB por tick por 32 FE por tick. O rendimento varia conforme o gás. Também funciona numa nave voando pelas nuvens."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Encane o líquido por qualquer outro lado; forneça energia por qualquer lado. Um clique direito com a mão vazia ou o Jade mostra o estado e o gás à frente.$(br2)Júpiter: hidrogênio, hélio, amônia. Saturno: hidrogênio, flúor, boro. Urano: metano, nitrogênio, vapor gelado (água). Netuno: metano, amônia, vapor gelado. J-1407b: argônio, flúor, boro."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Aço das nuvens$()$(br2)Em Saturno ou J-1407b, colete boro. Na configuração padrão, ele rende 13 mB a cada cinco ticks. Um balde de boro e quatro blocos de ferro fazem quatro blocos de aço numa bancada de trabalho. Com o Create, 25 mB e um lingote de ferro numa bacia aquecida fazem um lingote de aço. Drene o fluido antigo antes de trocar de gás."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Para que servem os gases:$(br2)Metano: combustível de foguete numa refinaria de combustível, combustível de propulsor, ou energia num injetor de combustível.$(br)Hélio: combustível criogênico numa refinaria de combustível.$(br)Flúor: queima num propulsor potente no lugar do oxigênio; com o Mekanism, a calcita o transforma em fluorita.$(br)Amônia: mais farinha de osso, e crescimento rápido numa $(l:alien_planter/alien_planter)estufa alienígena$(/l)."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Nitrogênio: um balde e quatro baldes de água fazem quatro blocos de gelo azul. Derramado, ele congela água, transforma lava em pedra e apaga criaturas em chamas.$(br)Argônio: um balde e quatro de redstone fazem oito pós de pedra luminosa.$(br2)O JEI mostra cada receita."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Com o Create, numa bacia (o JEI mostra cada receita): metano faz combustível de foguete, mais ainda com oxigênio; hidrogênio e flúor fazem combustível de foguete; hélio e um fragmento de gelo fazem combustível criogênico; nitrogênio e água fazem gelo azul; argônio e redstone fazem pedra luminosa; amônia prensada em farinha de osso rende mais, ou faz fertilizante com o Immersive Engineering."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:gas_scoop"
+  }
+ ]
+}

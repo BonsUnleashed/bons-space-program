@@ -1,0 +1,28 @@
+{
+ "name": "Решётка сопла",
+ "icon": "bons_space_program:vent_block",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Решётка, сквозь которую проходит пламя двигателя. Встройте решётки в корпус перед соплами, и двигатели смогут работать изнутри корабля. Пламя по-прежнему жжёт и толкает всё, до чего достаёт за решёткой."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/vent_block",
+   "text": "С деталями Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/vent_block",
+   "text": "С деталями Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:vent_block",
+   "flag": "mod:create",
+   "text": "С деталями Create."
+  }
+ ]
+}

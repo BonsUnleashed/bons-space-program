@@ -1,0 +1,19 @@
+{
+ "name": "星图台",
+ "icon": "bons_space_program:star_map_table",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "星图台投射出你所在的恒星系。每颗行星都位于它的真实方向上，琥珀色光点是你的飞船。在行星上，星图会显示你站在哪里。飞船绕它转动时，星图相对群星始终保持水平。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "使用星图台可在整个星系与最近行星周边之间切换，后者按比例绘制。把多个星图台并排放置可拼成更大的星图：三乘三最大。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:star_map_table"
+  }
+ ]
+}

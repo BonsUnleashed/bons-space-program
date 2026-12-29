@@ -249,7 +249,7 @@ public class Grovewalker extends DarkEarthAnimal {
         @Override
         public void m_8056_() {
             LivingEntity a = mob.m_21188_();
-            ticks = 200;
+            ticks = this.m_183277_(200);
             if (a == null) {
                 return;
             }

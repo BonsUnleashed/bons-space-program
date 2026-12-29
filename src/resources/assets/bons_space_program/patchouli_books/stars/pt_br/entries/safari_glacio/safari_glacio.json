@@ -1,0 +1,71 @@
+{
+ "name": "Glacio",
+ "icon": "bons_space_program:censerling_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 17,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Quatro animais de Glacio podem ser domados. Eles dividem os campos de neve com rebanhos de Cascos-leque, Trados-de-neve e Colmilhudos-das-morenas, e com os caçadores que seguem os rebanhos."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:censerling_spawn_egg",
+   "title": "Turibulino",
+   "link_recipe": false,
+   "text": "Um minúsculo vaso andante que se abre como um sino. Vive no permafrost e no musgo gelado de Glacio e em nenhum outro lugar."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domado$(), é um suporte: a mão vazia dá Resistência por 30 segundos.$(br2)$(l)Como domar$(): Cultura Etérica, 3 corações. Agache-se para chegar perto.$(br2)$(l)Deixa$(): Cultura aromática etérica. Para quem caça, raramente uma Amostra de meteoro etérico."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sob cuidados",
+   "text": "Alimentado, uma vez por dia deixa Resina de incensário, perto de sinos-da-aurora.$(br2)Veja $(l)Cuidando de companheiros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:loomkeeper_spawn_egg",
+   "title": "Guarda-tear",
+   "link_recipe": false,
+   "text": "Um armário ambulante. Um selvagem vai até qualquer item caído a até 6 blocos e o guarda dentro de si. O que pegou cai quando ele morre."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domado$(), é um carregador com 9 espaços: a mão vazia o abre.$(br2)$(l)Como domar$(): Cultura Pelágica, 5 corações. Agache-se para chegar perto.$(br2)$(l)Deixa$(): Ovas-pérola pelágicas. Para quem caça, raramente uma Amostra de meteoro pelágico."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sob cuidados",
+   "text": "Alimentado, uma vez por dia deixa uma Meada de seda, quando o armário guarda um tesouro.$(br2)Veja $(l)Cuidando de companheiros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:veilkit_spawn_egg",
+   "title": "Veuzinho",
+   "link_recipe": false,
+   "text": "Um minúsculo ouvinte que veste os sentidos como um véu dobrado. Vive em qualquer lugar de Glacio, na neve ou em cavernas, de dia ou de noite."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domado$(), é um batedor: a mão vazia o coloca no seu ombro, e ele avisa sobre criaturas hostis a até 8 blocos.$(br2)$(l)Como domar$(): Cultura Etérica, 3 corações. Agache-se para chegar perto.$(br2)$(l)Deixa$(): Cultura aromática etérica. Para quem caça, raramente uma Amostra de meteoro etérico."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sob cuidados",
+   "text": "Alimentado, uma vez por dia deixa Cultura aromática etérica, depois de um minuto no seu ombro.$(br2)Veja $(l)Cuidando de companheiros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:veilwing_spawn_egg",
+   "title": "Serafim Asa-véu",
+   "link_recipe": false,
+   "text": "Um voador mascarado, parecido com uma mariposa, com quatro asas enflechadas. Anda e, cerca de uma vez por minuto, faz um voo curto. Um selvagem caça animais menores que ele e, raramente, um jogador."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Como domar$(): largue pés de coelho perto de um selvagem. Ele os come e, depois de quatro a oito, aceita você.$(br2)Coloque uma sela para voar. Ensopado de coelho o faz procriar."
+  }
+ ]
+}

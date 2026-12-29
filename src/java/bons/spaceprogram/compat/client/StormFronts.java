@@ -31,7 +31,7 @@ import net.minecraftforge.client.event.ViewportEvent;
  *       on the surface under it (sea or land) and fades in from nothing there, and it is a textured wall of dust in two
  *       layers (a cauliflower crest of billows, soft folds, a dense dark base; the rear layer taller and lighter), both
  *       drifting slowly along the front and breathing, so the crest boils; every tone is in the texture (the owner's
- *       pack flat-shades particle vertex colours) and it runs on past the render distance at both ends.
+ *       pack flat-shades particle vertex colours), and it thins out to both ends far to the sides.
  *       Over its last fifth the fog closes in and takes the haze's colour, and that haze hands over smoothly to the
  *       storm's own fog (Mars' dust fog; on the precipitation worlds a moderate storm haze, 40 % of the fog distance at
  *       full rain).</li>
@@ -91,6 +91,7 @@ public final class StormFronts {
     static void reset() {
         world = null;
         front = haze = stormHaze = strength = peak = after = basin = 0F;
+        land = Float.NaN;
         afterTicks = -1;
         if (voice != null) {
             voice.end();
@@ -169,12 +170,13 @@ public final class StormFronts {
         boolean rainWorld = !SkyClient.is(level, SkyClient.MARS) && !squallWorld;
         stormHaze = fronts && rainWorld ? 0.4F * s : 0F;
         // the aftermath starts when a storm that blew at half strength or more has died down
+        int len = SkyClient.is(level, SkyClient.MARS) ? MARS_AFTER : SkyClient.is(level, SkyClient.VENUS) ? VENUS_AFTER : 0;
         if (s >= 0.5F) {
             peak = Math.max(peak, s);
             afterTicks = -1;
         } else if (s <= 0.02F && peak >= 0.5F) {
             peak = 0F;
-            afterLen = SkyClient.is(level, SkyClient.MARS) ? MARS_AFTER : SkyClient.is(level, SkyClient.VENUS) ? VENUS_AFTER : 0;
+            afterLen = len;
             afterTicks = afterLen > 0 ? 0 : -1;
             if (afterTicks == 0) {
                 aftermaths++;
@@ -183,7 +185,11 @@ public final class StormFronts {
         if (afterTicks >= 0 && ++afterTicks > afterLen) {
             afterTicks = -1;
         }
-        after = afterTicks < 0 || !CompatConfig.stormAftermath() ? 0F : (float) Math.pow(1F - afterTicks / (float) afterLen, 1.4);
+        // 2.14.0 (bug sweep T24): the pale coat comes as the storm goes. It was there at once when the storm was over: the sight had opened
+        // to all of it and fell to half in one tick. 1 - (what still blows)^2 keeps the sight opening up all the time
+        float coat = !CompatConfig.stormAftermath() ? 0F : afterTicks >= 0 ? (float) Math.pow(1F - afterTicks / (float) afterLen, 1.4)
+                : len > 0 && peak >= 0.5F ? 1F - (s / peak) * (s / peak) : 0F;
+        after = coat > after ? Math.min(coat, after + 0.02F) : Math.max(coat, after - 0.02F);
         if (mc.m_91104_()) {
             return;
         }
@@ -474,8 +480,9 @@ public final class StormFronts {
         }
         float far = fogEnd(event.getFarPlaneDistance());
         if (far < event.getFarPlaneDistance()) {
+            float near = PlanetWeatherRenderer.nearOf(far, far * 0.1F, event.getFarPlaneDistance());
             event.setFarPlaneDistance(far);
-            event.setNearPlaneDistance(Math.min(event.getNearPlaneDistance(), far * 0.1F));
+            event.setNearPlaneDistance(Math.min(event.getNearPlaneDistance(), near));
             event.setCanceled(true);
         }
     }
@@ -493,7 +500,8 @@ public final class StormFronts {
         float far = fogEnd(farPlane);
         if (com.mojang.blaze3d.systems.RenderSystem.getShaderFogEnd() > far) {
             com.mojang.blaze3d.systems.RenderSystem.setShaderFogEnd(far);
-            com.mojang.blaze3d.systems.RenderSystem.setShaderFogStart(Math.min(com.mojang.blaze3d.systems.RenderSystem.getShaderFogStart(), far * 0.1F));
+            com.mojang.blaze3d.systems.RenderSystem.setShaderFogStart(Math.min(com.mojang.blaze3d.systems.RenderSystem.getShaderFogStart(),
+                    PlanetWeatherRenderer.nearOf(far, far * 0.1F, farPlane)));
         }
     }
 
@@ -549,8 +557,9 @@ public final class StormFronts {
      * cauliflower crest, billows shaded as soft folds, a dense dark base fading into the ground): the wall itself, and
      * behind it a taller, lighter one whose crest shows over the first; each drifts slowly along the front (opposite ways)
      * and breathes in height, so the crest boils. Each segment is a parallelogram (the same height at both ends), so no
-     * diagonal shows; the texture runs on across segments, so no seam; the wall is long enough that both ends lie past
-     * the render distance and fade into the fog. Cost as before: one draw, 2 x 24 to 2 x 64 quads.
+     * diagonal shows; the texture runs on across segments, so no seam. Cost: one draw, 2 x 64 quads. (It was to end past
+     * the render distance, in the fog; without a pack the fog has another colour than the sky there, and the owner's pack has
+     * none with Distant Horizons: 2.14.0, bug sweep T23, reaches further and thins out.)
      *
      * <p>Round 9 (the client gate's frame times under the owner's pack: +0.81 ms with the wall mid-way, +2.19 ms close, the
      * one place where 2.6.18 made a frame slower): the pack's particle program does its full lighting, fog and five
@@ -575,6 +584,22 @@ public final class StormFronts {
         if (c == null) {
             return;
         }
+        if (AirEffects.shaderPackInUse()) {
+            draw(event, level, pt, f, c);
+            return;
+        }
+        // 2.14.0 (bug sweep T24): the wall in a fog that begins close by, as the storm's haze after it. In Minecraft's own, the last
+        // tenth of the sight, it was all fog further out, and what came nearer stood in the middle of that as a dark box
+        float start = com.mojang.blaze3d.systems.RenderSystem.getShaderFogStart();
+        com.mojang.blaze3d.systems.RenderSystem.setShaderFogStart(Math.min(start, 0.1F * com.mojang.blaze3d.systems.RenderSystem.getShaderFogEnd()));
+        try {
+            draw(event, level, pt, f, c);
+        } finally {
+            com.mojang.blaze3d.systems.RenderSystem.setShaderFogStart(start);
+        }
+    }
+
+    private static void draw(RenderLevelStageEvent event, ClientLevel level, float pt, float f, float[] c) {
         Vec3 cam = event.getCamera().m_90583_();
         float ux;
         float uz;
@@ -599,8 +624,10 @@ public final class StormFronts {
         // softens it more), and gives way to the squall's own fog over the last fifth. Not further: past about 120 blocks
         // Jupiter's haze hides the wall altogether (session H)
         float dist = Mth.m_14179_(f, 320F, textured && !follow ? 48F : 16F);
-        // textured: long enough that both ends lie past the render distance (they fade into the far fog, never a cut end)
-        float halfLen = textured ? Math.max(220F + 80F * f, 1.25F * FarQuads.farDistance()) : 220F + 80F * f;
+        // textured: 2.14.0 (bug sweep T23): 80 degrees to both sides, or as far as anything is drawn (four render distances),
+        // and thinning out to both ends (ends): 1.25 render distances, as before, ended upright in the middle of the view
+        float far = FarQuads.farDistance();
+        float halfLen = textured ? Math.min(3.6F * far, Math.max(Math.max(300F, 1.25F * far), 5.7F * dist)) : 220F + 80F * f;
         float height = 50F + 80F * f;
         int ground = level.m_6924_(Heightmap.Types.MOTION_BLOCKING, Mth.m_14107_(cam.f_82479_), Mth.m_14107_(cam.f_82481_));
         float base = (float) (Math.min(ground, cam.f_82480_) - cam.f_82480_);
@@ -611,21 +638,20 @@ public final class StormFronts {
             return;
         }
         double t = level.m_46467_() + pt;
-        // 2.6.18 photo review (session B, the owner's pack): the wall stands on the ground under it (each segment end on the
-        // local surface, sea or land, smoothed; the camera's ground where the chunk is not loaded), so its foot fades in
-        // from nothing at the surface instead of cutting a line across a sea
-        int segs = textured ? Mth.m_14045_(Math.round(2F * halfLen / 24F), 24, 64) : 24;
-        float[] foot = new float[segs + 1];
-        float[] raw = new float[segs + 1];
+        // 2.6.18 photo review (session B, the owner's pack): the wall stands on the ground under it, so its foot fades in from
+        // nothing at the surface instead of cutting a line across a sea
+        int segs = textured ? 64 : 24;
+        float[] side = new float[segs + 1];   // how far along the wall each segment ends: close together where it is nearest
         for (int i = 0; i <= segs; i++) {
-            float s = -halfLen + 2F * halfLen * i / segs;
-            int gx = Mth.m_14107_(cam.f_82479_ + ux * dist + px * s);
-            int gz = Mth.m_14107_(cam.f_82481_ + uz * dist + pz * s);
-            raw[i] = follow && SkyClient.loaded(level, gx, gz) ? (float) (level.m_6924_(Heightmap.Types.MOTION_BLOCKING, gx, gz) - cam.f_82480_)
-                    : base;
+            float u = 2F * i / segs - 1F;
+            side[i] = halfLen * u * (textured ? 0.25F + 0.75F * u * u : 1F);
         }
-        for (int i = 0; i <= segs; i++) {
-            foot[i] = 0.25F * raw[Math.max(0, i - 1)] + 0.5F * raw[i] + 0.25F * raw[Math.min(segs, i + 1)];
+        // 2.14.0 (T23): the lie of the land there, not each peak, pit and building on the line (ground)
+        float[] foot = new float[segs + 1];
+        if (follow) {
+            ground(level, cam, foot, side, ux * dist, uz * dist, px, pz, dist);
+        } else {
+            java.util.Arrays.fill(foot, base);
         }
         if (textured) {
             float h = height;
@@ -649,21 +675,25 @@ public final class StormFronts {
             double frontOffset = (t * 0.00007) % 1.0;
             // round 9: the rear only above the front's solid body, the front in its solid variant (both textures needed;
             // without air_wall_front, or where the rear's top sinks below the front's solid row, the pair is drawn whole)
-            float[] band = FarQuads.hasTexture(WALL_FRONT) ? rearBand(foot, segs, halfLen, dist, hf, dr, hr) : null;
+            float[] band = FarQuads.hasTexture(WALL_FRONT) ? rearBand(foot, segs, dist, hf, dr, hr) : null;
+            float[] rear = new float[segs + 1];   // the rear's segments end behind the front's, seen from here
+            for (int i = 0; i <= segs; i++) {
+                rear[i] = side[i] * dr / dist;
+            }
             if (!FarQuads.beginTexture(event.getPoseStack(), WALL)) {
                 return;
             }
             // the rear wall first (further, taller, lighter; drifting the other way), then the wall itself
             if (band != null) {
-                rearSlices(foot, segs, halfLen, ux, uz, px, pz, dr, hr, band, 4.6F, rearOffset, c, 1.0F, REAR_ALPHA * fo);
+                rearSlices(foot, rear, ux, uz, px, pz, dr, hr, band, 4.6F, rearOffset, c, 1.0F, REAR_ALPHA * fo);
                 FarQuads.end();
                 if (FarQuads.beginTexture(event.getPoseStack(), WALL_FRONT)) {
-                    front(foot, segs, halfLen, ux, uz, px, pz, dist, hf, 4F, frontOffset, c, 0.95F, fo, bodyAlpha(fo));
+                    front(foot, side, ux, uz, px, pz, dist, hf, 4F, frontOffset, c, 0.95F, fo);
                     FarQuads.end();
                 }
             } else {
-                layer(WALL, foot, segs, halfLen, ux, uz, px, pz, dr, hr, 4.6F, rearOffset, c, 1.0F, REAR_ALPHA * fo);
-                layer(WALL, foot, segs, halfLen, ux, uz, px, pz, dist, hf, 4F, frontOffset, c, 0.95F, fo);
+                layer(WALL, foot, rear, ux, uz, px, pz, dr, hr, 4.6F, rearOffset, c, 1.0F, REAR_ALPHA * fo);
+                layer(WALL, foot, side, ux, uz, px, pz, dist, hf, 4F, frontOffset, c, 0.95F, fo);
                 FarQuads.end();
             }
             frontFrames++;
@@ -672,27 +702,95 @@ public final class StormFronts {
         bands(event, foot, segs, halfLen, ux, uz, px, pz, dist, height, base, c, fo, t);
     }
 
+    /** The ground round the camera in blocks (the mean of what is loaded), for the parts of the wall that stand where nothing is. */
+    private static float land = Float.NaN;
+
+    private static float land(ClientLevel level, Vec3 cam) {
+        float far = FarQuads.farDistance();
+        double sum = 0;
+        int n = 0;
+        for (int i = 0; i < 24; i++) {
+            double r = far * (0.3 + 0.275 * (i / 8));
+            int x = Mth.m_14107_(cam.f_82479_ + r * Math.cos(i * Math.PI / 4));
+            int z = Mth.m_14107_(cam.f_82481_ + r * Math.sin(i * Math.PI / 4));
+            if (SkyClient.loaded(level, x, z)) {
+                sum += level.m_6924_(Heightmap.Types.MOTION_BLOCKING, x, z);
+                n++;
+            }
+        }
+        float now = n > 0 ? (float) (sum / n)
+                : level.m_6924_(Heightmap.Types.MOTION_BLOCKING, Mth.m_14107_(cam.f_82479_), Mth.m_14107_(cam.f_82481_));
+        land = Float.isNaN(land) || Math.abs(now - land) > 48F ? now : land + 0.03F * (now - land);   // chunks come and go: no jumps
+        return land;
+    }
+
+    /**
+     * 2.14.0 (bug sweep T23): where the wall's foot stands, relative to the camera. Until now it was the surface at each
+     * segment end, with its neighbours: the wall climbed over a tower in its way with a gap below it, bent into a pit and
+     * stood as spikes on mountains. Now it is the mean of the ground over the same part of the view everywhere (31 degrees to
+     * both sides), less the mean difference from it: level ground and the sea as they are, over hills a little low (what
+     * stands higher shows in front of the dust, and a foot too low is hidden in the ground, one too high hangs in the air).
+     */
+    private static void ground(ClientLevel level, Vec3 cam, float[] foot, float[] side, float wx, float wz, float px, float pz, float dist) {
+        int n = side.length;
+        float around = (float) (land(level, cam) - cam.f_82480_);
+        float[] at = new float[n];
+        float[] wide = new float[n];
+        for (int i = 0; i < n; i++) {
+            int gx = Mth.m_14107_(cam.f_82479_ + wx + px * side[i]);
+            int gz = Mth.m_14107_(cam.f_82481_ + wz + pz * side[i]);
+            at[i] = SkyClient.loaded(level, gx, gz) ? (float) (level.m_6924_(Heightmap.Types.MOTION_BLOCKING, gx, gz) - cam.f_82480_) : around;
+            wide[i] = 0.5F * (side[Math.min(n - 1, i + 1)] - side[Math.max(0, i - 1)]);
+        }
+        for (int i = 0; i < n; i++) {
+            float reach = 0.6F * (float) Math.sqrt(dist * dist + side[i] * side[i]);
+            float all = 0F;
+            float mean = 0F;
+            for (int j = 0; j < n; j++) {
+                float k = Math.max(0F, 1F - Math.abs(side[j] - side[i]) / reach) * wide[j];
+                all += k;
+                mean += k * at[j];
+            }
+            float rest = Math.max(0F, reach - all);     // past the wall's ends
+            mean = (mean + rest * around) / (all + rest);
+            float off = rest * Math.abs(around - mean);
+            for (int j = 0; j < n; j++) {
+                off += Math.max(0F, 1F - Math.abs(side[j] - side[i]) / reach) * wide[j] * Math.abs(at[j] - mean);
+            }
+            foot[i] = mean - off / (all + rest);
+        }
+    }
+
     /**
      * One layer of the textured wall at distance d: a quad per segment, a parallelogram standing h tall over the foot
      * line, the texture repeating every repeat x h blocks along the front (its 1280 x 320 texels stay square at 4) and
      * shifted by offset (in repeats); colour = the storm's colour x k, one alpha. fog_cost: each quad starts at its first
      * row that holds any alpha (emptyTop of `tex`, the texture the batch draws with).
      */
-    private static void layer(ResourceLocation tex, float[] foot, int segs, float halfLen, float ux, float uz, float px, float pz, float d, float h,
-                              float repeat, double offset, float[] c, float k, float a) {
+    private static void layer(ResourceLocation tex, float[] foot, float[] side, float ux, float uz, float px, float pz, float d, float h, float repeat,
+                              double offset, float[] c, float k, float a) {
         float len = repeat * h;
         float r = Math.min(1F, c[0] * k);
         float g = Math.min(1F, c[1] * k);
         float b = Math.min(1F, c[2] * k);
-        for (int i = 0; i < segs; i++) {
-            float s0 = -halfLen + 2F * halfLen * i / segs;
-            float s1 = -halfLen + 2F * halfLen * (i + 1) / segs;
+        for (int i = 0; i + 1 < side.length; i++) {
+            float s0 = side[i];
+            float s1 = side[i + 1];
             float ua = (float) (s0 / len + offset);
             float ub = (float) (s1 / len + offset);
             float vt = emptyTop(tex, ua, ub);
             FarQuads.wallPart(ux * d + px * s0, foot[i], uz * d + pz * s0, ux * d + px * s1, foot[i + 1], uz * d + pz * s1, h * (1F - vt), ua, ub,
-                    vt, 1F, r, g, b, a, FarQuads.SKY_LIGHT);
+                    vt, 1F, r, g, b, a * ends(i, side.length - 1), FarQuads.SKY_LIGHT);
         }
+    }
+
+    /**
+     * 2.14.0 (T23): how much of a segment's alpha is there: all of it in the middle, less and less over the last third of the
+     * segments to each end. One number per segment: the owner's pack flat-shades particle vertex colours, and a dozen small
+     * steps on what is low over the horizon do not show.
+     */
+    private static float ends(int i, int segs) {
+        return 1F - smooth(0.65F, 1F, Math.abs((2F * i + 1F) / segs - 1F));
     }
 
     /**
@@ -701,53 +799,42 @@ public final class StormFronts {
      * the rear layer only where the front does not hide it. Per segment a slice of the rear's quad from its top down to the
      * ray through the front's row FRONT_SOLID (the camera is at the origin, so a ray through the front at lateral s and
      * height y meets the rear at s x dr / df and y x dr / df); the slice is as deep as the deepest point of the segment
-     * needs (both ends, and every front segment end whose ray meets the rear between them), so it never stops short of the
+     * needs, at its ends, so it never stops short of the
      * front's solid body. Cut, not squeezed: the texture keeps its rows (v 0 at the top to band / hr at the slice's foot),
      * so the rear's crest and the parts of it that show through the front's crest are exactly where they were.
+     * 2.14.0 (T23): both layers' segments end on the same rays, and in between both are straight.
      *
      * <p>Returns each segment's slice depth, or null where the rear's top sinks below the ray through the front's solid
      * row anywhere (on flat ground over the front's last 6 %, from about progress 0.945, when the wall is within 32 blocks;
      * earlier where the wall stands well above the camera): there the front's body would have empty air behind it, not the
      * rear, so the caller draws the pair whole for that frame.
      */
-    private static float[] rearBand(float[] foot, int segs, float halfLen, float df, float hf, float dr, float hr) {
+    private static float[] rearBand(float[] foot, int segs, float df, float hf, float dr, float hr) {
         float scale = dr / df;
         float solid = (1F - FRONT_SOLID) * hf;     // the front's row FRONT_SOLID stands this high over its foot
-        float step = 2F * halfLen / segs;
         float[] band = new float[segs];
+        float e0 = foot[0] + hr - scale * (foot[0] + solid);
         for (int i = 0; i < segs; i++) {
-            float s0 = -halfLen + 2F * halfLen * i / segs;
-            float s1 = -halfLen + 2F * halfLen * (i + 1) / segs;
-            float e0 = foot[i] + hr - scale * (frontFoot(foot, segs, halfLen, s0 / scale) + solid);
-            float e1 = foot[i + 1] + hr - scale * (frontFoot(foot, segs, halfLen, s1 / scale) + solid);
-            float need = Math.max(e0, e1);
-            float least = Math.min(e0, e1);
-            int j0 = Math.max(0, (int) Math.ceil((s0 / scale + halfLen) / step));
-            int j1 = Math.min(segs, (int) Math.floor((s1 / scale + halfLen) / step));
-            for (int j = j0; j <= j1; j++) {
-                float sj = (-halfLen + step * j) * scale;     // where the ray through front segment end j meets the rear
-                float e = Mth.m_14179_((sj - s0) / (s1 - s0), foot[i], foot[i + 1]) + hr - scale * (foot[j] + solid);
-                need = Math.max(need, e);
-                least = Math.min(least, e);
-            }
-            if (least <= 0F) {
+            float e1 = foot[i + 1] + hr - scale * (foot[i + 1] + solid);
+            if (Math.min(e0, e1) <= 0F) {
                 return null;
             }
-            band[i] = Math.min(hr, need);
+            band[i] = Math.min(hr, Math.max(e0, e1));
+            e0 = e1;
         }
         return band;
     }
 
     /** The rear layer's slices (rearBand's depths): its top rows (from the first that holds any alpha) down to each depth. */
-    private static void rearSlices(float[] foot, int segs, float halfLen, float ux, float uz, float px, float pz, float dr, float hr, float[] band,
-                                   float repeat, double offset, float[] c, float k, float a) {
+    private static void rearSlices(float[] foot, float[] side, float ux, float uz, float px, float pz, float dr, float hr, float[] band, float repeat,
+                                   double offset, float[] c, float k, float a) {
         float len = repeat * hr;
         float r = Math.min(1F, c[0] * k);
         float g = Math.min(1F, c[1] * k);
         float b = Math.min(1F, c[2] * k);
-        for (int i = 0; i < segs; i++) {
-            float s0 = -halfLen + 2F * halfLen * i / segs;
-            float s1 = -halfLen + 2F * halfLen * (i + 1) / segs;
+        for (int i = 0; i < band.length; i++) {
+            float s0 = side[i];
+            float s1 = side[i + 1];
             float ua = (float) (s0 / len + offset);
             float ub = (float) (s1 / len + offset);
             float vt = emptyTop(WALL, ua, ub);
@@ -756,7 +843,7 @@ public final class StormFronts {
                 continue;
             }
             FarQuads.wallPart(ux * dr + px * s0, foot[i] + hr - band[i], uz * dr + pz * s0, ux * dr + px * s1, foot[i + 1] + hr - band[i],
-                    uz * dr + pz * s1, shown, ua, ub, vt, band[i] / hr, r, g, b, a, FarQuads.SKY_LIGHT);
+                    uz * dr + pz * s1, shown, ua, ub, vt, band[i] / hr, r, g, b, a * ends(i, band.length), FarQuads.SKY_LIGHT);
         }
     }
 
@@ -828,40 +915,26 @@ public final class StormFronts {
         return Math.max(0, m - 1) / (float) c.h();
     }
 
-    /** The front layer's foot line at lateral s (foot holds it at the segment ends; straight between them). */
-    private static float frontFoot(float[] foot, int segs, float halfLen, float s) {
-        float at = (s + halfLen) / (2F * halfLen) * segs;
-        if (at <= 0F) {
-            return foot[0];
-        }
-        if (at >= segs) {
-            return foot[segs];
-        }
-        int i = Math.min(segs - 1, (int) at);
-        return Mth.m_14179_(at - i, foot[i], foot[i + 1]);
-    }
-
     /**
      * Round 9: the front layer in air_wall_front, solid below its row FRONT_SOLID where it now carries the rear's share.
      * At full strength one quad per segment, alpha a (= fo). While the wall fades (in from the far fog, and always on the
      * giants, whose wall stays a 0.75 veil; its fade-out mostly falls in rearBand's whole-pair frames) a texture cannot
      * follow the pair's coverage, which is not linear in fo, so each segment is two slices: the crest (rows 0 ..
-     * FRONT_SOLID, the rear's band still behind it) at a, the solid body at `body` = bodyAlpha(fo).
+     * FRONT_SOLID, the rear's band still behind it) at a, the solid body at bodyAlpha(a). 2.14.0 (T23): so is each segment
+     * towards the ends, at its own share of fo.
      */
-    private static void front(float[] foot, int segs, float halfLen, float ux, float uz, float px, float pz, float d, float h, float repeat,
-                              double offset, float[] c, float k, float a, float body) {
-        if (Math.abs(body - a) < 0.002F) {
-            layer(WALL_FRONT, foot, segs, halfLen, ux, uz, px, pz, d, h, repeat, offset, c, k, a);
-            return;
-        }
+    private static void front(float[] foot, float[] side, float ux, float uz, float px, float pz, float d, float h, float repeat, double offset,
+                              float[] c, float k, float fo) {
         float len = repeat * h;
         float r = Math.min(1F, c[0] * k);
         float g = Math.min(1F, c[1] * k);
         float b = Math.min(1F, c[2] * k);
         float hb = (1F - FRONT_SOLID) * h;     // the solid body's height over the foot
-        for (int i = 0; i < segs; i++) {
-            float s0 = -halfLen + 2F * halfLen * i / segs;
-            float s1 = -halfLen + 2F * halfLen * (i + 1) / segs;
+        for (int i = 0; i + 1 < side.length; i++) {
+            float a = fo * ends(i, side.length - 1);
+            float body = bodyAlpha(a);
+            float s0 = side[i];
+            float s1 = side[i + 1];
             float x0 = ux * d + px * s0;
             float z0 = uz * d + pz * s0;
             float x1 = ux * d + px * s1;
@@ -869,6 +942,10 @@ public final class StormFronts {
             float ua = (float) (s0 / len + offset);
             float ub = (float) (s1 / len + offset);
             float vt = Math.min(FRONT_SOLID, emptyTop(WALL_FRONT, ua, ub));   // fog_cost: from the first row with any alpha
+            if (Math.abs(body - a) < 0.002F) {
+                FarQuads.wallPart(x0, foot[i], z0, x1, foot[i + 1], z1, (1F - vt) * h, ua, ub, vt, 1F, r, g, b, a, FarQuads.SKY_LIGHT);
+                continue;
+            }
             if (vt < FRONT_SOLID) {
                 FarQuads.wallPart(x0, foot[i] + hb, z0, x1, foot[i + 1] + hb, z1, (FRONT_SOLID - vt) * h, ua, ub, vt, FRONT_SOLID, r, g, b, a,
                         FarQuads.SKY_LIGHT);

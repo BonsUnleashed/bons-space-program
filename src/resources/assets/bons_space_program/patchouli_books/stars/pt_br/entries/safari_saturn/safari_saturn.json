@@ -1,0 +1,44 @@
+{
+ "name": "Saturno",
+ "icon": "bons_space_program:spindrift_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 14,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Dois animais nativos flutuam sobre as camadas de nuvens de Saturno."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:spindrift_spawn_egg",
+   "title": "Espumilho",
+   "link_recipe": false,
+   "text": "Não é um animal, mas um enxame de partículas brilhantes, flutuando ao ar livre sobre as camadas. Ele se dispersa de tudo o que se move rápido a até 6 blocos. Animais maiores se alimentam dele sem lhe fazer mal."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domado$(), é um suporte: a mão vazia dá Resistência por 30 segundos.$(br2)$(l)Como domar$(): Cultura Etérica, 3 corações. Agache-se para chegar perto.$(br2)$(l)Deixa$(): Cultura aromática etérica. Para quem caça, raramente uma Amostra de meteoro etérico."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sob cuidados",
+   "text": "Alimentado, uma vez por dia deixa Pó de pedra luminosa, depois de um tempo no ar.$(br2)Veja $(l)Cuidando de companheiros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:cathedral_ray_spawn_egg",
+   "title": "Arraia-catedral",
+   "link_recipe": false,
+   "text": "Uma vela viva em volta de um vão abrigado. Vaga sobre as camadas de Saturno, pousa nelas e se alimenta dos enxames de Espumilho a até 16 blocos."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domada$(), é uma montaria voadora: monte com a mão vazia, sem sela.$(br2)$(l)Como domar$(): Cultura Etérica, 8 corações. Agache-se para chegar perto.$(br2)$(l)Deixa$(): Cultura aromática etérica. Para quem caça, raramente uma Amostra de meteoro etérico."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sob cuidados",
+   "text": "Alimentada, uma vez por dia deixa uma Membrana de phantom, depois de um minuto no ar.$(br2)Veja $(l)Cuidando de companheiros$()."
+  }
+ ]
+}

@@ -1,6 +1,8 @@
 package bons.spaceprogram.ships.space;
 
 import bons.spaceprogram.ships.ShipsConfig;
+import bons.spaceprogram.ships.helm.Aboard;
+import it.unimi.dsi.fastutil.longs.LongSet;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.HashSet;
@@ -12,11 +14,14 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.util.Mth;
+import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.Level;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.joml.Vector3d;
 import org.joml.Vector3dc;
+import org.joml.primitives.AABBdc;
 import org.valkyrienskies.core.api.ships.LoadedServerShip;
 import org.valkyrienskies.mod.common.VSGameUtilsKt;
 import org.valkyrienskies.mod.mixinducks.feature.tickets.PlayerKnownShipsDuck;
@@ -42,6 +47,14 @@ import org.valkyrienskies.mod.mixinducks.feature.tickets.PlayerKnownShipsDuck;
  * server stopped waits for its saved crew again (its time limit starts when the first of them is back), instead of moving on
  * before anyone has logged in; MOVED is emptied once no hold is left.
  *
+ * <p>2.14.0 (bug sweep T1): whoever is aboard is noted as aboard before the ships move on (Aboard.keep): the jump made Valkyrien
+ * Skies forget them, and without gravity nobody touches the deck again. A ship with nobody but a loose animal or thing aboard is
+ * held until the chunks round it are there and for the settle time, or it was gone before the animal could be noted.
+ *
+ * <p>2.14.0 (T21): one movement packet is no proof that a game runs: it sends one and then draws its first picture of the new
+ * world, for seconds. Each crew member's game has to run for a moment (InPlay), and one that stands still again before the ship
+ * is let go is waited for again.
+ *
  * <p>2.6.7 (space sweep 5 review J1): the time limit no longer ends a hold while a crew member who is online in its world is
  * still loading it, for at most LOADING_CAP_TICKS. The limit counted from the jump, or from the login of a crew member
  * coming back, and a game needs longer than 20 s for either now and then: the owner's logins took 15.7-21.0 s and a cold
@@ -66,6 +79,13 @@ public final class ArrivalHold {
         final List<Member> members;
         final Set<UUID> crew;
         final List<EntityTravel.Remount> remounts;
+        /**
+         * 2.14.0 (T1): the chunks that animals and things aboard came to: they are not in the game before their chunk is. Null: not
+         * known any more (a server stop), every chunk under the ships.
+         */
+        final LongSet loose;
+        /** 2.14.0 (T6): held again after a server stop for the crew saved with its ships; null: a hold of this run. */
+        Set<UUID> saved;
         /** Start of the time limit; -1 for a hold restored after a server stop until the first crew member is back. */
         long since;
         /** Per player: the tick this hold first saw the client's acceptance of the jump (isChangingDimension cleared). */
@@ -75,19 +95,20 @@ public final class ArrivalHold {
         long applied = -1;
         long ready = -1;
 
-        Hold(ServerLevel level, List<Member> members, Set<UUID> crew, List<EntityTravel.Remount> remounts, long since) {
+        Hold(ServerLevel level, List<Member> members, Set<UUID> crew, List<EntityTravel.Remount> remounts, LongSet loose, long since) {
             this.level = level.m_46472_();
             this.dimension = VSGameUtilsKt.getDimensionId(level);
             this.members = new ArrayList<>(members);
             this.crew = crew;
             this.remounts = remounts;
+            this.loose = loose;
             this.since = since;
         }
     }
 
     private static final List<Hold> HOLDS = new ArrayList<>();
-    /** Server tick of each player's latest movement packet (ArrivalPacketMixin; server thread, map kept thread-safe). */
-    private static final java.util.Map<UUID, Long> MOVED = new java.util.concurrent.ConcurrentHashMap<>();
+    /** Each player's movement packets (ArrivalPacketMixin; server thread, map kept thread-safe). */
+    private static final java.util.Map<UUID, InPlay> MOVED = new java.util.concurrent.ConcurrentHashMap<>();
 
     private ArrivalHold() {
     }
@@ -95,7 +116,7 @@ public final class ArrivalHold {
     /** ArrivalPacketMixin: a movement packet of {@code player} was handled (only a client whose chunk is loaded sends them). */
     public static void clientMoved(ServerPlayer player) {
         if (player != null && !HOLDS.isEmpty()) {
-            MOVED.put(player.m_20148_(), (long) player.f_8924_.m_129921_());
+            MOVED.computeIfAbsent(player.m_20148_(), id -> new InPlay()).moved(player.f_8924_.m_129921_());
         }
     }
 
@@ -103,8 +124,11 @@ public final class ArrivalHold {
         return ShipsConfig.get(ShipsConfig.ARRIVAL_HOLD_SECONDS) > 0;
     }
 
-    /** ShipTeleporter.finish: the members have been teleported (static, no motion) and their riders moved. */
-    static void hold(ServerLevel level, List<Member> members, Collection<ServerPlayer> crew, List<EntityTravel.Remount> remounts) {
+    /**
+     * ShipTeleporter.finish: the members have been teleported (static, no motion) and their riders moved. {@code loose}: the
+     * chunks where something besides players arrived.
+     */
+    static void hold(ServerLevel level, List<Member> members, Collection<ServerPlayer> crew, List<EntityTravel.Remount> remounts, LongSet loose) {
         Set<UUID> ids = new HashSet<>();
         for (ServerPlayer p : crew) {
             ids.add(p.m_20148_());
@@ -117,11 +141,18 @@ public final class ArrivalHold {
         for (Hold old : HOLDS) {
             old.members.removeIf(m -> taken.contains(m.shipId));
         }
-        Hold hold = new Hold(level, members, ids, remounts, level.m_7654_().m_129921_());
+        Hold hold = new Hold(level, members, ids, remounts, loose, level.m_7654_().m_129921_());
         for (ServerPlayer p : crew) {
             hold.names.put(p.m_20148_(), p.m_7755_().getString());
         }
         HOLDS.add(hold);
+    }
+
+    /** 2.14.0 (W13): a held ship was put somewhere else in the same world (the space size changed); it arrives there. */
+    public static void moved(long shipId, Vector3dc at) {
+        for (Hold h : HOLDS) {
+            h.members.replaceAll(m -> m.shipId == shipId ? new Member(shipId, new org.joml.Vector3d(at), m.velocity, m.omega) : m);
+        }
     }
 
     static boolean isHeld(long shipId) {
@@ -200,7 +231,10 @@ public final class ArrivalHold {
                 h.accepted.put(id, now);   // the first tick end after the client accepted the jump's teleport
             }
         }
-        if (h.applied >= 0 && h.ready < 0 && crewReady(server, h)) {
+        if (h.ready >= 0 && loading(server, h, level)) {
+            h.ready = -1;   // 2.14.0 (T21): a game stands still again
+        }
+        if (h.applied >= 0 && h.ready < 0 && crewReady(server, h) && around(server, level, h)) {
             h.ready = now;
             LOG.info("Bons Space Program [ships]: arrival hold in {}: every player ready after {} ticks (ship placed after {})",
                     h.level.m_135782_(), now - h.since, h.applied - h.since);
@@ -219,6 +253,9 @@ public final class ArrivalHold {
             h.since = -1;
             return false;
         }
+        if (h.ready >= 0 && now - h.ready == SETTLE_TICKS / 2) {
+            aboard(server, level, h, now);   // the players' own games hear it before the ship moves
+        }
         if (h.ready >= 0 && now - h.ready >= SETTLE_TICKS || timeUp) {
             if (h.ready < 0) {
                 LOG.info("Bons Space Program [ships]: arrival hold in {} ended after {} s without every player ready ({} left, ship placed: {})",
@@ -227,6 +264,7 @@ public final class ArrivalHold {
             if (h.applied < 0) {
                 remount(h);
             }
+            aboard(server, level, h, now);
             release(server, level, h);
             return true;
         }
@@ -243,6 +281,43 @@ public final class ArrivalHold {
             }
         }
         return true;
+    }
+
+    /**
+     * 2.14.0 (T1): the chunks where something loose aboard arrived are there. The game knows an animal only once its chunk is: a
+     * ship nobody was on moved on after half a second and left its animal behind whenever that chunk took longer. Not every
+     * chunk under the ships (T6): a ship wider than what is loaded round its crew would have waited for the time limit.
+     */
+    private static boolean around(MinecraftServer server, ServerLevel level, Hold h) {
+        if (h.loose != null) {
+            for (long c : h.loose) {
+                if (!there(level, ChunkPos.m_45592_(c), ChunkPos.m_45602_(c))) {
+                    return false;
+                }
+            }
+            return true;
+        }
+        for (Member m : h.members) {
+            LoadedServerShip ship = VSGameUtilsKt.getShipObjectWorld(server).getLoadedShips().getById(m.shipId);
+            if (ship == null || !h.dimension.equals(ship.getChunkClaimDimension())) {
+                continue;
+            }
+            AABBdc b = ship.getWorldAABB();
+            int maxX = Mth.m_14107_(b.maxX() + 3.0) >> 4;
+            int maxZ = Mth.m_14107_(b.maxZ() + 3.0) >> 4;
+            for (int x = Mth.m_14107_(b.minX() - 3.0) >> 4; x <= maxX; x++) {
+                for (int z = Mth.m_14107_(b.minZ() - 3.0) >> 4; z <= maxZ; z++) {
+                    if (!there(level, x, z)) {
+                        return false;
+                    }
+                }
+            }
+        }
+        return true;
+    }
+
+    private static boolean there(ServerLevel level, int x, int z) {
+        return level.m_7726_().m_7131_(x, z) != null && level.m_143319_(ChunkPos.m_45589_(x, z));
     }
 
     /** The client has not accepted a teleport yet (ServerPlayer.teleportTo into another level leaves isChangingDimension false). */
@@ -266,9 +341,9 @@ public final class ArrivalHold {
         if (accepted == null || awaiting(p)) {
             return false;   // the client has not accepted the move into this world yet
         }
-        Long moved = MOVED.get(p.m_20148_());
-        if (moved == null || moved <= accepted + 1) {
-            return false;   // no movement packet after the acceptance (the one answering the teleport comes with it)
+        InPlay game = MOVED.get(p.m_20148_());
+        if (game == null || !game.runs(accepted, p.f_8924_.m_129921_())) {
+            return false;   // no movement after the acceptance yet, or it stands still: loading, or drawing its first picture (T21)
         }
         if (p instanceof PlayerKnownShipsDuck known) {
             for (Member m : h.members) {
@@ -405,6 +480,21 @@ public final class ArrivalHold {
         h.remounts.clear();
     }
 
+    /** 2.14.0 (T1): everybody aboard counts as aboard. Not before the jump itself is out of the ships' last movement. */
+    private static void aboard(MinecraftServer server, ServerLevel level, Hold h, long now) {
+        if (h.applied < 0 || now - h.applied < 3) {
+            return;
+        }
+        List<LoadedServerShip> group = new ArrayList<>();
+        for (Member m : h.members) {
+            LoadedServerShip ship = VSGameUtilsKt.getShipObjectWorld(server).getLoadedShips().getById(m.shipId);
+            if (ship != null && h.dimension.equals(ship.getChunkClaimDimension())) {
+                group.add(ship);
+            }
+        }
+        Aboard.keep(level, group, p -> h.crew.contains(p.m_20148_()) ? playerReady(h, p) : !awaiting(p));
+    }
+
     private static void release(MinecraftServer server, ServerLevel level, Hold h) {
         for (Member m : h.members) {
             LoadedServerShip ship = VSGameUtilsKt.getShipObjectWorld(server).getLoadedShips().getById(m.shipId);
@@ -429,8 +519,8 @@ public final class ArrivalHold {
 
     /**
      * A loaded ship marked settling that no hold of this run has (a server stop during the hold): 2.5.1 holds it again for
-     * the crew saved with it (its time limit starts when the first of them is back); a ship without a saved crew (held by
-     * 2.4.x) is let go as before.
+     * the crew saved with it (its time limit starts when the first of them is back); a ship without a saved crew (only something
+     * loose was aboard, or 2.4.x held it) waits for the chunks round it, no longer than the time limit.
      */
     private static void sweepOrphans(MinecraftServer server) {
         for (LoadedServerShip ship : VSGameUtilsKt.getShipObjectWorld(server).getLoadedShips()) {
@@ -451,18 +541,64 @@ public final class ArrivalHold {
             Vector3dc v = new Vector3d(record.frozenVelocity());
             Vector3dc w = new Vector3d(record.frozenOmega());
             Set<UUID> crew = record.settlingCrew();
-            if (!crew.isEmpty() && enabled()) {
+            if (enabled()) {
                 ship.setStatic(true);   // as it was held; the motion stays saved in the record
                 Member m = new Member(ship.getId(), new Vector3d(ship.getTransform().getPositionInWorld()), v, w);
-                HOLDS.add(new Hold(level, List.of(m), crew, new ArrayList<>(), -1L));
-                LOG.info("Bons Space Program [ships]: {} ({}) was held after a jump when the server stopped; it waits for its crew of {}",
-                        ship.getSlug(), ship.getId(), crew.size());
+                // 2.14.0 (T1): with nobody to wait for, too: until the chunks round it are there, and whatever is loose aboard with them
+                Hold with = beside(server, level, ship, crew);
+                if (with != null) {
+                    with.members.add(m);
+                    with.crew.addAll(crew);
+                    with.saved.addAll(crew);
+                    with.applied = -1;
+                    with.ready = -1;
+                } else {
+                    with = new Hold(level, List.of(m), new HashSet<>(crew), new ArrayList<>(), null, crew.isEmpty() ? server.m_129921_() : -1L);
+                    with.saved = crew;
+                    HOLDS.add(with);
+                }
+                LOG.info("Bons Space Program [ships]: {} ({}) was held after a jump when the server stopped; it waits {}",
+                        ship.getSlug(), ship.getId(), crew.isEmpty() ? "until the place around it is loaded" : "for its crew of " + crew.size());
                 continue;
             }
             LOG.info("Bons Space Program [ships]: {} ({}) was held after a jump when the server stopped; it moves on", ship.getSlug(),
                     ship.getId());
+            Aboard.keep(level, List.of(ship), p -> !awaiting(p));
             let(ship, level, v, w);
         }
+    }
+
+    /**
+     * 2.14.0 (T6): the hold a ship held at a server stop belongs to: of the same crew, in the same world, with a ship within ten
+     * blocks (what jumps together). Each had a hold of its own, so a hull could be let go at full speed while the shuttle docked
+     * to it still stood still. Holds that the ship lies between become one.
+     */
+    private static Hold beside(MinecraftServer server, ServerLevel level, LoadedServerShip ship, Set<UUID> crew) {
+        AABBdc a = ship.getWorldAABB();
+        Hold found = null;
+        for (Hold h : HOLDS) {
+            if (h.saved == null || h.level != level.m_46472_() || !h.saved.equals(crew) && java.util.Collections.disjoint(h.saved, crew)) {
+                continue;
+            }
+            for (Member m : h.members) {
+                LoadedServerShip other = VSGameUtilsKt.getShipObjectWorld(server).getLoadedShips().getById(m.shipId);
+                AABBdc b = other == null ? null : other.getWorldAABB();
+                if (b == null || b.minX() > a.maxX() + 10.0 || b.maxX() < a.minX() - 10.0 || b.minY() > a.maxY() + 10.0 || b.maxY() < a.minY() - 10.0
+                        || b.minZ() > a.maxZ() + 10.0 || b.maxZ() < a.minZ() - 10.0) {
+                    continue;
+                }
+                if (found == null) {
+                    found = h;
+                } else {
+                    found.members.addAll(h.members);   // the other one ends at the next tick: it has no ship left
+                    found.crew.addAll(h.crew);
+                    found.saved.addAll(h.saved);
+                    h.members.clear();
+                }
+                break;
+            }
+        }
+        return found;
     }
 
     static void clear() {

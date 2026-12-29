@@ -1,0 +1,30 @@
+{
+  "name": "Rocket Pilot",
+  "icon": "bons_space_program:powerful_thruster_block",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A second way to fly from the Helm, for ships with one big engine and gyros. Press R at the helm to switch to it and back. You point the ship and set the throttle. Nothing stops the ship for you: it drifts on until you burn the other way."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Space and V: throttle up and down$(li)X: engine off$(li)W and S: tilt the nose down and up$(li)A and D: turn left and right$(li)Q and E: roll$(li)H: change the hold$(li)Mouse: look around$(br2)Let go of the tilt keys and the ship keeps the direction it points in."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Holds",
+      "text": "The computer can keep the nose on a mark for you. H goes through them:$(li)Off$(li)Forward: along your path$(li)Brake: against your path$(li)Target: at the chosen planet$(li)Up: away from the ground"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Turn and burn",
+      "text": "To stop, set the hold to Brake, wait until the ship has turned round, then open the throttle until your speed is near zero. Start early: a fast ship needs as long to stop as it took to speed up.$(br2)To land, come down on Brake and slow down before the ground."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "The ball",
+      "text": "The ball at the bottom of the screen shows which way the ship points: the light half is up, the dark half is the ground. The marks on it are your path, the way to brake and your target."
+    }
+  ]
+}

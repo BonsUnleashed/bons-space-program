@@ -12,6 +12,8 @@ import net.minecraftforge.eventbus.api.IEventBus;
  * advancement. B-1400's arrival point is moved next to its planets by data (cosmic_data b_1400_centauri.json).
  * 2.6.0: meteor fields in the four star systems (MeteorFields, space sweep 4 C3).
  * 2.6.18 (space sweep 7, lane sites2): structure types that seat a site on its own ground (SiteStructures).
+ * 2.13.0: the wonders, large places on some worlds and adrift in the star systems (bons.spaceprogram.wonders); the size of
+ * space (SpaceSize, SpaceSizeMove).
  */
 public final class Worlds {
     private Worlds() {
@@ -20,9 +22,13 @@ public final class Worlds {
     public static void init(IEventBus mod) {
         MeteorFields.init(mod);
         SiteStructures.init(mod);
+        bons.spaceprogram.wonders.Wonders.init(mod);
         MinecraftForge.EVENT_BUS.addListener(GaiaObservatory::changedDimension);
         MinecraftForge.EVENT_BUS.addListener(GaiaObservatory::loggedIn);
         MinecraftForge.EVENT_BUS.addListener(GaiaObservatory::serverTick);
         MinecraftForge.EVENT_BUS.addListener(GaiaObservatory::serverStopped);
+        MinecraftForge.EVENT_BUS.addListener(SpaceSize::loggedIn);
+        MinecraftForge.EVENT_BUS.addListener(SpaceSizeMove::tick);
+        MinecraftForge.EVENT_BUS.addListener(SpaceSizeMove::stopped);
     }
 }

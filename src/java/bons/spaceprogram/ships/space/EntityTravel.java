@@ -3,9 +3,11 @@ package bons.spaceprogram.ships.space;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.function.Function;
+import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.Vec3;
 import org.valkyrienskies.mod.common.VSGameUtilsKt;
 
@@ -67,6 +69,11 @@ final class EntityTravel {
         }
         Entity moved = null;
         if (entity instanceof ServerPlayer player) {
+            if (player.m_5803_()) {
+                BlockPos bed = player.m_21257_().orElse(null);
+                player.m_6145_(true, true);   // 2.14.0: this teleport does not wake a sleeper (vanilla's others do)
+                free(to, bed, player);
+            }
             player.m_8999_(to, pos.f_82479_, pos.f_82480_, pos.f_82481_, player.m_146908_(), player.m_146909_());
             moved = player;
         } else if (entity.m_9236_() == to) {
@@ -117,6 +124,17 @@ final class EntityTravel {
             }
         }
         return moved;
+    }
+
+    /** A ship's bed is in the new world by now: getting up freed the empty place it had been in, and nobody could lie down in it again. */
+    private static void free(ServerLevel to, BlockPos bed, ServerPlayer player) {
+        if (bed == null || !VSGameUtilsKt.isBlockInShipyard(to, bed)) {
+            return;
+        }
+        BlockState state = to.m_8055_(bed);
+        if (state.isBed(to, bed, player)) {
+            state.setBedOccupied(to, bed, player, false);
+        }
     }
 
     /**

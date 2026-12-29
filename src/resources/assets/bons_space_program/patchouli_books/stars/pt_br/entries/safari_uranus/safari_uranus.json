@@ -1,0 +1,60 @@
+{
+ "name": "Urano",
+ "icon": "bons_space_program:spindrift_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 15,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Três animais nativos flutuam sobre as camadas de Urano: um enxame, o rebanho que se alimenta dele e o caçador do rebanho."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:spindrift_spawn_egg",
+   "title": "Espumilho",
+   "link_recipe": false,
+   "text": "Não é um animal, mas um enxame de partículas brilhantes, flutuando ao ar livre sobre as camadas. Ele se dispersa de tudo o que se move rápido a até 6 blocos. Animais maiores se alimentam dele sem lhe fazer mal."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domado$(), é um suporte: a mão vazia dá Resistência por 30 segundos.$(br2)$(l)Como domar$(): Cultura Etérica, 3 corações. Agache-se para chegar perto.$(br2)$(l)Deixa$(): Cultura aromática etérica. Para quem caça, raramente uma Amostra de meteoro etérico."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sob cuidados",
+   "text": "Alimentado, uma vez por dia deixa Pó de pedra luminosa, depois de um tempo no ar.$(br2)Veja $(l)Cuidando de companheiros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:haze_comb_spawn_egg",
+   "title": "Favo-de-névoa",
+   "link_recipe": false,
+   "text": "Um balão vivo coberto de geada. Rebanhos vagam sobre as camadas e se alimentam de Espumilho. Quando um Tartaranhão-de-vidro chega a até 20 blocos, o rebanho se agrupa."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domado$(), é um carregador flutuante com 9 espaços: a mão vazia o abre.$(br2)$(l)Como domar$(): Cultura Pelágica, 5 corações. Agache-se para chegar perto.$(br2)$(l)Deixa$(): Ovas-pérola pelágicas. Para quem caça, raramente uma Amostra de meteoro pelágico."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sob cuidados",
+   "text": "Alimentado, uma vez por dia deixa Geleia de névoa, depois de meio minuto no ar ou na chuva.$(br2)Veja $(l)Cuidando de companheiros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:glass_harrier_spawn_egg",
+   "title": "Tartaranhão-de-vidro",
+   "link_recipe": false,
+   "text": "Um caco de membrana viva que paira no ar. Caça Favos-de-névoa selvagens com dardos."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domado$(), é um atirador: o que seu dardo atinge brilha por 5 segundos.$(br2)$(l)Como domar$(): Cultura Etérica, 5 corações.$(br2)$(l)Deixa$(): Cultura aromática etérica. Para quem caça, raramente uma Amostra de meteoro etérico."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sob cuidados",
+   "text": "Alimentado, uma vez por dia deixa dois Vidros de muda, depois de um tempo voando ou de uma caçada.$(br2)Veja $(l)Cuidando de companheiros$()."
+  }
+ ]
+}

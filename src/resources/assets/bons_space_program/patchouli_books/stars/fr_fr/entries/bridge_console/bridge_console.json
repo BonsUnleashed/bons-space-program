@@ -1,0 +1,33 @@
+{
+ "name": "Console de passerelle",
+ "icon": "bons_space_program:bridge_console",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Placez une console de passerelle sur un vaisseau assemblé. Elle indique la prochaine traversée, les limites verticales de tout le groupe et combien de membres d'équipage proches ont de l'air ou une combinaison. Votre propre combinaison est vérifiée à part."
+  },
+  {
+   "type": "patchouli:text",
+   "anchor": "display_row",
+   "text": "Les consoles placées côte à côte et tournées dans le même sens partagent un seul affichage. Une seule montre la planète en dessous et votre vitesse. Avec deux s'ajoute un horizon artificiel : l'anneau vert indique où le vaisseau va réellement. Avec trois s'ajoute le trajet sur une carte du système. À partir de quatre s'ajoute l'état du vaisseau."
+  },
+  {
+   "type": "patchouli:text",
+   "anchor": "display_turn",
+   "text": "L'écran est tourné vers vous quand vous posez une console. Pour en tourner une plus tard, accroupissez-vous et utilisez-la à main vide sur le côté qui doit devenir l'avant. Le petit globe est orienté comme la planète au-dehors, et l'étincelle ambrée à côté est votre vaisseau."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Le point de retour suit le réglage d'atterrissage. Au départ, la console affiche le tronçon actuel à titre d'aperçu. Le lancement réel fixe le nouveau point de retour. Dans l'espace, elle indique la planète la plus proche et le tronçon mémorisé ou la zone du premier atterrissage."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Avec Create, posez un Lien d'affichage sur la console et dirigez-le vers un panneau de quatre lignes. Prévoyez la place pour les quatre relevés. La ligne Air décrit l'équipage en ce moment. Elle ne garantit pas que la cabine restera étanche après une traversée."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:bridge_console"
+  }
+ ]
+}

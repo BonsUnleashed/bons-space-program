@@ -1,0 +1,32 @@
+{
+ "name": "Jardinière extraterrestre",
+ "icon": "bons_space_program:alien_planter",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Elle fait pousser sous verre des plantes d'autres mondes, partout. Faites un clic droit dessus avec une plante, puis donnez-lui de l'eau : un seau ou un tuyau. Toutes les deux minutes, elle produit une bouture, une nouvelle plante de la même espèce, pour 250 mB d'eau."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "La poudre d'os, ou l'ammoniac amené par tuyau d'un collecteur de gaz, la rend trois fois plus rapide. Une main vide prend les boutures ; accroupissez-vous, les deux mains vides, pour retirer aussi la plante. Des entonnoirs apportent la poudre d'os et emportent les boutures ; un comparateur indique le remplissage.$(br2)Chaque bouture donne aussi 200 mB d'oxygène à un réservoir ou à une machine à côté."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/alien_planter",
+   "text": "Avec les pièces d'Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/alien_planter",
+   "text": "Avec les pièces de Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/alien_planter",
+   "text": "Avec les pièces de Create.",
+   "flag": "mod:create"
+  }
+ ]
+}

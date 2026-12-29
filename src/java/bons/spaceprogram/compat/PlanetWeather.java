@@ -237,6 +237,28 @@ public final class PlanetWeather {
         return level.m_46722_(1.0F);
     }
 
+    /**
+     * 2.12.0 (N5, the weather mast): this world's own storm clock. {ticks until the storm (0 while it blows), ticks the storm
+     * still lasts (0 before it)}; {-1, 0} = this world has no storms; null = vanilla's weather, not ours.
+     */
+    public static long[] outlook(ServerLevel level) {
+        if (!CompatConfig.planetWeather()) {
+            return null;
+        }
+        Profile p = profile(level.m_46472_());
+        if (p == null) {
+            return null;
+        }
+        if (p.kind() == Kind.CLEAR) {
+            return new long[] {-1L, 0L};
+        }
+        State s = state(level);
+        if (s.phase == State.STORM) {
+            return new long[] {0L, Math.max(1L, s.ticks)};
+        }
+        return new long[] {s.phase == State.BREWING ? Math.max(1L, s.ticks) : Math.max(0L, s.ticks) + BREW_TICKS, 0L};
+    }
+
     // ------------------------------------------------------------------ the per-world state, saved with the world
 
     static final class State extends SavedData {
@@ -265,7 +287,9 @@ public final class PlanetWeather {
             s.phase = Math.max(0, Math.min(STORM, tag.m_128451_("Phase")));
             s.ticks = tag.m_128451_("Ticks");
             s.level = Math.max(0F, Math.min(1F, tag.m_128457_("Level")));
-            s.started = true;
+            // 2.14.0 (bug sweep O2-3): a world without storms is saved as CLEAR with nothing left; given a storm row later it
+            // counted as "the clear time is over" and the storm was announced in the first tick
+            s.started = s.ticks > 1 || s.phase != CLEAR_PHASE;
             // older saves have none of these: the first tick draws the gaps
             s.showerNext = tag.m_128441_("ShowerNext") ? tag.m_128451_("ShowerNext") : -1;
             s.showerLeft = Math.max(0, tag.m_128451_("ShowerLeft"));
@@ -321,11 +345,9 @@ public final class PlanetWeather {
 
     /** HEAD of ServerLevel.advanceWeatherCycle: true = this world's weather is ours (vanilla's update is skipped). */
     public static boolean tick(ServerLevel level) {
-        if (!CompatConfig.planetWeather()) {
-            return false;
-        }
-        Profile p = profile(level.m_46472_());
+        Profile p = CompatConfig.planetWeather() ? profile(level.m_46472_()) : null;
         if (p == null) {
+            letGo(level);
             return false;
         }
         State s = state(level);
@@ -337,6 +359,7 @@ public final class PlanetWeather {
             if (s.phase != State.CLEAR_PHASE) {
                 s.set(State.CLEAR_PHASE, 1);
             }
+            s.started = false;   // 2.14.0 (O2-3): a storm row given to it later starts with a clear time of its own
         } else if (running) {
             advance(level, p, s);
         } else if (!s.started) {
@@ -377,9 +400,30 @@ public final class PlanetWeather {
                 DUST_SENT.put(dim, dust);
                 CompatNetwork.sendToLevel(level, new CompatNetwork.Dust(dim.m_135782_(), dust));
             }
+        } else {
+            noDust(level);
         }
         syncSky(level, p, s, running);
         return true;
+    }
+
+    /** 2.14.0 (bug sweep O2-2): this world's weather is not ours any more (planet_weather switched off, or its row taken away,
+     *  while the server runs): the players there hear it once. Before, a dust storm's red fog stayed until they left the world. */
+    private static void letGo(ServerLevel level) {
+        noDust(level);
+        if (SKY_SENT.remove(level) != null) {
+            SQUALL_SENT.remove(level);
+            CompatNetwork.sendToLevel(level, new CompatNetwork.Sky(level.m_46472_().m_135782_(), (byte) Kind.CLEAR.ordinal(), (byte) State.CLEAR_PHASE,
+                    FRONT_TICKS + 1, false, 0F, 0, 0, 0, Float.NaN));
+        }
+    }
+
+    /** The last dust sent to this world was not zero, and there is no dust storm here now: say so once. */
+    private static void noDust(ServerLevel level) {
+        Float sent = DUST_SENT.isEmpty() ? null : DUST_SENT.remove(level.m_46472_());
+        if (sent != null && sent > 0F) {
+            CompatNetwork.sendToLevel(level, new CompatNetwork.Dust(level.m_46472_().m_135782_(), 0F));
+        }
     }
 
     private static float approach(float value, float target, float step) {

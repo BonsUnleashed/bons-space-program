@@ -1,0 +1,19 @@
+{
+ "name": "Sternkartentisch",
+ "icon": "bons_space_program:star_map_table",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Der Sternkartentisch projiziert das Sternensystem, in dem du bist. Jeder Planet steht in seiner wahren Richtung, und der bernsteinfarbene Funke ist dein Schiff. Auf einem Planeten zeigt die Karte, wo du stehst. Die Karte bleibt zu den Sternen ausgerichtet, während sich das Schiff um sie dreht."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Benutze den Tisch, um zwischen dem ganzen System und der Umgebung des nächsten Planeten zu wechseln, die maßstabsgetreu dargestellt ist. Stelle Tische nebeneinander für eine größere Karte: Drei mal drei ergibt die größte."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:star_map_table"
+  }
+ ]
+}

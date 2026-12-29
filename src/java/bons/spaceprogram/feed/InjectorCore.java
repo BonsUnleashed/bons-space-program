@@ -88,7 +88,7 @@ public final class InjectorCore {
         if (fe <= 0) {
             return;
         }
-        int mb = Math.min(Math.min(fluid.getAmount(), FeedConfig.maxFluidPerTick()), (cap - buffer) / fe);
+        int mb = Math.min(Math.min(fluid.getAmount(), FeedConfig.maxFluidPerTick()), (Math.max(cap, fe) - buffer) / fe);   // 2.14.0: a small buffer_fe still takes one mB of a rich fuel
         if (mb > 0) {
             tank.drain(mb, IFluidHandler.FluidAction.EXECUTE);
             buffer += mb * fe;

@@ -1,0 +1,28 @@
+{
+ "name": "Grelha de propulsor",
+ "icon": "bons_space_program:vent_block",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Uma grade pela qual a chama do propulsor passa. Coloque grelhas no casco na frente dos bocais e os propulsores podem disparar de dentro da nave. A chama ainda queima e empurra o que alcançar além da grelha."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/vent_block",
+   "text": "Com peças do Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/vent_block",
+   "text": "Com peças do Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:vent_block",
+   "flag": "mod:create",
+   "text": "Com peças do Create."
+  }
+ ]
+}

@@ -60,8 +60,16 @@ public final class ThrusterGroup {
     volatile int publishedSize;
     /** What held the power below the request last tick. */
     volatile Limit limit = Limit.NONE;
+    /** 2.12.0 (N1): the engines burn (or are asked to) and their propellant is nearly gone: the alarm aboard. */
+    boolean low;
     /** Set by afford(): the resource that capped this tick's share. */
     private Limit capped = Limit.NONE;
+    // 2.10.0 (the helm): what a helm asks for, and until which game time it holds; redstone, a computer or a channel win
+    private double helmPower;
+    private long helmUntil = Long.MIN_VALUE;
+    private long helmWatch = Long.MIN_VALUE;
+    private double available = 1.0;
+    private boolean taken;
     private double energyDebt;
     private final double[] fluidDebt = new double[2];
     private double steamDebt;
@@ -140,6 +148,17 @@ public final class ThrusterGroup {
         for (ThrusterBlockEntity m : g.members) {
             m.adoptComputerSettings(start);
         }
+        // 2.10.0: one channel for the whole group, whichever member brings it (a block added to the group has none yet)
+        String on = "";
+        for (ThrusterBlockEntity m : g.members) {
+            on = on.isEmpty() ? m.channel : on;
+        }
+        for (ThrusterBlockEntity m : g.members) {
+            if (!m.channel.equals(on)) {
+                m.channel = on;
+                m.m_6596_();
+            }
+        }
         return g;
     }
 
@@ -169,6 +188,16 @@ public final class ThrusterGroup {
         LoadedServerShip ship = VSGameUtilsKt.getLoadedShipManagingPos(level, lead.m_58899_());
         double scale = shipScale(ship);
         int n = members.size();
+        // 2.10.0: an engine on a channel follows it; one that nothing else drives may be driven by the ship's helm
+        taken = lead.peripheralMode || requested > 0.0 || !lead.channel.isEmpty();
+        if (!lead.peripheralMode && !lead.channel.isEmpty()) {
+            requested = Math.max(requested, Math.max(0.0, bons.spaceprogram.ships.helm.ShipBus.read(ship, lead.channel, now)));
+        } else if (!taken && now <= helmUntil) {
+            requested = helmPower;
+        }
+        if (now <= helmWatch) {
+            available = affordable(level, scale, n);
+        }
         double p = requested;
         double strength;
         Limit why = requested <= 0.0 ? Limit.NO_SIGNAL : Limit.NONE;
@@ -195,6 +224,144 @@ public final class ThrusterGroup {
         maxEach = strength * scale;
         publishedSize = n;
         limit = why;
+        if (now % 10L == 0L) {
+            low = runningLow(why);
+        }
+    }
+
+    // ---- 2.10.0: the helm ---------------------------------------------------------------------------------------------
+
+    /** The ship's helm asks for {@code power} (0..1) until game time {@code until}; it must keep asking. */
+    public void helm(double power, long until) {
+        helmPower = Math.max(0.0, Math.min(1.0, power));
+        helmUntil = until;
+    }
+
+    /** A helm looks at this group: {@link #available} is kept up to date until {@code until}. */
+    public void helmWatch(long until) {
+        helmWatch = until;
+    }
+
+    public boolean helmDriven(long now) {
+        return !taken && now <= helmUntil;
+    }
+
+    /** Redstone, a computer or a channel drives this group: the helm leaves it alone. */
+    public boolean taken() {
+        return taken;
+    }
+
+    public boolean alive() {
+        return valid && !members.isEmpty();
+    }
+
+    /** Share of full power the stock pays for (0..1), as of the last tick. */
+    public double available() {
+        return available;
+    }
+
+    /** Newtons of the whole group at full power on its ship. */
+    public double fullNewtons() {
+        return maxEach * members.size();
+    }
+
+    public Direction pushes() {
+        return facing;
+    }
+
+    public ThrusterKind kind() {
+        return kind;
+    }
+
+    public boolean pushesAtCentreOfMass() {
+        return global;
+    }
+
+    public Limit held() {
+        return limit;
+    }
+
+    public double currentPower() {
+        return power;
+    }
+
+    /** Where the group pushes (shipyard coordinates): the middle of its members. */
+    public org.joml.Vector3d centre(org.joml.Vector3d out) {
+        out.set(0.0, 0.0, 0.0);
+        for (ThrusterBlockEntity m : members) {
+            out.add(ThrusterShape.centre(m.m_58899_(), m.m_58900_()));
+        }
+        return out.div(Math.max(1, members.size()));
+    }
+
+    /** How full the group's own fuel stores are (0..1); -1 for engines that keep none. */
+    public double stock() {
+        int n = members.size();
+        if (n == 0) {
+            return -1.0;
+        }
+        if (kind.nuclear() && kind.steamBuffer() > 0) {
+            return Math.min(1.0, totalSteam() / (double) steamCapacity());
+        }
+        if (kind == ThrusterKind.POWERFUL && ShipsConfig.get(ShipsConfig.POWERFUL_THRUSTER_FUEL) > 0) {
+            double room = (double) ThrusterKind.TANK_PER_BLOCK * n;
+            return Math.min(1.0, Math.min(view(0).getAmount(), view(1).getAmount()) / room);
+        }
+        return -1.0;
+    }
+
+    /** The share of full power this tick's stock pays for; as {@link #afford} without paying. */
+    private double affordable(ServerLevel level, double scale, int n) {
+        if (kind == ThrusterKind.CREATIVE) {
+            return 1.0;
+        }
+        double full = scale * n;
+        if (full <= 0.0 || kind.big() && members.get(0).incomplete) {
+            return 0.0;
+        }
+        double share = 1.0;
+        if (kind.energyRate() > 0) {
+            share = Math.min(share, totalEnergy() / (kind.energyRate() * full));
+        }
+        if (kind.nuclear() && kind.steamRate() > 0) {
+            share = Math.min(share, totalSteam() / (kind.steamRate() * full));
+        }
+        if (kind == ThrusterKind.AIR) {
+            double thin = 1.0 - AirDensity.of(level);
+            int w = ShipsConfig.get(ShipsConfig.AIR_THRUSTER_WATER);
+            if (thin > 0.0 && w > 0) {
+                share = Math.min(share, total(0, Fluids.f_76193_) / (w * thin * full));
+            }
+        } else if (kind == ThrusterKind.POWERFUL) {
+            int f = ShipsConfig.get(ShipsConfig.POWERFUL_THRUSTER_FUEL);
+            if (f > 0) {
+                Fluid h = dominantFluid(0);
+                Fluid o = dominantFluid(1);
+                share = h == null || o == null ? 0.0 : Math.min(share, Math.min(total(1, o) / (f * full * ThrusterKind.volume(o)),
+                        total(0, h) / (2.0 * f * full * ThrusterKind.volume(h))));
+            }
+        }
+        return Math.max(0.0, Math.min(1.0, share));
+    }
+
+    /**
+     * 2.12.0 (N1): asked to burn, and the scarcer of the two propellants is down to a quarter of the tanks (said until it is
+     * back over a third), or a nuclear engine's steam does not keep up.
+     */
+    private boolean runningLow(Limit why) {
+        if (requested <= 0.0) {
+            return false;
+        }
+        if (kind.nuclear()) {
+            return why == Limit.NO_STEAM;
+        }
+        if (kind != ThrusterKind.POWERFUL || ShipsConfig.get(ShipsConfig.POWERFUL_THRUSTER_FUEL) <= 0) {
+            return false;
+        }
+        Fluid h = dominantFluid(0);
+        Fluid o = dominantFluid(1);
+        long left = h == null || o == null ? 0L : Math.min(total(0, h), total(1, o));
+        return left * (low ? 3L : 4L) < (long) ThrusterKind.TANK_PER_BLOCK * members.size();
     }
 
     /** What the group can pay for this tick, and pay it; {@link #capped} names the resource that limited it. */
@@ -250,8 +417,8 @@ public final class ThrusterGroup {
                         share = 0.0;
                         why = Limit.NO_FUEL;
                     } else {
-                        needFuel = f * p * scale * n;
-                        needHydrogen = 2.0 * needFuel;
+                        needFuel = f * p * scale * n * ThrusterKind.volume(o);   // 2.12.0 (N4): fluorine, half
+                        needHydrogen = 2.0 * f * p * scale * n * ThrusterKind.volume(h);   // methane, half
                         double s = Math.min(total(1, o) / needFuel, total(0, h) / needHydrogen);
                         if (s < share) {
                             share = s;

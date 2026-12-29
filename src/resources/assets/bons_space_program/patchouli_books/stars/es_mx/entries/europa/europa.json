@@ -1,0 +1,31 @@
+{
+ "name": "El océano de Europa",
+ "icon": "bons_space_program:glimmerfin_bucket",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Bajo el hielo estriado de Europa hay un océano, con quillas en lo alto y bolsas de aire abovedadas. Las brillaletas nadan en bancos: cocínalas o atrapa una con un cubo de agua. Sueltan escamas brillantes; tres escamas, una pepita de hierro y un panel de cristal hacen un farol centelleante."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Los errantes de escarcha son medusas a la deriva con zarcillos urticantes. La gelatina de escarcha da una bola de slime, o combustible criogénico en el criocongelador de Ad Astra.$(br2)Las alamareas planean en aguas abiertas. Su membrana repara élitros como la membrana de fantasma."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Los reptafumarolas viven en el fondo marino y en las fumarolas. Sueltan quitina de fumarola (nueve forman un bloque), costra de azufre (dos con carbón hacen pólvora) y, raras veces, la plantilla del adorno de armadura de quitina de fumarola."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "El acechador hueco es un raro emboscador de las aguas profundas. Sus colmillos sirven para la daga de colmillo de acechador, y su órgano luminoso con ocho cristales da cuatro lámparas luminosas."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:glimmer_lantern"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Crestas pareadas flanquean canales abiertos; en el terreno caótico hay balsas de hielo inclinadas. Raras cortinas de rocío helado se alzan sobre los canales. En el fondo marino, las fumarolas siguen crestas elevadas: cerca del 23 %% de un reconocimiento de 16 km alrededor del origen. Sus penachos no levantan nada."
+  }
+ ]
+}

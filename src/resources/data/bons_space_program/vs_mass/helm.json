@@ -1,0 +1,34 @@
+[
+  {
+    "block": "bons_space_program:helm",
+    "mass": 200
+  },
+  {
+    "block": "bons_space_program:landing_beacon",
+    "mass": 100
+  },
+  {
+    "block": "bons_space_program:docking_port",
+    "mass": 500
+  },
+  {
+    "block": "bons_space_program:flight_stick",
+    "mass": 50
+  },
+  {
+    "block": "bons_space_program:throttle_lever",
+    "mass": 50
+  },
+  {
+    "block": "bons_space_program:cockpit_switch",
+    "mass": 50
+  },
+  {
+    "block": "bons_space_program:cockpit_gauge",
+    "mass": 50
+  },
+  {
+    "block": "bons_space_program:channel_adapter",
+    "mass": 100
+  }
+]

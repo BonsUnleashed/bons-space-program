@@ -41,6 +41,9 @@ public final class DustDevils {
     private static final int CELL = 192;
     private static final int SLOT = 1800;
     private static final double SEEN = 220.0;
+    /** 2.14.0: a devil wanders up to 720 blocks from its start: so many cells each way hold every one that can be in sight. */
+    private static final int REACH = 5;
+    private static final float FADE = 0.01F;
     private static final Set<ResourceLocation> SURFACE = Set.of(new ResourceLocation("cosmos", "martianlands"),
             new ResourceLocation("ad_astra", "martian_wastelands"), new ResourceLocation("ad_astra", "martian_canyon_creek"),
             new ResourceLocation("bons_space_program", "martian_lowlands"));
@@ -64,6 +67,8 @@ public final class DustDevils {
         double z;
         double y = Double.NaN;
         float alpha;
+        /** 2.14.0: how far it has come into view here, 0 to 1: it fades in when it comes into range and out when its time is over. */
+        float shown;
         boolean logged;
 
         Devil(long key, double x0, double z0, double dirX, double dirZ, double speed, long born, int life, float height, float radius, float phase) {
@@ -85,7 +90,7 @@ public final class DustDevils {
             double swing = Math.sin(age * 0.013 + phase) * 6.0;
             x = x0 + dirX * speed * age - dirZ * swing;
             z = z0 + dirZ * speed * age + dirX * swing;
-            alpha = (float) Math.max(0.0, Math.min(1.0, Math.min(age / 100.0, (life - age) / 100.0)));
+            alpha = (float) Math.max(0.0, Math.min(shown, Math.min(age / 100.0, (life - age) / 100.0)));
         }
     }
 
@@ -108,6 +113,7 @@ public final class DustDevils {
         }
         DEVILS.clear();
         CALLED.clear();
+        scanned = -1000L;
         if (roar != null) {
             roar.end();
         }
@@ -130,6 +136,7 @@ public final class DustDevils {
         long key = -1L - (ev.seed() & 0x7FFFFFFFL);   // negative: never a cell's key
         Devil d = new Devil(key, ev.x(), ev.z(), Math.cos(heading), Math.sin(heading), 0.04 + r.m_188500_() * 0.02, level.m_46467_(),
                 Math.max(200, ev.length()), 24F + r.m_188501_() * 6F, 2.0F + r.m_188501_() * 1.0F, r.m_188501_() * 6.28F);
+        d.shown = 1F;
         CALLED.put(key, d);
         DEVILS.put(key, d);
         called++;
@@ -146,7 +153,7 @@ public final class DustDevils {
 
     /** The devil of a cell and slot, or null (the chance said no). */
     private static Devil devil(int cx, int cz, long slot, float chance) {
-        long key = mix(((long) cx * 73856093L) ^ ((long) cz * 19349663L) ^ (slot * 83492791L) ^ SALT);
+        long key = mix(((long) cx * 73856093L) ^ ((long) cz * 19349663L) ^ (slot * 83492791L) ^ SALT) & Long.MAX_VALUE;   // 2.14.0: a negative key is a called one's
         RandomSource r = RandomSource.m_216335_(key);
         if (r.m_188501_() >= chance) {
             return null;
@@ -160,6 +167,17 @@ public final class DustDevils {
         float height = 15F + r.m_188501_() * 15F;
         float radius = 1.4F + r.m_188501_() * 1.6F;
         return new Devil(key, x0, z0, Math.cos(heading), Math.sin(heading), speed, born, life, height, radius, r.m_188501_() * 6.28F);
+    }
+
+    private static float chanceNow;
+    private static long scanned = -1000L;
+
+    /** Is it within {@code range} blocks of the camera now? */
+    private static boolean near(Devil d, long now, Vec3 cam, double range) {
+        d.at(now);
+        double dx = d.x - cam.f_82479_;
+        double dz = d.z - cam.f_82481_;
+        return dx * dx + dz * dz < range * range;
     }
 
     /** The chance of a devil per cell and slot now (the same on every client of the world). */
@@ -181,22 +199,31 @@ public final class DustDevils {
         long now = level.m_46467_();
         Vec3 cam = mc.f_91063_.m_109153_().m_90583_();
         // which devils exist around the camera now (every 20 ticks: a slot is 90 s long)
-        if (now % 20L == 0L || DEVILS.isEmpty()) {
-            float chance = chance(level);
+        if (Math.abs(now - scanned) >= 20L) {
+            scanned = now;
+            chanceNow = chance(level);
+            float chance = chanceNow;
             Map<Long, Devil> keep = new HashMap<>();
             int ccx = Mth.m_14107_(cam.f_82479_ / CELL);
             int ccz = Mth.m_14107_(cam.f_82481_ / CELL);
             long slot = Math.floorDiv(now, (long) SLOT);
+            // 2.14.0 (bug sweep V11): one that is seen stays until its time is over, wherever you or it go and whatever the chance
+            // is now (at dusk and in a storm it fades). Before, only those that had started in the cells next to yours were kept:
+            // following one, or stepping over a cell's edge, wiped it out in full view, and two players saw different ones.
+            for (Devil d : DEVILS.values()) {
+                if (d.key >= 0L && now <= d.born + d.life && (chance > 0F || d.shown > 0F) && near(d, now, cam, SEEN + 80.0)) {
+                    keep.put(d.key, d);
+                }
+            }
             if (chance > 0F) {
-                for (int i = -1; i <= 1; i++) {
-                    for (int j = -1; j <= 1; j++) {
-                        for (long s = slot - 1; s <= slot; s++) {
+                for (int i = -REACH; i <= REACH; i++) {
+                    for (int j = -REACH; j <= REACH; j++) {
+                        for (long s = slot - 2; s <= slot; s++) {   // up to 90 s of waiting and 120 s of life
                             Devil d = devil(ccx + i, ccz + j, s, chance);
-                            if (d == null || now < d.born || now > d.born + d.life) {
+                            if (d == null || now < d.born || now > d.born + d.life || keep.containsKey(d.key) || !near(d, now, cam, SEEN + 40.0)) {
                                 continue;
                             }
-                            Devil old = DEVILS.get(d.key);
-                            keep.put(d.key, old != null ? old : d);
+                            keep.put(d.key, d);
                         }
                     }
                 }
@@ -229,6 +256,7 @@ public final class DustDevils {
         List<Devil> gone = new ArrayList<>();
         int followed = 0;
         for (Devil d : DEVILS.values()) {
+            d.shown = d.key < 0L || chanceNow > 0F ? Math.min(1F, d.shown + FADE) : Math.max(0F, d.shown - FADE);
             d.at(now);
             double dx = d.x - cam.f_82479_;
             double dz = d.z - cam.f_82481_;

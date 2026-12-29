@@ -22,6 +22,7 @@ public final class BonsSpaceShips {
 
     public static void init(IEventBus mod) {
         ModContent.register(mod);
+        bons.spaceprogram.ships.helm.HelmContent.register(mod);   // 2.10.0: the helm, the navigator, cockpit blocks
         mod.addListener(BonsSpaceShips::commonSetup);
         MinecraftForge.EVENT_BUS.register(ServerEvents.class);
         MinecraftForge.EVENT_BUS.register(CommonEvents.class);

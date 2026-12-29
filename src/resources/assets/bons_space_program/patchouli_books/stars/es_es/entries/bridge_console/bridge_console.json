@@ -1,0 +1,33 @@
+{
+ "name": "Consola de puente",
+ "icon": "bons_space_program:bridge_console",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Coloca una consola de puente en una nave ensamblada. Úsala para ver el próximo cruce, los límites verticales de todo el grupo y cuántos tripulantes cercanos tienen aire o protección de traje. Tu propio traje se comprueba aparte."
+  },
+  {
+   "type": "patchouli:text",
+   "anchor": "display_row",
+   "text": "Las consolas puestas una al lado de otra y orientadas igual comparten una pantalla. Una muestra el planeta de abajo y tu velocidad. Dos añaden un horizonte artificial: el anillo verde marca hacia dónde va realmente la nave. Tres añaden la ruta en un mapa del sistema. Cuatro o más añaden el estado de la nave."
+  },
+  {
+   "type": "patchouli:text",
+   "anchor": "display_turn",
+   "text": "La pantalla queda mirando hacia ti al colocar una consola. Para girarla después, agáchate y úsala con la mano vacía en el lado que deba ser el frente. El globo pequeño está orientado como el planeta de fuera, y la chispa ámbar a su lado es tu nave."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "El punto de regreso depende del ajuste de aterrizaje. Al salir, la consola muestra el chunk actual como vista previa. El despegue real fija el nuevo punto de regreso. En el espacio indica el planeta más cercano y el chunk recordado o el radio del primer aterrizaje."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Con Create, pon un Enlace de pantalla en la consola y apúntalo a un panel de cuatro líneas. Deja sitio para las cuatro lecturas. El aire describe a la tripulación actual. No garantiza que la cabina siga sellada tras un cruce."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:bridge_console"
+  }
+ ]
+}

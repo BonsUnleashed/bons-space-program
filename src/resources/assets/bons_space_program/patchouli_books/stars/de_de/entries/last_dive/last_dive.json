@@ -1,0 +1,15 @@
+{
+ "name": "Der letzte Tauchgang auf Europa",
+ "icon": "minecraft:nautilus_shell",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Einen Atemzug später$()$(br2)Unter dem Eis sendet eine verlorene Sonde noch immer dieselben paar Sekunden Ton. Was hat ihr geantwortet? Schwimm in das Sondenwrack, besuche eine Station oder einen Bohrschacht und tauche zu einem Schlotlabor hinab. Die Orte können in beliebiger Reihenfolge besucht werden."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Lies die geborgenen Fragmente mit $(l)/spaceprogram survey$(). Nachdem du ein Labor erreicht hast, schwebe fünf Sekunden lang innerhalb von drei Blöcken um einen Raucherschlot. Bleib mit den Füßen im Wasser. Bringe die Aufnahme zu einem Plattenspieler zurück, um zu hören, wie das Eis antwortet."
+  }
+ ]
+}

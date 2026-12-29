@@ -1,0 +1,28 @@
+{
+ "name": "扳手",
+ "icon": "bons_space_program:wrench",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "用于更改推进器模式。全局模式下，推进器对整艘飞船施力。位置模式下，它在自身所在位置施力。位置模式在推进器布置不平衡时可能造成意外旋转，全局模式可解决此问题。推进器默认为位置模式（可在配置中更改）。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/wrench",
+   "text": "使用 Ad Astra 零件时。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/wrench",
+   "text": "使用 Mekanism 零件时。",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:wrench",
+   "flag": "mod:create",
+   "text": "使用 Create 零件时。"
+  }
+ ]
+}

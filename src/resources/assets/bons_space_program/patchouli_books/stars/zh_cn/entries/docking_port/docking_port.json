@@ -1,0 +1,32 @@
+{
+ "name": "对接口",
+ "icon": "bons_space_program:docking_port",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "连接两艘飞船。在两个船体上各装一个对接口，圆环朝外。当两个圆环正面相对、缓慢靠近到几乎相触时，对接口会锁定并把两船拉到一起。指示灯由琥珀色变为绿色。对接口也可以放在地面上。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "右击已锁定的对接口即可解锁，给它红石信号也可以。两艘飞船会立刻同时脱开，所以要缓缓飞离。$(br2)锁定的飞船一同航行。领航仪的“对接”指令会替你让飞船对准空闲的对接口。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/docking_port",
+   "text": "使用 Ad Astra 零件。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/docking_port",
+   "text": "使用 Mekanism 零件。",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:docking_port",
+   "flag": "mod:create",
+   "text": "使用 Create 零件。"
+  }
+ ]
+}

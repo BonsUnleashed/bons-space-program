@@ -1,0 +1,126 @@
+{
+ "name": "Europa",
+ "icon": "bons_space_program:glimmerfin_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 13,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Neun Tiere sind auf Europa heimisch: acht im Ozean unter dem Eis, eines auf dem Eis selbst."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:glimmerfin_spawn_egg",
+   "title": "Glimmerflosse",
+   "link_recipe": false,
+   "text": "Kleine Fische in Schwärmen direkt unter der Eisdecke. Sieht einer einen Hohllauerer, warnt er den Schwarm, und dieser zerstreut sich."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Brate sie oder fange eine mit einem Wassereimer.$(br2)Sie lassen Glimmerschuppen fallen: Drei Schuppen, ein Eisenklumpen und eine Glasscheibe ergeben eine Glimmerlaterne."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:rime_drifter_spawn_egg",
+   "title": "Reiftreiber",
+   "link_recipe": false,
+   "text": "Eine treibende Qualle des offenen Wassers. Ihre Tentakel stechen: Verlangsamung, Frost und etwas Kälteschaden."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Reifgelee ergibt einen Schleimball oder im Kryogefrierer von Ad Astra Kryotreibstoff."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:tidewing_spawn_egg",
+   "title": "Gezeitenschwinge",
+   "link_recipe": false,
+   "text": "Ein gleitender Rochen des offenen Wassers. Er zieht weite Kreise und singt."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Seine Membran repariert Elytren wie Phantomhaut."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:ventcrawler_spawn_egg",
+   "title": "Schlotkriecher",
+   "link_recipe": false,
+   "text": "Eine Krabbe des Meeresbodens und der Schlote. Nach einem Schreck läuft sie zu ihrem Futterplatz zurück. Schlägst du eine, greifen die Nachbarn ein."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Sie lässt Schlotchitin fallen (neun ergeben einen Block), Schwefelkruste (zwei mit Kohle ergeben Schwarzpulver) und selten die Rüstungsbesatz-Vorlage aus Schlotchitin."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:hollow_lurker_spawn_egg",
+   "title": "Hohllauerer",
+   "link_recipe": false,
+   "text": "Europas seltener Hinterhaltjäger des tiefen Wassers. Er pirscht sich an Taucher an, spannt sich mit einem Brüllen und schnellt dann vor."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Aus seinen Zähnen wird der Lauererzahn-Dolch, und sein Leuchtorgan mit acht Glas ergibt vier Leuchtlampen."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:bellback_spawn_egg",
+   "title": "Glockenrücken-Leviathan",
+   "link_recipe": false,
+   "text": "Ein schwimmendes Reittier mit bogig gesäumten, leuchtenden Flossen. Herden leben im offenen Ozean unter dem Eis."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Zähmen$(): Füttere ihn mit Seetang. Jeder Seetang heilt ihn, und ein wilder nimmt dich 1 von 3 Mal an.$(br2)Sattle ihn zum Reiten; sein Reiter kann unter Wasser atmen. Prismarinkristalle züchten ihn."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:brine_button_spawn_egg",
+   "title": "Soleknöpfchen",
+   "link_recipe": false,
+   "text": "Ein taschengroßer Schwimmer des Ozeans und der Schlote, in Schwärmen."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Gezähmt$() ist es ein Tauchbegleiter: Eine leere Hand gibt dir für eine Minute Wasseratmung.$(br2)$(l)Zähmen$(): Pelagische Kultur, 3 Herzen. Schleichend nähern.$(br2)$(l)Hinterlässt$(): Pelagischen Perlenrogen. Einem Jäger selten eine Pelagische Meteorprobe."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gehalten",
+   "text": "Gefüttert hinterlässt es einmal am Tag Pelagischen Perlenrogen, nach einem Bad oder nachdem es dir beim Atmen geholfen hat.$(br2)Siehe $(l)Begleiter halten$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:marrow_lantern_spawn_egg",
+   "title": "Marklaterne",
+   "link_recipe": false,
+   "text": "Ein schwebender, leuchtender Heiler des Ozeans. Er heilt einen verletzten Glockenrücken innerhalb von 8 Blöcken."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Gezähmt$() ist er ein Heiler: Wenn du verletzt bist, gibt dir eine leere Hand Regeneration.$(br2)$(l)Zähmen$(): Pelagische Kultur, 8 Herzen. Schleichend nähern.$(br2)$(l)Hinterlässt$(): Pelagischen Perlenrogen. Einem Jäger selten eine Pelagische Meteorprobe."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gehalten",
+   "text": "Gefüttert hinterlässt er einmal am Tag Pelagischen Perlenrogen, nachdem er geheilt hat oder im Wasser getrieben ist.$(br2)Siehe $(l)Begleiter halten$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:silt_pilgrim_spawn_egg",
+   "title": "Schlickpilger",
+   "link_recipe": false,
+   "text": "Ein geduldiges Lasttier für eine Welt aus Eis und Wasser. Kleine Gruppen ziehen über das Eis, und es kann schwimmen. Es ist das einzige Tier auf Europas Oberfläche und ein seltener Anblick."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Gezähmt$() ist es ein Lastentier mit 18 Plätzen: Eine leere Hand öffnet es.$(br2)$(l)Zähmen$(): Pelagische Kultur, 5 Herzen. Schleichend nähern.$(br2)$(l)Hinterlässt$(): Marmoriertes Kulturfilet. Einem Jäger selten eine Pelagische Meteorprobe."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gehalten",
+   "text": "Gefüttert hinterlässt es einmal am Tag Solesalz, nach Zeit im Wasser oder auf Eis.$(br2)Siehe $(l)Begleiter halten$()."
+  }
+ ]
+}

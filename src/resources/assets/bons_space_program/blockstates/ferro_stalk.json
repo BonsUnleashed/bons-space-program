@@ -1,7 +1,13 @@
 {
   "variants": {
-    "": {
-      "model": "bons_space_program:block/living/ferro_stalk"
-    }
+    "": [
+      {
+        "model": "bons_space_program:block/living/ferro_stalk"
+      },
+      {
+        "model": "bons_space_program:block/living/ferro_stalk",
+        "y": 180
+      }
+    ]
   }
 }

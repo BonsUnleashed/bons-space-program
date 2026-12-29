@@ -40,6 +40,7 @@ public final class SpaceProgramConfig {
         bons.spaceprogram.feed.FeedConfig.define(common);
         common.pop();
         bons.spaceprogram.logistics.SpaceConfig.define(common);   // [stations], [cargo], [scoop], [advancements]
+        bons.spaceprogram.outpost.OutpostConfig.define(common);   // 2.12.0: [greenhouse], [gases]
         common.comment("Europa's ocean life.").push("europa");
         bons.spaceprogram.europa.EuropaConfig.define(common);
         common.pop();
@@ -59,6 +60,10 @@ public final class SpaceProgramConfig {
         // 2.6.8 (space sweep 5 T2; first built for 2.6.5, which was parked)
         client.comment("Shader packs (Oculus): the worlds' shaders built at the title screen.").push("shaders");
         bons.spaceprogram.compat.ShaderWarmupConfig.define(client);
+        client.pop();
+        // 2.12.0 (N1 and "we need some background music / ambiance in space")
+        client.comment("What space sounds like: engines, machines, music, ambience.").push("sounds");
+        bons.spaceprogram.sound.SoundConfig.define(client);
         client.pop();
         CLIENT = client.build();
 

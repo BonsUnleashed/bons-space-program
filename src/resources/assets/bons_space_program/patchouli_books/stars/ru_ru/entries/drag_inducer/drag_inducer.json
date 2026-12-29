@@ -1,0 +1,28 @@
+{
+ "name": "Индуктор сопротивления",
+ "icon": "bons_space_program:drag_inducer_block",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Получая сигнал редстоуна, создаёт искусственное сопротивление, действующее на ваш корабль. Полезен, чтобы полностью остановиться в космосе."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/drag_inducer",
+   "text": "С деталями Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/drag_inducer",
+   "text": "С деталями Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:drag_inducer",
+   "flag": "mod:create",
+   "text": "С деталями Create."
+  }
+ ]
+}

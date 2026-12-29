@@ -1,0 +1,28 @@
+{
+ "name": "Schraubenschlüssel",
+ "icon": "bons_space_program:wrench",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Damit kannst du den Modus von Triebwerken ändern. Im Modus GLOBAL wirkt der Schub auf das ganze Schiff. Im Modus POSITION wirkt er an ihrer Position. Der Modus POSITION kann bei unausgewogen platzierten Triebwerken ungewollte Drehung verursachen, wogegen der Modus GLOBAL hilft. Triebwerke sind standardmäßig im Modus POSITION (in der Konfiguration änderbar)."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/wrench",
+   "text": "Mit Ad-Astra-Teilen."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/wrench",
+   "text": "Mit Mekanism-Teilen.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:wrench",
+   "flag": "mod:create",
+   "text": "Mit Create-Teilen."
+  }
+ ]
+}

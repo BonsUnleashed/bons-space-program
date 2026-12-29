@@ -1,0 +1,16 @@
+{
+ "name": "Glacio",
+ "icon": "minecraft:packed_ice",
+ "category": "bons_space_program:items",
+ "sortnum": 30,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Os Picos de Gelo de Glacio cobrem cerca de 8%% de um levantamento de 16 km ao redor da origem. Cordilheiras alpinas erguem-se de 150 a 230 blocos acima dos campos de neve, com paredões de rocha nua e gelo nos passos. Cachoeiras congeladas pendem de penhascos em degraus."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Fendas abertas cortam as geleiras. Os mares congelados têm tampas de gelo sobre água escura, com cascalho e argila embaixo. Pequenas nascentes quentes brilham nos campos de neve. As cavernas próximas têm trechos de gelo nas paredes e no chão."
+  }
+ ]
+}

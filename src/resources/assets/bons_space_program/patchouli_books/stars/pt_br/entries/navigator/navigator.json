@@ -1,0 +1,28 @@
+{
+ "name": "Navegador",
+ "icon": "bons_space_program:landing_beacon",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "O piloto automático do Timão. Sente-se no timão, aperte N e escolha uma ordem. A nave a cumpre voando sozinha, e enquanto isso você pode andar a bordo. Onde não há gravidade, o convés segura você como botas magnéticas fariam. Aperte qualquer tecla de voo no timão e a nave volta a ser sua na hora."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(li)Lançamento: sobe em linha reta até sair da atmosfera$(li)Ir a um planeta: decola se preciso, cruza o espaço, desce e pousa$(li)Pousar aqui: desce até o terreno plano abaixo$(li)Pousar num sinalizador: voa até ele e pousa$(li)Manter posição: fica no mesmo ponto$(li)Acoplar: alinha com uma porta de acoplagem livre"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Antes de partir, o navegador verifica se os motores conseguem carregar a nave, aqui e no destino. Se não conseguirem, ele avisa e fica.$(br2)Ele também precisa de combustível para a viagem inteira, então olhe o mostrador antes."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sinalizador de pouso",
+   "text": "Marca uma plataforma de pouso. Coloque-o no meio de um lugar plano e aberto, maior que a sua nave. Ele aparece pelo nome na lista do navegador.$(br2)Dê um nome a ele com uma etiqueta, ou renomeie-o numa bigorna antes de colocá-lo."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:landing_beacon"
+  }
+ ]
+}

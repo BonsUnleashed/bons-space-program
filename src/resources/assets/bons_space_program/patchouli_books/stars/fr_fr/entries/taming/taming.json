@@ -1,0 +1,33 @@
+{
+ "name": "Apprivoisement",
+ "icon": "bons_space_program:cinder_culture",
+ "category": "bons_space_program:wildlife",
+ "priority": true,
+ "sortnum": 1,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Un animal sauvage s'apprivoise avec la culture de sa famille : $(l)cendrée$(), $(l)pélagique$() ou $(l)éthérée$(), indiquée sur sa page.$(br2)Chaque culture utilisée sur lui remplit un cœur au-dessus de sa tête. Il est à vous au troisième cœur (petit), au cinquième (moyen) ou au huitième (grand), parfois plus tôt."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "L'approche",
+   "text": "La plupart des animaux sauvages fuient un joueur qui approche à 5 ou 7 blocs. $(l)Accroupissez-vous$() et ils vous laissent venir.$(br2)Les espèces combattantes ne fuient pas. Elles ripostent aussi, et la cloche jovienne frappe la première."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Les cultures",
+   "text": "Une culture se fait à partir d'un échantillon de météore. Les échantillons viennent des nodules de météore, sur Terre et dans les champs de météores, et parfois d'un animal sauvage que vous avez tué.$(br2)Le décomposeur de Biomancy produit la culture. Sans Biomancy, fabriquez-la avec l'échantillon, de la poudre d'os et un seau d'eau, ou utilisez un bassin Create ou la chambre de réaction de Mekanism."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Un animal apprivoisé",
+   "text": "Il vous suit. Accroupissez-vous et utilisez une main vide pour lui dire de suivre, rester ou garder le lieu.$(br2)Sa culture le soigne et remplit sa réserve de 12, que dépensent les combattants à distance et les animaux de soutien.$(br2)Ces montures n'ont pas besoin de selle. Les porteurs s'ouvrent comme un coffre."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Trois montures plus anciennes",
+   "text": "$(l)Arpenteur dos-d'épines$() : apprivoisé comme un cheval, en le montant ; il lui faut une selle.$(br2)$(l)Léviathan dos-de-cloche$() : nourri de varech, il accepte 1 fois sur 3.$(br2)$(l)Séraphin ailevoile$() : lâchez des pattes de lapin près de lui ; après quatre à huit, il vous accepte."
+  }
+ ]
+}

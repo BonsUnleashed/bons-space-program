@@ -1,0 +1,16 @@
+{
+ "name": "Neptun",
+ "icon": "minecraft:blue_wool",
+ "category": "bons_space_program:items",
+ "sortnum": 28,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Neptun hat drei marmorierte Gasdecks: unten Dunst, in der Mitte Methan und oben Ammoniak. Dunklere Gürtel queren das Wolkenland. Sein Großer Dunkler Fleck ist eine ortsfeste Öffnung durch die Decks, umringt von dichteren Wolken."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Den Großen Dunklen Fleck findest du bei x 2200, z 1400. Die Öffnung misst etwa 580 mal 400 Blöcke und reicht bis zu einem Ammoniakboden. Drei blasse Begleitschlieren krümmen sich über seinem Südrand, nahe y 284, 304 und 324. Fast schwarzer Nebel markiert die Stelle."
+  }
+ ]
+}

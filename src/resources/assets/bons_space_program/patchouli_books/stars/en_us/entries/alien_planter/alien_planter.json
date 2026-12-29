@@ -1,0 +1,32 @@
+{
+  "name": "Alien Planter",
+  "icon": "bons_space_program:alien_planter",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "It grows plants from other worlds under glass, on any world. Right-click it with a plant, then give it water: a bucket or a pipe. Every two minutes it grows one cutting, a new plant of the same kind, for 250 mB of water."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Bone meal or piped ammonia from a gas scoop makes it three times as fast. An empty hand takes the cuttings; sneak with both hands empty to take the plant out too. Hoppers bring bone meal and carry cuttings away; a comparator shows how full it is.$(br2)Every cutting also gives 200 mB of oxygen to a tank or machine beside it."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/alien_planter",
+      "text": "With Ad Astra parts."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/alien_planter",
+      "text": "With Mekanism parts.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/alien_planter",
+      "text": "With Create parts.",
+      "flag": "mod:create"
+    }
+  ]
+}

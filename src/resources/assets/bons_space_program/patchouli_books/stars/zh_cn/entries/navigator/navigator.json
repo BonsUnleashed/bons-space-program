@@ -1,0 +1,28 @@
+{
+ "name": "领航仪",
+ "icon": "bons_space_program:landing_beacon",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "操舵席的自动驾驶。坐在操舵席上按 N，然后选择一项指令。飞船会自行执行，其间你可以在船上走动。在没有重力的地方，甲板会像磁力靴一样吸住你。在操舵席按任意飞行键，飞船立刻交还给你。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(li)升空：笔直向上飞出大气层$(li)前往行星：必要时先升空，穿越太空，下降并着陆$(li)在此着陆：降到下方的平地上$(li)在信标处着陆：飞过去并降落$(li)保持：停在原地$(li)对接：对准空闲的对接口"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "出发前，领航仪会检查引擎在起点和终点能否托起飞船。如果不能，它会告诉你，并停留原地。$(br2)它还需要足够全程的燃料，所以要先看看仪表。"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "着陆信标",
+   "text": "标记一处着陆场。把它放在比飞船更大的开阔平地中央。它会以名称出现在领航仪的列表中。$(br2)用命名牌给它起名，或在放置前用铁砧重命名。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:landing_beacon"
+  }
+ ]
+}

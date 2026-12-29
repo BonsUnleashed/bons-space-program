@@ -1,0 +1,28 @@
+{
+ "name": "J-1407b",
+ "icon": "bons_space_program:pavement_crawler_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 19,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Un animal es nativo de J-1407b, un mundo con el triple de la gravedad de la Tierra."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:pavement_crawler_spawn_egg",
+   "title": "Reptador de losas",
+   "link_recipe": false,
+   "text": "Ancho, plano y de doce patas: un cuerpo para el triple de la gravedad terrestre. Recorre las cubiertas de flúor a cielo abierto en línea recta, doce bloques cada vez, y gira en ángulo recto."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticado$(), es un guardián pesado. Los golpes de frente pierden dos tercios de su fuerza.$(br2)$(l)Domesticar$(): cultivo de ceniza, 8 corazones.$(br2)$(l)Deja$(): proteína cultivada. Al cazador, raras veces una muestra de meteorito de ceniza."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cuidado",
+   "text": "Alimentado, una vez al día deja proteína cultivada, tras un rato de guardia o una pelea.$(br2)Ver $(l)Cuidar compañeros$()."
+  }
+ ]
+}

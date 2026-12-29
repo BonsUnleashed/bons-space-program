@@ -1,0 +1,23 @@
+{
+ "name": "原生动物",
+ "icon": "bons_space_program:bellback_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "priority": true,
+ "sortnum": 0,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "各个生机世界都有自己的动物。每个世界在本章中有一个条目：它的动物住在哪里、习性如何、留下什么，以及如何驯服可以饲养的那些。$(br2)$(l:taming/taming)驯服$(/l)和$(l:companions/companions)照料同伴$(/l)介绍与驯服动物的相处。"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "它们留下什么",
+   "text": "余烬系动物留下培养蛋白。远洋系留下远洋珍珠鱼卵或雪花培养肉排，以太系留下以太芳香培养物。$(br2)大型动物留下更多。"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "样本",
+   "text": "亲手击杀时，有小概率获得该系的陨石样本：小型动物 5%%，中型 10%%，大型 15%%。"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "pattern": [
+    "GEG",
+    "GDG",
+    "PTP"
+  ],
+  "key": {
+    "G": {
+      "tag": "forge:glass"
+    },
+    "E": {
+      "item": "create:electron_tube"
+    },
+    "D": {
+      "tag": "minecraft:dirt"
+    },
+    "P": {
+      "tag": "forge:plates/iron"
+    },
+    "T": {
+      "item": "create:fluid_tank"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:alien_planter"
+  }
+}

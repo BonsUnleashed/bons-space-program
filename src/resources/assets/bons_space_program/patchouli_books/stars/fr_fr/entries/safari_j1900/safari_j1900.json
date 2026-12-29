@@ -1,0 +1,44 @@
+{
+ "name": "J-1900",
+ "icon": "bons_space_program:lode_grazer_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 18,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Deux animaux sont indigènes du monde de nickel J-1900, et on les trouve d'ordinaire ensemble."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:lode_grazer_spawn_egg",
+   "title": "Brouteur d'aimant",
+   "link_recipe": false,
+   "text": "Un brouteur de la taille d'une vache sous une carapace de magnétite. Des troupeaux parcourent les plaines de nickel et râpent la roche de nickel brut dans des gerbes d'étincelles. Des croque-dés voyagent sur son dos."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Apprivoisé$(), c'est un porteur à 18 emplacements : une main vide l'ouvre.$(br2)$(l)Apprivoisement$() : culture cendrée, 5 cœurs. Approchez accroupi.$(br2)$(l)Laisse$() : de la protéine de culture. Au chasseur, rarement un échantillon de météore cendré."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gardé",
+   "text": "Nourri, il laisse une fois par jour de la protéine de culture, près de la roche de nickel brut ou avec une cargaison.$(br2)Voir $(l)Garder des compagnons$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:thimblemaw_spawn_egg",
+   "title": "Croque-dé",
+   "link_recipe": false,
+   "text": "Une poche à échantillons vivante aux doigts minuscules et délicats. Il grimpe sur un brouteur d'aimant sauvage et s'y laisse porter entre une demi-minute et une minute."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Apprivoisé$(), c'est un coursier : utilisez un objet sur lui pour choisir ce qu'il collecte. Il ramasse cet objet à proximité et vous l'apporte.$(br2)$(l)Apprivoisement$() : culture cendrée, 3 cœurs. Approchez accroupi.$(br2)$(l)Laisse$() : de la protéine de culture. Au chasseur, rarement un échantillon de météore cendré."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gardé",
+   "text": "Nourri, il laisse une fois par jour de la protéine de culture, quand sa poche contient quelque chose.$(br2)Voir $(l)Garder des compagnons$()."
+  }
+ ]
+}

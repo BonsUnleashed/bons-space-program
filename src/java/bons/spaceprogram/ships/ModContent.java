@@ -154,6 +154,7 @@ public final class ModContent {
         out.m_246326_(MAGNET.get());
         out.m_246326_(GRAVITY_INDUCER.get());
         out.m_246326_(ROCKET_ASSEMBLER.get());
+        bons.spaceprogram.ships.helm.HelmContent.tabItems(out);   // 2.10.0
         out.m_246326_(MAGNET_BOOT.get());
         out.m_246326_(WRENCH.get());
     }

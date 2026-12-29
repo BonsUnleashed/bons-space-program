@@ -1,0 +1,32 @@
+{
+ "name": "Gyroskop",
+ "icon": "bons_space_program:gyro",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Dreht das Schiff, auf dem es sitzt. Jedes Paar gegenüberliegender Seiten steuert eine Achse: Osten gegen Westen, oben gegen unten, Süden gegen Norden. Ein Redstone-Signal an einer Seite dreht das Schiff in die eine Richtung, an der Gegenseite in die andere. CC:Tweaked-Computer können es auch steuern."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Der Schraubenschlüssel stellt seine Stärke in Zehnteln ein. Energie verbraucht es nur auf einem Schiff, bis zu 256 FE pro Tick. Ohne Steuerstand dreht ein Gyroskop ein Schiff, hält es aber nicht still: Stoppe eine Drehung mit dem Gegensignal oder einem Widerstandsinduktor.$(br2)Schleiche und benutze den Schraubenschlüssel, um auf LEVEL zu schalten: Ohne Signal hält es das Schiff dann aufrecht (es dreht sich weiterhin frei nach links und rechts), mit einem Drittel seiner Energie."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/gyro",
+   "text": "Mit Ad-Astra-Teilen."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/gyro",
+   "text": "Mit Mekanism-Teilen.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:gyro",
+   "flag": "mod:create",
+   "text": "Mit Create-Teilen."
+  }
+ ]
+}

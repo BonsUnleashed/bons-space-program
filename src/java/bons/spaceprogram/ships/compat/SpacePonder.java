@@ -134,7 +134,7 @@ public final class SpacePonder implements PonderPlugin {
         ElementLink<WorldSectionElement> middleLink = scene.world().showIndependentSection(middle, Direction.DOWN);
         scene.idle(40);
         scene.overlay().showText(80).colored(PonderPalette.WHITE)
-                .text("Thrusters need a redstone signal and their fuel: these powerful thrusters burn hydrogen and oxygen")
+                .text("Thrusters need a helm or a redstone signal, and their fuel: these powerful thrusters burn hydrogen and oxygen")
                 .pointAt(util.vector().centerOf(middleLever)).attachKeyFrame().placeNearTarget();
         scene.idle(100);
         scene.addKeyframe();

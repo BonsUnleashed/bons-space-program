@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "bons_space_program:block/channel_adapter_side_on",
+    "top": "bons_space_program:block/channel_adapter_top_on",
+    "bottom": "bons_space_program:block/docking_port_back"
+  }
+}

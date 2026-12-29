@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " F ",
+    "CRC",
+    "PEP"
+  ],
+  "key": {
+    "F": {
+      "item": "ad_astra:fan"
+    },
+    "R": {
+      "item": "ad_astra:steel_rod"
+    },
+    "C": {
+      "item": "ad_astra:steel_cable"
+    },
+    "P": {
+      "tag": "forge:plates/iron"
+    },
+    "E": {
+      "item": "ad_astra:etrionic_capacitor"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:weather_mast"
+  }
+}

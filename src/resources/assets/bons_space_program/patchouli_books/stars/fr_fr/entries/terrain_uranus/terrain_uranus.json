@@ -1,0 +1,16 @@
+{
+ "name": "Uranus",
+ "icon": "minecraft:cyan_wool",
+ "category": "bons_space_program:items",
+ "sortnum": 27,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Un large pont de vapeur bleu-vert s'étend sur Uranus, au-dessus des ponts de méthane et d'azote. De pâles traînées traversent le sommet. Ses ceintures nord-sud ont des formes plus calmes que celles des autres géantes, avec de faibles montées et descentes."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Çà et là, un puits déchiqueté, d'environ 70 à 200 blocs de large, s'ouvre à travers les trois ponts jusqu'au fond du noyau. Son rebord est plus épais que les nuages alentour. Les puits sont dispersés ; ils n'ont pas de centre fixe unique."
+  }
+ ]
+}

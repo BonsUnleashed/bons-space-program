@@ -1,0 +1,24 @@
+{
+ "name": "Den Weltraum erreichen",
+ "icon": "ad_astra:space_helmet",
+ "category": "bons_space_program:blocks",
+ "sortnum": -1,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Schiffe und Nodule von Cosmic Horizons verlassen die Oberwelt bei y 1.000 und kommen im Weltraum von Sol an. Ad-Astra-Raketen verlassen sie bei y 600 und öffnen ihr Planetenmenü."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Flieg im Weltraum nah an einen Planeten, um darauf zu landen. Ein Schiff kommt dort herunter, wo es zuletzt von diesem Planeten gestartet ist; beim ersten Mal etwa 2.000 Blöcke von der Mitte der Welt entfernt."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l:terrain_glacio/terrain_glacio)Glacio$(/l) und die $(l:dark_earth/dark_earth)Dunkle Erde$(/l) haben Luft. Der Mars ist luftlos, außer in lokalen Taschen in den $(l:terrain_hollows/terrain_hollows)Marshöhlen$(/l), etwa der Aeronos-Kathedrale. Prüfe mit $(l)/spaceprogram air$(), wo du stehst. Der Weltraum hat keine Luft. Bring einen vollständigen Anzug mit Sauerstoff mit oder betreibe einen Sauerstoffverteiler in einer dichten Kabine."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Temperatur ist unabhängig vom Sauerstoff. Glacio ist kalt, die Dunkle Erde mild. Auf Venus und Merkur bring einen hitzefesten Anzug mit. Ein Dach hält den sauren Regen der Venus ab.$(br2)Für ein Ersatzhandbuch brauchst du ein Buch und einen Kupferbarren."
+  }
+ ]
+}

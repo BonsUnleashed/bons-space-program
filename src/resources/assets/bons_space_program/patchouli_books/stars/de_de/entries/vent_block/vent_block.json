@@ -1,0 +1,28 @@
+{
+ "name": "Triebwerksgitter",
+ "icon": "bons_space_program:vent_block",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ein Gitter, durch das die Triebwerksflamme hindurchgeht. Setze Gitter vor den Düsen in den Rumpf, und die Triebwerke können aus dem Schiffsinneren feuern. Die Flamme brennt und schiebt weiterhin alles, was sie hinter dem Gitter erreicht."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/vent_block",
+   "text": "Mit Ad-Astra-Teilen."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/vent_block",
+   "text": "Mit Mekanism-Teilen.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:vent_block",
+   "flag": "mod:create",
+   "text": "Mit Create-Teilen."
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "name": "Jupiter",
+ "icon": "minecraft:white_wool",
+ "category": "bons_space_program:items",
+ "sortnum": 25,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Jupiter hat drei Decks aus festem Gas, marmoriert mit anderen Gasen. Säulen aus Gewittertürmen steigen vom mittleren Deck zu breiten Ambossen über dem obersten auf. Reise nach Norden oder Süden, um dunklere, zerrissene Gürtel und dichtere Wolkenzonen zu durchqueren."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Der Große Rote Fleck hat sein Zentrum bei x 2400, z -1800. Sein Oval misst etwa 3.000 mal 1.600 Blöcke. Spiralige Wolkenwände erheben sich um ein etwa 480 Blöcke breites Auge, das zur Tiefe offen ist. Rotbrauner Nebel markiert das Sturmgebiet."
+  }
+ ]
+}

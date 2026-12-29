@@ -1,0 +1,57 @@
+{
+ "name": "Controles de cabina",
+ "icon": "bons_space_program:flight_stick",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Construye tu propia cabina. Las palancas y los interruptores envían por un canal con nombre, y cada propulsor o giroscopio de ese canal lo sigue al pie de la letra, sin redstone. Todo funciona dentro de una misma nave. Nada de esto hace falta para volar con el timón."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Controles",
+   "text": "$(li)Palanca de vuelo: clic derecho para tomarla y pilota con las teclas de movimiento. Otro clic derecho para soltarla.$(li)Palanca del acelerador: haz clic a lo largo de la ranura para ajustarla.$(li)Interruptor de cabina: encendido o apagado.$(li)Indicador de cabina: muestra un canal, o la velocidad o la altura de la nave."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sintonizador de canales",
+   "text": "$(li)Clic derecho al aire: escribe el nombre de un canal.$(li)Clic derecho en un bloque: ponlo en ese canal.$(li)Agáchate y haz clic derecho en un bloque: toma el canal que tiene.$(br2)En un giroscopio, el lado donde haces clic elige el eje."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Adaptador de canales",
+   "text": "Convierte un canal en una señal de redstone de 0 a 15, para máquinas que no conocen los canales. Úsalo con máquinas de Create y Clockwork, puertas o lámparas.$(br2)El timón también envía canales, así que con un adaptador puede dirigir motores de otros mods."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:flight_stick",
+   "recipe2": "bons_space_program:throttle_lever"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:cockpit_switch",
+   "recipe2": "bons_space_program:cockpit_gauge"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:channel_adapter"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/channel_tuner",
+   "text": "El sintonizador, con piezas de Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/channel_tuner",
+   "text": "El sintonizador, con piezas de Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:channel_tuner",
+   "flag": "mod:create",
+   "text": "El sintonizador, con piezas de Create."
+  }
+ ]
+}

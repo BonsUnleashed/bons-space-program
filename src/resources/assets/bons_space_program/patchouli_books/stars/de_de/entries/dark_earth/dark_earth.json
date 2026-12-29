@@ -1,0 +1,32 @@
+{
+ "name": "Dunkle Erde",
+ "icon": "bons_space_program:dark_earth_lantern_fruit",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Die letzte Station der Lichtgeschwindigkeitskette ist Gaia BH-1, und der beringte Planet auf seiner Karte ist eine Welt, auf der du landen kannst: die Dunkle Erde. Flieg vom Weltraum von Gaia aus hinein und wähle im Landemenü einen Landeplatz; der erste ist der Ursprung des Planeten auf einer offenen Wiese."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Die Luft ist atembar und mild, und du wiegst so viel wie zu Hause: Ein Anzug ist nicht nötig. Tief im Süden steht die Scheibe, der glühende Ring des Schwarzen Lochs, der sich nie bewegt. Ein kleiner weißer Stern, die Ferne Sonne, zieht über den Himmel; ihr Tageslicht hat die Farbe der Dämmerung."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Du landest auf der Dämmerwiese. Im Westen liegt der Laternenwald, wo die Bäume blasse Laternenfrüchte tragen und Teiche unter dem Blätterdach ins Dunkel stürzen. Im Osten hält das Spiegelmoor die Scheibe in stillem Wasser. Weit im Norden stehen die Scherben des Hochlands und das Horn, das man den Wächter nennt."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Überall ist Leben. Leuchthorn-Herden grasen auf der Wiese; geh langsam oder schleichend heran, und sie bleiben. Rudel von Dämmerpirschern jagen sie vom Wald aus, lassen dich aber in Ruhe, solange du nicht zuerst zuschlägst. Draußen im Moor watet der Hainwandler, ein sanfter Riese mit einem Hain auf dem Rücken.$(br2)Etwa 430 Blöcke östlich der Landung, am Ufer des Moors, steht das Lager der ersten Expedition; sein Vermessungslogbuch erzählt den Rest."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Wenn es regnet, antworten die Pflanzen: Licht steigt aus den Laternen auf, das Leuchtschilf klingt, und danach liegt Nebel auf dem Wasser.$(br2)Um abzureisen, flieg über die Wolken an den Rand der Luft (y 560): Du kommst im Weltraum von Gaia neben dem Planeten heraus."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Rückkehr zur Fernen Küste",
+   "text": "Nimm ein Fernrohr mit ins Spiegelmoor. $(l:disc_panorama/disc_panorama)Die andere Seite der Scheibe$(/l) führt die Arbeit der ersten Vermessung fort."
+  }
+ ]
+}

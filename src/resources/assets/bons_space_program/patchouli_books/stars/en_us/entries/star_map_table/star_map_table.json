@@ -1,0 +1,19 @@
+{
+  "name": "Star Map Table",
+  "icon": "bons_space_program:star_map_table",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Star Map Table projects the star system you are in. Every planet stands in its true direction and the amber spark is your ship. On a planet the map shows where you are standing. The map stays level with the stars while the ship turns around it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Use the table to change between the whole system and the neighbourhood of the nearest planet, which is drawn to scale. Put tables side by side for one larger map: three by three gives the largest."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:star_map_table"
+    }
+  ]
+}

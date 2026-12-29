@@ -1,0 +1,16 @@
+{
+ "name": "Glacio",
+ "icon": "minecraft:packed_ice",
+ "category": "bons_space_program:items",
+ "sortnum": 30,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Glacios Eisgipfel bedecken etwa 8 %% einer 16-km-Vermessung um den Ursprung. Alpine Gebirgszüge ragen 150 bis 230 Blöcke über die Schneefelder, mit kahlen Felswänden und Eis in ihren Sätteln. Gefrorene Wasserfälle hängen von gestuften Klippen."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Offene Spalten teilen die Gletscher. Die gefrorenen Meere haben Eisdeckel über dunklem Wasser, darunter Kies und Ton. Kleine warme Quellen glimmen in den Schneefeldern. Nahe Höhlen haben an Wänden und Böden Abschnitte mit Eis."
+  }
+ ]
+}

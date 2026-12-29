@@ -34,19 +34,33 @@ public final class Upstream {
     static final List<Mod> MODS = List.of(
             new Mod("cosmos", "Cosmic Horizons", "[0.0.7.3,0.0.8)", "net.lointain.cosmos."),
             new Mod("ad_astra", "Ad Astra", "[1.15.20,1.15.22)", "earth.terrarium.adastra."),
-            new Mod("distanthorizons", "Distant Horizons", "[2.4.5-b,3.3.3]", "com.seibel.distanthorizons."),
+            new Mod("distanthorizons", "Distant Horizons", "[2.4.5-b,3.3.3],[3.5.0]", "com.seibel.distanthorizons."),
             new Mod("born_in_chaos_v1", "Born in Chaos", "[1.7.5]", "net.mcreator.borninchaosv."),
             new Mod("alexsmobs", "Alex's Mobs", "[1.22.9]", "com.github.alexthe666.alexsmobs."),
             // 2.6.7 (space sweep 5): the shader patch cache fix (OculusPatchCacheMixin) was checked against Oculus 1.8.0 only
             new Mod("oculus", "Oculus", "[1.8.0]", "net.irisshaders."));
 
-    /** Hooks that are applied only in part of their mod's range: mixin simple name -> {mod id, range, why not elsewhere}. */
+    /**
+     * Hooks that are applied only in part of their mod's range: mixin simple name -> {mod id, range, why not elsewhere}, and where that
+     * has another reason in some versions: {..., those versions, their reason}.
+     */
     static final Map<String, String[]> ONLY_IN = Map.of(
             "AdAstraDistributorOxygenMixin", new String[] {"ad_astra", "[1.15.20,1.15.21)",
                     "fixed in Ad Astra 1.15.21 (its distributor uses the oxygen its screen shows)"},
-            // 2.6.14: Distant Horizons' Forge block wrapper (BlockStateWrapper_forge) was checked with javap in 3.3.2 only
-            "DhGasHideMixin", new String[] {"distanthorizons", "[3.3.2]",
-                    "checked against Distant Horizons 3.3.2 only (its block wrapper is internal and changes between versions)"});
+            // 2.13.0: the far view goes through Distant Horizons' server levels and its network messages (internal classes)
+            // 2.14.1 (T35): 3.5.0 too, once DhFarView no longer took a chunk hash for the sign of a real chunk
+            "DhFarViewMixin", new String[] {"distanthorizons", "[3.3.2],[3.5.0]",
+                    "checked against Distant Horizons 3.3.2 and 3.5.0 only (its server levels and messages are internal and change between versions)"},
+            // 2.14.0: how its land maker's results are stored was found in and checked with 3.3.2
+            "DhRealLandMixin", new String[] {"distanthorizons", "[3.3.2],[3.5.0]",
+                    "checked against Distant Horizons 3.3.2 and 3.5.0 only (how it stores the land it makes is internal and changes between versions)"},
+            // 2.14.0: the land its client never asks for was found in and checked with 3.3.2
+            "DhLateLandMixin", new String[] {"distanthorizons", "[3.3.2]",
+                    "checked against Distant Horizons 3.3.2 only (how its client looks for missing land is internal and changes between versions)",
+                    "[3.5.0,)", "fixed in Distant Horizons 3.5.0 (its client looks for missing land again as soon as it can ask for no more)"},
+            // 2.6.14: Distant Horizons' Forge block wrapper (BlockStateWrapper_forge) was checked with javap in 3.3.2, for 2.14.1 in 3.5.0
+            "DhGasHideMixin", new String[] {"distanthorizons", "[3.3.2],[3.5.0]",
+                    "checked against Distant Horizons 3.3.2 and 3.5.0 only (its block wrapper is internal and changes between versions)"});
 
     private static final int REGISTERED = 0;
     private static final int APPLIED = 1;
@@ -55,6 +69,8 @@ public final class Upstream {
     /** Per mod, per kind, the hooks counted as "mixin>target": sets, so a question asked twice counts once. */
     private static final Map<String, List<Set<String>>> HOOKS = new ConcurrentHashMap<>();
     private static final Map<String, Set<String>> FIXED_UPSTREAM = new ConcurrentHashMap<>();
+    /** 2.14.0 (bug sweep O2-4): hooks left out because this version was not checked; the summary called them "fixed upstream" too. */
+    private static final Map<String, Set<String>> NOT_CHECKED = new ConcurrentHashMap<>();
     private static final Set<String> SAID = ConcurrentHashMap.newKeySet();
     private static final Map<String, Optional<VersionRange>> RANGES = new ConcurrentHashMap<>();
 
@@ -75,9 +91,10 @@ public final class Upstream {
         String[] only = ONLY_IN.get(mixin);
         if (only != null && only[0].equals(mod.id()) && !contains(only[1], running)) {
             hooks(mod.id()).get(SKIPPED).add(hook);
-            FIXED_UPSTREAM.computeIfAbsent(mod.id(), k -> ConcurrentHashMap.newKeySet()).add(mixin);
+            String why = only.length > 4 && contains(only[3], running) ? only[4] : only[2];
+            (why.startsWith("fixed in ") ? FIXED_UPSTREAM : NOT_CHECKED).computeIfAbsent(mod.id(), k -> ConcurrentHashMap.newKeySet()).add(mixin);
             if (SAID.add(part + ':' + mixin)) {
-                LOG.info("Bons Space Program [{}]: {} not applied: {} (running {})", part, mixin, only[2], running);
+                LOG.info("Bons Space Program [{}]: {} not applied: {} (running {})", part, mixin, why, running);
             }
             return false;
         }
@@ -118,9 +135,11 @@ public final class Upstream {
             int skipped = h.get(SKIPPED).size();
             int pending = Math.max(0, registered - applied - missing);
             Set<String> fixed = FIXED_UPSTREAM.getOrDefault(mod.id(), Set.of());
+            Set<String> open = NOT_CHECKED.getOrDefault(mod.id(), Set.of());
+            String why = (fixed.isEmpty() ? "" : "fixed upstream: " + String.join(", ", fixed)) + (fixed.isEmpty() || open.isEmpty() ? "" : "; ")
+                    + (open.isEmpty() ? "" : "off, not checked against this version: " + String.join(", ", open));
             String rest = (pending > 0 ? ", " + pending + " not loaded yet (they report when their class loads)" : "")
-                    + (skipped > 0 ? ", " + skipped + " not applied" + (fixed.isEmpty() ? " (version outside the checked range)"
-                    : " (fixed upstream: " + String.join(", ", fixed) + ")") : "");
+                    + (skipped > 0 ? ", " + skipped + " not applied (" + (why.isEmpty() ? "version outside the checked range" : why) + ")" : "");
             if (missing > 0 || !contains(mod.checked(), running)) {
                 LOG.warn("Bons Space Program: {} {} (hooks checked against {}): {} of {} hooks applied, {} missing{}", mod.name(), running,
                         mod.checked(), applied, registered, missing, rest);

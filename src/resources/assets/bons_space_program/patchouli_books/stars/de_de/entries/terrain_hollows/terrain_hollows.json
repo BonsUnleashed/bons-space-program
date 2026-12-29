@@ -1,0 +1,21 @@
+{
+ "name": "Die Marshöhlen",
+ "icon": "minecraft:smooth_basalt",
+ "category": "bons_space_program:items",
+ "sortnum": 24,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Unter dem Mars öffnet sich das Kathedralenland zu hohen Hallen; anderswo schließt sich der Fels um Röhren und kleine Kammern. Kluftregionen tragen tiefe Schluchten. Geschichtete Wände zeigen die Ausmaße, mit Felsbrücken über die Klüfte und Balkonen entlang der Kathedralen."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Ein gewundener Stollen führt von den Lavaröhren hinab zu den Soleufern. Tageslichtschächte erreichen manche Kathedralen. Die Schlotgärten haben schwarze Schlote mit Magmaspitzen und gestufte Mineralbecken. Das Leben bleibt in den Marshöhlen; die Oberfläche des Mars bleibt kahl."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Lufttaschen",
+   "text": "Behalte deinen Anzug an. Die Aeronos-Kathedrale hat Luft, der größte Teil des Mars dagegen nicht. Prüfe mit $(l)/spaceprogram air$() deine genaue Position. Ratschläge zum Anzug findest du unter $(l:reaching_space/reaching_space)Den Weltraum erreichen$(/l)."
+  }
+ ]
+}

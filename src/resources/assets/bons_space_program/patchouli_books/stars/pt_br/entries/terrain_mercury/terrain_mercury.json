@@ -1,0 +1,16 @@
+{
+ "name": "Mercúrio",
+ "icon": "minecraft:basalt",
+ "category": "bons_space_program:items",
+ "sortnum": 21,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Terraços escuros e longas escarpas curvas cruzam Mercúrio. Grandes crateras têm fundos planos e picos; algumas têm raios claros. Pequenas cavidades brancas pontilham a rocha; poços fundos e estreitos nos terraços altos guardam gelo. Cavernas secas se abrem acima da margem de lava."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Em x 996, z 575 há uma bacia de 3.000 blocos de largura. Seu fundo escuro se inclina para um mar de lava junto ao anel oposto. Sulcos radiais partem da cratera central. Anéis de montanhas quebrados a cercam; lagos de lava dispersos persistem além da bacia."
+  }
+ ]
+}

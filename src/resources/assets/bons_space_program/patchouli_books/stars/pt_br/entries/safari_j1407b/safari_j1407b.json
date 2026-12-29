@@ -1,0 +1,28 @@
+{
+ "name": "J-1407b",
+ "icon": "bons_space_program:pavement_crawler_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 19,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um animal é nativo de J-1407b, um mundo com três vezes a gravidade da Terra."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:pavement_crawler_spawn_egg",
+   "title": "Rastejador-das-lajes",
+   "link_recipe": false,
+   "text": "Largo, achatado e com doze patas: um corpo para três vezes a gravidade da Terra. Rasteja pelas camadas de flúor a céu aberto em linhas retas, doze blocos por vez, e vira em ângulos retos."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domado$(), é um guarda pesado. Golpes na frente perdem dois terços da força.$(br2)$(l)Como domar$(): Cultura de Cinzas, 8 corações.$(br2)$(l)Deixa$(): Proteína cultivada. Para quem caça, raramente uma Amostra de meteoro de cinzas."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sob cuidados",
+   "text": "Alimentado, uma vez por dia deixa Proteína cultivada, depois de um tempo de guarda ou de uma luta.$(br2)Veja $(l)Cuidando de companheiros$()."
+  }
+ ]
+}

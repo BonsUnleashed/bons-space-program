@@ -7,6 +7,7 @@ import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.AABB;
+import net.minecraft.world.phys.Vec3;
 import org.joml.primitives.AABBd;
 import org.valkyrienskies.core.api.ships.Ship;
 import org.valkyrienskies.core.api.ships.properties.IShipActiveChunksSet;
@@ -70,6 +71,18 @@ public final class ShipHold {
             }
         }
         return false;
+    }
+
+    /**
+     * 2.14.0 (bug sweep T9): whoever is held falls no faster meanwhile. Only the move is called off, so the speed of the fall went on
+     * growing tick by tick; half a second of that on a deck that lies 40 degrees over, and once the ship's chunks were there two of
+     * three went through it. A player on the server only answers to their own game, where this runs as well.
+     */
+    public static void stopFall(Entity entity) {
+        Vec3 v = entity.m_20184_();
+        if (v.f_82480_ < 0.0 && !(entity instanceof Player && !entity.m_9236_().f_46443_)) {
+            entity.m_20334_(v.f_82479_, 0.0, v.f_82481_);
+        }
     }
 
     /** Valkyrien Skies' areAllChunksLoaded: every active shipyard chunk under the entity's box (ship space) is loaded. */

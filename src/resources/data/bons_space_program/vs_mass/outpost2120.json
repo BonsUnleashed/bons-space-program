@@ -1,0 +1,10 @@
+[
+  {
+    "block": "bons_space_program:weather_mast",
+    "mass": 150
+  },
+  {
+    "block": "bons_space_program:alien_planter",
+    "mass": 400
+  }
+]

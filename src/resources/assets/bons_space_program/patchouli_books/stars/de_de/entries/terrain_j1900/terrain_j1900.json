@@ -1,0 +1,16 @@
+{
+ "name": "J-1900",
+ "icon": "minecraft:raw_iron_block",
+ "category": "bons_space_program:items",
+ "sortnum": 31,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "J-1900 hat Nickelhügel, Eisenebenen, schwarze Magnetitdünen und Tafelberge mit Rostkappen. Gebänderte Klippen steigen bis gegen y 260 auf. Große Krater haben dunkle Metallböden; in tiefen Becken liegen ebene Flächen aus gefrorenem Metall mit Hügeln als Inseln."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Vier Eisenvulkane stehen bei x, z:$(br2)(900, -700); (-2300, 1500); (2800, 2300); (-900, -3300).$(br2)Ihre dunklen Kegel ragen 60 bis 95 Blöcke über den Sockel, mit Zungen aus gefrorenem Metall an den Flanken und rotem Licht in den Gipfelschloten."
+  }
+ ]
+}

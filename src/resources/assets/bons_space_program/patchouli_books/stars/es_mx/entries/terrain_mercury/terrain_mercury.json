@@ -1,0 +1,16 @@
+{
+ "name": "Mercurio",
+ "icon": "minecraft:basalt",
+ "category": "bons_space_program:items",
+ "sortnum": 21,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Terrazas oscuras y largos escarpes curvos cruzan Mercurio. Los grandes cráteres tienen suelos planos y picos; algunos, rayos pálidos. Pequeñas hondonadas blancas salpican la roca; pozos estrechos y profundos en las terrazas altas guardan hielo. Cuevas secas se abren sobre la orilla de lava."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "En x 996, z 575 hay una cuenca de 3000 bloques de ancho. Su suelo oscuro se inclina hacia un mar de lava contra el anillo lejano. Zanjas radiales parten del cráter central. Anillos de montañas rotas la rodean; quedan lagos de lava dispersos más allá."
+  }
+ ]
+}

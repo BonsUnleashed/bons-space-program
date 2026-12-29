@@ -66,6 +66,8 @@ import net.minecraftforge.registries.RegistryObject;
  * rings (planet clearance 300 + 3 x 128). Rocks stay at y 102-608: Valkyrien Skies only collides ships with blocks
  * between y -496 and 751 in the star systems (vs_real_height_range).
  *
+ * <p>2.13.0: the zones are those of this world's space size ({@link SpaceSize}); the fields are as dense as before.
+ *
  * <p>Distant Horizons generates nothing in the star systems in this pack (compat dh_no_distant_generation_in; since
  * 2026-10-30 it may draw there, dh_no_rendering_in = []), so fields are seen at the normal render distance; the action bar hint
  * ([worlds] meteor_field_hint_range) tells a player the kind and distance of the nearest field.
@@ -94,7 +96,13 @@ public final class MeteorFields {
     record Plan(int x, int y, int z, int radius, MeteorRocks.Kind kind, List<MeteorRocks.Rock> rocks, int reach, int reachY) {
     }
 
-    private static volatile Map<ResourceLocation, List<Sphere>> keepOut = Map.of();
+    /** The cosmic_data documents as the data packs have them (2.13.0). */
+    private static volatile Map<ResourceLocation, JsonObject> cosmicData = Map.of();
+    private static volatile Zones keepOut;
+
+    /** 2.13.0: the keep-out spheres of one reading of the data packs at one space size. */
+    private record Zones(Map<ResourceLocation, JsonObject> from, double size, Map<ResourceLocation, List<Sphere>> spheres) {
+    }
     private static volatile Map<ChunkGenerator, ResourceKey<Level>> dimensions = new IdentityHashMap<>();
     private static final Object LOCK = new Object();
     private static final Map<ServerLevel, Optional<Source>> SOURCES = new ConcurrentHashMap<>();
@@ -171,13 +179,13 @@ public final class MeteorFields {
     // ---------------------------------------------------------------- keep-out zones (cosmic_data, every data reload)
 
     /** True where no field may be: inside a keep-out zone, or in a world Cosmic Horizons' data does not describe. */
-    static boolean blocked(ResourceLocation dimension, double x, double y, double z, double reach) {
+    public static boolean blocked(ResourceLocation dimension, double x, double y, double z, double reach) {
         return blockedBy(dimension, x, y, z, reach) != null;
     }
 
     /** The keep-out zone a field there would touch ("no cosmic_data" for an unknown world), or null when it is clear. */
     static String blockedBy(ResourceLocation dimension, double x, double y, double z, double reach) {
-        List<Sphere> zones = keepOut.get(dimension);
+        List<Sphere> zones = zones().get(dimension);
         if (zones == null) {
             return "no cosmic_data for " + dimension;
         }
@@ -191,34 +199,64 @@ public final class MeteorFields {
         return null;
     }
 
+    /** Every cosmic_data document as the data packs have it: its positions are those of space size 1. */
+    static List<JsonObject> cosmicData() {
+        return List.copyOf(cosmicData.values());
+    }
+
+    /** The keep-out spheres at this world's space size ({@link SpaceSize}): worked out again when either changes. */
+    private static Map<ResourceLocation, List<Sphere>> zones() {
+        Map<ResourceLocation, JsonObject> data = cosmicData;
+        double size = SpaceSize.now();
+        Zones zones = keepOut;
+        if (zones == null || zones.from() != data || zones.size() != size) {
+            List<ResourceLocation> files = new ArrayList<>(data.keySet());
+            List<JsonObject> docs = new ArrayList<>();
+            files.forEach(f -> docs.add(data.get(f)));
+            List<JsonObject> spread = SpaceSize.spread(docs, size);
+            Map<ResourceLocation, List<Sphere>> out = new HashMap<>();
+            for (int i = 0; i < files.size(); i++) {
+                try {
+                    KeepOutLoader.read(spread.get(i), out, files.get(i));
+                } catch (RuntimeException ex) {
+                    BonsSpaceProgram.LOG.warn("Bons Space Program [worlds]: could not read {} for the meteor field keep-out zones: {}", files.get(i), ex.toString());
+                }
+            }
+            Map<ResourceLocation, List<Sphere>> frozen = new HashMap<>();
+            out.forEach((k, v) -> frozen.put(k, List.copyOf(v)));
+            zones = new Zones(data, size, Map.copyOf(frozen));
+            keepOut = zones;
+        }
+        return zones.spheres();
+    }
+
     static void addReloadListener(AddReloadListenerEvent event) {
         event.addListener(new KeepOutLoader());
     }
 
-    /** Reads every cosmos/cosmic_data file (the top data pack's version) into keep-out spheres per world. */
-    static final class KeepOutLoader extends SimplePreparableReloadListener<Map<ResourceLocation, List<Sphere>>> {
+    /** Reads every cosmos/cosmic_data file (the top data pack's version); {@link #zones()} makes the keep-out spheres of them. */
+    static final class KeepOutLoader extends SimplePreparableReloadListener<Map<ResourceLocation, JsonObject>> {
         @Override
-        protected Map<ResourceLocation, List<Sphere>> m_5944_(ResourceManager manager, ProfilerFiller profiler) {
-            Map<ResourceLocation, List<Sphere>> out = new HashMap<>();
+        protected Map<ResourceLocation, JsonObject> m_5944_(ResourceManager manager, ProfilerFiller profiler) {
+            Map<ResourceLocation, JsonObject> out = new java.util.TreeMap<>();
             for (Map.Entry<ResourceLocation, Resource> e : manager.m_214159_("cosmic_data", id -> id.m_135815_().endsWith(".json")).entrySet()) {
                 if (!"cosmos".equals(e.getKey().m_135827_())) {
                     continue;
                 }
                 try (Reader reader = e.getValue().m_215508_()) {
-                    read(JsonParser.parseReader(reader).getAsJsonObject(), out, e.getKey());
+                    out.put(e.getKey(), JsonParser.parseReader(reader).getAsJsonObject());
                 } catch (Exception ex) {
                     BonsSpaceProgram.LOG.warn("Bons Space Program [worlds]: could not read {} for the meteor field keep-out zones: {}", e.getKey(), ex.toString());
                 }
             }
-            Map<ResourceLocation, List<Sphere>> frozen = new HashMap<>();
-            out.forEach((k, v) -> frozen.put(k, List.copyOf(v)));
-            return Map.copyOf(frozen);
+            return Collections.unmodifiableMap(out);
         }
 
         @Override
-        protected void m_5787_(Map<ResourceLocation, List<Sphere>> zones, ResourceManager manager, ProfilerFiller profiler) {
-            keepOut = zones;
+        protected void m_5787_(Map<ResourceLocation, JsonObject> data, ResourceManager manager, ProfilerFiller profiler) {
+            cosmicData = data;
             SOURCES.clear();
+            Map<ResourceLocation, List<Sphere>> zones = zones();
             int spheres = zones.values().stream().mapToInt(List::size).sum();
             BonsSpaceProgram.LOG.info("Bons Space Program [worlds]: meteor field keep-out zones: {} in {} worlds", spheres, zones.size());
         }
@@ -273,12 +311,13 @@ public final class MeteorFields {
     // ---------------------------------------------------------------- which world a structure start is in
 
     /** The dimension whose chunk generator this is (recorded when its level loads), or null. */
-    static ResourceKey<Level> dimensionOf(ChunkGenerator generator) {
+    public static ResourceKey<Level> dimensionOf(ChunkGenerator generator) {
         return dimensions.get(generator);
     }
 
     static void levelLoaded(LevelEvent.Load event) {
         if (event.getLevel() instanceof ServerLevel level) {
+            SpaceSize.of(level.m_7654_());                      // 2.13.0: known before anything is generated in space
             synchronized (LOCK) {
                 IdentityHashMap<ChunkGenerator, ResourceKey<Level>> map = new IdentityHashMap<>(dimensions);
                 map.put(level.m_7726_().m_8481_(), level.m_46472_());
@@ -349,6 +388,44 @@ public final class MeteorFields {
         return out;
     }
 
+    /** The fields that generate within {@code range} blocks (horizontally), as {x, y, z, radius over all}: what a ship flies round. */
+    public static List<double[]> rocks(ServerLevel level, double x, double y, double z, double range) {
+        List<double[]> out = new ArrayList<>();
+        for (Found f : around(level, x, y, z, range)) {
+            if (f.refusedBy() == null) {
+                out.add(new double[] {f.plan().x(), f.plan().y(), f.plan().z(), f.plan().reach()});
+            }
+        }
+        return out;
+    }
+
+    /**
+     * 2.11.0: the height nearest to {@code y} at which something of this half width and half height is clear of every
+     * planned field at x/z (a wonder keeps its place and moves up or down; the fields never move).
+     */
+    public static int clearHeight(ServerLevel level, int x, int y, int z, int half, int halfHeight) {
+        int best = y;
+        for (int pass = 0; pass < 3; pass++) {
+            boolean moved = false;
+            for (Found f : around(level, x, best, z, MAX_RADIUS + 16 + half * 1.5)) {
+                if (f.refusedBy() != null) {
+                    continue;
+                }
+                int need = f.plan().reachY() + halfHeight + 8;
+                if (Math.abs(best - f.plan().y()) < need) {
+                    int down = f.plan().y() - need;
+                    int up = f.plan().y() + need;
+                    best = down >= 130 && (best <= f.plan().y() || up > 620) ? down : up;
+                    moved = true;
+                }
+            }
+            if (!moved) {
+                break;
+            }
+        }
+        return best;
+    }
+
     /**
      * enable_empty_space_chunk (off in this pack): may a field's rock reach this chunk? Any planned start within 8 chunks
      * (the structure reference reach) counts, refused or not, so such chunks stay real chunks and keep their rocks.
@@ -379,10 +456,9 @@ public final class MeteorFields {
         if (event.phase != TickEvent.Phase.END || event.getServer().m_129921_() % 20 != 7) {
             return;
         }
-        int range = WorldsConfig.meteorHintRange();
-        if (range <= 0 || !WorldsConfig.meteorFields()) {
+        int range = WorldsConfig.meteorFields() ? WorldsConfig.meteorHintRange() : 0;
+        if (range <= 0) {
             HINTS.clear();
-            return;
         }
         for (ServerLevel level : event.getServer().m_129785_()) {
             if (level.m_6907_().isEmpty() || source(level) == null) {
@@ -393,11 +469,18 @@ public final class MeteorFields {
                     continue;
                 }
                 Found near = null;
-                for (Found f : around(level, player.m_20185_(), player.m_20186_(), player.m_20189_(), range)) {
+                for (Found f : range <= 0 ? List.<Found>of()
+                        : around(level, player.m_20185_(), player.m_20186_(), player.m_20189_(), range)) {
                     if (f.refusedBy() == null) {
                         near = f;
                         break;
                     }
+                }
+                // 2.11.0: one voice on the action bar; a wonder adrift speaks when it is the nearer of the two
+                if (bons.spaceprogram.wonders.WonderEcho.speaks(player, level, near == null ? Double.MAX_VALUE : near.distance(),
+                        event.getServer().m_129921_())) {
+                    HINTS.remove(player);
+                    continue;
                 }
                 hint(player, near, range, event.getServer().m_129921_());
             }
@@ -480,6 +563,7 @@ public final class MeteorFields {
         NANOS.set(0);
         SOURCES.clear();
         HINTS.clear();
+        SpaceSize.forget();
         synchronized (LOCK) {
             dimensions = new IdentityHashMap<>();
         }

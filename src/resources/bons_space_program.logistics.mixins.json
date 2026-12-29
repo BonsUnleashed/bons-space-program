@@ -18,7 +18,8 @@
     "ServerLevelEntitiesAccessor",
     "EntitySectionsInvoker",
     "DataFileInvoker",
-    "SurfaceBiomesMixin"
+    "SurfaceBiomesMixin",
+    "WonderGroundMixin"
   ],
   "client": [
     "client.PlanetsScreenStationButtonMixin"

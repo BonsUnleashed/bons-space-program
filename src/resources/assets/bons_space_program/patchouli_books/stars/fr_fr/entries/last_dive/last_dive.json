@@ -1,0 +1,15 @@
+{
+ "name": "La dernière plongée sur Europe",
+ "icon": "minecraft:nautilus_shell",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Une respiration plus tard$()$(br2)Sous la glace, une sonde perdue émet toujours les mêmes quelques secondes de son. Qu'est-ce qui lui répondait ? Nagez dans l'épave de la sonde, visitez une station ou un puits de forage, et descendez à un laboratoire des évents. Les sites peuvent être visités dans n'importe quel ordre."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Lisez les fragments récupérés avec $(l)/spaceprogram survey$(). Après avoir atteint un laboratoire, flottez cinq secondes à moins de trois blocs d'une cheminée fumante. Gardez les pieds dans l'eau. Remettez l'enregistrement dans un jukebox pour entendre la glace répondre."
+  }
+ ]
+}

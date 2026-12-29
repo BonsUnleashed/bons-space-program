@@ -1,0 +1,16 @@
+{
+ "name": "J-1900",
+ "icon": "minecraft:raw_iron_block",
+ "category": "bons_space_program:items",
+ "sortnum": 31,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "J-1900 有镍丘、铁原、黑色磁铁矿沙丘和锈顶台地。带状悬崖升至近 y 260。大型陨石坑有暗色金属坑底；低洼盆地中是平坦的冻结金属层，丘陵如岛屿般浮现。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "四座铁火山位于 x、z 坐标：$(br2)(900, -700)；(-2300, 1500)；(2800, 2300)；(-900, -3300)。$(br2)它们暗色的锥体高出基座 60 至 95 格，冻结的金属舌沿山腰延伸，山顶坑内透着红光。"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "name": "J-1407b",
+ "icon": "bons_space_program:pavement_crawler_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 19,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ein Tier ist auf J-1407b heimisch, einer Welt mit dreifacher Erdschwerkraft."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:pavement_crawler_spawn_egg",
+   "title": "Pflasterkriecher",
+   "link_recipe": false,
+   "text": "Breit, flach und zwölfbeinig: ein Körper für dreifache Erdschwerkraft. Er kriecht unter offenem Himmel über die Fluordecks, in geraden Linien zu je zwölf Blöcken, und biegt rechtwinklig ab."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Gezähmt$() ist er ein schwerer Wächter. Hiebe von vorn verlieren zwei Drittel ihrer Wucht.$(br2)$(l)Zähmen$(): Glutkultur, 8 Herzen.$(br2)$(l)Hinterlässt$(): Kultiviertes Protein. Einem Jäger selten eine Glut-Meteorprobe."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gehalten",
+   "text": "Gefüttert hinterlässt er einmal am Tag kultiviertes Protein, nach Zeit auf Wache oder einem Kampf.$(br2)Siehe $(l)Begleiter halten$()."
+  }
+ ]
+}

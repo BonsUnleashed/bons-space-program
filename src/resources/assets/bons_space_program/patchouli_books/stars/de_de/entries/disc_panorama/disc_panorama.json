@@ -1,0 +1,15 @@
+{
+ "name": "Die andere Seite der Scheibe",
+ "icon": "minecraft:painting",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "An der Fernen Küste endete die erste Vermessung mit einer halben Zeichnung. Vollende sie mit einem Fernrohr und der Blickrichtung auf deinem Debug-Bildschirm. Kein Shader nötig.$(br2)Blicke im Spiegelmoor nach Süden. Neige das Fernrohr etwas unter den Horizont, um das Spiegelbild nachzuzeichnen."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Tritt in einen Herdensteinring oder blicke im Laternenwald mit dem Fernrohr nach Osten. Im nördlichen Scherbenrücken-Hochland wende dich nach Norden und richte das Glas auf den Wächter. Die Reihenfolge bestimmst du.$(br2)Prüfe $(l)/spaceprogram survey$() und lass vier mal zwei Blöcke Wand für das Panorama frei."
+  }
+ ]
+}

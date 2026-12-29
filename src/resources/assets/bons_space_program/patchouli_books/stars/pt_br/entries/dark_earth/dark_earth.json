@@ -1,0 +1,32 @@
+{
+ "name": "Terra Sombria",
+ "icon": "bons_space_program:dark_earth_lantern_fruit",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "A última parada da cadeia da velocidade da luz é Gaia BH-1, e o planeta com anéis no mapa dela é um mundo onde você pode pousar: a Terra Sombria. Voe até ele pelo espaço de Gaia e escolha um local no menu de pouso; o primeiro é a origem do planeta, num prado aberto."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "O ar é respirável e ameno, e você pesa o mesmo que em casa: não precisa de traje. Baixo no sul fica o Disco, o anel brilhante do buraco negro, que nunca se move. Uma pequena estrela branca, o Sol Distante, cruza o céu; a luz do dia dele tem a cor do crepúsculo."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Você pousa no Prado do Crepúsculo. A oeste fica o Bosque das Lanternas, onde as árvores dão pálidas frutas-lanterna e poças descem para a escuridão sob as copas. A leste, os Pântanos Espelhados guardam o Disco em água parada. Bem ao norte erguem-se os estilhaços das terras altas e o chifre chamado Vigia."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Há vida por toda parte. Rebanhos de Lumichifres pastam no prado; chegue devagar, ou agachado, e eles ficam. Matilhas de Espreitadores-da-penumbra os caçam a partir do bosque, mas deixam você em paz se não atacar primeiro. Nos pântanos vadeia o Andarilho-do-bosque, um gigante gentil com um bosque nas costas.$(br2)Uns 430 blocos a leste do pouso, na margem dos pântanos, fica o acampamento da primeira expedição; o diário de levantamento conta o resto."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Quando chove, as plantas respondem: a luz sobe das lanternas, os juncos luminosos tilintam e depois a névoa repousa sobre a água.$(br2)Para partir, voe acima das nuvens até a borda do ar (y 560): você sai no espaço de Gaia, ao lado do planeta."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Retorno à Margem Distante",
+   "text": "Leve uma luneta aos Pântanos Espelhados. $(l:disc_panorama/disc_panorama)O outro lado do Disco$(/l) segue o trabalho do primeiro levantamento."
+  }
+ ]
+}

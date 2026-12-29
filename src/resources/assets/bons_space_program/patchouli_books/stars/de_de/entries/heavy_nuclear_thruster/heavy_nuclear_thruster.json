@@ -1,0 +1,19 @@
+{
+ "name": "Schweres Atomtriebwerk",
+ "icon": "bons_space_program:heavy_nuclear_thruster_block",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ein 3×3×3-Antrieb mit Dampf: 30.000 kN bei vollem Signal mit 20.000 mB Dampf pro Tick, so viel wie eine Spaltbrennstoffanordnung bei voller Verbrennung liefert. Gib ihm einen eigenen Reaktorkreislauf. Im Modus POSITION schiebt er in seiner Mitte; der Modus GLOBAL ist schonender für große Schiffe."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Platziere ihn an einem Rumpf: Seine Schubseite sitzt auf dem angeklickten Block. Dampf geht in jeden seiner 27 Blöcke; Wasser kommt aus jeder Seite außer der Düse wieder heraus. Jeder Block nimmt das Redstone-Signal und einen Computer an. Wird irgendein Block davon abgebaut, ist der ganze Antrieb zerstört."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:heavy_nuclear_thruster"
+  }
+ ]
+}

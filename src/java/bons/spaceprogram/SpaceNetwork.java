@@ -10,7 +10,8 @@ import net.minecraftforge.network.simple.SimpleChannel;
  * server). Server and client run the same jar.
  */
 public final class SpaceNetwork {
-    private static final String PROTOCOL = "1";
+    // 2.10.0: "3" (the helm's messages; "2" is the unreleased re-entry branch's)
+    private static final String PROTOCOL = "3";
     public static final SimpleChannel CHANNEL = NetworkRegistry.newSimpleChannel(new ResourceLocation(BonsSpaceProgram.MOD_ID, "main"),
             () -> PROTOCOL, PROTOCOL::equals, PROTOCOL::equals);
     private static int next;
@@ -27,5 +28,6 @@ public final class SpaceNetwork {
         bons.spaceprogram.ships.Network.register();
         bons.spaceprogram.compat.CompatNetwork.register();
         bons.spaceprogram.thirdkind.MountNet.register();
+        bons.spaceprogram.ships.helm.HelmNet.register();   // 2.10.0; always last, so the older messages keep their numbers
     }
 }

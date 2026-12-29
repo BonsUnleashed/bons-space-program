@@ -1,0 +1,21 @@
+{
+ "name": "Saturn",
+ "icon": "minecraft:yellow_wool",
+ "category": "bons_space_program:items",
+ "sortnum": 26,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Saturn hat fünf Wolkenstufen, die nach oben dünner werden. Ihre Mitten liegen nahe y 24, 104, 208, 280 und 344; die Bänder heben und senken sie. Feine Gasschlieren queren die Decks, und runde Lichtschächte durchbohren alle fünf Stufen zugleich."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Für das Sechseck reise nach Norden zu x 0, z -6500. Sechs Wolkenwände, jede etwa 600 Blöcke lang, umgeben einen Schacht durch alle Stufen. Blaueis bedeckt weit unten seinen Boden. Dunkelblauer Nebel markiert das Sechseck; die Gürtel haben ihren eigenen, dunkleren Dunst."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Borschlieren",
+   "text": "Suche zwischen Wasserstoff und Fluor nach Bor. Richte einen mit Energie versorgten $(l:gas_scoop/gas_scoop)Gassammler$(/l) direkt darauf. Enthält der Tank eine andere Flüssigkeit, lass sie vor dem Wechsel ab. Zwei volle Zyklen bei Standardrate reichen für Stahl."
+  }
+ ]
+}

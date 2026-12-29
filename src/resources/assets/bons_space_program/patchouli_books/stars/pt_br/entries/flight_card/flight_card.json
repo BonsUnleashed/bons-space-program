@@ -1,0 +1,23 @@
+{
+ "name": "Cartão de voo",
+ "icon": "bons_space_program:flight_card",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Diz a um foguete do Ad Astra sem tripulação para onde vai a carga. Clique com o botão direito em uma $(l:cargo_pad/cargo_pad)Plataforma de carga$(/l) com ele: essa plataforma é o destino. Agache-se e clique com o botão direito numa plataforma para torná-la a casa de recuperação. Clique com o botão direito no ar para ver as configurações; agache-se e clique no ar para limpá-las."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Coloque o cartão no foguete com os itens e lance o foguete com redstone. No topo do voo (y 600), um módulo de pouso desce sobre a plataforma. Uma plataforma numa nave do Valkyrien Skies pertence àquela nave e é encontrada onde quer que a nave esteja."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "O que não puder ser entregue volta: para a plataforma de recuperação, se o cartão tiver uma, ou para o local de lançamento. O último jogador que usou o cartão é informado de onde a carga foi parar, no próximo login se estiver offline. /spaceprogram cargo lista suas remessas."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:flight_card"
+  }
+ ]
+}

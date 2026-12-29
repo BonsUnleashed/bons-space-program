@@ -1,0 +1,23 @@
+{
+ "name": "Animais nativos",
+ "icon": "bons_space_program:bellback_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "priority": true,
+ "sortnum": 0,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Os mundos vivos têm seus próprios animais. Cada mundo tem uma entrada neste capítulo: onde vivem, como se comportam, o que deixam e como domar os que podem ser mantidos.$(br2)$(l:taming/taming)Como domar$(/l) e $(l:companions/companions)Cuidando de companheiros$(/l) falam da vida com um animal domado."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "O que eles deixam",
+   "text": "Animais da família das Cinzas deixam Proteína cultivada. A família Pelágica deixa Ovas-pérola pelágicas ou um Corte marmorizado de cultura, a família Etérica, Cultura aromática etérica.$(br2)Animais grandes deixam mais."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Amostras",
+   "text": "Quando você mesmo mata, há uma pequena chance de cair a Amostra de meteoro da família: 5 em 100 de um animal pequeno, 10 de um médio, 15 de um grande."
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+  "variants": {
+    "facing=north,notch=0": {
+      "model": "bons_space_program:block/throttle_lever_0"
+    },
+    "facing=east,notch=0": {
+      "model": "bons_space_program:block/throttle_lever_0",
+      "y": 90
+    },
+    "facing=south,notch=0": {
+      "model": "bons_space_program:block/throttle_lever_0",
+      "y": 180
+    },
+    "facing=west,notch=0": {
+      "model": "bons_space_program:block/throttle_lever_0",
+      "y": 270
+    },
+    "facing=north,notch=1": {
+      "model": "bons_space_program:block/throttle_lever_1"
+    },
+    "facing=east,notch=1": {
+      "model": "bons_space_program:block/throttle_lever_1",
+      "y": 90
+    },
+    "facing=south,notch=1": {
+      "model": "bons_space_program:block/throttle_lever_1",
+      "y": 180
+    },
+    "facing=west,notch=1": {
+      "model": "bons_space_program:block/throttle_lever_1",
+      "y": 270
+    },
+    "facing=north,notch=2": {
+      "model": "bons_space_program:block/throttle_lever_2"
+    },
+    "facing=east,notch=2": {
+      "model": "bons_space_program:block/throttle_lever_2",
+      "y": 90
+    },
+    "facing=south,notch=2": {
+      "model": "bons_space_program:block/throttle_lever_2",
+      "y": 180
+    },
+    "facing=west,notch=2": {
+      "model": "bons_space_program:block/throttle_lever_2",
+      "y": 270
+    },
+    "facing=north,notch=3": {
+      "model": "bons_space_program:block/throttle_lever_3"
+    },
+    "facing=east,notch=3": {
+      "model": "bons_space_program:block/throttle_lever_3",
+      "y": 90
+    },
+    "facing=south,notch=3": {
+      "model": "bons_space_program:block/throttle_lever_3",
+      "y": 180
+    },
+    "facing=west,notch=3": {
+      "model": "bons_space_program:block/throttle_lever_3",
+      "y": 270
+    },
+    "facing=north,notch=4": {
+      "model": "bons_space_program:block/throttle_lever_4"
+    },
+    "facing=east,notch=4": {
+      "model": "bons_space_program:block/throttle_lever_4",
+      "y": 90
+    },
+    "facing=south,notch=4": {
+      "model": "bons_space_program:block/throttle_lever_4",
+      "y": 180
+    },
+    "facing=west,notch=4": {
+      "model": "bons_space_program:block/throttle_lever_4",
+      "y": 270
+    }
+  }
+}

@@ -222,7 +222,9 @@ public final class SheetLightning {
             bb.m_5483_(dx + rx * c0 + ux * s0, dy + uy * s0, dz + rz * c0 + uz * s0).m_85950_(TINT[0], TINT[1], TINT[2], 0F).m_5752_();
             bb.m_5483_(dx + rx * c1 + ux * s1, dy + uy * s1, dz + rz * c1 + uz * s1).m_85950_(TINT[0], TINT[1], TINT[2], 0F).m_5752_();
         }
+        WorldPicture.in();
         BufferUploader.m_231202_(bb.m_231175_());
+        WorldPicture.out();
         RenderSystem.defaultBlendFunc();
         RenderSystem.disableBlend();
         RenderSystem.enableCull();

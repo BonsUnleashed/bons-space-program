@@ -1,0 +1,28 @@
+{
+ "name": "空气推进器",
+ "icon": "bons_space_program:air_thruster_block",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "用于空中飞行的螺旋桨推进器：满信号时 7.5 kN，每刻消耗 32 FE。在稀薄空气和太空中则改用水，每刻最多 4 mB，因此请在船上备一箱水。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/air_thruster",
+   "text": "使用 Ad Astra 零件时。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/air_thruster",
+   "text": "使用 Mekanism 零件时。",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:air_thruster",
+   "flag": "mod:create",
+   "text": "使用 Create 零件时。"
+  }
+ ]
+}

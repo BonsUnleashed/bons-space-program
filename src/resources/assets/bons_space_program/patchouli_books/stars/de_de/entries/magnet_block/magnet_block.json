@@ -1,0 +1,32 @@
+{
+ "name": "Magnetblock",
+ "icon": "bons_space_program:magnet_block",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ein Andockmagnet: Sein Nordpol ist die Seite, in die er zeigt, sein Südpol die Rückseite. Zwei Magnete innerhalb von 6 Blöcken, auf zwei Schiffen oder auf einem Schiff und am Boden, stoßen sich ab oder ziehen sich an: Gleiche Pole stoßen sich ab, ungleiche ziehen sich an."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Redstone legt seine Stärke fest: 15 ist volle Stärke, 8 ist aus, und ohne Signal wirkt er mit voller Stärke umgekehrt. Mit einem Paar kannst du ein kleines Schiff an ein Dock ziehen und dort halten."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/magnet_block",
+   "text": "Mit Ad-Astra-Teilen."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/magnet_block",
+   "text": "Mit Mekanism-Teilen.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:magnet_block",
+   "flag": "mod:create",
+   "text": "Mit Create-Teilen."
+  }
+ ]
+}

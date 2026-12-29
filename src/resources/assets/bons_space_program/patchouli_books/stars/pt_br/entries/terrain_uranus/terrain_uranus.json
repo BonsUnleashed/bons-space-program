@@ -1,0 +1,16 @@
+{
+ "name": "Urano",
+ "icon": "minecraft:cyan_wool",
+ "category": "bons_space_program:items",
+ "sortnum": 27,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Uma larga camada de vapor azul-esverdeado se estende por Urano, acima das camadas de metano e nitrogênio. Riscos claros cruzam o topo. Suas faixas norte-sul têm formas mais calmas que as dos outros gigantes, com pouca subida e descida."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Aqui e ali, um poço irregular, com cerca de 70 a 200 blocos de largura, atravessa as três camadas até o fundo do núcleo. A borda é mais espessa que as nuvens ao redor. Os poços são espalhados; não há um centro fixo."
+  }
+ ]
+}

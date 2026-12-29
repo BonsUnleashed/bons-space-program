@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "bons_space_program:block/cockpit_gauge"
+    },
+    "facing=east": {
+      "model": "bons_space_program:block/cockpit_gauge",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "bons_space_program:block/cockpit_gauge",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "bons_space_program:block/cockpit_gauge",
+      "y": 270
+    }
+  }
+}

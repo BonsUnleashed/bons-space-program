@@ -1,0 +1,20 @@
+{
+ "name": "Energie und Treibstoff",
+ "icon": "bons_space_program:fuel_injector",
+ "category": "bons_space_program:blocks",
+ "sortnum": -2,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Triebwerke schieben, wenn ein $(l:helm/helm)Steuerstand$(/l), ein Kanal, ein Computer oder ein Redstone-Signal es ihnen sagt; ein stärkeres Signal gibt mehr Schub. Jede Art braucht außerdem eigenen Treibstoff (nächste Seite). Ein Gyroskop zieht bis zu 256 FE pro Tick (Servereinstellungen); jede Forge-Energy-Quelle funktioniert."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Das Lufttriebwerk braucht 32 FE pro Tick und Luft. In dünner Luft und im Weltraum verbraucht es stattdessen Wasser, bis zu 4 mB pro Tick.$(br2)Das Starke Triebwerk braucht keine Energie: Es verbrennt Sauerstoff, 10 mB pro Tick bei vollem Signal, und doppelt so viel Wasserstoff. Leite beides hinein. Methan und Fluor aus einem Gassammler gehen auch, mit der halben Menge.$(br2)Die Atomtriebwerke laufen mit Dampf aus einem Spaltreaktor und geben ihn als Wasser zurück."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Kein Generator an Bord? Setze einen $(l:fuel_injector/fuel_injector)Triebwerks-Treibstoffinjektor$(/l) neben die Lufttriebwerke und Gyroskope und leite flüssigen Treibstoff hinein. Er macht den Treibstoff zu Energie für jeden berührten Block. Jedes Triebwerk zeigt Kraft und Verbrauch in seinem Tooltip."
+  }
+ ]
+}

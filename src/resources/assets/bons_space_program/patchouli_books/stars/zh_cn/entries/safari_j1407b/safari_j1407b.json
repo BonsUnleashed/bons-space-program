@@ -1,0 +1,28 @@
+{
+ "name": "J-1407b",
+ "icon": "bons_space_program:pavement_crawler_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 19,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "J-1407b 只有一种原生动物，这个世界的重力是地球的三倍。"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:pavement_crawler_spawn_egg",
+   "title": "地坪爬行者",
+   "link_recipe": false,
+   "text": "宽阔、扁平、十二条腿：适应三倍地球重力的身躯。它在开阔天空下的氟甲板上直线爬行，一次十二格，然后直角转弯。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)驯服后$()，它是重型守卫。正面受到的打击削减三分之二。$(br2)$(l)驯服方法$()：余烬培养物，8 颗心。$(br2)$(l)留下$()：培养蛋白。猎杀者偶尔可得余烬陨石样本。"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "照料",
+   "text": "喂食后，它在守卫或战斗之后，每天留下一次培养蛋白。$(br2)参见$(l)照料同伴$()。"
+  }
+ ]
+}

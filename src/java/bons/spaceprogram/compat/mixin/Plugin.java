@@ -33,6 +33,9 @@ public final class Plugin implements IMixinConfigPlugin {
             Map.entry("CosmicRocketDropMixin", List.of("cosmos")),
             Map.entry("CosmicRenderCopyMixin", List.of("cosmos")),
             Map.entry("DhSpaceWorldGenMixin", List.of("cosmos", "distanthorizons")),
+            Map.entry("DhFarViewMixin", List.of("distanthorizons")),
+            Map.entry("DhRealLandMixin", List.of("distanthorizons")),
+            Map.entry("CosmicSpaceSizeMixin", List.of("cosmos")),
             Map.entry("CosmicEntitySaveMixin", List.of("cosmos")),
             Map.entry("AdAstraDryLandingMixin", List.of("ad_astra", "cosmos")),
             Map.entry("AdAstraLanderMixin", List.of("ad_astra")),
@@ -59,8 +62,11 @@ public final class Plugin implements IMixinConfigPlugin {
             Map.entry("PiglinSuitGoldMixin", List.of()),
             Map.entry("AdAstraLaunchPadTraderMixin", List.of("ad_astra")),
             Map.entry("OculusPatchCacheMixin", List.of("oculus")),
+            Map.entry("OculusSpaceSizeMixin", List.of("cosmos", "oculus")),
             Map.entry("DhGasHideMixin", List.of("cosmos", "distanthorizons")),
+            Map.entry("DhLateLandMixin", List.of("distanthorizons")),
             Map.entry("DustFogMixin", List.of("cosmos")),
+            Map.entry("SpaceMusicMixin", List.of("cosmos")),
             Map.entry("VioletBoltMixin", List.of("cosmos")));
     private static final Map<String, List<String>> HANDLERS = Map.ofEntries(
             Map.entry("CosmicDebugLogMixin", List.of("quiet")),
@@ -75,6 +81,9 @@ public final class Plugin implements IMixinConfigPlugin {
             Map.entry("CosmicRocketDropMixin", List.of("drop")),
             Map.entry("CosmicRenderCopyMixin", List.of("list", "compound")),
             Map.entry("DhSpaceWorldGenMixin", List.of("space")),
+            Map.entry("DhFarViewMixin", List.of("opened", "closed")),
+            Map.entry("DhRealLandMixin", List.of("keepReal")),
+            Map.entry("CosmicSpaceSizeMixin", List.of("spread", "projector")),
             Map.entry("CosmicEntitySaveMixin", List.of("noSave")),
             Map.entry("AdAstraDryLandingMixin", List.of("dry")),
             Map.entry("AdAstraLanderMixin", List.of("brake", "soft", "wreck")),
@@ -99,8 +108,11 @@ public final class Plugin implements IMixinConfigPlugin {
             Map.entry("PiglinSuitGoldMixin", List.of("suitIsGold")),
             Map.entry("AdAstraLaunchPadTraderMixin", List.of("player", "padRoll", "padAnchor")),
             Map.entry("OculusPatchCacheMixin", List.of("storeKey", "foundKey")),
+            Map.entry("OculusSpaceSizeMixin", List.of("spaceSize")),
             Map.entry("DhGasHideMixin", List.of("hide")),
+            Map.entry("DhLateLandMixin", List.of("passOn", "lookUp")),
             Map.entry("DustFogMixin", List.of("dustFog")),
+            Map.entry("SpaceMusicMixin", List.of("spaceMusic")),
             Map.entry("VioletBoltMixin", List.of("violetRed", "violetGreen", "violetBlue")));
     /** Accessor mixins: no call sites to count, so their generated methods (name suffixes) are checked instead. */
     private static final Map<String, List<String>> ACCESSORS = Map.of(
@@ -119,6 +131,9 @@ public final class Plugin implements IMixinConfigPlugin {
             Map.entry("CosmicRocketDropMixin", "a dying Cosmic Horizons rocket drops its rocket item"),
             Map.entry("CosmicRenderCopyMixin", "Cosmic Horizons' planet renderer reads its planet data without copying it every frame"),
             Map.entry("DhSpaceWorldGenMixin", "no Distant Horizons distant generation in dh_no_distant_generation_in (no slab under players in space)"),
+            Map.entry("DhFarViewMixin", "Distant Horizons shows wonders nobody has visited yet (wonder_far_view_space, wonder_far_view_planets)"),
+            Map.entry("DhRealLandMixin", "the land Distant Horizons makes itself no longer replaces what it stored of real chunks (parts of a wonder turned to bare ground from afar)"),
+            Map.entry("CosmicSpaceSizeMixin", "the star systems' bodies stand as far apart as this world's space size says"),
             Map.entry("CosmicEntitySaveMixin", "Cosmic Horizons' item/minecart/TNT gravity hook no longer saves the whole entity every tick"),
             Map.entry("AdAstraDryLandingMixin", "Ad Astra landers come down on dry ground on Cosmic Horizons' planets (no acid, lava, water or powder-snow seas)"),
             Map.entry("AdAstraLanderMixin", "Ad Astra landers brake by themselves near the ground, and a crash leaves the rocket and cargo in a chest"),
@@ -145,8 +160,11 @@ public final class Plugin implements IMixinConfigPlugin {
             Map.entry("PiglinSuitGoldMixin", "armor in #bons_space_program:piglin_neutral_armor (the netherite space suit) counts as gold for piglins and pygros"),
             Map.entry("AdAstraLaunchPadTraderMixin", "Ad Astra's Lunarian wandering trader comes to a launch pad within 48 blocks of the chosen player (no extra 1-in-10 roll there)"),
             Map.entry("OculusPatchCacheMixin", "Oculus' shader patch cache finds the programs it patched before (its entries were stored under a key the patch had just changed, so every world change patched the whole shader pack again)"),
+            Map.entry("OculusSpaceSizeMixin", "shader packs can ask how far apart this world's planets stand (uniform float bonsSpaceSize)"),
             Map.entry("DhGasHideMixin", "Distant Horizons leaves dh_lod_hidden_blocks (the gas giants' gas, cloud and core blocks) out of its far terrain instead of drawing them as walls and towers"),
+            Map.entry("DhLateLandMixin", "Distant Horizons asks for all the far land around the player (it looked for missing land once per whole circle and left square holes)"),
             Map.entry("DustFogMixin", "a Mars dust storm's fog is put back after Distant Horizons' fog hook (with its vanilla fog off it moved the storm's fog away)"),
+            Map.entry("SpaceMusicMixin", "music in space and on the worlds without air (client config space_music)"),
             Map.entry("VioletBoltMixin", "lightning bolts on Venus are drawn violet (venus_violet_lightning); elsewhere in Minecraft's colour"));
 
     @Override

@@ -35,9 +35,9 @@ public final class Plugin implements IMixinConfigPlugin {
 
     static {
         hook("CosmicSuitMixin", List.of("cosmos"), List.of("suit"),
-                "Cosmic Horizons' suit thrust: space worlds only, full Cosmic Horizons suit (magnetic boots count), not in a rocket seat");
+                "Cosmic Horizons' suit thrust: space worlds only, full Cosmic Horizons suit (magnetic boots count), not in a rocket seat or at a helm");
         hook("CosmicPlatformMixin", List.of("cosmos"), List.of("platform"),
-                "Cosmic Horizons' platform key places the held block as a one-block ship (enable_place_ship_platform)");
+                "Cosmic Horizons' platform key places the held block as a one-block ship (enable_place_ship_platform), not at a helm");
         hook("CosmicCollisionMixin", List.of("cosmos"), List.of("shipyard"),
                 "Cosmic Horizons' planet entry skips riders in a ship's shipyard (the ship carries them)");
         // 2.6.12 (space sweep 6 F6): dimensionalData counted too, now that it no longer stops the game when it misses
@@ -63,6 +63,20 @@ public final class Plugin implements IMixinConfigPlugin {
         // 2.1.0 (COMPAT-06): the power-line spark renderer is no longer switched off here; compat's scan gate owns it
         hook("EmptySpaceChunksMixin", List.of("cosmos"), List.of("emptyChunk", "noSave"),
                 "chunks of Cosmic Horizons' space worlds are empty and never saved while enable_empty_space_chunk is on");
+        // 2.10.0 (the helm)
+        hook("AdAstraJetSuitMixin", List.of("ad_astra"), List.of("atHelm"), "Ad Astra's jet suit rests while its wearer sits at a helm");
+        hook("CrewReachMixin", List.of(), List.of("reach"), "whoever walks on a fast ship can use its blocks: the reach is measured aboard");
+        hook("CrewDigMixin", List.of(), List.of("dig"), "whoever walks on a fast ship can mine its blocks: the reach is measured aboard");
+        hook("CrewMenuMixin", List.of(), List.of("menu"), "an open chest or machine stays open for whoever walks on a fast ship");
+        hook("client.CrewAimMixin", List.of(), List.of("aim"), "whoever walks on a ship clicks on what the crosshair showed, also at full speed");
+        hook("client.KeyLookupMixin", List.of(), List.of("helmKeys"), "at a helm a key the helm uses reaches no other mod");
+        hook("client.KeyHeldMixin", List.of(), List.of("heldKeys"), "at a helm a key the helm uses reaches no other mod when a screen closes");
+        // 2.14.0 (bug sweep T19)
+        hook("VsPacketThreadMixin", List.of(), List.of("serverThread", "clientThread"),
+                "what Valkyrien Skies' packets do to whoever is aboard a ship happens on the game's own thread, not on the network's");
+        // 2.14.0 (bug sweep T28)
+        hook("VsDragListMixin", List.of(), List.of("dragList"),
+                "Valkyrien Skies carries along whoever is aboard its ships from a copy of the world's entity list: a chunk that loads meanwhile cannot make it go round for ever");
         hook("ArrivalPacketMixin", List.of(), List.of("clientTicking"),
                 "a ship held after a jump waits for each crew member's client to move again in the new world (2.4.0); an arriving player's shield ends then (2.6.4)");
         hook("CosmicLandingMixin", List.of("cosmos"), List.of("menuOpening", "holdLanding", "stepDone", "landingHeight"),

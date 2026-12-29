@@ -1,0 +1,28 @@
+{
+ "name": "Воздушный двигатель",
+ "icon": "bons_space_program:air_thruster_block",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Винтовой двигатель для полётов в воздухе: 7,5 кН при полном сигнале за 32 FE за тик. В разреженном воздухе и в космосе он берёт вместо этого воду, до 4 мБ за тик, так что держите на борту бак с водой."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/air_thruster",
+   "text": "С деталями Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/air_thruster",
+   "text": "С деталями Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:air_thruster",
+   "flag": "mod:create",
+   "text": "С деталями Create."
+  }
+ ]
+}

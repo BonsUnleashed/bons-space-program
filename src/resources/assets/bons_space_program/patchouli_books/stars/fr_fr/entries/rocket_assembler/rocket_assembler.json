@@ -1,0 +1,32 @@
+{
+ "name": "Assembleur de fusée",
+ "icon": "bons_space_program:rocket_assembler",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Construisez votre vaisseau sur la face avant verte de l'assembleur, puis envoyez-lui une impulsion de redstone par n'importe quel autre côté. Tout ce qui est relié au bloc devant lui devient un vaisseau Valkyrien Skies, machines et contenu compris."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Le voyant latéral montre le résultat. Vert : terminé. Jaune : réessayez (tronçon non chargé, pas assez d'énergie, un autre assembleur à l'œuvre). Rouge : corrigez la construction (rien devant, le vaisseau touche l'assembleur, trop grand, ou un bloc qui ne peut pas être assemblé). Avec Jade, regardez-le pour lire la raison."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/rocket_assembler",
+   "text": "Avec les pièces d'Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/rocket_assembler",
+   "text": "Avec les pièces de Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:rocket_assembler",
+   "flag": "mod:create",
+   "text": "Avec les pièces de Create."
+  }
+ ]
+}

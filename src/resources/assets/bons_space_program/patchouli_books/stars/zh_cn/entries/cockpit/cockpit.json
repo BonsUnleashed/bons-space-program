@@ -1,0 +1,57 @@
+{
+ "name": "座舱控制",
+ "icon": "bons_space_program:flight_stick",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "打造你自己的座舱。摇杆、拉杆和开关在指定名称的频道上发送指令，该频道上的所有推进器和陀螺仪都会严格照做，无需红石。这一切只在同一艘飞船内生效。用操舵席飞行时，这些都不是必需的。"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "控制器件",
+   "text": "$(li)飞行摇杆：右击握住，用移动键操纵。再次右击松手。$(li)油门杆：点击滑槽上的位置进行设定。$(li)座舱开关：开或关。$(li)座舱仪表：显示某个频道，或飞船的速度、高度。"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "频道调谐器",
+   "text": "$(li)对空右击：输入频道名称。$(li)右击方块：将它设到该频道。$(li)潜行右击方块：沿用它的频道。$(br2)对陀螺仪操作时，点击的面决定轴向。"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "频道适配器",
+   "text": "将频道转换为 0 到 15 的红石信号，供不认识频道的机器使用。可用于 Create 和 Clockwork 的机器、门或灯。$(br2)操舵席也会发送频道，因此装上适配器，它就能操控其他模组的引擎。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:flight_stick",
+   "recipe2": "bons_space_program:throttle_lever"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:cockpit_switch",
+   "recipe2": "bons_space_program:cockpit_gauge"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:channel_adapter"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/channel_tuner",
+   "text": "用 Ad Astra 零件制作调谐器。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/channel_tuner",
+   "text": "用 Mekanism 零件制作调谐器。",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:channel_tuner",
+   "flag": "mod:create",
+   "text": "用 Create 零件制作调谐器。"
+  }
+ ]
+}

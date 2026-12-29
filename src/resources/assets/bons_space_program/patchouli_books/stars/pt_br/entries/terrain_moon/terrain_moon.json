@@ -1,0 +1,16 @@
+{
+ "name": "A Lua",
+ "icon": "minecraft:smooth_basalt",
+ "category": "bons_space_program:items",
+ "sortnum": 20,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Cinco mares escuros de basalto ficam entre terras altas cheias de crateras. Seus fundos têm anéis fantasmas, cristas enrugadas e rilles sinuosos; poços se abrem em tubos de lava. Além das montanhas anelares há crateras de muitos tamanhos, poeira e campos de rochas. A superfície não tem animais nem plantas."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Os mares têm de 1.200 a 2.500 blocos de largura. Seus centros, em x, z:$(br2)(700, -500); (-3200, 1800); (2600, 3400); (-1800, -3600); (4800, -1200).$(br2)A origem fica dentro do primeiro mar, perto do anel de montanhas."
+  }
+ ]
+}

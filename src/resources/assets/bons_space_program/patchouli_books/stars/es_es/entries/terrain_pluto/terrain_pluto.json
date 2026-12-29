@@ -1,0 +1,16 @@
+{
+ "name": "Plutón",
+ "icon": "minecraft:blue_ice",
+ "category": "bons_space_program:items",
+ "sortnum": 29,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Las llanuras de nitrógeno cubren cerca del 27 %% de un reconocimiento de 16 km alrededor del origen. En la cuenca del corazón, polígonos abombados tienen surcos de hielo azul; bloques de hielo escarpados bordean la orilla. Las tierras altas rojas tienen valles glaciares, cinturones oscuros y altas cuchillas de tolina con cimas nevadas."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "El corazón está centrado en x 900, z -600 y mide unos 3000 bloques. El origen está dentro. En x -1800, z 1500 se alza un criovolcán de 1200 bloques de ancho, con un profundo pozo en la cima y coladas heladas de hielo azul. Plutón no tiene plantas. Allí cazan cóndores de escarcha, esquirlas gélidas y extraviados."
+  }
+ ]
+}

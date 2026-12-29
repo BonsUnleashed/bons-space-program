@@ -1,0 +1,46 @@
+{
+ "name": "Garder des compagnons",
+ "icon": "bons_space_program:silk_skein",
+ "category": "bons_space_program:wildlife",
+ "priority": true,
+ "sortnum": 2,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Une confiance visible$(). Chaque culture donnée à un animal sauvage remplit un cœur au-dessus de sa tête. Il est à vous au dernier cœur, parfois plus tôt.$(br2)Un animal dont des cœurs sont remplis vous attend et ne s'éloigne pas."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Nourri et gardé",
+   "text": "Un animal apprivoisé qui a mangé laisse quelque chose une fois par jour, sans subir aucun mal. Donnez-lui de la résine ardente, de la sève d'aurore, une cosse ou sa culture ; un porteur peut se nourrir dans sa cargaison. Les colis de coursier restent intacts.$(br2)Ensuite il fait ce que fait son espèce : un garde-métier amasse, un dos-berceau patauge. Sa page indique ce qu'il laisse."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Les petits",
+   "text": "Donnez leur culture à deux adultes apprivoisés d'une même espèce et ils se trouveront. Le petit est à vous.$(br2)Il porte le motif d'un de ses parents et les couleurs du monde où il est né. Il devient adulte en vingt minutes, plus vite avec sa culture."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Les ordres",
+   "text": "Accroupissez-vous et utilisez une main vide : suivre, rester ou garder.$(br2)Assignez $(l)Ordres aux compagnons$() dans les Commandes et appuyez en regardant votre compagnon : foyer, formation, travail, capacité. /companion fait de même."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Le travail",
+   "text": "Au travail, un garde-métier ramasse dans son armoire un seul type d'objet, celui que vous avez en main. Un croque-dé transporte des piles entre deux conteneurs que vous lui montrez.$(br2)Un chaton-voile éclaire, une lanterne de moelle soigne vos animaux, une gueule-bastion vous garde, les porteurs marchent en caravane."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Tenez un échantillon. Choisissez Prendre ou Apporter, puis désignez la face du conteneur après la fermeture du panneau. Accroupissez-vous et utilisez pour annuler. Choisissez deux coffres différents distants de 32 blocs au plus, puis donnez l'ordre Travailler. Le croque-dé garde le colis pour la livraison. Nourrissez-le à la main pendant qu'il travaille."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Les animaux au travail gardent leur foyer enregistré. Utilisez État pour vérifier la destination. Le foyer doit être chargé, dans la même dimension et à moins de 64 blocs pour que l'animal s'y rende à pied."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Porté et déposé",
+   "text": "Un porteur montre sur son dos ce qu'il transporte.$(br2)En descendant d'une monture, vous êtes déposé sur un sol sûr à côté d'elle quand il y en a."
+  }
+ ]
+}

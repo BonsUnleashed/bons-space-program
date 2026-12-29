@@ -1,0 +1,28 @@
+{
+ "name": "Inducteur de gravité",
+ "icon": "bons_space_program:gravity_inducer_block",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Placé sur un vaisseau, il plaque sur le pont les objets, créatures et autres êtres à bord, pour qu'ils ne dérivent pas en apesanteur. Il n'attire pas les joueurs : portez pour cela des $(l:magnetic_boots/magnetic_boots)bottes magnétiques$(/l)."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/gravity_inducer",
+   "text": "Avec les pièces d'Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/gravity_inducer",
+   "text": "Avec les pièces de Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:gravity_inducer_block",
+   "flag": "mod:create",
+   "text": "Avec les pièces de Create."
+  }
+ ]
+}

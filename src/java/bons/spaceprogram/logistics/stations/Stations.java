@@ -113,6 +113,10 @@ public final class Stations {
             sp.m_213846_(failure(search.failure(), system).m_130940_(ChatFormatting.RED));
             return;
         }
+        if (nothingStays(system, spot, size)) {
+            tell(sp, "text.bons_space_program.station.empty_space", "Nothing can be built in open space on this server (enable_empty_space_chunk is on).");
+            return;
+        }
         if (!consume(sp, recipe)) {
             tell(sp, "text.bons_space_program.station.missing", "You do not carry the station's materials.");
             return;
@@ -122,6 +126,12 @@ public final class Stations {
         sp.m_213846_(Component.m_237110_("text.bons_space_program.station.built", built.name(), built.origin().m_123341_(),
                 built.origin().m_123342_(), built.origin().m_123343_()).m_130940_(ChatFormatting.AQUA));
         ModUtils.land(sp, system, built.landing());
+    }
+
+    /** 2.14.0 (bug sweep O1-4): with enable_empty_space_chunk on, open space holds no block: the station's materials were taken
+     *  and nothing stood there, or (beside a meteor field, whose chunks are real) only a part. True = refuse before anything is taken. */
+    public static boolean nothingStays(ServerLevel system, StationSpots.Spot spot, Vec3i size) {
+        return bons.spaceprogram.ships.space.EmptySpaceChunks.touches(system, spot.origin(), size);
     }
 
     /** What place() built: template origin, station chunk, launch pad (or null), name, and where a lander should start. */

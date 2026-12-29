@@ -39,7 +39,8 @@ public final class Plugin implements IMixinConfigPlugin {
             Map.entry("LanderCargoMixin", List.of("cargo", "noCrash")),
             Map.entry("CosmicWarpMixin", List.of("warp")),
             Map.entry("PlanetsScreenStationButtonMixin", List.of("initButton", "renderButton")),
-            Map.entry("SurfaceBiomesMixin", List.of("enter", "leave")));
+            Map.entry("SurfaceBiomesMixin", List.of("enter", "leave")),
+            Map.entry("WonderGroundMixin", List.of("stepAside")));
     private static final Map<String, String> WHAT = Map.ofEntries(
             Map.entry("StationConstructMixin", "Ad Astra space stations in Cosmic Horizons' star systems are built on a ring around the chosen planet"),
             Map.entry("PlanetRecordsMixin", "Earth's Ad Astra orbit points at Sol's star system (orbit_rewrites)"),
@@ -51,7 +52,8 @@ public final class Plugin implements IMixinConfigPlugin {
             Map.entry("LanderCargoMixin", "cargo landers brake by themselves, never explode and unload on the ground"),
             Map.entry("CosmicWarpMixin", "Cosmic Horizons warp presses count for the Space Program tab"),
             Map.entry("PlanetsScreenStationButtonMixin", "the planet menu hides the station button where no station can be built"),
-            Map.entry("SurfaceBiomesMixin", "surface condition column_biome reads the chunk's noise biomes through the surface pass's own biome manager"));
+            Map.entry("SurfaceBiomesMixin", "surface condition column_biome reads the chunk's noise biomes through the surface pass's own biome manager"),
+            Map.entry("WonderGroundMixin", "other structures keep off the ground where a wonder stands"));
 
     @Override
     public void onLoad(String mixinPackage) {

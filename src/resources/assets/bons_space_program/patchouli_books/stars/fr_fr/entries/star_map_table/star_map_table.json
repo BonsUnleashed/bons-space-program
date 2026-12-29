@@ -1,0 +1,19 @@
+{
+ "name": "Table de carte stellaire",
+ "icon": "bons_space_program:star_map_table",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "La table de carte stellaire projette le système stellaire où vous vous trouvez. Chaque planète est placée dans sa direction réelle et l'étincelle ambrée est votre vaisseau. Sur une planète, la carte montre où vous vous trouvez. La carte reste alignée sur les étoiles pendant que le vaisseau tourne autour d'elle."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Utilisez la table pour passer du système entier aux environs de la planète la plus proche, dessinés à l'échelle. Placez des tables côte à côte pour une carte plus grande : trois sur trois donne la plus grande."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:star_map_table"
+  }
+ ]
+}

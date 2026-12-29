@@ -4,6 +4,7 @@ import java.util.Arrays;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.renderer.LevelRenderer;
+import net.minecraft.client.renderer.LightTexture;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.phys.Vec3;
 import net.minecraftforge.client.event.RenderLevelStageEvent;
@@ -64,6 +65,9 @@ final class SoftPuffs {
     private static final float[] LAMP = new float[MAX];
     private static final double[] Y0 = new double[MAX];
     private static final byte[] KIND = new byte[MAX];
+    /** An engine's puff (2.8.10): under a shader pack it is drawn unlit, see {@link #engines}. */
+    private static final boolean[] ENGINE = new boolean[MAX];
+    private static final float[] TINT = new float[3];
     private static final long[] ORDER = new long[MAX];
     private static int n;
     private static ClientLevel world;
@@ -95,6 +99,16 @@ final class SoftPuffs {
     static boolean add(ClientLevel level, double x, double y, double z, double vx, double vy, double vz, float size, float grow, int life, float r,
                        float g, float b, float a, int kind) {
         return put(level, x, y, z, vx, vy, vz, size, grow, life, r, g, b, a, kind, -1F);
+    }
+
+    /** As {@link #add}, for an engine's smoke, steam or kicked-up dust (ExhaustPuffs). */
+    static boolean addEngine(ClientLevel level, double x, double y, double z, double vx, double vy, double vz, float size, float grow, int life,
+                             float r, float g, float b, float a, int kind) {
+        if (!put(level, x, y, z, vx, vy, vz, size, grow, life, r, g, b, a, kind, -1F)) {
+            return false;
+        }
+        ENGINE[n - 1] = true;
+        return true;
     }
 
     /**
@@ -135,6 +149,7 @@ final class SoftPuffs {
         B[i] = b;
         A[i] = a;
         KIND[i] = (byte) kind;
+        ENGINE[i] = false;
         LIGHT[i] = light(level, i, -1);
         made++;
         peak = Math.max(peak, n);
@@ -200,6 +215,7 @@ final class SoftPuffs {
         LAMP[i] = LAMP[last];
         Y0[i] = Y0[last];
         KIND[i] = KIND[last];
+        ENGINE[i] = ENGINE[last];
     }
 
     /**
@@ -273,12 +289,21 @@ final class SoftPuffs {
         }
         Arrays.sort(ORDER, 0, n);
         boolean anyGlow = false;
-        if (FarQuads.begin(event.getPoseStack(), false)) {
+        boolean anyEngine = false;
+        // 2.8.10: Minecraft's particle shader drops every fragment under alpha 0.1, so without a shader pack a thin puff was a
+        // flat disc with a hard edge. Its eyes shader keeps them; it knows no light, so the light is worked out here
+        boolean pack = AirEffects.shaderPackInUse();
+        boolean soft = !pack && FarQuads.beginUnlit(event.getPoseStack(), STEAM_TEX);
+        if (soft || FarQuads.begin(event.getPoseStack(), false)) {
             for (int k = n - 1; k >= 0; k--) {
                 int i = (int) (ORDER[k] & 0xFFFFFFFFL);
+                if (pack && ENGINE[i]) {
+                    anyEngine = true;
+                    continue;   // drawn unlit below
+                }
                 if (LAMP[i] >= 0F) {
                     anyGlow = true;
-                    continue;   // drawn emissive below
+                    continue;   // drawn unlit below
                 }
                 float a = alpha(i, pt, cam);
                 if (a < 0.02F) {
@@ -288,13 +313,19 @@ final class SoftPuffs {
                 float y = (float) (YO[i] + (Y[i] - YO[i]) * pt - cam.f_82480_);
                 float z = (float) (ZO[i] + (Z[i] - ZO[i]) * pt - cam.f_82481_);
                 float size = size(i, pt);
+                float lit = soft ? brightness(level, LIGHT[i], pt) : 1F;
                 if (KIND[i] == MIST) {
-                    FarQuads.upright(x, y, z, size * 1.7F, size, R[i], G[i], B[i], a, LIGHT[i]);
+                    FarQuads.upright(x, y, z, size * 1.7F, size, R[i] * lit, G[i] * lit, B[i] * lit, a, LIGHT[i]);
                 } else {
-                    FarQuads.facing(x, y, z, size, R[i], G[i], B[i], a, LIGHT[i]);
+                    FarQuads.facing(x, y, z, size, R[i] * lit, G[i] * lit, B[i] * lit, a, LIGHT[i]);
                 }
             }
             FarQuads.end();
+        }
+        // daylight: 1 by day, about 0.36 at the dusk of the photo plan (time 12500), 0 at night
+        float day = Math.max(0F, Math.min(1F, (level.m_104805_(pt) - 0.2F) / 0.8F));   // ClientLevel.getSkyDarken
+        if (anyEngine) {
+            engines(event, level, cam, pt, day);
         }
         // round 7 (session C10 on build AA: the additive white of round 6 was gone against sunlit snow and the bright
         // olive sky, and barely there at dusk): the springs' steam is drawn UNLIT and ALPHA-blended (FarQuads.beginUnlit:
@@ -306,8 +337,6 @@ final class SoftPuffs {
         if (!anyGlow || !FarQuads.beginUnlit(event.getPoseStack(), STEAM_TEX)) {
             return;
         }
-        // daylight: 1 by day, about 0.36 at the dusk of the photo plan (time 12500), 0 at night
-        float day = Math.max(0F, Math.min(1F, (level.m_104805_(pt) - 0.2F) / 0.8F));   // ClientLevel.getSkyDarken
         float k = 0.30F + 0.70F * day;
         for (int j = n - 1; j >= 0; j--) {   // far to near
             int i = (int) (ORDER[j] & 0xFFFFFFFFL);
@@ -337,6 +366,121 @@ final class SoftPuffs {
             FarQuads.facing(x, y, z, size(i, pt), r, g, b, a, LIGHT[i]);
         }
         FarQuads.end();
+    }
+
+    /**
+     * 2.8.10 (B1, the look under a shader pack): the pack's particle program drops every fragment under alpha 0.1 and lit the
+     * engines' puffs near black: steam by day was a row of hard dark discs. So under a pack they go through the eyes program
+     * (unlit, soft to the edge), alpha-blended ({@link FarQuads#beginCover}), and their light is worked out here. Far to
+     * near, as ORDER is sorted.
+     */
+    private static void engines(RenderLevelStageEvent event, ClientLevel level, Vec3 cam, float pt, float day) {
+        if (!FarQuads.beginCover(event.getPoseStack(), STEAM_TEX)) {
+            return;
+        }
+        for (int j = n - 1; j >= 0; j--) {
+            int i = (int) (ORDER[j] & 0xFFFFFFFFL);
+            if (!ENGINE[i]) {
+                continue;
+            }
+            float a = alpha(i, pt, cam);
+            if (a < 0.01F) {
+                continue;
+            }
+            engineColour(level, i, day);
+            float x = (float) (XO[i] + (X[i] - XO[i]) * pt - cam.f_82479_);
+            float y = (float) (YO[i] + (Y[i] - YO[i]) * pt - cam.f_82480_);
+            float z = (float) (ZO[i] + (Z[i] - ZO[i]) * pt - cam.f_82481_);
+            float size = size(i, pt);
+            if (KIND[i] == MIST) {
+                FarQuads.upright(x, y, z, size * 1.7F, size, TINT[0], TINT[1], TINT[2], a, LIGHT[i]);
+            } else {
+                FarQuads.facing(x, y, z, size, TINT[0], TINT[1], TINT[2], a, LIGHT[i]);
+            }
+        }
+        FarQuads.end();
+    }
+
+    /**
+     * What the eyes program and the pack's tone curve make of a grey: SHOWN[k] of full white on the screen for a vertex
+     * colour GIVEN[k] (the program's 1.5 c^1.5 less its bright term, squared back to linear light with the rest of the
+     * picture, then the tone curve of Complementary; 0.8, about 205 of 255, is all it can show).
+     */
+    private static final float[] SHOWN = {0F, 0.08F, 0.20F, 0.31F, 0.39F, 0.55F, 0.70F, 0.78F, 0.804F};
+    private static final float[] GIVEN = {0F, 0.149F, 0.267F, 0.357F, 0.421F, 0.563F, 0.757F, 0.930F, 1F};
+
+    private static float given(float shown) {
+        for (int k = 1; k < SHOWN.length; k++) {
+            if (shown < SHOWN[k]) {
+                return GIVEN[k - 1] + (GIVEN[k] - GIVEN[k - 1]) * (shown - SHOWN[k - 1]) / (SHOWN[k] - SHOWN[k - 1]);
+            }
+        }
+        return 1F;
+    }
+
+    /** The pack's moonlight, against its daylight: red, green, blue. */
+    private static final float[] NIGHT = {0.82F, 0.95F, 1.26F};
+    /** The brightest white asked of the pack (1 = full white on the screen), a little over what plain white shows there. */
+    private static final float BRIGHTEST = 0.86F;
+
+    /**
+     * TINT = the vertex colour that shows engine puff i as bright as its own colour in the light it stands in: the daylight at
+     * its sky light (a quarter of it left at night, bluish; falling off slowly under a partly covered sky, as the pack lights
+     * the ground there) and the light of blocks.
+     *
+     * <p>White must not come out darker than the sky behind it, least of all in blue. The pack keeps its picture in eleven,
+     * eleven and ten bits (R11F_G11F_B10F), and every see-through layer that is darker than what it covers, however faint, is
+     * rounded down by a whole step there: 1/64 to 1/128 in red and green, 1/32 to 1/64 in blue. Six faint grey puffs so turned
+     * the Earth's sky from (194, 205, 221) to (194, 204, 205), a yellow smudge. So pale puffs in daylight are shown as bright
+     * as the program can: its bright term for green x blue over red lifts white by a tenth when red is held a little lower
+     * (0.955, 1, 1). Everything else keeps clear of that program's terms for single creatures (Warden, Enderman, Copper
+     * Golem), which would push the hue, and gets a little more blue for what the rounding takes.
+     */
+    private static void engineColour(ClientLevel level, int i, float day) {
+        float pale = Math.max(0F, Math.min(1F, (Math.min(R[i], Math.min(G[i], B[i])) - 0.6F) / 0.2F));
+        pale = pale * pale * (3F - 2F * pale);
+        float open = (float) Math.sqrt(((LIGHT[i] >> 20) & 0xF) / 15F);
+        float sun = open * 0.95F * day;
+        float moon = open * 0.24F * (1F - day);
+        float block = LightTexture.m_234316_(level.m_6042_(), (LIGHT[i] >> 4) & 0xF) * 0.60F;
+        float lift = 1F + 0.14F * pale * day;
+        float r = R[i] * Math.min(0.95F, sun + moon * NIGHT[0] + block) * lift;
+        float g = G[i] * Math.min(0.95F, sun + moon * NIGHT[1] + block) * lift;
+        float b = B[i] * Math.min(0.95F, sun + moon * NIGHT[2] + block) * lift * (1.08F - 0.08F * pale);
+        float most = Math.max(r, Math.max(g, b));
+        if (most > BRIGHTEST) {   // all three together: the hue stays
+            float down = BRIGHTEST / most;
+            r *= down;
+            g *= down;
+            b *= down;
+            most = BRIGHTEST;
+        }
+        r = given(r);
+        g = given(g);
+        b = given(b);
+        if (most > 0.80F && Math.min(r, Math.min(g, b)) > 0.9F) {
+            r -= 0.045F * (most - 0.80F) / (BRIGHTEST - 0.80F);
+        } else {
+            if (g * b > r) {
+                float down = (float) Math.sqrt(r / (g * b));
+                g *= down;
+                b *= down;
+            }
+            g = Math.max(g, r * b);
+            b = Math.max(b, r * g);
+        }
+        TINT[0] = r;
+        TINT[1] = g;
+        TINT[2] = b;
+    }
+
+    /** About what Minecraft's light map gives for a packed light (its curve at the standard brightness), 0.04 to 1. */
+    private static float brightness(ClientLevel level, int packed, float pt) {
+        float sky = LightTexture.m_234316_(level.m_6042_(), (packed >> 20) & 0xF) * (level.m_104805_(pt) * 0.95F + 0.05F);
+        float block = LightTexture.m_234316_(level.m_6042_(), (packed >> 4) & 0xF);
+        float l = Math.min(1F, sky + block);
+        float d = 1F - l;
+        return 0.04F + 0.96F * 0.5F * (l + 1F - d * d * d * d);
     }
 
     private static float size(int i, float pt) {

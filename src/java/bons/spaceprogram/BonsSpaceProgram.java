@@ -56,6 +56,7 @@ public final class BonsSpaceProgram {
         bons.spaceprogram.planets.BonsRoundPlanets.init(mod);
         bons.spaceprogram.feed.BonsThrusterFeed.init(mod);
         bons.spaceprogram.logistics.Logistics.init(mod);
+        bons.spaceprogram.outpost.Outpost.init(mod);   // 2.12.0: weather mast, alien planter, what the gases do in the world
         bons.spaceprogram.europa.EuropaLife.init(mod);
         bons.spaceprogram.fauna.BonsPlanetFauna.init(mod);
         bons.spaceprogram.thirdkind.XenoMod.init(mod);

@@ -1,0 +1,15 @@
+{
+ "name": "圆盘的另一面",
+ "icon": "minecraft:painting",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "在彼岸，首次勘测只留下了半张图。用望远镜和调试屏幕上的朝向把它补完，无需光影。$(br2)在镜沼中面朝南方，将望远镜对准地平线略下方，描出倒影。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "走进一圈牧石环，或在灯笼林中朝东使用望远镜。在北方的碎脊高地转向北面，举镜望向守望者。顺序由你决定。$(br2)查看 $(l)/spaceprogram survey$()，并留出宽四高二的墙面空间挂全景图。"
+  }
+ ]
+}

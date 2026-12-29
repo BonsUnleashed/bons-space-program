@@ -133,7 +133,8 @@ public final class GravityBubbles {
         Coverage c = COVERAGE.get(level.m_46472_());
         boolean covered = c != null && (!c.world.isEmpty() || !c.ships.isEmpty() && CompatConfig.shipGravityBubbles());
         boolean player = entity instanceof Player;
-        if (!covered && !(player && giselle())) {
+        boolean wonder = bons.spaceprogram.wonders.Wonders.gravityIn(level);   // 2.11.0: rooms of a wonder with their own gravity
+        if (!covered && !wonder && !(player && giselle())) {
             return NONE;
         }
         long now = level.m_46467_();
@@ -148,11 +149,17 @@ public final class GravityBubbles {
         if (c != null && !c.world.isEmpty()) {
             v = c.world.get(BlockPos.m_121882_(Mth.m_14107_(x), Mth.m_14107_(eye), Mth.m_14107_(z)));
         }
+        if (Float.isNaN(v) && wonder) {
+            v = bons.spaceprogram.wonders.Wonders.gravity(level, Mth.m_14107_(x), Mth.m_14107_(eye), Mth.m_14107_(z));
+        }
         if (Float.isNaN(v) && c != null && !c.ships.isEmpty() && CompatConfig.shipGravityBubbles()) {
             if (!m.shipAsked || now - m.shipTick >= (player ? 2 : 10)) {
                 m.shipAsked = true;
                 m.shipTick = now;
-                m.shipValue = ShipGravity.lookup(level, c.ships, x, eye, z);
+                // 2.14.0 (bug sweep O2-1): on foot aboard a fast ship the server's own place lags behind the cabin
+                net.minecraft.world.phys.AABB there = entity instanceof net.minecraft.server.level.ServerPlayer sp ? bons.spaceprogram.ships.helm.Aboard.box(sp) : null;
+                m.shipValue = there == null ? ShipGravity.lookup(level, c.ships, x, eye, z)
+                        : ShipGravity.lookup(level, c.ships, (there.f_82288_ + there.f_82291_) / 2.0, there.f_82289_ + eye - entity.m_20186_(), (there.f_82290_ + there.f_82293_) / 2.0);
             }
             v = m.shipValue;
         }

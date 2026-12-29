@@ -1,0 +1,32 @@
+{
+ "name": "Gyroscope",
+ "icon": "bons_space_program:gyro",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Fait tourner le vaisseau sur lequel il est posé. Chaque paire de côtés opposés commande un axe : est contre ouest, haut contre bas, sud contre nord. Un signal de redstone d'un côté fait tourner le vaisseau dans un sens, du côté opposé dans l'autre. Les ordinateurs CC:Tweaked peuvent aussi le piloter."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "La clé règle son intensité par dixièmes. Il ne consomme d'énergie que sur un vaisseau, jusqu'à 256 FE par tick. Sans poste de pilotage, un gyroscope fait tourner un vaisseau mais ne le maintient pas immobile : arrêtez une rotation avec le signal opposé ou un inducteur de traînée.$(br2)Accroupi, utilisez la clé pour le passer en mode NIVEAU : sans signal, il maintient alors le vaisseau droit (il pivote toujours librement à gauche et à droite), pour un tiers de l'énergie."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/gyro",
+   "text": "Avec les pièces d'Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/gyro",
+   "text": "Avec les pièces de Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:gyro",
+   "flag": "mod:create",
+   "text": "Avec les pièces de Create."
+  }
+ ]
+}

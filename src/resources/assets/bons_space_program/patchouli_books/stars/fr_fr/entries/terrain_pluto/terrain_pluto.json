@@ -1,0 +1,16 @@
+{
+ "name": "Pluton",
+ "icon": "minecraft:blue_ice",
+ "category": "bons_space_program:items",
+ "sortnum": 29,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Les Plaines d'azote couvrent environ 27 %% d'un relevé de 16 km autour de l'origine. Dans le bassin en forme de cœur, des polygones bombés sont bordés de sillons de glace bleue ; des blocs de glace abrupts longent le rivage. Les hautes terres rouges portent des vallées glaciaires, des ceintures sombres et de hautes lames de tholine aux sommets enneigés."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Le cœur est centré en x 900, z -600, sur environ 3 000 blocs de large. L'origine est à l'intérieur. En x -1800, z 1500 se dresse un cryovolcan large de 1 200 blocs, avec une profonde fosse sommitale et des coulées gelées de glace bleue. Pluton n'a pas de plantes. Des condors de frimas, des éclats de givre et des vagabonds y chassent."
+  }
+ ]
+}

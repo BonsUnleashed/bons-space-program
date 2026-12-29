@@ -42,15 +42,17 @@ public final class ThrusterSource implements ForceSource {
         if (t == 0.0) {
             return;
         }
-        Vector3d f = ship.getTransform().getShipToWorldRotation().transform(dir, total.tmp).mul(t);
+        // 2.10.0: Valkyrien Skies keeps the vectors it is given until the end of the step, so every thruster needs its own (they
+        // shared one before, and every thruster of a ship pushed like the last one: same direction, same place)
+        Vector3d f = ship.getTransform().getShipToWorldRotation().transform(dir, new Vector3d()).mul(t);
         total.sum.add(f);
         if (global) {
             ship.applyWorldForceToBodyPos(f, total.zero);
         } else {
             Vector3dc com = ship.getTransform().getPositionInShip();
             Vector3dc s = ship.getTransform().getShipToWorldScaling();
-            total.arm.set((blockCentre.x() - com.x()) * s.x(), (blockCentre.y() - com.y()) * s.y(), (blockCentre.z() - com.z()) * s.z());
-            ship.applyWorldForceToBodyPos(f, total.arm);
+            ship.applyWorldForceToBodyPos(f, new Vector3d((blockCentre.x() - com.x()) * s.x(), (blockCentre.y() - com.y()) * s.y(),
+                    (blockCentre.z() - com.z()) * s.z()));
         }
         total.count++;
     }
@@ -58,8 +60,6 @@ public final class ThrusterSource implements ForceSource {
     /** Per-ship thruster sum for one physics step (physics thread only). */
     static final class Total {
         final Vector3d sum = new Vector3d();
-        final Vector3d tmp = new Vector3d();
-        final Vector3d arm = new Vector3d();
         final Vector3d zero = new Vector3d();
         private final Vector3d next = new Vector3d();
         int count;

@@ -1,0 +1,16 @@
+{
+ "name": "天王星",
+ "icon": "minecraft:cyan_wool",
+ "category": "bons_space_program:items",
+ "sortnum": 27,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "天王星上铺展着一层宽阔的青绿色水汽甲板，下方是甲烷和氮甲板。顶层有浅色条纹。它南北向的云带形态比其他巨行星更平缓，仅有小幅起伏。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "各处有直径约 70 至 200 格的参差深井，贯穿全部三层甲板直达核心层。井缘比周围的云层更厚。深井分布零散，没有固定的中心。"
+  }
+ ]
+}

@@ -279,7 +279,8 @@ public final class HorizonLife {
                 bb.m_5483_(buf[o], buf[o + 1], buf[o + 2]).m_7421_(buf[o + 3], buf[o + 4]).m_85950_(buf[o + 5], buf[o + 6], buf[o + 7], buf[o + 8]).m_5752_();
             }
             RenderSystem.enableBlend();
-            RenderSystem.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
+            RenderSystem.blendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA,
+                    GlStateManager.SourceFactor.ONE, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);   // alpha as cover: "Fabulous" lays the weather over by it
             RenderSystem.enableDepthTest();
             RenderSystem.depthMask(false);
             RenderSystem.disableCull();

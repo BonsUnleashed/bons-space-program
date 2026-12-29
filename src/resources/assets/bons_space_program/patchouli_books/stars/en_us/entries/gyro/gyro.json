@@ -9,7 +9,7 @@
         },
         {
             "type": "patchouli:text",
-            "text": "The wrench sets its strength in tenths. It uses energy only on a ship, up to 256 FE per tick. A gyro turns a ship; it does not hold it still. Stop a spin with the opposite signal or a drag inducer.$(br2)Sneak and use the wrench to switch it to LEVEL: while it has no signal it then keeps the ship upright (it still turns freely left and right), for a third of its energy."
+            "text": "The wrench sets its strength in tenths. It uses energy only on a ship, up to 256 FE per tick. Without a Helm, a gyro turns a ship but does not hold it still: stop a spin with the opposite signal or a drag inducer.$(br2)Sneak and use the wrench to switch it to LEVEL: while it has no signal it then keeps the ship upright (it still turns freely left and right), for a third of its energy."
         },
         {
             "type": "patchouli:crafting",

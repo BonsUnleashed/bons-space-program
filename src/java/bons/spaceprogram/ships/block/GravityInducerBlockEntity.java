@@ -27,7 +27,8 @@ import org.valkyrienskies.mod.common.VSGameUtilsKt;
  * Starlance's gravity inducer, as it behaved: every server tick, while it is on a ship, every entity in the ship's world
  * box that has physics (flying players excluded) is pushed toward world-down by min(D^2 / d^2 x 0.01, max) blocks/tick^2,
  * d = distance to the first block below within D = gravity_gen_distance (a miss counts as D), max = gravity_gen_max_force.
- * A server-side push does not move players (their movement is client-side), only mobs, items and other entities.
+ * A server-side push does not move players (their movement is client-side), only mobs, items and other entities; 2.14.0 leaves
+ * players out.
  *
  * <p>Item frames, paintings and leash knots (HangingEntity) are left alone (SHIPS-07): HangingEntity.push kills and drops
  * the entity on any non-zero push, and Valkyrien Skies returns the ship's own hanging entities for a world-box query, so
@@ -66,7 +67,8 @@ public class GravityInducerBlockEntity extends ShipBlockEntity {
         double[] pulls = pass.pulls();
         for (int i = 0; i < ids.length; i++) {
             Entity e = level.m_6815_(ids[i]);
-            if (e != null && !e.m_213877_()) {
+            // 2.14.0 (bug sweep T3): not whom the deck of a ship under way holds already
+            if (e != null && !e.m_213877_() && !(e instanceof net.minecraft.world.entity.LivingEntity l && bons.spaceprogram.ships.item.DeckHold.has(l))) {
                 e.m_5997_(0.0, -pulls[i], 0.0);
             }
         }
@@ -91,9 +93,19 @@ public class GravityInducerBlockEntity extends ShipBlockEntity {
         double[] pulls = new double[found.size()];
         int n = 0;
         for (Entity e : found) {
-            if (e.f_19794_ || e.m_5833_() || e instanceof HangingEntity || e instanceof ServerPlayer sp && sp.m_150110_().f_35935_) {
+            // 2.14.0 (bug sweep O1-2): nor what nothing pushes (piston reaction IGNORE): Create's super glue takes any push as its end,
+            // and one inducer removed all glue of its ship in its first tick
+            if (e.f_19794_ || e.m_5833_() || e instanceof HangingEntity || e.m_7752_() == net.minecraft.world.level.material.PushReaction.IGNORE
+                    || e instanceof ServerPlayer) {
                 continue;
             }
+            // 2.14.0 (bug sweep T27): nor whom the game does not tick. A ship runs up to 196 blocks from the nearest player, bodies only within the
+            // simulation distance; every pull was kept meanwhile, 96 blocks a tick after a minute, and let go in the tick somebody came nearer.
+            // Players: nothing moves them here either, and the pulls of a long flight aboard went to their game with the next blow they took.
+            if (!level.m_143340_(e.m_20183_())) {
+                continue;
+            }
+            bons.spaceprogram.ships.item.DeckHold.lands(e);   // 2.14.0 (bug sweep T7): or the pull adds up on a tilted ship
             Vec3 start = e.m_20182_();
             Vec3 end = start.m_82520_(0.0, -d, 0.0);
             HitResult hit = level.m_45547_(new ClipContext(start, end, ClipContext.Block.COLLIDER, ClipContext.Fluid.NONE, e));

@@ -1,0 +1,32 @@
+{
+ "name": "气象桅杆",
+ "icon": "bons_space_program:weather_mast",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "它倒计时至所在世界的下次风暴。右击查看时间。风暴越近，风杯转得越快。$(br2)它在所有有天气的世界都能用，包括地球。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "双手空着潜行右击可设置提前多久警告：30 秒，或 1、2、5、10 分钟。从警告开始到风暴结束，它会发出警报、亮起灯并输出最强的红石信号：关好门，停止发射。$(br2)比较器读取剩余分钟数：14 表示不到一分钟，15 表示风暴已到。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/weather_mast",
+   "text": "使用 Ad Astra 零件时。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/weather_mast",
+   "text": "使用 Mekanism 零件时。",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/weather_mast",
+   "text": "使用 Create 零件时。",
+   "flag": "mod:create"
+  }
+ ]
+}

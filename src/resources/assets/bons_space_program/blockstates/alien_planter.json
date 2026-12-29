@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "planted=false": {
+      "model": "bons_space_program:block/alien_planter"
+    },
+    "planted=true": {
+      "model": "bons_space_program:block/alien_planter_on"
+    }
+  }
+}

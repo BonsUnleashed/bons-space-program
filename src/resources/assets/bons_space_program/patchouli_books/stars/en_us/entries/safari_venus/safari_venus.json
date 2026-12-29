@@ -13,7 +13,7 @@
             "item": "bons_space_program:bastion_maw_spawn_egg",
             "title": "Bastion Maw",
             "link_recipe": false,
-            "text": "A slow armoured giant of Venus that walks alone. When acid rain falls, the moglers within 16 blocks walk over and stand by it. It hunts nothing and fights whatever strikes it."
+            "text": "A slow armoured giant of Venus that walks alone. When acid rain falls, the Fumarole Boars within 16 blocks walk over and stand by it. It hunts nothing and fights whatever strikes it."
         },
         {
             "type": "patchouli:text",
@@ -29,7 +29,7 @@
             "item": "bons_space_program:choir_spindle_spawn_egg",
             "title": "Choir Spindle",
             "link_recipe": false,
-            "text": "A tall tripod of Venus, always alone. It hunts moglers with darts from a distance, and once each dusk it sounds a chord."
+            "text": "A tall tripod of Venus, always alone. It hunts Fumarole Boars with darts from a distance, and once each dusk it sounds a chord."
         },
         {
             "type": "patchouli:text",

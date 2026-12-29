@@ -1,7 +1,12 @@
 {
   "variants": {
-    "": {
-      "model": "bons_space_program:block/living/acid_crust_green"
-    }
+    "": [
+      {
+        "model": "bons_space_program:block/living/acid_crust_green"
+      },
+      {
+        "model": "bons_space_program:block/living/acid_crust_green_b"
+      }
+    ]
   }
 }

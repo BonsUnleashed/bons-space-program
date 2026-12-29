@@ -1,0 +1,16 @@
+{
+ "name": "Mars",
+ "icon": "minecraft:red_sand",
+ "category": "bons_space_program:items",
+ "sortnum": 23,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "An der Oberfläche besteht der Mars aus Tiefländern mit rotem Sand und Terrakotta, hohen Ödländern, polaren Eiskappen und bis zu etwa 56 Blöcke tiefen Canyons unter einem Schildvulkan, der mehr als 100 Blöcke aufragt. Dort oben lebt nichts."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Dunkle Dünen füllen Teile der Tiefländer. Basaltprovinzen durchbrechen den hellen Staub, und Canyonwände zeigen Gesteinsschichten. Die Polkappen erheben sich als geschichtete Eisplateaus, von langen Trögen durchschnitten. Flache Gräben folgen hohen Lavaröhren; ihre Einsturzschächte führen in die Marshöhlen."
+  }
+ ]
+}

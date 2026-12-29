@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,on=false": {
+      "model": "bons_space_program:block/cockpit_switch"
+    },
+    "facing=east,on=false": {
+      "model": "bons_space_program:block/cockpit_switch",
+      "y": 90
+    },
+    "facing=south,on=false": {
+      "model": "bons_space_program:block/cockpit_switch",
+      "y": 180
+    },
+    "facing=west,on=false": {
+      "model": "bons_space_program:block/cockpit_switch",
+      "y": 270
+    },
+    "facing=north,on=true": {
+      "model": "bons_space_program:block/cockpit_switch_on"
+    },
+    "facing=east,on=true": {
+      "model": "bons_space_program:block/cockpit_switch_on",
+      "y": 90
+    },
+    "facing=south,on=true": {
+      "model": "bons_space_program:block/cockpit_switch_on",
+      "y": 180
+    },
+    "facing=west,on=true": {
+      "model": "bons_space_program:block/cockpit_switch_on",
+      "y": 270
+    }
+  }
+}

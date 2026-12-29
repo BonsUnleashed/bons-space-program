@@ -1,0 +1,16 @@
+{
+ "name": "Mars",
+ "icon": "minecraft:red_sand",
+ "category": "bons_space_program:items",
+ "sortnum": 23,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "En surface, Mars se compose de basses terres de sable rouge et de terre cuite, de hautes étendues désolées, de calottes polaires et de canyons profonds d'environ 56 blocs au plus, sous un volcan bouclier qui s'élève de plus de 100 blocs. Rien ne vit là-haut."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Des dunes sombres couvrent une partie des basses terres. Des provinces de basalte rompent la poussière claire, et les parois des canyons montrent des strates rocheuses. Les calottes polaires forment des plateaux de glace stratifiée coupés de longues vallées. Des tranchées peu profondes suivent les tubes de lave proches de la surface ; leurs puits mènent aux Creux."
+  }
+ ]
+}

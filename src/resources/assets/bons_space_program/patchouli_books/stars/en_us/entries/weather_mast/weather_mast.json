@@ -1,0 +1,32 @@
+{
+  "name": "Weather Mast",
+  "icon": "bons_space_program:weather_mast",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "It counts down to the next storm of the world it stands on. Right-click it to read the time. The cups turn faster as the storm comes closer.$(br2)It works on every world with weather, Earth included."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sneak and right-click with both hands empty to set how early it warns: 30 seconds, or 1, 2, 5 or 10 minutes. From the warning until the storm is over it sounds an alert, lights its lamp and gives a full redstone signal: close the doors, stop the launch.$(br2)A comparator reads the minutes left: 14 means under a minute, 15 means the storm is here."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/weather_mast",
+      "text": "With Ad Astra parts."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/weather_mast",
+      "text": "With Mekanism parts.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/weather_mast",
+      "text": "With Create parts.",
+      "flag": "mod:create"
+    }
+  ]
+}

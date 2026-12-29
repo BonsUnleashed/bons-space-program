@@ -60,7 +60,11 @@ public final class BossBars {
 
     /** EntityJoinLevelEvent (server). */
     static void onJoin(Mob mob) {
-        BossEvent.BossBarColor color = BOSSES.get(mob.m_5743_());
+        // 2.14.0 (bug sweep T2): a creature may have no loot table at all (the helpers of Mowzie's Mobs' Umvuthana mask, Ice and
+        // Fire's Myrmex swarmers), and an unchangeable map throws when it is asked for null: they never came into the world,
+        // and one that was loaded or summoned during a tick took the server down.
+        ResourceLocation drops = mob.m_5743_();
+        BossEvent.BossBarColor color = drops == null ? null : BOSSES.get(drops);
         if (mob.m_19880_().contains("bsp_glacio_post")) color = BossEvent.BossBarColor.BLUE;
         if (color == null || BARS.containsKey(mob)) {
             return;

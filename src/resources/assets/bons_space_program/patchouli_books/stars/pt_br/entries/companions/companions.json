@@ -1,0 +1,46 @@
+{
+ "name": "Cuidando de companheiros",
+ "icon": "bons_space_program:silk_skein",
+ "category": "bons_space_program:wildlife",
+ "priority": true,
+ "sortnum": 2,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Confiança que se vê$(). Cada cultura dada a um animal selvagem enche um coração sobre a cabeça dele. Ele é seu no último coração, às vezes antes.$(br2)Um animal com corações cheios espera por você e não se afasta."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Alimentado e mantido",
+   "text": "Um animal domado que comeu deixa algo uma vez por dia e não sofre mal algum. Dê Resina de brasa, Seiva da aurora, uma vagem ou a cultura dele; um carregador pode comer da própria carga. Remessas de mensageiros ficam intactas.$(br2)Depois ele faz o que sua espécie faz: um Guarda-tear junta um tesouro, um Dorso-berço vadeia. A página dele diz o que deixa."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Filhotes",
+   "text": "Dê a cultura a dois adultos domados da mesma espécie e eles se encontram. O filhote é seu.$(br2)Ele tem o padrão de um dos pais e as cores do mundo em que nasceu. Cresce em vinte minutos, mais rápido com sua cultura."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Ordens",
+   "text": "Agache-se e use a mão vazia: seguir, ficar ou vigiar.$(br2)Atribua $(l)Ordens ao companheiro$() em Controles e pressione olhando para o companheiro: casa, espaçamento, trabalho, habilidade. /companion faz o mesmo."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Trabalho",
+   "text": "Trabalhando, um Guarda-tear recolhe um tipo de item, o que está na sua mão, para o armário dele. Um Boca-de-dedal leva pilhas entre dois recipientes que você mostrou.$(br2)Um Veuzinho vigia, uma Lanterna-medular cura seus animais, uma Goela-baluarte protege você, carregadores andam em caravana."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Segure uma amostra. Escolha Pegar ou Trazer e use a face do recipiente depois que o painel fechar. Agache-se e use para cancelar. Escolha baús diferentes a até 32 blocos um do outro e então dê a ordem de Trabalhar. O Boca-de-dedal guarda a remessa para entregar. Alimente-o na mão enquanto trabalha."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Animais trabalhando mantêm a casa salva. Use Estado para conferir o destino. A casa precisa estar carregada, na mesma dimensão e a até 64 blocos para o animal ir andando até lá."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Carregado e desembarcado",
+   "text": "Um carregador mostra nas costas o que leva.$(br2)Ao desmontar, você é deixado em chão seguro ao lado, quando houver."
+  }
+ ]
+}

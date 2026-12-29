@@ -1,0 +1,16 @@
+{
+ "name": "Uranus",
+ "icon": "minecraft:cyan_wool",
+ "category": "bons_space_program:items",
+ "sortnum": 27,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ein breites blaugrünes Dunstdeck erstreckt sich über Uranus, über den Methan- und Stickstoffdecks. Blasse Schlieren queren die Oberseite. Seine Nord-Süd-Gürtel sind ruhiger geformt als die der anderen Riesen, mit nur geringem Auf und Ab."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Hier und da öffnet sich ein zerklüfteter Schacht von rund 70 bis 200 Blöcken Breite durch alle drei Decks bis zum Kernboden. Sein Rand ist dicker als die umgebenden Wolken. Die Schächte sind verstreut; sie haben kein festes Zentrum."
+  }
+ ]
+}

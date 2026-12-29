@@ -1,0 +1,32 @@
+{
+ "name": "Wettermast",
+ "icon": "bons_space_program:weather_mast",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Er zählt bis zum nächsten Sturm der Welt herunter, auf der er steht. Rechtsklick zeigt die Zeit. Die Schalen drehen sich schneller, je näher der Sturm kommt.$(br2)Er funktioniert auf jeder Welt mit Wetter, auch auf der Erde."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Mit Schleichen und Rechtsklick bei leeren Händen stellst du ein, wie früh er warnt: 30 Sekunden oder 1, 2, 5 oder 10 Minuten. Von der Warnung bis zum Ende des Sturms gibt er einen Alarmton ab, seine Lampe leuchtet und er sendet ein volles Redstone-Signal: Türen zu, Start abbrechen.$(br2)Ein Komparator liest die Minuten ab: 14 heißt unter einer Minute, 15 heißt, der Sturm ist da."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/weather_mast",
+   "text": "Mit Ad-Astra-Teilen."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/weather_mast",
+   "text": "Mit Mekanism-Teilen.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/weather_mast",
+   "text": "Mit Create-Teilen.",
+   "flag": "mod:create"
+  }
+ ]
+}

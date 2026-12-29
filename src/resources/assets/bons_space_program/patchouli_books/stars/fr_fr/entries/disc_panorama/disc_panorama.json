@@ -1,0 +1,15 @@
+{
+ "name": "L'autre côté du Disque",
+ "icon": "minecraft:painting",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "À la Rive lointaine, le premier relevé s'est arrêté sur un dessin à moitié fait. Terminez-le avec une longue-vue et la direction affichée sur l'écran de débogage. Aucun shader n'est nécessaire.$(br2)Tournez-vous vers le sud dans les Marais miroirs. Inclinez la longue-vue un peu sous l'horizon pour tracer le reflet."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Entrez dans un cercle des troupeaux, ou tournez-vous vers l'est avec la longue-vue dans le Bois des lanternes. Dans les hautes terres de l'Échine d'éclats, au nord, tournez-vous vers le nord et levez la lunette vers le Veilleur. L'ordre est libre.$(br2)Consultez $(l)/spaceprogram survey$() et laissez un mur libre de quatre blocs sur deux pour le panorama."
+  }
+ ]
+}

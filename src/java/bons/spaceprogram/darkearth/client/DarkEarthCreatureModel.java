@@ -99,9 +99,12 @@ public class DarkEarthCreatureModel<T extends DarkEarthAnimal> extends Defaulted
             if (head != null && data != null) {
                 head.setRotX(head.getRotX() + data.headPitch() * DEG * rig.headShare);   // GeckoLib's own sign
                 head.setRotY(head.getRotY() + data.netHeadYaw() * DEG * rig.headShare);
+                head.resetStateChanges();
             }
         }
 
+        // 2.14.0: every bone moved here is marked as untouched again: GeckoLib puts back only those next frame, and one that its clip
+        // does not move (the Gloamstalker's chest, the Grovewalker's jaw) added this up frame by frame to a swinging front half
         // breathing: slow when standing or lying, none in a run
         double speed = e.groundSpeed();
         float amount = speed > 1.5 ? 0.0F : mode == DarkEarthAnimal.REST ? 1.3F : 1.0F;
@@ -112,6 +115,7 @@ public class DarkEarthCreatureModel<T extends DarkEarthAnimal> extends Defaulted
                 if (bone != null) {
                     bone.setRotX(bone.getRotX() + rig.breathRotPos[i][0] * DEG * s * amount);
                     bone.setPosY(bone.getPosY() + rig.breathRotPos[i][1] * s * amount);
+                    bone.resetStateChanges();
                 }
             }
         }
@@ -131,6 +135,7 @@ public class DarkEarthCreatureModel<T extends DarkEarthAnimal> extends Defaulted
                         bone.setRotX(bone.getRotX() + rig.twitchRot[i][0] * DEG * k);
                         bone.setRotY(bone.getRotY() + rig.twitchRot[i][1] * DEG * k);
                         bone.setRotZ(bone.getRotZ() + rig.twitchRot[i][2] * DEG * k);
+                        bone.resetStateChanges();
                     }
                 }
             }

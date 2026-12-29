@@ -1,0 +1,15 @@
+{
+ "name": "La última inmersión en Europa",
+ "icon": "minecraft:nautilus_shell",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Una respiración después$()$(br2)Bajo el hielo, una sonda perdida sigue enviando los mismos segundos de sonido. ¿Qué le respondía? Nada hasta los restos de la sonda, visita una estación o un pozo de perforación y desciende a un laboratorio de las fumarolas. Puedes visitar los lugares en cualquier orden."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Lee los fragmentos recuperados con $(l)/spaceprogram survey$(). Tras llegar a un laboratorio, flota cinco segundos a tres bloques o menos de una fumarola humeante. Mantén los pies en el agua. Lleva la grabación a un tocadiscos para oír al hielo responder."
+  }
+ ]
+}

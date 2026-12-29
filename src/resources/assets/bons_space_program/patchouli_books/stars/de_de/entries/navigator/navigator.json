@@ -1,0 +1,28 @@
+{
+ "name": "Navigator",
+ "icon": "bons_space_program:landing_beacon",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Der Autopilot des Steuerstands. Setze dich an den Steuerstand, drücke N und wähle einen Befehl. Das Schiff fliegt ihn selbst, und du kannst solange an Bord herumlaufen. Wo es keine Schwerkraft gibt, hält dich das Deck wie Magnetstiefel. Drücke am Steuerstand eine Flugtaste, und das Schiff gehört sofort wieder dir."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(li)Starten: senkrecht nach oben und aus der Atmosphäre hinaus$(li)Zu einem Planeten fliegen: falls nötig starten, das All durchqueren, sinken und landen$(li)Hier landen: hinab auf ebenen Boden darunter$(li)An einer Bake landen: hinfliegen und aufsetzen$(li)Halten: auf der Stelle bleiben$(li)Andocken: an einem freien Andockstutzen ausrichten"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Vor dem Abflug prüft der Navigator, ob die Triebwerke das Schiff tragen können, hier und am Ziel. Wenn nicht, sagt er es und bleibt.$(br2)Er braucht außerdem Treibstoff für die ganze Reise, also sieh zuerst auf die Anzeige."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Landebake",
+   "text": "Markiert einen Landeplatz. Setze sie in die Mitte einer ebenen, freien Fläche, die größer als dein Schiff ist. Sie erscheint mit Namen in der Liste des Navigators.$(br2)Gib ihr mit einem Namensschild einen Namen oder benenne sie vor dem Platzieren in einem Amboss um."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:landing_beacon"
+  }
+ ]
+}

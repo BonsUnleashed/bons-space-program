@@ -1,0 +1,33 @@
+{
+ "name": "Console da ponte",
+ "icon": "bons_space_program:bridge_console",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Coloque um Console da ponte em uma nave montada. Use-o para ver a próxima travessia, os limites verticais de todo o grupo e quantos tripulantes próximos têm ar ou proteção de traje. O seu próprio traje é verificado à parte."
+  },
+  {
+   "type": "patchouli:text",
+   "anchor": "display_row",
+   "text": "Consoles lado a lado virados na mesma direção dividem uma só tela. Um mostra o planeta abaixo e sua velocidade. Dois acrescentam um horizonte artificial: o anel verde marca para onde a nave realmente está indo. Três acrescentam a rota num mapa do sistema. Quatro ou mais acrescentam o estado da nave."
+  },
+  {
+   "type": "patchouli:text",
+   "anchor": "display_turn",
+   "text": "A tela fica virada para você quando você coloca um console. Para virá-lo depois, agache-se e use-o com a mão vazia no lado que deve ser a frente. O pequeno globo está virado como o planeta lá fora, e a faísca âmbar ao lado dele é a sua nave."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "O ponto de retorno segue a configuração de pouso. Na partida, o console mostra o chunk atual como prévia. O lançamento em si fixa o novo ponto de retorno. No espaço, ele informa o planeta mais próximo e o chunk lembrado ou a área do primeiro pouso."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Com o Create, coloque um Link de Exibição no console e aponte-o para um painel de quatro linhas. Deixe espaço para as quatro leituras. O ar descreve a tripulação agora. Não garante que a cabine continuará vedada após uma travessia."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:bridge_console"
+  }
+ ]
+}

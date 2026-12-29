@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " R ",
+    "IDI",
+    " I "
+  ],
+  "key": {
+    "R": {
+      "item": "ad_astra:steel_rod"
+    },
+    "I": {
+      "tag": "forge:ingots/steel"
+    },
+    "D": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:channel_tuner"
+  }
+}

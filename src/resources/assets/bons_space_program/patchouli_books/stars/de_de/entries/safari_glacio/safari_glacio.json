@@ -1,0 +1,71 @@
+{
+ "name": "Glacio",
+ "icon": "bons_space_program:censerling_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 17,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Vier Tiere von Glacio lassen sich zähmen. Sie teilen sich die Schneefelder mit Herden von Fächerhufen, Firnbohrern und Moränenhauern und mit den Jägern, die den Herden folgen."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:censerling_spawn_egg",
+   "title": "Weihrauchling",
+   "link_recipe": false,
+   "text": "Ein winziges wandelndes Gefäß, das sich wie eine Glocke öffnet. Er lebt auf Glacios Dauerfrostboden und Frostmoos und sonst nirgends."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Gezähmt$() ist er ein Unterstützer: Eine leere Hand gibt dir für 30 Sekunden Resistenz.$(br2)$(l)Zähmen$(): Ätherische Kultur, 3 Herzen. Schleichend nähern.$(br2)$(l)Hinterlässt$(): Ätherische Aromakultur. Einem Jäger selten eine Ätherische Meteorprobe."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gehalten",
+   "text": "Gefüttert hinterlässt er einmal am Tag Räucherharz, nahe Auroraglocken.$(br2)Siehe $(l)Begleiter halten$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:loomkeeper_spawn_egg",
+   "title": "Webhüter",
+   "link_recipe": false,
+   "text": "Ein wandelnder Schrank. Ein wilder läuft zu jedem Gegenstand, der innerhalb von 6 Blöcken liegt, und verstaut ihn in sich. Was er genommen hat, fällt heraus, wenn er stirbt."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Gezähmt$() ist er ein Lastentier mit 9 Plätzen: Eine leere Hand öffnet ihn.$(br2)$(l)Zähmen$(): Pelagische Kultur, 5 Herzen. Schleichend nähern.$(br2)$(l)Hinterlässt$(): Pelagischen Perlenrogen. Einem Jäger selten eine Pelagische Meteorprobe."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gehalten",
+   "text": "Gefüttert hinterlässt er einmal am Tag einen Seidenstrang, wenn sein Schrank einen Hort enthält.$(br2)Siehe $(l)Begleiter halten$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:veilkit_spawn_egg",
+   "title": "Schleierling",
+   "link_recipe": false,
+   "text": "Ein winziger Lauscher, der seine Sinne wie einen gefalteten Schleier trägt. Er lebt überall auf Glacio, auf dem Schnee oder in Höhlen, bei Tag und Nacht."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Gezähmt$() ist er ein Späher: Eine leere Hand setzt ihn auf deine Schulter, und er warnt dich vor feindlichen Kreaturen innerhalb von 8 Blöcken.$(br2)$(l)Zähmen$(): Ätherische Kultur, 3 Herzen. Schleichend nähern.$(br2)$(l)Hinterlässt$(): Ätherische Aromakultur. Einem Jäger selten eine Ätherische Meteorprobe."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gehalten",
+   "text": "Gefüttert hinterlässt er einmal am Tag Ätherische Aromakultur, nach einer Minute auf deiner Schulter.$(br2)Siehe $(l)Begleiter halten$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:veilwing_spawn_egg",
+   "title": "Schleierschwingen-Seraph",
+   "link_recipe": false,
+   "text": "Ein maskierter, mottenartiger Flieger mit vier gepfeilten Flügeln. Er läuft, und etwa einmal pro Minute hebt er zu einem kurzen Flug ab. Ein wilder jagt Tiere, die kleiner sind als er, und selten einen Spieler."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Zähmen$(): Wirf Hasenpfoten in die Nähe eines wilden. Er frisst sie, und nach vier bis acht nimmt er dich an.$(br2)Sattle ihn, um zu fliegen. Kaninchenragout züchtet ihn."
+  }
+ ]
+}

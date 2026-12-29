@@ -1,0 +1,71 @@
+{
+ "name": "金星",
+ "icon": "bons_space_program:bastion_maw_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 10,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "金星有四种原生动物。火焰伤不到它们，空气中的酸也一样。"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:bastion_maw_spawn_egg",
+   "title": "堡垒巨口",
+   "link_recipe": false,
+   "text": "金星上独自行走的缓慢披甲巨兽。酸雨降临时，16 格内的喷气孔野猪会走过来站在它身旁。它不狩猎，谁打它就打谁。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)驯服后$()，它是重型守卫。正面受到的打击削减三分之二，它的攻击会击退目标。$(br2)$(l)驯服方法$()：余烬培养物，8 颗心。$(br2)$(l)留下$()：培养蛋白。猎杀者偶尔可得余烬陨石样本。"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "照料",
+   "text": "喂食后，它在守卫或战斗之后，每天留下一次鳞甲，即蜕下的甲板。$(br2)参见$(l)照料同伴$()。"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:choir_spindle_spawn_egg",
+   "title": "圣咏纺锤",
+   "link_recipe": false,
+   "text": "金星上高大的三足生物，总是独行。它从远处用飞镖猎杀喷气孔野猪，每逢黄昏奏响一次和弦。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)驯服后$()，它是远距离射飞镖的守卫；其培养物可补充飞镖。$(br2)$(l)驯服方法$()：以太培养物，8 颗心。$(br2)$(l)留下$()：以太芳香培养物。猎杀者偶尔可得以太陨石样本。"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "照料",
+   "text": "喂食后，当它在黄昏歌唱时，每天留下一次紫水晶碎片。$(br2)参见$(l)照料同伴$()。"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:ossuary_duelist_spawn_egg",
+   "title": "骨冢决斗者",
+   "link_recipe": false,
+   "text": "金星上的独行者，刃肢可收入活体鞘中。它不狩猎，谁打它就打谁。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)驯服后$()，它是你身边的近战战士。$(br2)$(l)驯服方法$()：余烬培养物，5 颗心。$(br2)$(l)留下$()：培养蛋白。猎杀者偶尔可得余烬陨石样本。"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "照料",
+   "text": "喂食后，它在战斗或守卫一段时间后，每天留下一次骨头。$(br2)参见$(l)照料同伴$()。"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:thornback_spawn_egg",
+   "title": "棘背行兽",
+   "link_recipe": false,
+   "text": "金星上的六足披甲坐骑。兽群只在灰烬之地游荡，行星其他地方见不到。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)驯服方法$()：与马相同。空手骑乘直到它接纳你，然后装上鞍。$(br2)火焰伤不到它，金星的酸也一样。"
+  }
+ ]
+}

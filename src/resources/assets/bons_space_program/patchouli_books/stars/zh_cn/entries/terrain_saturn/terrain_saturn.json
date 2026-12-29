@@ -1,0 +1,21 @@
+{
+ "name": "土星",
+ "icon": "minecraft:yellow_wool",
+ "category": "bons_space_program:items",
+ "sortnum": 26,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "土星有五层云，向上逐渐稀薄。其中心约在 y 24、104、208、280 和 344；云带使其起伏。细细的气体条纹穿过甲板，圆形天窗同时贯穿全部五层。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "要看六边形，向北前往 x 0、z -6500。六道各长约 600 格的云墙围绕着一个贯穿所有云层的深坑。蓝冰铺在遥远的坑底。深蓝色雾气标示六边形；云带则有各自更暗的薄雾。"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "硼条纹",
+   "text": "在氢和氟之间寻找硼。将通电的$(l:gas_scoop/gas_scoop)气体收集器$(/l)直接对准它。若储罐中装有另一种流体，切换前请先排空。标准速率下两个完整周期即可供应炼钢所需。"
+  }
+ ]
+}

@@ -1,7 +1,15 @@
 {
   "variants": {
-    "": {
-      "model": "bons_space_program:block/living/saturn_reef"
-    }
+    "": [
+      {
+        "model": "bons_space_program:block/living/saturn_reef"
+      },
+      {
+        "model": "bons_space_program:block/living/saturn_reef_b"
+      },
+      {
+        "model": "bons_space_program:block/living/saturn_reef_c"
+      }
+    ]
   }
 }

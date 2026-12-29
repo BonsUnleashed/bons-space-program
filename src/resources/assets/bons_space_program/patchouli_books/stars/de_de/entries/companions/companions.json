@@ -1,0 +1,46 @@
+{
+ "name": "Begleiter halten",
+ "icon": "bons_space_program:silk_skein",
+ "category": "bons_space_program:wildlife",
+ "priority": true,
+ "sortnum": 2,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Sichtbares Vertrauen$(). Jede an ein wildes Tier verfütterte Kultur füllt ein Herz über seinem Kopf. Beim letzten Herz gehört es dir, ab und zu auch früher.$(br2)Ein Tier mit gefüllten Herzen wartet auf dich und wandert nicht davon."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gefüttert und gehalten",
+   "text": "Ein zahmes Tier, das gefressen hat, hinterlässt einmal am Tag etwas und nimmt keinen Schaden. Füttere es mit Funkenharz, Aurorasaft, einer Schote oder seiner Kultur; ein Lastentier kann aus der Fracht fressen. Kuriersendungen bleiben unberührt.$(br2)Dann tut es, was seine Art tut: Ein Webhüter hat einen Hort, ein Wiegenrücken watet. Seine Seite verrät, was es hinterlässt."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Jungtiere",
+   "text": "Füttere zwei zahme ausgewachsene Tiere einer Art mit ihrer Kultur, und sie finden zueinander. Das Junge gehört dir.$(br2)Es trägt das Muster eines Elternteils und die Farben der Welt, auf der es geboren wurde. Es wird in zwanzig Minuten erwachsen, mit seiner Kultur schneller."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Befehle",
+   "text": "Schleiche und benutze eine leere Hand: folgen, bleiben oder bewachen.$(br2)Belege $(l)Begleiterbefehle$() in der Steuerung und drücke die Taste, während du deinen Begleiter ansiehst: Zuhause, Abstand, Arbeit, seine Fähigkeit. /companion macht dasselbe."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Arbeit",
+   "text": "Bei der Arbeit fegt ein Webhüter eine Art von Gegenstand, den in deiner Hand, in seinen Schrank. Ein Fingerhutmaul trägt Stapel zwischen zwei Behältern, die du ihm gezeigt hast.$(br2)Ein Schleierling späht, eine Marklaterne heilt deine Tiere, ein Bollwerkschlund beschützt dich, Lastentiere ziehen als Karawane."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Halte ein Muster in der Hand. Wähle Holen oder Bringen und benutze die Behälterseite, nachdem sich das Fenster geschlossen hat. Schleichen und benutzen zum Abbrechen. Wähle zwei verschiedene Truhen mit höchstens 32 Blöcken Abstand und gib dann den Arbeitsbefehl. Das Fingerhutmaul behält die Sendung zur Lieferung. Füttere es von Hand, während es arbeitet."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Arbeitende Tiere behalten ihr gespeichertes Zuhause. Prüfe mit Status das Ziel. Ein Zuhause muss geladen, in derselben Dimension und innerhalb von 64 Blöcken sein, damit das Tier dorthin läuft."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Getragen und abgesetzt",
+   "text": "Ein Lastentier zeigt auf seinem Rücken, was es trägt.$(br2)Steigst du von einem Reittier ab, wirst du auf sicherem Boden daneben abgesetzt, wenn es welchen gibt."
+  }
+ ]
+}

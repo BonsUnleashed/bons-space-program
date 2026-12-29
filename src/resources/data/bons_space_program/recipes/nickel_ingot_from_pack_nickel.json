@@ -2,7 +2,13 @@
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
     {
-      "tag": "forge:ingots/nickel"
+      "type": "forge:difference",
+      "base": {
+        "tag": "forge:ingots/nickel"
+      },
+      "subtracted": {
+        "item": "cosmos:nickle_ingot"
+      }
     }
   ],
   "result": {

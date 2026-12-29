@@ -54,6 +54,20 @@ public final class Shared implements DensityFunction {
 
     private static final ThreadLocal<Pass> PASS = ThreadLocal.withInitial(Pass::new);
 
+    /**
+     * 2.14.0 (bug sweep O2-7): a walk with another visitor inside the running one (a masked crater field's exact walk). The running
+     * pass is set aside and put back: it used to lose what it had mapped, and Mars walked 43 % more nodes for every chunk.
+     */
+    static <T> T apart(java.util.function.Supplier<T> walk) {
+        Pass running = PASS.get();
+        PASS.set(new Pass());
+        try {
+            return walk.get();
+        } finally {
+            PASS.set(running);
+        }
+    }
+
     @Override
     public DensityFunction m_207456_(DensityFunction.Visitor visitor) {
         Pass pass = PASS.get();

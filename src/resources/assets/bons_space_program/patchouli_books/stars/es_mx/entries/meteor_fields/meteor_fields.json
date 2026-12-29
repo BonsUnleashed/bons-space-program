@@ -1,0 +1,19 @@
+{
+ "name": "Campos de meteoritos",
+ "icon": "bons_space_program:cinder_nodule",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Los campos de meteoritos flotan entre los planetas de los cuatro sistemas estelares: cúmulos de roca flotante de hasta doscientos bloques de ancho, separados por unos miles de bloques. Ninguno está cerca de un planeta, una estrella o el punto de llegada de las naves.$(br2)Cerca de un campo, la barra de acción muestra su tipo y distancia."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Cada campo se forma en torno a un tipo de roca, como los meteoritos que caen en la Tierra: etéreo (calcita y amatista, con algo de diamante), de ceniza (piedra negra y magma, con oro y redstone) o pelágico (toba y hielo, con lapislázuli y cobre). En todos flotan rocas de hierro. Sus nódulos dan las mismas muestras que en la Tierra."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Nada vive en un campo de meteoritos. Las naves chocan con sus rocas como con cualquier terreno."
+  }
+ ]
+}

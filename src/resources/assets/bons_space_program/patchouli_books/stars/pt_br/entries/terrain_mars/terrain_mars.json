@@ -1,0 +1,16 @@
+{
+ "name": "Marte",
+ "icon": "minecraft:red_sand",
+ "category": "bons_space_program:items",
+ "sortnum": 23,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Na superfície, Marte tem planícies baixas de areia vermelha e terracota, terras altas desoladas, calotas polares e cânions de até cerca de 56 blocos de profundidade, sob um vulcão-escudo que sobe mais de 100 blocos. Nada vive lá em cima."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Dunas escuras preenchem partes das terras baixas. Províncias de basalto rompem a poeira clara, e as paredes dos cânions mostram camadas de rocha. As calotas polares erguem-se como platôs de gelo em camadas cortados por longos vales. Trincheiras rasas seguem tubos de lava altos; suas claraboias levam às Cavidades."
+  }
+ ]
+}

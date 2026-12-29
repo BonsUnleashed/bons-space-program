@@ -1,0 +1,71 @@
+{
+ "name": "Venus",
+ "icon": "bons_space_program:bastion_maw_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 10,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Cuatro animales son nativos de Venus. El fuego no los daña, ni tampoco el ácido de su aire."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:bastion_maw_spawn_egg",
+   "title": "Fauces bastión",
+   "link_recipe": false,
+   "text": "Un lento gigante acorazado de Venus que camina solo. Cuando cae lluvia ácida, los jabalíes de fumarola a 16 bloques o menos se acercan y se quedan a su lado. No caza nada y lucha contra lo que lo golpee."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticado$(), es un guardián pesado. Los golpes de frente pierden dos tercios de su fuerza, y su golpe lanza al objetivo hacia atrás.$(br2)$(l)Domesticar$(): cultivo de ceniza, 8 corazones.$(br2)$(l)Deja$(): proteína cultivada. Al cazador, raras veces una muestra de meteorito de ceniza."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cuidado",
+   "text": "Alimentado, una vez al día deja una escama, una placa mudada, tras un rato de guardia o una pelea.$(br2)Ver $(l)Cuidar compañeros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:choir_spindle_spawn_egg",
+   "title": "Huso coral",
+   "link_recipe": false,
+   "text": "Un alto trípode de Venus, siempre solo. Caza jabalíes de fumarola con dardos a distancia, y cada anochecer hace sonar un acorde."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticado$(), es un guardián que dispara dardos a distancia; su cultivo los repone.$(br2)$(l)Domesticar$(): cultivo etéreo, 8 corazones.$(br2)$(l)Deja$(): cultivo aromático etéreo. Al cazador, raras veces una muestra de meteorito etéreo."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cuidado",
+   "text": "Alimentado, una vez al día deja fragmentos de amatista, cuando canta al anochecer.$(br2)Ver $(l)Cuidar compañeros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:ossuary_duelist_spawn_egg",
+   "title": "Duelista del osario",
+   "link_recipe": false,
+   "text": "Un caminante solitario de Venus cuyas extremidades en forma de hoja se pliegan en una vaina viviente. No caza nada y lucha contra lo que lo golpee."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticado$(), es un luchador cuerpo a cuerpo a tu lado.$(br2)$(l)Domesticar$(): cultivo de ceniza, 5 corazones.$(br2)$(l)Deja$(): proteína cultivada. Al cazador, raras veces una muestra de meteorito de ceniza."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cuidado",
+   "text": "Alimentado, una vez al día deja huesos, tras una pelea o un rato de guardia.$(br2)Ver $(l)Cuidar compañeros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:thornback_spawn_egg",
+   "title": "Trotador espinado",
+   "link_recipe": false,
+   "text": "La montura acorazada de seis patas de Venus. Las manadas recorren las Tierras de Ceniza y ninguna otra parte del planeta."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticar$(): como a un caballo. Móntalo con la mano vacía hasta que te acepte y luego ensíllalo.$(br2)El fuego no lo daña, ni tampoco el ácido de Venus."
+  }
+ ]
+}

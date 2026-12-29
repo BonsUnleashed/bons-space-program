@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "bons_space_program:wonder_the_wintering",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 108,
+    "separation": 50,
+    "salt": 2143679438,
+    "exclusion_zone": {
+      "other_set": "bons_space_program:wonders_europa",
+      "chunk_count": 16
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+ "name": "木卫二上的最后一潜",
+ "icon": "minecraft:nautilus_shell",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(l)一次呼吸之后$()$(br2)冰层之下，一具失联的探测器仍在发送同样的几秒声响。是什么在回应它？游进探测器残骸，造访研究站或钻井井筒，并下潜到热泉实验室。各地点可按任意顺序造访。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "用 $(l)/spaceprogram survey$() 阅读找回的片段。抵达实验室后，在热液喷口三格范围内漂浮五秒，双脚保持在水中。把录音带回唱片机，聆听冰层的回应。"
+  }
+ ]
+}

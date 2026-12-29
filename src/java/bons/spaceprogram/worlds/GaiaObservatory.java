@@ -54,6 +54,9 @@ public final class GaiaObservatory {
     private static boolean pendingSet;
     /** 2.6.12 (space sweep 6 L3-05): this run placed (part of) the observatory: a clean stop confirms its record. */
     private static boolean placedThisRun;
+    /** 2.14.0 (bug sweep O2-6): the last try found no free spot. Only a new arrival asks again: the rescan did it every ten seconds,
+     *  each time reading six template-sized boxes and writing the same warning. */
+    private static boolean noSpot;
 
     private GaiaObservatory() {
     }
@@ -87,6 +90,7 @@ public final class GaiaObservatory {
             }
         }
         placedThisRun = false;
+        noSpot = false;
         pending = null;
         pendingSet = false;
     }
@@ -123,7 +127,7 @@ public final class GaiaObservatory {
             }
         }
         // the Gaia level's own players (ServerLevel.players): also a test fixture's FakePlayer added with addNewPlayer
-        if (now % RESCAN_TICKS == 0 && !record.placed && WorldsConfig.observatory()) {
+        if (now % RESCAN_TICKS == 0 && !noSpot && !record.placed && WorldsConfig.observatory()) {
             for (ServerPlayer p : gaia.m_6907_()) {
                 if (!p.m_5833_()) {
                     pend(p);   // an arrival the events did not report (a teleport of another mod): placed next tick
@@ -166,7 +170,10 @@ public final class GaiaObservatory {
         StructureTemplate template = gaia.m_215082_().m_230359_(TEMPLATE);
         Vec3i size = template.m_163801_();
         if (size.m_123341_() <= 0 || size.m_123342_() <= 0 || size.m_123343_() <= 0) {
-            BonsSpaceProgram.LOG.warn("Bons Space Program [worlds]: template {} is empty or missing; no observatory at Gaia BH-1", TEMPLATE);
+            if (!noSpot) {
+                BonsSpaceProgram.LOG.warn("Bons Space Program [worlds]: template {} is empty or missing; no observatory at Gaia BH-1", TEMPLATE);
+            }
+            noSpot = true;
             return new Result(false, null, size, null, "template " + TEMPLATE + " missing");
         }
         long start = System.nanoTime();
@@ -180,6 +187,9 @@ public final class GaiaObservatory {
             if (force && record.placed && overlaps(record, origin, size)) {
                 continue;
             }
+            if (bons.spaceprogram.ships.space.EmptySpaceChunks.touches(gaia, origin, size)) {
+                continue;   // 2.14.0: with enable_empty_space_chunk on it was recorded as placed, and nothing stood there
+            }
             if (!empty(gaia, origin, size)) {
                 continue;
             }
@@ -189,12 +199,17 @@ public final class GaiaObservatory {
             // chunks were written sooner: a crash in between built a second observatory at the next arrival)
             SiteParts.saveNow(gaia, record, ObservatoryRecord.FILE);
             placedThisRun = true;
+            noSpot = false;
             BonsSpaceProgram.LOG.info("Bons Space Program [worlds]: placed the derelict observatory in {} at {} {} {} ({} x {} x {}, {} blocks "
                             + "from the arrival point {} {} {}) for {} in {} ms", GAIA.m_135782_(), origin.m_123341_(), origin.m_123342_(),
                     origin.m_123343_(), size.m_123341_(), size.m_123342_(), size.m_123343_(), Math.abs(dz), arrival.m_123341_(),
                     arrival.m_123342_(), arrival.m_123343_(), who, (System.nanoTime() - start) / 1_000_000);
             return new Result(true, origin, size, arrival, "placed");
         }
+        if (noSpot && !force) {
+            return new Result(false, null, size, arrival, record.skipped);   // said once
+        }
+        noSpot = true;
         record.skip("no empty spot along z from the arrival point " + arrival.m_123341_() + " " + arrival.m_123342_() + " " + arrival.m_123343_());
         BonsSpaceProgram.LOG.warn("Bons Space Program [worlds]: no empty {} x {} x {} spot near Gaia BH-1's arrival point {} {} {}: no observatory yet",
                 size.m_123341_(), size.m_123342_(), size.m_123343_(), arrival.m_123341_(), arrival.m_123342_(), arrival.m_123343_());
@@ -263,7 +278,7 @@ public final class GaiaObservatory {
             Optional<Resource> res = server.m_177941_().m_213713_(COSMIC_DATA);
             if (res.isPresent()) {
                 try (Reader reader = res.get().m_215508_()) {
-                    JsonObject root = JsonParser.parseReader(reader).getAsJsonObject();
+                    JsonObject root = SpaceSize.spread(java.util.List.of(JsonParser.parseReader(reader).getAsJsonObject()), SpaceSize.of(server)).get(0);
                     JsonObject gui = root.getAsJsonObject("gui_data");
                     for (Map.Entry<String, JsonElement> e : gui.entrySet()) {
                         JsonObject sys = e.getValue().getAsJsonObject();

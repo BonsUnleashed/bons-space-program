@@ -1,0 +1,28 @@
+{
+ "name": "Navigateur",
+ "icon": "bons_space_program:landing_beacon",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Le pilote automatique du poste de pilotage. Asseyez-vous au poste, appuyez sur N, puis choisissez un ordre. Le vaisseau l'exécute tout seul et vous pouvez vous promener à bord pendant ce temps. Là où il n'y a pas de gravité, le pont vous retient comme le feraient des bottes magnétiques. Appuyez sur n'importe quelle touche de vol au poste de pilotage et le vaisseau est aussitôt de nouveau à vous."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(li)Décoller : tout droit, hors de l'atmosphère$(li)Aller à une planète : décoller au besoin, traverser l'espace, descendre et se poser$(li)Atterrir ici : sur le sol plat en dessous$(li)Atterrir à une balise : y voler et s'y poser$(li)Maintenir : rester sur place$(li)Amarrer : s'aligner sur un port d'amarrage libre"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Avant de partir, le navigateur vérifie que les moteurs peuvent porter le vaisseau, ici comme à l'arrivée. Sinon, il le dit et reste sur place.$(br2)Il faut aussi du carburant pour tout le trajet : regardez d'abord la jauge."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Balise d'atterrissage",
+   "text": "Signale une aire d'atterrissage. Placez-la au milieu d'un endroit plat et dégagé, plus grand que votre vaisseau. Elle apparaît par son nom dans la liste du navigateur.$(br2)Nommez-la avec une étiquette, ou renommez-la sur une enclume avant de la poser."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:landing_beacon"
+  }
+ ]
+}

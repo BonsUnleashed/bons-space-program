@@ -1,0 +1,30 @@
+{
+ "name": "Raketenpilot",
+ "icon": "bons_space_program:powerful_thruster_block",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Eine zweite Art, vom Steuerstand aus zu fliegen, für Schiffe mit einem großen Triebwerk und Gyroskopen. Drücke am Steuerstand R, um hin und her zu wechseln. Du richtest das Schiff aus und stellst den Schub ein. Nichts hält das Schiff für dich an: Es treibt weiter, bis du in die Gegenrichtung feuerst."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(li)Leertaste und V: Schub erhöhen und senken$(li)X: Triebwerk aus$(li)W und S: die Nase senken und heben$(li)A und D: nach links und rechts drehen$(li)Q und E: rollen$(li)H: Haltemodus wechseln$(li)Maus: umsehen$(br2)Lass die Kipptasten los, und das Schiff behält die Richtung bei, in die es zeigt."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Haltemodi",
+   "text": "Der Computer kann die Nase für dich auf einer Marke halten. H schaltet sie durch:$(li)Aus$(li)Vorwärts: entlang deiner Flugbahn$(li)Bremsen: gegen deine Flugbahn$(li)Ziel: auf den gewählten Planeten$(li)Oben: weg vom Boden"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Wenden und zünden",
+   "text": "Um anzuhalten, schalte den Haltemodus auf Bremsen, warte, bis das Schiff gewendet hat, und gib dann Schub, bis dein Tempo fast null ist. Fang früh an: Ein schnelles Schiff braucht so lange zum Anhalten, wie es zum Beschleunigen gebraucht hat.$(br2)Zum Landen sinke mit Bremsen und werde vor dem Boden langsamer."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Die Kugel",
+   "text": "Die Kugel unten am Bildschirm zeigt, wohin das Schiff zeigt: Die helle Hälfte ist oben, die dunkle ist der Boden. Die Marken darauf sind deine Flugbahn, die Bremsrichtung und dein Ziel."
+  }
+ ]
+}

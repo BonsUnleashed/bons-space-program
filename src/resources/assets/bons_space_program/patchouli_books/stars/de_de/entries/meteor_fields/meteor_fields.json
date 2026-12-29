@@ -1,0 +1,19 @@
+{
+ "name": "Meteoritenfelder",
+ "icon": "bons_space_program:cinder_nodule",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Meteoritenfelder treiben zwischen den Planeten aller vier Sternensysteme: Haufen schwebender Felsen von bis zu zweihundert Blöcken Durchmesser, ein paar tausend Blöcke voneinander entfernt. Keines liegt nahe an einem Planeten, einem Stern oder dem Ankunftspunkt der Schiffe in einem System.$(br2)Nahe einem Feld zeigt die Aktionsleiste seine Art und Entfernung."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Jedes Feld besteht vor allem aus einer Gesteinsart, wie die Meteoriten, die auf die Erde fallen: ätherisch (Kalzit und Amethyst, mit etwas Diamant), Glut (Schwarzstein und Magma, mit Gold und Redstone) oder pelagisch (Tuffstein und Eis, mit Lapislazuli und Kupfer). Eisenbrocken treiben in jedem Feld. Ihre Knollen liefern dieselben Proben wie auf der Erde."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "In einem Meteoritenfeld lebt nichts. Schiffe stoßen an seine Felsen wie an jeden Boden."
+  }
+ ]
+}

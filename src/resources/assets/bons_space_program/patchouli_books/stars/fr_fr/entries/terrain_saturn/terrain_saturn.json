@@ -1,0 +1,21 @@
+{
+ "name": "Saturne",
+ "icon": "minecraft:yellow_wool",
+ "category": "bons_space_program:items",
+ "sortnum": 26,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Saturne a cinq étages de nuages, de plus en plus fins vers le haut. Leurs centres se trouvent vers y 24, 104, 208, 280 et 344 ; les bandes les soulèvent et les abaissent. De fines traînées de gaz traversent les ponts, et des puits de lumière ronds percent les cinq étages à la fois."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Pour l'hexagone, allez au nord jusqu'en x 0, z -6500. Six murs de nuages, longs d'environ 600 blocs chacun, entourent une fosse traversant tous les étages. De la glace bleue couvre son fond, loin en dessous. Un brouillard bleu sombre marque l'hexagone ; les ceintures ont leur propre brume plus foncée."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Traînées de bore",
+   "text": "Cherchez le bore parmi l'hydrogène et le fluor. Pointez un $(l:gas_scoop/gas_scoop)collecteur de gaz$(/l) alimenté droit dedans. Si le réservoir contient un autre fluide, vidangez-le avant de changer. Deux cycles complets au débit standard fournissent assez pour l'acier."
+  }
+ ]
+}

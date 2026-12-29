@@ -1,0 +1,16 @@
+{
+ "name": "Vénus",
+ "icon": "minecraft:blackstone",
+ "category": "bons_space_program:items",
+ "sortnum": 22,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Vénus a de profonds bassins d'acide, des îles et des chenaux sinueux sous des falaises de plateaux rubanées. Des dômes en crêpe se dressent seuls ou en chaînes. Un relevé de 16 km autour de l'origine a trouvé de l'acide au niveau de la mer sur environ 10 %% de la surface."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Coordonnées du voyageur, x, z : le grand bouclier en (-1300, 900), avec des coulées sombres et des mares de lave dans sa caldeira ; la couronne annulaire en (1100, -800) ; le massif plissé en (-300, -2700), qui monte jusqu'à environ y 300, avec du givre métallique sur ses plus hautes crêtes."
+  }
+ ]
+}

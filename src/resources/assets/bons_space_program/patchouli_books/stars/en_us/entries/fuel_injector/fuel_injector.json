@@ -9,7 +9,7 @@
         },
         {
             "type": "patchouli:text",
-            "text": "Energy per mB: cryo fuel 2,048, rocket fuel 1,126, crude oil 205, hydrogen 80, and the fuels of other mods. An air thruster at full signal burns about 0.03 mB of rocket fuel per tick, a gyroscope about 0.23.$(br2)With Clockwork, a gas duct joined to it also turns hot gas (above 370 K) into energy."
+            "text": "Energy per mB: cryo fuel 2,048, rocket fuel 1,126, methane 240, crude oil 205, hydrogen 80, and the fuels of other mods. An air thruster at full signal burns about 0.03 mB of rocket fuel per tick, a gyroscope about 0.23.$(br2)With Clockwork, a gas duct joined to it also turns hot gas (above 370 K) into energy."
         },
         {
             "type": "patchouli:crafting",

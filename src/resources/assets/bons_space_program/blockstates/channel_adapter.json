@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "bons_space_program:block/channel_adapter"
+    },
+    "powered=true": {
+      "model": "bons_space_program:block/channel_adapter_on"
+    }
+  }
+}

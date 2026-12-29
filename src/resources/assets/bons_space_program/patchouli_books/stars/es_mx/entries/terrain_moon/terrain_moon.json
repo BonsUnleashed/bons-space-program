@@ -1,0 +1,16 @@
+{
+ "name": "La Luna",
+ "icon": "minecraft:smooth_basalt",
+ "category": "bons_space_program:items",
+ "sortnum": 20,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Cinco mares oscuros de basalto yacen entre tierras altas llenas de cráteres. Sus suelos tienen anillos fantasma, crestas arrugadas y surcos sinuosos; hay pozos que dan a tubos de lava. Más allá de las montañas anulares hay cráteres de muchos tamaños y campos de polvo y rocas. No hay fauna ni plantas."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Los mares miden de 1200 a 2500 bloques de ancho. Sus centros, en x, z:$(br2)(700, -500); (-3200, 1800); (2600, 3400); (-1800, -3600); (4800, -1200).$(br2)El origen está dentro del primer mar, cerca de su anillo montañoso."
+  }
+ ]
+}

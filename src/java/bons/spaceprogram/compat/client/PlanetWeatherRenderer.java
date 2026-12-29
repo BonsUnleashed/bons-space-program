@@ -627,7 +627,7 @@ public final class PlanetWeatherRenderer {
             return;
         }
         float far = Mth.m_14179_(a * a, farPlane, 40.0F);
-        FOG[0] = far * 0.1F;
+        FOG[0] = nearOf(far, far * 0.1F, farPlane);
         FOG[1] = far;
         dhStormW = -1F;
     }
@@ -694,6 +694,20 @@ public final class PlanetWeatherRenderer {
         float s = Mth.m_14179_(w, ownStart, end * nearShare);
         float e = Math.max(s + 1F, Mth.m_14179_(w, ownEnd, Math.min(end, ownEnd)));
         return new float[] {s, e, w};
+    }
+
+    /**
+     * 2.14.0 (bug sweep T24): where a fog of ours that ends at `end` blocks begins, off DH's path. Minecraft's own terrain fog is
+     * a narrow edge (the last tenth of the sight), ours begins close by (`own`). Taken over at once, the beginning jumped from 230
+     * to 25 blocks in the first tick of a storm's haze, and at one height on the giants. It moves there while our end comes in
+     * over the first fifth of the render distance. Under a shader pack, which draws its own fog, as before.
+     */
+    static float nearOf(float end, float own, float farPlane) {
+        if (AirEffects.shaderPackInUse()) {
+            return own;
+        }
+        float vanilla = farPlane - Mth.m_14036_(farPlane / 10F, 4F, 64F);   // FogRenderer.setupFog, FOG_TERRAIN
+        return Mth.m_14179_(Mth.m_14036_((1F - end / farPlane) / 0.2F, 0F, 1F), vanilla, own);
     }
 
     /**

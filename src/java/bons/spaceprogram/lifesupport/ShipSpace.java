@@ -269,7 +269,12 @@ public final class ShipSpace {
             double x = subject.m_20185_();
             double z = subject.m_20189_();
             double centre = (box.f_82289_ + box.f_82292_) * 0.5;
-            if (BlockPos.m_274561_(eyes.f_82479_, eyes.f_82480_, eyes.f_82481_).equals(pos)) {
+            // 2.19.0: for whoever sits on a ship Valkyrien Skies gives the eyes where the ship's own up puts them, while Ad Astra
+            // asks about the block straight above the feet. On a tilted ship these may be two blocks: then nothing matched, the
+            // block's centre was looked up instead, in a low cabin often its ceiling, and a driver without a suit lost health
+            // in a sealed rover each time its nose dipped
+            if (BlockPos.m_274561_(eyes.f_82479_, eyes.f_82480_, eyes.f_82481_).equals(pos)
+                    || BlockPos.m_274561_(x, subject.m_20188_(), z).equals(pos)) {
                 points.add(new double[] {eyes.f_82479_, eyes.f_82480_, eyes.f_82481_});
             }
             if (BlockPos.m_274561_(x, centre, z).equals(pos)) {

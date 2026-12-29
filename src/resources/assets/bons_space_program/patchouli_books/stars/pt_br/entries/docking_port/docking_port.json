@@ -1,0 +1,32 @@
+{
+ "name": "Porta de acoplagem",
+ "icon": "bons_space_program:docking_port",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Une duas naves. Coloque uma porta em cada casco, com o anel virado para fora. Quando dois anéis quase se tocam, frente a frente e devagar, as portas travam e puxam as naves uma para a outra. As lâmpadas passam de âmbar a verde. Uma porta também pode ficar no chão."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Clique com o botão direito numa porta travada para soltar, ou dê a ela um sinal de redstone. As duas naves ficam livres na hora, então afaste-se devagar.$(br2)Naves travadas viajam juntas. A ordem Acoplar do navegador alinha a nave com uma porta livre para você."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/docking_port",
+   "text": "Com peças do Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/docking_port",
+   "text": "Com peças do Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:docking_port",
+   "flag": "mod:create",
+   "text": "Com peças do Create."
+  }
+ ]
+}

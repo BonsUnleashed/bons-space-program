@@ -1,0 +1,44 @@
+{
+ "name": "Júpiter",
+ "icon": "bons_space_program:spindrift_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 12,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Dois animais nativos flutuam ao ar livre sobre as camadas de nuvens de Júpiter."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:spindrift_spawn_egg",
+   "title": "Espumilho",
+   "link_recipe": false,
+   "text": "Não é um animal, mas um enxame de partículas brilhantes, flutuando ao ar livre sobre as camadas. Ele se dispersa de tudo o que se move rápido a até 6 blocos. Animais maiores se alimentam dele sem lhe fazer mal."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domado$(), é um suporte: a mão vazia dá Resistência por 30 segundos.$(br2)$(l)Como domar$(): Cultura Etérica, 3 corações. Agache-se para chegar perto.$(br2)$(l)Deixa$(): Cultura aromática etérica. Para quem caça, raramente uma Amostra de meteoro etérico."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sob cuidados",
+   "text": "Alimentado, uma vez por dia deixa Pó de pedra luminosa, depois de um tempo no ar.$(br2)Veja $(l)Cuidando de companheiros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:jovian_bell_spawn_egg",
+   "title": "Sino-joviano",
+   "link_recipe": false,
+   "text": "Um sino translúcido com filamentos pendentes que paira sobre as camadas de Júpiter. Atinge com um raio tudo a até 12 blocos, inclusive jogadores e animais, e nunca persegue. Alimenta-se de Espumilho."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domado$(), é um guarda que ataca de longe com raios.$(br2)$(l)Como domar$(): Cultura Etérica, 8 corações. Cuidado com os raios.$(br2)$(l)Deixa$(): Cultura aromática etérica. Para quem caça, raramente uma Amostra de meteoro etérico."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sob cuidados",
+   "text": "Alimentado, uma vez por dia deixa Pó de pedra luminosa, depois de um tempo no ar ou de um ataque.$(br2)Veja $(l)Cuidando de companheiros$()."
+  }
+ ]
+}

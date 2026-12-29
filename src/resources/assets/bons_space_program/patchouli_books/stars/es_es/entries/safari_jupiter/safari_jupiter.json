@@ -1,0 +1,44 @@
+{
+ "name": "Júpiter",
+ "icon": "bons_space_program:spindrift_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 12,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Dos animales nativos flotan en el aire abierto sobre las cubiertas de nubes de Júpiter."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:spindrift_spawn_egg",
+   "title": "Espumaviento",
+   "link_recipe": false,
+   "text": "No es un animal, sino un enjambre de motas luminosas que flota en el aire sobre las cubiertas. Se dispersa ante lo que se mueve deprisa a 6 bloques o menos. Animales mayores se alimentan de él sin dañarlo."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticado$(), es de apoyo: la mano vacía te da Resistencia durante 30 segundos.$(br2)$(l)Domesticar$(): cultivo etéreo, 3 corazones. Agáchate para acercarte.$(br2)$(l)Deja$(): cultivo aromático etéreo. Al cazador, raras veces una muestra de meteorito etéreo."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cuidado",
+   "text": "Alimentado, una vez al día deja polvo de piedra luminosa, tras un rato en el aire.$(br2)Ver $(l)Cuidar compañeros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:jovian_bell_spawn_egg",
+   "title": "Campana joviana",
+   "link_recipe": false,
+   "text": "Una campana translúcida con zarcillos colgantes que flota sobre las cubiertas de Júpiter. Lanza rayos a todo lo que esté a 12 bloques o menos, jugadores y mascotas incluidos, y nunca persigue. Se alimenta de espumaviento."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticado$(), es un guardián que ataca a distancia con rayos.$(br2)$(l)Domesticar$(): cultivo etéreo, 8 corazones. Cuidado con su rayo.$(br2)$(l)Deja$(): cultivo aromático etéreo. Al cazador, raras veces una muestra de meteorito etéreo."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cuidado",
+   "text": "Alimentado, una vez al día deja polvo de piedra luminosa, tras un rato en el aire o un ataque.$(br2)Ver $(l)Cuidar compañeros$()."
+  }
+ ]
+}

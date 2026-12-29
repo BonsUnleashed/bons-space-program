@@ -1,0 +1,30 @@
+{
+ "name": "Piloto de foguete",
+ "icon": "bons_space_program:powerful_thruster_block",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um segundo jeito de voar pelo Timão, para naves com um único motor grande e giroscópios. Aperte R no timão para mudar para ele e voltar. Você aponta a nave e ajusta o acelerador. Nada para a nave por você: ela segue à deriva até que você queime no sentido contrário."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(li)Espaço e V: aumentar e reduzir o acelerador$(li)X: motor desligado$(li)W e S: inclinar o nariz para baixo e para cima$(li)A e D: virar para a esquerda e para a direita$(li)Q e E: rolagem$(li)H: mudar a trava$(li)Mouse: olhar ao redor$(br2)Solte as teclas de inclinação e a nave mantém a direção em que aponta."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Travas",
+   "text": "O computador pode manter o nariz num ponto por você. H alterna entre elas:$(li)Desligada$(li)A favor: ao longo da sua trajetória$(li)Frear: contra a sua trajetória$(li)Alvo: no planeta escolhido$(li)Para cima: para longe do chão"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Virar e queimar",
+   "text": "Para parar, coloque a trava em Frear, espere a nave dar meia-volta e então abra o acelerador até a velocidade ficar perto de zero. Comece cedo: uma nave rápida leva tanto tempo para parar quanto levou para acelerar.$(br2)Para pousar, desça com a trava em Frear e reduza a velocidade antes de chegar ao chão."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "A esfera",
+   "text": "A esfera na parte de baixo da tela mostra para onde a nave aponta: a metade clara é o alto, a metade escura é o chão. As marcas nela são a sua trajetória, a direção para frear e o seu alvo."
+  }
+ ]
+}

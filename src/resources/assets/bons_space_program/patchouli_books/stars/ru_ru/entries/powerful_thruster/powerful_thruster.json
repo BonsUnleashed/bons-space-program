@@ -1,0 +1,32 @@
+{
+ "name": "Мощный двигатель",
+ "icon": "bons_space_program:powerful_thruster_block",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "La crème de la crème: самый сильный одноблочный двигатель. Сильнее толкает только тяжёлый ядерный двигатель, машина 3×3×3 на пару."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "450 кН при полном сигнале. Энергия не нужна: он сжигает кислород, 10 мБ за тик при полном сигнале, и вдвое больше водорода. Подайте оба по трубам.$(br2)Жидкий метан заменяет водород, а жидкий фтор — кислород. Оба плотнее: половины хватает на ту же тягу."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/powerful_thruster",
+   "text": "С деталями Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/powerful_thruster",
+   "text": "С деталями Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:powerful_thruster",
+   "flag": "mod:create",
+   "text": "С деталями Create."
+  }
+ ]
+}

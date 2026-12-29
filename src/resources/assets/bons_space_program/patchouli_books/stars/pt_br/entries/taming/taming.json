@@ -1,0 +1,33 @@
+{
+ "name": "Como domar",
+ "icon": "bons_space_program:cinder_culture",
+ "category": "bons_space_program:wildlife",
+ "priority": true,
+ "sortnum": 1,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um animal selvagem é domado com a cultura da família: $(l)Cinzas$(), $(l)Pelágica$() ou $(l)Etérica$(), indicada na página dele.$(br2)Cada cultura usada nele enche um coração sobre a cabeça. Ele é seu no terceiro coração (pequeno), quinto (médio) ou oitavo (grande), às vezes antes."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "A aproximação",
+   "text": "A maioria dos animais selvagens foge de um jogador que chega a até 5 a 7 blocos. $(l)Agache-se$() e eles deixam você chegar perto.$(br2)As espécies combativas não fogem. Também revidam, e o Sino-joviano ataca primeiro."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Culturas",
+   "text": "Uma cultura é feita de uma Amostra de meteoro. As amostras vêm de nódulos de meteoro, na Terra e nos campos de meteoros, e às vezes de um animal selvagem que você matou.$(br2)O Decompositor da Biomancy faz a cultura. Sem a Biomancy, combine a amostra com farinha de osso e um balde de água, ou use uma bacia do Create ou a câmara de reação do Mekanism."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Um animal domado",
+   "text": "Ele segue você. Agache-se e use a mão vazia para mandá-lo seguir, ficar ou vigiar o local.$(br2)A cultura dele o cura e recarrega a reserva de 12, gasta por lutadores à distância e animais de suporte.$(br2)Essas montarias não precisam de sela. Carregadores abrem como um baú."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Três montarias antigas",
+   "text": "$(l)Andejo-espinhoso$(): domado como um cavalo, montando nele; precisa de sela.$(br2)$(l)Leviatã-sineiro$(): alimentado com algas, aceita 1 vez em cada 3.$(br2)$(l)Serafim Asa-véu$(): largue pés de coelho perto dele; depois de quatro a oito, ele aceita você."
+  }
+ ]
+}

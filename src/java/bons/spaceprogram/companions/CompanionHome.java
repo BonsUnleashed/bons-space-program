@@ -12,23 +12,23 @@ public final class CompanionHome {
 
     private static String world(CreatureEntity c){return c.m_9236_().m_46472_().m_135782_().toString();}
     public static void assign(CreatureEntity c){
-        CompoundTag t=CompanionData.tag(c);Vec3 p=c.m_20182_();
+        CompoundTag t=CompanionData.tag(c);Vec3 p=CompanionNav.spot(c);
         t.m_128347_("HomeX",p.f_82479_);t.m_128347_("HomeY",p.f_82480_);t.m_128347_("HomeZ",p.f_82481_);t.m_128359_("HomeDim",world(c));
     }
-    /** Its home in this world, or null (none, another world's, or damaged data). */
+    /** Where its home is in this world now (2.14.0: a home aboard a ship goes with the ship), or null (none, another world's, or
+     *  damaged data). */
     public static Vec3 here(CreatureEntity c){
         CompoundTag t=CompanionData.peek(c);
-        if(t==null||!t.m_128441_("HomeX")||!world(c).equals(t.m_128461_("HomeDim")))return null;
+        if(t==null||!t.m_128441_("HomeX")||!t.m_128441_("HomeDim"))return null;
         double x=t.m_128459_("HomeX"),y=t.m_128459_("HomeY"),z=t.m_128459_("HomeZ");
-        return Double.isFinite(x)&&Double.isFinite(y)&&Double.isFinite(z)?new Vec3(x,y,z):null;
+        return Double.isFinite(x)&&Double.isFinite(y)&&Double.isFinite(z)?CompanionNav.world(c.m_9236_(),new Vec3(x,y,z),t.m_128461_("HomeDim")):null;
     }
     /** Null denotes an ordinary reachable destination. Never request a chunk for a status check. */
     public static String problem(CreatureEntity c){
         var t=CompanionData.peek(c);
         if(t==null || !t.m_128441_("HomeDim"))return "unset";
-        if(!world(c).equals(t.m_128461_("HomeDim")))return "world";
         Vec3 goal=here(c);
-        if(goal==null)return "unset";
+        if(goal==null)return t.m_128441_("HomeX")?"world":"unset";
         if(c.m_20182_().m_82557_(goal)>4096)return "far";
         return c.m_9236_().m_46805_(net.minecraft.core.BlockPos.m_274446_(goal)) ? null : "asleep";
     }

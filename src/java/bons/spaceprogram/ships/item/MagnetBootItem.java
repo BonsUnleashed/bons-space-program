@@ -70,7 +70,7 @@ public class MagnetBootItem extends ArmorItem {
         (entity.m_9236_().f_46443_ ? LAST_JUMP_CLIENT : LAST_JUMP_SERVER).put(entity, entity.f_19797_);
     }
 
-    private static int ticksSinceJump(LivingEntity entity) {
+    static int ticksSinceJump(LivingEntity entity) {
         Integer at = (entity.m_9236_().f_46443_ ? LAST_JUMP_CLIENT : LAST_JUMP_SERVER).get(entity);
         return at == null ? Integer.MAX_VALUE : entity.f_19797_ - at;
     }
@@ -84,7 +84,14 @@ public class MagnetBootItem extends ArmorItem {
 
     /** One tick of the boots' pull on {@code entity} (players: both sides, from inventoryTick; mobs and Curios: callers). */
     public static void pull(ItemStack stack, Level level, LivingEntity entity) {
-        if (entity.f_19794_ || entity.m_20159_() || entity instanceof Player p && p.m_150110_().f_35935_ || disabled(stack)) {
+        // 2.14.0 (bug sweep T3): the deck of a ship under way holds its crew without boots, and better on a slope
+        if (!disabled(stack) && !DeckHold.has(entity)) {
+            hold(level, entity);
+        }
+    }
+
+    private static void hold(Level level, LivingEntity entity) {
+        if (entity.f_19794_ || entity.m_20159_() || entity instanceof Player p && p.m_150110_().f_35935_) {
             return;
         }
         double reach = ShipsConfig.get(ShipsConfig.MAGNET_BOOT_DISTANCE);
@@ -98,6 +105,7 @@ public class MagnetBootItem extends ArmorItem {
         }
         double f = dist <= 0.0 ? ShipsConfig.get(ShipsConfig.MAGNET_BOOT_MAX_FORCE)
                 : Math.min(reach * reach / dist * 0.01, ShipsConfig.get(ShipsConfig.MAGNET_BOOT_MAX_FORCE));
+        DeckHold.lands(entity);   // 2.14.0 (bug sweep T7): or the pull adds up on a tilted ship
         entity.m_5997_(0.0, -f, 0.0);
     }
 

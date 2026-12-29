@@ -1,6 +1,7 @@
 package bons.spaceprogram.ships.space;
 
 import bons.spaceprogram.ships.ShipsConfig;
+import bons.spaceprogram.ships.helm.HelmSeat;
 import bons.spaceprogram.ships.item.MagnetBootItem;
 import java.util.Iterator;
 import net.lointain.cosmos.entity.RocketSeatEntity;
@@ -44,7 +45,7 @@ public final class CosmicHooks {
 
     /**
      * Cosmic Horizons' "wearing a space suit" check, which drives its zero-gravity suit thrust: only in its "space" worlds,
-     * never while sitting in its rocket seat, and every armour slot must hold a Cosmic Horizons steel, titanium or nickel
+     * never while sitting in its rocket seat or at a helm (2.10.0), and every armour slot must hold a Cosmic Horizons steel, titanium or nickel
      * suit piece, magnetic boots counting as suit boots (Starlance's rule; Bons Space Life Support adds Ad Astra's suits
      * ahead of this hook).
      */
@@ -52,7 +53,7 @@ public final class CosmicHooks {
         if (!(entity instanceof LivingEntity living) || !(world instanceof Level level)) {
             return false;
         }
-        if (!SpaceWorlds.of(level).isSpace() || living.m_20202_() instanceof RocketSeatEntity) {
+        if (!SpaceWorlds.of(level).isSpace() || living.m_20202_() instanceof RocketSeatEntity || living.m_20202_() instanceof HelmSeat) {
             return false;
         }
         for (EquipmentSlot slot : SUIT_SLOTS) {
@@ -72,10 +73,13 @@ public final class CosmicHooks {
      * Cosmic Horizons' platform key (N) put the held block 3 below the player, for free, anywhere. With
      * enable_place_ship_platform the held block is instead placed (and used up, as a normal placement) as a new one-block
      * Valkyrien Skies ship just in front of the player's eyes, unless a ship is already there. Returns whether Cosmic
-     * Horizons' own placement must be skipped.
+     * Horizons' own placement must be skipped. At a helm the key does nothing: there N opens the navigator (2.10.0).
      */
     public static boolean platformKey(LevelAccessor world, Entity entity) {
         if (!(world instanceof ServerLevel level)) {
+            return true;
+        }
+        if (entity != null && entity.m_20202_() instanceof HelmSeat) {
             return true;
         }
         if (!ShipsConfig.on(ShipsConfig.PLACE_SHIP_PLATFORM)) {

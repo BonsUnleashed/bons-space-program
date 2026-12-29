@@ -1,0 +1,32 @@
+{
+ "name": "Tierra Oscura",
+ "icon": "bons_space_program:dark_earth_lantern_fruit",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "La última parada de la cadena de velocidad de la luz es Gaia BH-1, y el planeta anillado de su mapa es un mundo donde puedes aterrizar: la Tierra Oscura. Vuela hacia él desde el espacio de Gaia y elige un lugar en el menú de aterrizaje; el primero es el origen del planeta, en una pradera abierta."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "El aire es respirable y templado, y pesas lo mismo que en casa: no hace falta traje. Bajo, al sur, está el Disco, el anillo luminoso del agujero negro, que nunca se mueve. Una pequeña estrella blanca, el Sol Lejano, cruza el cielo; su luz diurna tiene color de atardecer."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Aterrizas en la Pradera del Ocaso. Al oeste está el Bosque de Faroles, donde los árboles dan pálidos frutos farol y hay pozas que caen a la oscuridad bajo las copas. Al este, los Marjales Espejo reflejan el Disco en aguas quietas. Lejos al norte se alzan las esquirlas de las tierras altas y el cuerno llamado el Vigía."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Hay vida por todas partes. Las manadas de lumicuernos pastan en la pradera; acércate despacio, o agachado, y se quedan. Las jaurías de acechadores crepusculares los cazan desde el bosque, pero te dejan en paz si no atacas primero. En los marjales vadea el andabosques, un gigante manso con una arboleda en el lomo.$(br2)A unos 430 bloques al este del aterrizaje, en la orilla de los marjales, está el campamento de la primera expedición; su registro cuenta el resto."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Cuando llueve, las plantas responden: brota luz de los faroles y los juncos luminosos tintinean, y después queda niebla sobre el agua.$(br2)Para irte, vuela por encima de las nubes hasta el borde del aire (y 560): sales en el espacio de Gaia junto al planeta."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Regreso a Orilla Lejana",
+   "text": "Lleva un catalejo a los Marjales Espejo. $(l:disc_panorama/disc_panorama)El otro lado del Disco$(/l) continúa la labor del primer reconocimiento."
+  }
+ ]
+}

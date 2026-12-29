@@ -1,0 +1,23 @@
+{
+ "name": "Heimische Tiere",
+ "icon": "bons_space_program:bellback_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "priority": true,
+ "sortnum": 0,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Die lebenden Welten haben eigene Tiere. Jede Welt hat in diesem Kapitel einen Eintrag: wo ihre Tiere leben, wie sie sich verhalten, was sie hinterlassen und wie man die haltbaren zähmt.$(br2)$(l:taming/taming)Zähmen$(/l) und $(l:companions/companions)Begleiter halten$(/l) beschreiben das Leben mit einem gezähmten Tier."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Was sie hinterlassen",
+   "text": "Tiere der Glut-Familie hinterlassen kultiviertes Protein. Die pelagische Familie hinterlässt Pelagischen Perlenrogen oder ein Marmoriertes Kulturfilet, die ätherische Familie ätherische Aromakultur.$(br2)Große Tiere hinterlassen mehr."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Proben",
+   "text": "Wenn du selbst den Todesstoß setzt, besteht eine kleine Chance auf die Meteorprobe der Familie: 5 zu 100 bei einem kleinen Tier, 10 bei einem mittleren, 15 bei einem großen."
+  }
+ ]
+}

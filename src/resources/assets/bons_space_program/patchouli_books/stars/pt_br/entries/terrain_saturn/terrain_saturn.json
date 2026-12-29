@@ -1,0 +1,21 @@
+{
+ "name": "Saturno",
+ "icon": "minecraft:yellow_wool",
+ "category": "bons_space_program:items",
+ "sortnum": 26,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Saturno tem cinco níveis de nuvens, mais ralos para cima. Seus centros ficam perto de y 24, 104, 208, 280 e 344; as faixas os elevam e abaixam. Finos riscos de gás cruzam as camadas, e claraboias redondas atravessam os cinco níveis de uma vez."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Para o hexágono, viaje para o norte até x 0, z -6500. Seis paredes de nuvens, cada uma com cerca de 600 blocos, cercam um poço através de todos os níveis. Gelo azul cobre o fundo, bem lá embaixo. Uma névoa azul-escura marca o hexágono; as faixas têm sua própria névoa mais escura."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Riscos de boro",
+   "text": "Procure boro entre o hidrogênio e o flúor. Aponte um $(l:gas_scoop/gas_scoop)Coletor de gás$(/l) energizado direto para ele. Se o tanque tiver outro fluido, drene-o antes de trocar. Dois ciclos completos na taxa padrão rendem o suficiente para o aço."
+  }
+ ]
+}

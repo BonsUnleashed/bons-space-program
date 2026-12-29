@@ -5,10 +5,46 @@
         "model": "bons_space_program:block/living/meteoric_iron_a"
       },
       {
+        "model": "bons_space_program:block/living/meteoric_iron_a",
+        "y": 90
+      },
+      {
+        "model": "bons_space_program:block/living/meteoric_iron_a",
+        "y": 180
+      },
+      {
+        "model": "bons_space_program:block/living/meteoric_iron_a",
+        "y": 270
+      },
+      {
         "model": "bons_space_program:block/living/meteoric_iron_b"
       },
       {
+        "model": "bons_space_program:block/living/meteoric_iron_b",
+        "y": 90
+      },
+      {
+        "model": "bons_space_program:block/living/meteoric_iron_b",
+        "y": 180
+      },
+      {
+        "model": "bons_space_program:block/living/meteoric_iron_b",
+        "y": 270
+      },
+      {
         "model": "bons_space_program:block/living/meteoric_iron_c"
+      },
+      {
+        "model": "bons_space_program:block/living/meteoric_iron_c",
+        "y": 90
+      },
+      {
+        "model": "bons_space_program:block/living/meteoric_iron_c",
+        "y": 180
+      },
+      {
+        "model": "bons_space_program:block/living/meteoric_iron_c",
+        "y": 270
       }
     ]
   }

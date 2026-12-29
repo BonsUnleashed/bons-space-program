@@ -1,0 +1,28 @@
+{
+ "name": "J-1407b",
+ "icon": "bons_space_program:pavement_crawler_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 19,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Un seul animal est indigène de J-1407b, un monde à trois fois la gravité terrestre."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:pavement_crawler_spawn_egg",
+   "title": "Rampeur des dalles",
+   "link_recipe": false,
+   "text": "Large, plat et à douze pattes : un corps fait pour trois fois la gravité terrestre. Il rampe sur les ponts de fluor à ciel ouvert en lignes droites, douze blocs à la fois, et tourne à angle droit."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Apprivoisé$(), c'est un garde lourd. Les coups portés de face perdent les deux tiers de leur force.$(br2)$(l)Apprivoisement$() : culture cendrée, 8 cœurs.$(br2)$(l)Laisse$() : de la protéine de culture. Au chasseur, rarement un échantillon de météore cendré."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gardé",
+   "text": "Nourri, il laisse une fois par jour de la protéine de culture, après un temps de garde ou un combat.$(br2)Voir $(l)Garder des compagnons$()."
+  }
+ ]
+}

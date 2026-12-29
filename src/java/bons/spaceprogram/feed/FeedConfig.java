@@ -14,6 +14,7 @@ import net.minecraftforge.registries.ForgeRegistries;
 public final class FeedConfig {
     private static ForgeConfigSpec.ConfigValue<List<? extends String>> FUELS;
     private static ForgeConfigSpec.IntValue MAX_MB;
+    private static ForgeConfigSpec.IntValue METHANE;
     private static ForgeConfigSpec.IntValue BUFFER;
     private static ForgeConfigSpec.IntValue MAX_OUT;
     private static ForgeConfigSpec.BooleanValue ANY_NEIGHBOUR;
@@ -36,6 +37,10 @@ public final class FeedConfig {
         b.push("fluids");
         FUELS = b.comment("Liquid fuels the injector burns: \"#fluid_tag=FE per mB\" or \"namespace:fluid=FE per mB\". First match wins.")
                 .defineList("fuels", DEFAULT_FUELS, o -> o instanceof String s && s.contains("="));
+        // 2.12.0 (N4): a key of its own, because config files written before 2.12.0 keep their old fuels list
+        METHANE = b.comment("FE per mB of liquid methane (#forge:methane, what the gas scoop makes on Uranus and Neptune), when the",
+                        "list above does not name it. 0 = the injector does not burn methane.")
+                .defineInRange("methane_fe_per_mb", 240, 0, 1_000_000);
         MAX_MB = b.comment("Most fuel burned per tick (mB).").defineInRange("max_fluid_mb_per_tick", 20, 1, 1000);
         b.pop();
         b.push("energy");
@@ -96,6 +101,8 @@ public final class FeedConfig {
         return parsed;
     }
 
+    private static final TagKey<Fluid> METHANE_TAG = TagKey.m_203882_(Registries.f_256808_, new ResourceLocation("forge", "methane"));
+
     /** One configured fuel this pack has: a fluid that entry burns (its first one) and the entry's FE per mB. */
     public record FuelLine(Fluid fluid, int fePerMb) {
     }
@@ -117,6 +124,10 @@ public final class FeedConfig {
             if (shown != null) {
                 lines.add(new FuelLine(shown, f.fe()));
             }
+        }
+        Fluid methane = ForgeRegistries.FLUIDS.getValue(new ResourceLocation("bons_space_program", "methane"));
+        if (methane != null && !taken.contains(methane) && get(METHANE, 240) > 0) {
+            lines.add(new FuelLine(methane, get(METHANE, 240)));
         }
         lines.sort(java.util.Comparator.comparingInt(FuelLine::fePerMb).reversed());
         return lines;
@@ -154,7 +165,7 @@ public final class FeedConfig {
                 return f.fe();
             }
         }
-        return 0;
+        return fluid.m_205067_(METHANE_TAG) ? get(METHANE, 240) : 0;
     }
 
     public static int maxFluidPerTick() {

@@ -91,7 +91,8 @@ public final class NightPost {
         private boolean urgent;
         private final String kind;
         Signal(Mob boss) {
-            String path = boss.m_5743_().m_135815_();
+            ResourceLocation drops = boss.m_5743_();      // null for a creature without a loot table (bug sweep T2)
+            String path = drops == null ? "" : drops.m_135815_();
             kind = boss.m_19880_().contains("bsp_glacio_post") ? "glacio" : path.substring(path.lastIndexOf('/') + 1).replace("_boss", "");
         }
         // Locked on the floor, independent of the direction the target faces.

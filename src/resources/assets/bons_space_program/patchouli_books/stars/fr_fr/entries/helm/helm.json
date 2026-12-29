@@ -1,0 +1,50 @@
+{
+ "name": "Poste de pilotage",
+ "icon": "bons_space_program:helm",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Un siège de pilote avec un ordinateur de vol. Posez-le sur un vaisseau, le siège regardant vers l'avant, puis faites un clic droit pour vous asseoir. Il trouve tout seul chaque propulseur et chaque gyroscope du vaisseau et détermine lesquels allumer. Aucune redstone n'est nécessaire. Maintenez Maj pour quitter le siège."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(li)W et S : avancer et reculer$(li)A et D : gauche et droite$(li)Espace et V : monter et descendre$(li)Souris : direction du vaisseau$(li)Q et E : roulis, dans l'espace$(li)Molette : vitesse$(li)X : arrêt complet$(li)Alt gauche : regarder autour$(li)C : continuer, sans les mains$(li)Z : activer/désactiver la dérive libre"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Lâchez les touches et le vaisseau s'arrête. Là où il y a de la gravité, il reste alors en vol stationnaire à l'horizontale, même après que vous avez quitté le siège. En dérive libre, rien ne freine le vaisseau tant que vous ne le faites pas.$(br2)Près d'une planète, le poste de pilotage limite votre vitesse à ce que les moteurs peuvent encore freiner."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Le poste de pilotage consomme le même carburant et la même énergie que les moteurs ont toujours consommés. Il ne touche à aucun moteur ni gyroscope qui reçoit un signal de redstone, qui est commandé par un ordinateur ou réglé sur un canal : vous pouvez donc vous les réserver.$(br2)Un vaisseau sans poste de pilotage fonctionne comme avant."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Avertissements",
+   "text": "$(li)Trop lourd : les moteurs qui poussent vers le haut ne peuvent pas porter le vaisseau ici et le garder à l'horizontale. Ajoutez-en, répartissez-les régulièrement autour du centre ou allégez.$(li)Rien ne pousse vers la gauche (ou ailleurs) : aucun moteur libre ne pointe de ce côté. Dans l'espace, le vaisseau ne peut pas arrêter une dérive de ce côté-là.$(li)Plus de carburant ou d'énergie : certains moteurs reçoivent moins qu'ils ne demandent."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Ce qu'il faut à un vaisseau",
+   "text": "Pour le vol stationnaire, il lui faut des moteurs qui poussent vers le haut, avec plus de poussée que le vaisseau ne pèse. Pour un contrôle complet, ajoutez-en pour chaque direction, avant et arrière, gauche et droite, haut et bas, et au moins un gyroscope. Avec des moteurs vers le haut seulement, il s'incline pour voler de côté, et lentement. Un vaisseau à un seul gros moteur peut utiliser le mode Pilote de fusée."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/helm",
+   "text": "Avec les pièces d'Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/helm",
+   "text": "Avec les pièces de Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:helm",
+   "flag": "mod:create",
+   "text": "Avec les pièces de Create."
+  }
+ ]
+}

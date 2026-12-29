@@ -1,0 +1,21 @@
+{
+ "name": "J-1407b",
+ "icon": "minecraft:pink_wool",
+ "category": "bons_space_program:items",
+ "sortnum": 32,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Über den Bor- und Argondecks liegt ein breites Fluorpflaster. Lange gerade Klüfte durchschneiden es in drei Richtungen, und weite Buchten unterbrechen es. Breitenbänder ändern Höhe und Farbe des Decks; andere Gase ziehen Schlieren über seine Oberfläche."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Das Pflaster ist etwa fünf Blöcke dick, mit Klüften von rund 8 bis 20 Blöcken Breite und kilometerlang. Ringeis liegt in flachen Mulden: Linsen aus Packeis mit blauem Kern und Eisbrocken obenauf. Durch eine Kluft siehst du das untere Deck oder den Kern."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Unter den Klüften",
+   "text": "Suche unter dem Fluorpflaster nach Bor. Ein mit Energie versorgter $(l:gas_scoop/gas_scoop)Gassammler$(/l) sammelt es bis zu drei Blöcke voraus. Mische 25 mB mit einem Eisenbarren in einem beheizten Create-Becken zu Stahl."
+  }
+ ]
+}

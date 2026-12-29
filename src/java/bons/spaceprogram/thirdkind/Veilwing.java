@@ -474,10 +474,10 @@ public final class Veilwing extends XenoMount {
                             hasHomePosition = false;
                             player.m_5661_(Component.m_237110_("bons_space_program.mount.home_removed", m_5446_()), true);
                         } else {
-                            homePos = m_20183_();
+                            homePos = BlockPos.m_274446_(bons.spaceprogram.companions.CompanionNav.spot(this));   // 2.14.0: aboard a ship, a place of the ship
                             hasHomePosition = true;
-                            player.m_5661_(Component.m_237110_("bons_space_program.mount.home_set", m_5446_(), homePos.m_123341_(),
-                                    homePos.m_123342_(), homePos.m_123343_()), true);
+                            player.m_5661_(Component.m_237110_("bons_space_program.mount.home_set", m_5446_(), m_20183_().m_123341_(),
+                                    m_20183_().m_123342_(), m_20183_().m_123343_()), true);
                         }
                     } else {
                         setCommand(getCommand() == 1 ? 0 : 1);
@@ -593,6 +593,18 @@ public final class Veilwing extends XenoMount {
     }
 
     /** A tame Veilwing may attack a target unless it is a villager, a golem, a player or someone's pet. */
+    /**
+     * 2.14.0: what a tame one goes for because its owner hit it, or was hit by it (vanilla's default is anything: one stray hit, and
+     * it killed the owner's own horse). Whatever is after the owner; players as a wolf does; else what its hunts may take, no tame horse.
+     */
+    @Override
+    public boolean m_7757_(LivingEntity target, LivingEntity owner) {
+        if (m_7307_(target)) return false;
+        if (target instanceof Player p) return !(owner instanceof Player o) || o.m_7099_(p);
+        if (target instanceof net.minecraft.world.entity.Mob m && m.m_5448_() == owner) return true;
+        return tameMayAttack(target) && !(target instanceof AbstractHorse h && h.m_30614_());
+    }
+
     static boolean tameMayAttack(Entity e) {
         if (e instanceof AbstractVillager || e instanceof AbstractGolem || e instanceof Player) return false;
         return !(e instanceof TamableAnimal t) || !t.m_21824_();
@@ -704,8 +716,8 @@ public final class Veilwing extends XenoMount {
             Vec3 t = DefaultRandomPos.m_148403_(v, 10, 7);
             if (t == null) return false;
             if (v.hasHomePosition && v.homePos != null) {
-                Vec3 home = Vec3.m_82512_(v.homePos);
-                if (t.m_82557_(home) > HOME_RANGE * HOME_RANGE) t = v.m_20182_().m_82549_(home.m_82546_(v.m_20182_()).m_82541_().m_82490_(8));
+                Vec3 home = bons.spaceprogram.companions.CompanionNav.world(v.m_9236_(), Vec3.m_82512_(v.homePos), "");
+                if (home != null && t.m_82557_(home) > HOME_RANGE * HOME_RANGE) t = v.m_20182_().m_82549_(home.m_82546_(v.m_20182_()).m_82541_().m_82490_(8));
             }
             x = t.f_82479_;
             y = t.f_82480_;

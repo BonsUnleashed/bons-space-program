@@ -1,0 +1,16 @@
+{
+ "name": "Netuno",
+ "icon": "minecraft:blue_wool",
+ "category": "bons_space_program:items",
+ "sortnum": 28,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Netuno tem três camadas de gás mescladas: vapor embaixo, metano no meio e amônia em cima. Faixas mais escuras cruzam a região das nuvens. Sua Grande Mancha Escura é uma abertura fixa através das camadas, cercada de nuvens mais densas."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Encontre a Grande Mancha Escura em x 2200, z 1400. A abertura tem cerca de 580 por 400 blocos, até um fundo de amônia. Três riscos claros companheiros fazem curva acima da borda sul, perto de y 284, 304 e 324. Uma névoa quase preta marca o local."
+  }
+ ]
+}

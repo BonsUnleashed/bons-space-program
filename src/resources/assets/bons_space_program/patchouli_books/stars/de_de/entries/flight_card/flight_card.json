@@ -1,0 +1,23 @@
+{
+ "name": "Flugkarte",
+ "icon": "bons_space_program:flight_card",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Sagt einer unbemannten Ad-Astra-Rakete, wohin ihre Fracht geht. Rechtsklicke damit eine $(l:cargo_pad/cargo_pad)Frachtplattform$(/l): Diese Plattform ist das Ziel. Schleichend eine Plattform rechtsklicken macht sie zum Rückkehrpunkt. Rechtsklick in die Luft zeigt die Einstellungen; schleichender Rechtsklick in die Luft löscht sie."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Lege die Karte mit den Waren in die Rakete und starte sie mit Redstone. Am höchsten Punkt ihres Flugs (y 600) setzt eine Landefähre auf der Plattform auf. Eine Plattform auf einem Valkyrien-Skies-Schiff gehört zu diesem Schiff und wird gefunden, wo auch immer das Schiff ist."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Was nicht geliefert werden kann, kommt zurück: zur Rückkehrplattform, falls die Karte eine hat, sonst am Startplatz herunter. Der Spieler, der die Karte zuletzt benutzt hat, erfährt, wohin die Fracht ging, falls offline beim nächsten Einloggen. /spaceprogram cargo listet deine Sendungen."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:flight_card"
+  }
+ ]
+}

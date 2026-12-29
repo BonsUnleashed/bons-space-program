@@ -1,0 +1,108 @@
+{
+ "name": "Die Marshöhlen",
+ "icon": "bons_space_program:suture_strider_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 11,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Die Oberfläche des Mars ist leblos. Die sechs Tiere dieses Kapitels leben darunter, in den Marshöhlen: in den Aeronos-Kathedralen, den Lavaröhren, den Kluftschluchten, am Solemeer und in den Schlotgärten."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:suture_strider_spawn_egg",
+   "title": "Nahtschreiter",
+   "link_recipe": false,
+   "text": "Das größte Tier der Marshöhlen, auf langen Stelzenbeinen. Herden leben in den Aeronos-Kathedralen und den Lavaröhren und weiden die riesigen Aeronos-Hüte ab."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Gezähmt$() ist er ein Reittier an Land: Reite ihn mit leerer Hand, ohne Sattel.$(br2)$(l)Zähmen$(): Glutkultur, 8 Herzen. Schleichend nähern.$(br2)$(l)Hinterlässt$(): Kultiviertes Protein. Einem Jäger selten eine Glut-Meteorprobe."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gehalten",
+   "text": "Gefüttert hinterlässt er einmal am Tag kultiviertes Protein, nachdem er dich eine Minute getragen hat.$(br2)Siehe $(l)Begleiter halten$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:ravel_hound_spawn_egg",
+   "title": "Fransenhund",
+   "link_recipe": false,
+   "text": "Sechs Beine und ein Muskelband. Rudel in den Aeronos-Kathedralen und den Lavaröhren jagen Scharlachspalter und, wenn es welche gibt, Schreiter-Junge."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Gezähmt$() ist er ein schneller Kämpfer an deiner Seite.$(br2)$(l)Zähmen$(): Glutkultur, 5 Herzen.$(br2)$(l)Hinterlässt$(): Kultiviertes Protein. Einem Jäger selten eine Glut-Meteorprobe."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gehalten",
+   "text": "Gefüttert hinterlässt er einmal am Tag kultiviertes Protein, nach einer Jagd oder Zeit auf Wache.$(br2)Siehe $(l)Begleiter halten$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:rift_hopper_spawn_egg",
+   "title": "Klufthüpfer",
+   "link_recipe": false,
+   "text": "Ein kompaktes Tier, gebaut um eine große Feder. Trupps leben in den Aeronos-Kathedralen und den Kluftschluchten und weiden die Aeronos-Hüte ab."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Gezähmt$() ist er ein Reittier: Reite ihn mit leerer Hand und halte die Sprungtaste, um einen weiten Satz aufzuladen.$(br2)$(l)Zähmen$(): Glutkultur, 5 Herzen. Schleichend nähern.$(br2)$(l)Hinterlässt$(): Kultiviertes Protein. Einem Jäger selten eine Glut-Meteorprobe."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gehalten",
+   "text": "Gefüttert hinterlässt er einmal am Tag kultiviertes Protein, nachdem er dich getragen hat oder nach einem Sprung.$(br2)Siehe $(l)Begleiter halten$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:cradleback_spawn_egg",
+   "title": "Wiegenrücken",
+   "link_recipe": false,
+   "text": "Ein wandelnder versiegelter Tresor. Herden leben rund um das Solemeer auf seinem Kalzit und Tuffstein."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Gezähmt$() ist er ein Lastentier mit 27 Plätzen: Eine leere Hand öffnet ihn.$(br2)$(l)Zähmen$(): Pelagische Kultur, 8 Herzen. Schleichend nähern.$(br2)$(l)Hinterlässt$(): Marmoriertes Kulturfilet. Einem Jäger selten eine Pelagische Meteorprobe."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gehalten",
+   "text": "Gefüttert hinterlässt er einmal am Tag zweimal Solesalz, nach dem Waten im oder am Wasser.$(br2)Siehe $(l)Begleiter halten$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:knuckleback_spawn_egg",
+   "title": "Knöchelrücken",
+   "link_recipe": false,
+   "text": "Eine daumengroße gepanzerte Kuppel der Schlotgärten. Er läuft zu den ockerfarbenen Schlotlichtern und leckt sie ab, und er rollt sich zum Knäuel zusammen, wenn ein Nadelhans auf 4 Blöcke herankommt."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Gezähmt$() ist er ein Taschenwächter. Eingerollt nimmt er nur ein Viertel des Schadens.$(br2)$(l)Zähmen$(): Glutkultur, 3 Herzen.$(br2)$(l)Hinterlässt$(): Kultiviertes Protein. Einem Jäger selten eine Glut-Meteorprobe."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gehalten",
+   "text": "Gefüttert hinterlässt er einmal am Tag Knochenmehl, nahe ockerfarbenen Froschlichtern oder nach Zeit auf Wache.$(br2)Siehe $(l)Begleiter halten$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:needlejack_spawn_egg",
+   "title": "Nadelhans",
+   "link_recipe": false,
+   "text": "Eine katzengroße Sprungfeder aus Muskeln und Stacheln. Paare pirschen durch die Schlotgärten und jagen wilde Knöchelrücken."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Gezähmt$() ist er ein Plänkler, der in den Angriff springt.$(br2)$(l)Zähmen$(): Glutkultur, 3 Herzen.$(br2)$(l)Hinterlässt$(): Kultiviertes Protein. Einem Jäger selten eine Glut-Meteorprobe."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gehalten",
+   "text": "Gefüttert hinterlässt er einmal am Tag Pfeile, seine abgeworfenen Stacheln, nach einem Kampf oder Zeit auf Wache.$(br2)Siehe $(l)Begleiter halten$()."
+  }
+ ]
+}

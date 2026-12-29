@@ -1,0 +1,16 @@
+{
+ "name": "霜原星",
+ "icon": "minecraft:packed_ice",
+ "category": "bons_space_program:items",
+ "sortnum": 30,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "在原点周围 16 公里的勘测中，霜原星的冰峰约占 8%%。高山山脉高出雪原 150 至 230 格，山坳间是裸露的岩壁和冰。冻结的瀑布悬在阶梯状悬崖上。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "开放的冰裂隙割裂着冰川。冰封海洋的冰盖之下是黑暗的水体，底部为沙砾和黏土。雪原中有发光的小温泉。附近洞穴的洞壁和地面上有成片的冰。"
+  }
+ ]
+}

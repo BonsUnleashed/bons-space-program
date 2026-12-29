@@ -65,6 +65,8 @@ final class FarQuads {
     private static boolean emissive;
     /** ... and additive (beginEmissive): the colour is premultiplied by alpha, the alpha written 1. */
     private static boolean premultiplied;
+    /** ... and drawn through CoverBuffer (beginCover). */
+    private static boolean cover;
     // the soft grain blobs sample (air_soft, else the 16 x 16 grain), 0..1 mapped onto its texel centres
     private static float u0;
     private static float du;
@@ -80,6 +82,7 @@ final class FarQuads {
     private static float rdv;
     private static boolean rampOk;
     private static TextureAtlasSprite resolvedFor;
+    private static net.minecraft.client.renderer.ShaderInstance soft;
     /** Textures of our own (not in the atlas) looked up once: present in the resources or not. */
     private static final java.util.Map<ResourceLocation, Boolean> PRESENT = new java.util.HashMap<>();
     static long draws;
@@ -126,9 +129,19 @@ final class FarQuads {
      * turns a neutral grey c into about c), the texture's alpha x the vertex alpha how much of it covers what is behind.
      * Unlike the additive batch it can darken as well as lighten, so a pale cool steam reads against bright snow too.
      * Depth-tested, no depth writes (the pack's haze behind is not darkened). False when the texture is missing.
+     *
+     * <p>2.8.10: found that Iris / Oculus replace this blend with SRC_ALPHA, ONE while a pack's gbuffers_spidereyes is
+     * bound ({@link CoverBuffer}), so under a pack this batch adds light after all. The springs' colours were chosen on
+     * photos of exactly that, so they keep it; what has to cover uses {@link #beginCover}.
      */
     static boolean beginUnlit(PoseStack stagePose, ResourceLocation texture) {
         return hasTexture(texture) && start(stagePose, false, true, texture, true);
+    }
+
+    /** 2.8.10: as {@link #beginUnlit}, really alpha-blended also under a shader pack: it can darken (CoverBuffer). */
+    static boolean beginCover(PoseStack stagePose, ResourceLocation texture) {
+        cover = beginUnlit(stagePose, texture);
+        return cover;
     }
 
     /** Whether a texture of our own is in the resources (looked up once; a missing one would draw the purple checker). */
@@ -159,7 +172,11 @@ final class FarQuads {
         if (glow) {
             RenderSystem.setShader(GameRenderer::m_172700_);   // getRendertypeEyesShader: unlit, the pack's gbuffers_spidereyes
         } else {
-            RenderSystem.setShader(GameRenderer::m_172829_);   // the particle shader
+            // 2.14.0 (bug sweep T16): Minecraft's particle shader drops every fragment under alpha 0.1, so without a shader pack
+            // haze and dust had hard edges, and an impact's plume was a pile of plates. A pack has a program of its own for it,
+            // drawn without its cut in end() (T20).
+            net.minecraft.client.renderer.ShaderInstance own = AirEffects.shaderPackInUse() ? null : soft;
+            RenderSystem.setShader(own != null ? () -> own : GameRenderer::m_172829_);   // the particle shader
         }
         RenderSystem.setShaderTexture(0, texture != null ? texture : TextureAtlas.f_118260_);   // ours, or the particle atlas
         RenderSystem.setShaderColor(1F, 1F, 1F, 1F);
@@ -171,6 +188,11 @@ final class FarQuads {
             RenderSystem.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE);
         } else {
             RenderSystem.defaultBlendFunc();
+        }
+        if (depth && additive) {
+            WorldPicture.in();
+        } else if (depth && Minecraft.m_91085_() && !AirEffects.shaderPackInUse()) {
+            onALayer();
         }
         RenderSystem.depthMask(false);
         if (depth) {
@@ -191,6 +213,27 @@ final class FarQuads {
         bb.m_166779_(VertexFormat.Mode.QUADS, glow ? DefaultVertexFormat.f_85812_ : DefaultVertexFormat.f_85813_);
         open = true;
         return true;
+    }
+
+    /**
+     * "Fabulous" graphics draw particles into a picture of their own, which is laid over the world afterwards by its alpha: the
+     * soft edge of one puff cut away the alpha of the puff behind it. Here alpha adds up as cover does. What only adds light
+     * goes onto the world's picture instead ({@link WorldPicture}).
+     */
+    private static void onALayer() {
+        RenderSystem.blendFuncSeparate(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SourceFactor.ONE,
+                GlStateManager.DestFactor.ONE_MINUS_SRC_ALPHA);
+    }
+
+    /** Mod bus: the particle shader without its cut (assets/bons_space_program/shaders/core/soft_particle). */
+    static void shaders(net.minecraftforge.client.event.RegisterShadersEvent event) {
+        soft = null;
+        try {
+            event.registerShader(new net.minecraft.client.renderer.ShaderInstance(event.getResourceProvider(),
+                    new ResourceLocation("bons_space_program", "soft_particle"), DefaultVertexFormat.f_85813_), made -> soft = made);
+        } catch (java.io.IOException | RuntimeException e) {
+            org.apache.logging.log4j.LogManager.getLogger("Bons Space Program").warn("Bons Space Program [compat]: no shader for soft haze and dust; their edges stay hard", e);
+        }
     }
 
     /**
@@ -396,9 +439,20 @@ final class FarQuads {
             return;
         }
         open = false;
+        boolean unlit = emissive;
         emissive = false;
         premultiplied = false;
-        BufferUploader.m_231202_(bb.m_231175_());
+        if (cover) {
+            cover = false;
+            CoverBuffer.cover(bb);
+        } else if (unlit) {
+            CoverBuffer.glow(bb);   // under a pack only the picture is written: the surface behind keeps its shine
+        } else if (AirEffects.shaderPackInUse()) {
+            CoverBuffer.soft(bb);   // 2.14.0 (bug sweep T20): without the particle program's cut at alpha 0.1
+        } else {
+            BufferUploader.m_231202_(bb.m_231175_());
+        }
+        WorldPicture.out();
         PoseStack modelView = RenderSystem.getModelViewStack();
         modelView.m_85849_();   // popPose
         RenderSystem.applyModelViewMatrix();

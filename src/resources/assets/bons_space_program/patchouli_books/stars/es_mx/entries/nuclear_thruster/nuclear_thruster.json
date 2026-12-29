@@ -1,0 +1,23 @@
+{
+ "name": "Propulsor nuclear",
+ "icon": "bons_space_program:nuclear_thruster_block",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Funciona con vapor de Mekanism en vez de energía: 300 kN a señal máxima con 200 mB de vapor por tick. Aliméntalo desde un puerto de reactor de fisión configurado para expulsar refrigerante, o por un tubo presurizado."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Cada mB de vapor sale como 1 mB de agua, empujada a tuberías o tanques contiguos: devuélvela al reactor y el circuito se cierra. El agua que nada recoge se expulsa como escape. Los propulsores nucleares contiguos comparten señal y vapor, como los demás."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Vigila el reactor: con los propulsores apagados, su vapor no tiene adónde ir y el núcleo se calienta. Mantén una turbina en la misma línea de vapor, o deja que un adaptador lógico detenga el reactor."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:nuclear_thruster"
+  }
+ ]
+}

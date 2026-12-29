@@ -81,6 +81,14 @@ final class ObservatoryRecord extends SavedData {
         m_77762_();
     }
 
+    /** 2.13.0: the arrival point moved away (space size): the next arrival gets an observatory of its own; the old one stays. */
+    void moveOn() {
+        this.placed = false;
+        this.unconfirmed = false;
+        this.fromDisk = false;
+        m_77762_();
+    }
+
     void skip(String why) {
         this.skipped = why;
         m_77762_();

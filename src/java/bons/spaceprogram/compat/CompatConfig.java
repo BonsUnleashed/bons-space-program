@@ -60,6 +60,7 @@ public final class CompatConfig {
     private static ForgeConfigSpec.BooleanValue SKY_VEIL;
     private static ForgeConfigSpec.DoubleValue SKY_VEIL_STRENGTH;
     private static ForgeConfigSpec.DoubleValue SKY_VEIL_BELOW;
+    private static ForgeConfigSpec.BooleanValue PLANET_SKY;   // 2.8.10 (B3)
     private static ForgeConfigSpec.BooleanValue AIR_MOTES;
     private static ForgeConfigSpec.BooleanValue LIGHTNING_BLOOMS;
     private static ForgeConfigSpec.BooleanValue SMALL_LIFE;
@@ -335,6 +336,10 @@ public final class CompatConfig {
                 .defineInRange("gas_giant_sky_veil_strength", 1.0, 0.0, 4.0);
         SKY_VEIL_BELOW = b.comment("How opaque the veil is below the horizon: 1 = no star shows below the horizon, 0 = as Cosmic Horizons draws it.")
                 .defineInRange("gas_giant_sky_veil_below", 1.0, 0.0, 1.0);
+        PLANET_SKY = b.comment("Client: without a shader pack every world with air has a real sky: Mars' butterscotch day and blue sunset,",
+                        "Venus' closed orange overcast, Glacio's pale blue, Pluto's thin blue haze on black; the stars fade in at dusk,",
+                        "far ground sinks into the sky. With a shader pack on this does nothing. False = Cosmic Horizons' flat sky.")
+                .define("planet_sky", true);
         AIR_MOTES = b.comment("Client: the biomes' own motes: slow grey dust in the Moon's sunlight, nickel glitter on J-1900, ammonia",
                         "flakes on Jupiter, Saturn and J-1407b, ice crystals on Uranus and Neptune, marine snow in Europa's ocean and",
                         "vents, embers rising in Mars' lava tubes, dust in the rift chasms and salt motes over the brine sea. The",
@@ -730,6 +735,11 @@ public final class CompatConfig {
 
     public static double gasGiantSkyVeilBelow() {
         return get(SKY_VEIL_BELOW, 1.0);
+    }
+
+    /** 2.8.10 (B3): the sky of every world with air, without a shader pack (client/PlanetSky). */
+    public static boolean planetSky() {
+        return get(PLANET_SKY, true);
     }
 
     /** 2.6.18 (X11): the biomes' motes (client/AirParticle). */

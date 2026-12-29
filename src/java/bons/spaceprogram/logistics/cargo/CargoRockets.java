@@ -194,6 +194,7 @@ public final class CargoRockets {
         }
         if (!manned && SpaceConfig.cargo()) {
             rocket.getPersistentData().m_128356_(LAUNCH, rocket.m_20183_().m_121878_());
+            bons.spaceprogram.sound.PadSounds.out(level, rocket.m_20183_());   // 2.12.0 (N1)
             ItemStack card = FlightCardItem.findCard(rocket.inventory());
             CargoLedger.get(level.m_7654_()).begin(rocket, card == null ? null : card.m_41783_(), plan(level, rocket, card));
         }
@@ -405,6 +406,7 @@ public final class CargoRockets {
     private static boolean docked(Rocket rocket, CargoLedger ledger, Stop stop, boolean returning, String why, Component notice, int stacks,
                                   CargoCommit commit) {
         clear(rocket.inventory());
+        bons.spaceprogram.sound.PadSounds.in(stop.level(), stop.pos());   // 2.12.0 (N1)
         ledger.update(rocket, returning ? "recovered" : "delivered", "docked into " + stop.log() + (why == null || why.isEmpty() ? "" : " (" + why + ")"),
                 true, notice);
         CargoTickets.release(rocket.m_9236_().m_7654_(), rocket.m_20148_());

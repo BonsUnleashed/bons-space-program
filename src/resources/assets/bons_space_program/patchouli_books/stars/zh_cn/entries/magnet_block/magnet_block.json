@@ -1,0 +1,32 @@
+{
+ "name": "磁铁块",
+ "icon": "bons_space_program:magnet_block",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "一种对接磁铁：北极是它朝向的那一面，南极是背面。相距 6 格以内的两块磁铁，无论在两艘飞船上还是在飞船与地面上，都会相互推拉：同极相斥，异极相吸。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "红石信号设定强度：15 为最强，8 为关闭，无信号则为反向最强。用一对磁铁可将小型飞船拉到船坞上并固定住。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/magnet_block",
+   "text": "使用 Ad Astra 零件时。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/magnet_block",
+   "text": "使用 Mekanism 零件时。",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:magnet_block",
+   "flag": "mod:create",
+   "text": "使用 Create 零件时。"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "name": "重型核动力推进器",
+ "icon": "bons_space_program:heavy_nuclear_thruster_block",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "一台 3×3×3 蒸汽引擎：满信号时 30,000 kN，每刻消耗 20,000 mB 蒸汽，相当于一个裂变燃料组件满燃速的产量。请给它独立的反应堆回路。位置模式下它在中心处施力；全局模式对大型飞船更友好。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "贴着船体放置：其推力面位于你点击的方块上。蒸汽可输入 27 个方块中的任意一个；水从除排气面外的所有面排出。任意方块都能接收红石信号和电脑控制。破坏其中任一方块会拆掉整台引擎。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:heavy_nuclear_thruster"
+  }
+ ]
+}

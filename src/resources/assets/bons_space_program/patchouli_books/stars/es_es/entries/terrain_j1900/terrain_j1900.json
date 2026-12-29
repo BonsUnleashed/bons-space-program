@@ -1,0 +1,16 @@
+{
+ "name": "J-1900",
+ "icon": "minecraft:raw_iron_block",
+ "category": "bons_space_program:items",
+ "sortnum": 31,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "J-1900 tiene colinas de níquel, llanuras de hierro, dunas negras de magnetita y mesetas con cimas de óxido. Acantilados en bandas llegan hacia y 260. Grandes cráteres tienen suelos de metal oscuro; las cuencas bajas guardan láminas planas de metal helado, con colinas como islas."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Cuatro volcanes de hierro se alzan en x, z:$(br2)(900, -700); (-2300, 1500); (2800, 2300); (-900, -3300).$(br2)Sus conos oscuros suben de 60 a 95 bloques sobre la base, con lenguas de metal helado en las laderas y luz roja dentro de los pozos de la cima."
+  }
+ ]
+}

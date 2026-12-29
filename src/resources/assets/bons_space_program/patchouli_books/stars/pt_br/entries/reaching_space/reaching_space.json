@@ -1,0 +1,24 @@
+{
+ "name": "Chegando ao espaço",
+ "icon": "ad_astra:space_helmet",
+ "category": "bons_space_program:blocks",
+ "sortnum": -1,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Naves e nódulos do Cosmic Horizons deixam o Mundo Superior em y 1.000 e chegam ao espaço de Sol. Foguetes do Ad Astra saem em y 600 e abrem o menu de planetas."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "No espaço, voe perto de um planeta para pousar nele. A nave desce onde foi lançada pela última vez naquele planeta; na primeira vez, a cerca de 2.000 blocos do centro daquele mundo."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l:terrain_glacio/terrain_glacio)Glacio$(/l) e a $(l:dark_earth/dark_earth)Terra Sombria$(/l) têm ar. Marte não tem ar fora de bolsões nas $(l:terrain_hollows/terrain_hollows)Cavidades$(/l), como a Catedral de Aeronos. Use $(l)/spaceprogram air$() para verificar onde você está. O espaço não tem ar. Leve um traje completo com oxigênio ou ligue um distribuidor de oxigênio numa cabine vedada."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "A temperatura é separada do oxigênio. Glacio é frio, a Terra Sombria é amena. Em Vênus e Mercúrio, leve um traje resistente ao calor. Um teto protege da chuva ácida em Vênus.$(br2)Um manual reserva custa um livro e um lingote de cobre."
+  }
+ ]
+}

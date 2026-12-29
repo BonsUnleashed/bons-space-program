@@ -1,0 +1,16 @@
+{
+ "name": "Jupiter",
+ "icon": "minecraft:white_wool",
+ "category": "bons_space_program:items",
+ "sortnum": 25,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Jupiter a trois ponts de gaz solide, marbrés d'autres gaz. Des colonnes orageuses montent du pont central et s'évasent en larges enclumes au-dessus du pont supérieur. Allez au nord ou au sud pour traverser des ceintures plus sombres et déchiquetées et des zones de nuages plus denses."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "La Grande Tache rouge est centrée en x 2400, z -1800. Son ovale s'étend sur environ 3 000 blocs sur 1 600. Des murs de nuages en spirale s'élèvent autour d'un œil d'environ 480 blocs de large, ouvert sur les profondeurs. Un brouillard brun-rouge marque le pays de la tempête."
+  }
+ ]
+}

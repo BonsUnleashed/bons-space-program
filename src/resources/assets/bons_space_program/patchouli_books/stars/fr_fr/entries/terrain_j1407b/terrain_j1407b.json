@@ -1,0 +1,21 @@
+{
+ "name": "J-1407b",
+ "icon": "minecraft:pink_wool",
+ "category": "bons_space_program:items",
+ "sortnum": 32,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Au-dessus des ponts de bore et d'argon s'étend un large dallage de fluor. De longues failles droites le coupent dans trois directions, et de vastes golfes l'interrompent. Des bandes de latitude changent la hauteur et la couleur du pont ; d'autres gaz strient sa surface."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Le dallage a environ cinq blocs d'épaisseur, avec des failles larges d'environ 8 à 20 blocs et longues de plusieurs kilomètres. La glace d'anneau repose dans de faibles creux : des lentilles de glace compactée au cœur bleu, avec des blocs de glace dessus. À travers une faille, on voit le pont inférieur ou le noyau."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sous les failles",
+   "text": "Cherchez le bore sous le dallage de fluor. Un $(l:gas_scoop/gas_scoop)collecteur de gaz$(/l) alimenté le recueille jusqu'à trois blocs devant lui. Mélangez-en 25 mB à un lingot de fer dans un bassin Create chauffé pour obtenir de l'acier."
+  }
+ ]
+}

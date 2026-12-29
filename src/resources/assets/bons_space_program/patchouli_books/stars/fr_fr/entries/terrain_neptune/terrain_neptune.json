@@ -1,0 +1,16 @@
+{
+ "name": "Neptune",
+ "icon": "minecraft:blue_wool",
+ "category": "bons_space_program:items",
+ "sortnum": 28,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Neptune a trois ponts de gaz marbrés : de la vapeur en bas, du méthane au milieu et de l'ammoniac en haut. Des ceintures plus sombres traversent le pays des nuages. Sa Grande Tache sombre est une ouverture fixe à travers les ponts, cerclée de nuages plus épais."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Trouvez la Grande Tache sombre en x 2200, z 1400. L'ouverture mesure environ 580 blocs sur 400 et descend jusqu'à un fond d'ammoniac. Trois pâles traînées compagnes s'incurvent au-dessus de son bord sud, vers y 284, 304 et 324. Un brouillard presque noir marque la tache."
+  }
+ ]
+}

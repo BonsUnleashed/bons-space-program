@@ -1,0 +1,16 @@
+{
+ "name": "Neptuno",
+ "icon": "minecraft:blue_wool",
+ "category": "bons_space_program:items",
+ "sortnum": 28,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Neptuno tiene tres cubiertas de gas veteado: vapor abajo, metano en medio y amoníaco arriba. Cinturones más oscuros cruzan las nubes. Su Gran Mancha Oscura es una abertura fija a través de las cubiertas, rodeada de nubes más densas."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Busca la Gran Mancha Oscura en x 2200, z 1400. La abertura mide unos 580 por 400 bloques, hasta un suelo de amoníaco. Tres pálidas franjas compañeras se curvan sobre su borde sur, cerca de y 284, 304 y 324. Una niebla casi negra marca la mancha."
+  }
+ ]
+}

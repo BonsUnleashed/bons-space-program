@@ -1,5 +1,6 @@
 package bons.spaceprogram.ships.block;
 
+import bons.spaceprogram.ships.helm.Aboard;
 import java.util.HashMap;
 import java.util.Map;
 import net.minecraft.core.BlockPos;
@@ -125,11 +126,33 @@ final class FlameImpact {
             }
         }
         Map<Entity, Double> nearest = new HashMap<>();
+        // 2.10.0: the server has the crew of a fast ship ticks behind it, in the flames of the engines that push it: they
+        // were burned and thrown about while they stood on deck. Their place on the ship counts, not that one
+        Map<Entity, AABB> aboard = new HashMap<>();
+        for (ServerPlayer p : level.m_6907_()) {
+            AABB bb = Aboard.box(p);
+            if (bb != null) {
+                aboard.put(p, bb);
+            }
+        }
+        for (Map.Entry<Entity, AABB> crew : aboard.entrySet()) {
+            AABB bb = crew.getValue();
+            if (bb.m_82381_(all) && FLAMMABLE.test(crew.getKey())) {
+                for (int i = 0; i < columns; i++) {
+                    if (bb.m_82381_(boxes[i]) && inColumn(bb, nozzles[i], dirW, lengths[i] - half)) {
+                        nearest.merge(crew.getKey(), Math.sqrt(bb.m_272282_(nozzles[i])), Math::min);
+                    }
+                }
+            }
+        }
         if (all.m_82362_() * all.m_82376_() * all.m_82385_() <= ONE_SEARCH_MAX_VOLUME) {
             for (Entity e : level.m_6249_(null, all, FLAMMABLE)) {
+                if (aboard.containsKey(e)) {
+                    continue;
+                }
                 AABB bb = e.m_20191_();
                 for (int i = 0; i < columns; i++) {
-                    if (bb.m_82381_(boxes[i]) && inColumn(e, nozzles[i], dirW, lengths[i] - half)) {
+                    if (bb.m_82381_(boxes[i]) && inColumn(bb, nozzles[i], dirW, lengths[i] - half)) {
                         nearest.merge(e, Math.sqrt(bb.m_272282_(nozzles[i])), Math::min);
                     }
                 }
@@ -139,7 +162,7 @@ final class FlameImpact {
             // search box above 1e8 cubic blocks)
             for (int i = 0; i < columns; i++) {
                 for (Entity e : level.m_6249_(null, boxes[i], FLAMMABLE)) {
-                    if (inColumn(e, nozzles[i], dirW, lengths[i] - half)) {
+                    if (!aboard.containsKey(e) && inColumn(e.m_20191_(), nozzles[i], dirW, lengths[i] - half)) {
                         nearest.merge(e, Math.sqrt(e.m_20191_().m_272282_(nozzles[i])), Math::min);
                     }
                 }
@@ -185,10 +208,10 @@ final class FlameImpact {
      * sweep 5 review S3): the callers passed the length from the engine's centre, half an engine longer than the column,
      * so a Heavy Nuclear Thruster firing onto a one-block deck burned the players in the room below it.
      */
-    private static boolean inColumn(Entity e, Vec3 n, Vector3d d, double length) {
-        Vec3 c = e.m_20191_().m_82399_();
+    private static boolean inColumn(AABB bb, Vec3 n, Vector3d d, double length) {
+        Vec3 c = bb.m_82399_();
         double along = (c.f_82479_ - n.f_82479_) * d.x + (c.f_82480_ - n.f_82480_) * d.y + (c.f_82481_ - n.f_82481_) * d.z;
-        double half = Math.max(e.m_20191_().m_82362_(), e.m_20191_().m_82376_()) / 2.0;
+        double half = Math.max(bb.m_82362_(), bb.m_82376_()) / 2.0;
         if (along < -half || along > length + half) {
             return false;
         }

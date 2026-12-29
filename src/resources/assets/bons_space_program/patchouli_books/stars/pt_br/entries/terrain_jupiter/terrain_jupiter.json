@@ -1,0 +1,16 @@
+{
+ "name": "Júpiter",
+ "icon": "minecraft:white_wool",
+ "category": "bons_space_program:items",
+ "sortnum": 25,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Júpiter tem três camadas de gás sólido, mescladas com outros gases. Colunas de cumulonimbos sobem da camada do meio em largas bigornas acima da superior. Viaje para o norte ou o sul para cruzar faixas mais escuras e irregulares e zonas de nuvens mais cheias."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "A Grande Mancha Vermelha está centrada em x 2400, z -1800. Seu oval tem cerca de 3.000 por 1.600 blocos. Paredes de nuvens em espiral sobem ao redor de um olho de cerca de 480 blocos, aberto para as profundezas. Uma névoa marrom-avermelhada marca a região da tempestade."
+  }
+ ]
+}

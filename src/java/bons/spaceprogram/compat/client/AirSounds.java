@@ -39,6 +39,8 @@ final class AirSounds {
         private int unasked;
         private int ticked;
         private int kept;
+        /** "ticked" when the owner last asked for it. */
+        private int seen;
         private final float ease;
 
         Loop(ResourceLocation event, SoundSource source, float ease) {
@@ -73,6 +75,11 @@ final class AirSounds {
             ending = true;
         }
 
+        /** Ends it now, without fading out. */
+        void cut() {
+            m_119609_();
+        }
+
         boolean ended() {
             return m_7801_();
         }
@@ -97,10 +104,27 @@ final class AirSounds {
         }
     }
 
-    /** Starts a loop (or returns the one still playing); null if the sound engine refused it. */
+    /**
+     * Starts a loop, or returns the one still playing. 2.14.0 (bug sweep S9): the engine drops every sound at a change of world
+     * without telling the sound, so "it ticked once" is not "it plays": the wind of the gas giants and Mars' howl were silent from
+     * the second visit on. A loop that is not ticked any more is replaced after 2 s. With its slider at 0 a loop loses its channel
+     * for good: it is ended, and a new one starts when the slider is up again.
+     */
     static Loop keep(Loop loop, String event, SoundSource source, float ease) {
-        if (loop != null && !loop.ended() && (loop.ticked > 0 || ++loop.kept < 40)) {
-            return loop;   // playing, or just handed to the engine (a loop the engine never ticks is replaced after 2 s)
+        if (Minecraft.m_91087_().f_91066_.m_92147_(source) <= 0F) {   // options.getSoundSourceVolume
+            Loop mute = loop != null ? loop : new Loop(id(event), source, ease);
+            mute.cut();
+            return mute;
+        }
+        if (loop != null && !loop.ended()) {
+            if (loop.ticked != loop.seen) {
+                loop.seen = loop.ticked;
+                loop.kept = 0;
+                return loop;   // playing
+            }
+            if (++loop.kept < 40) {
+                return loop;   // just handed to the engine
+            }
         }
         Loop l = new Loop(id(event), source, ease);
         Minecraft.m_91087_().m_91106_().m_120367_(l);   // getSoundManager().play

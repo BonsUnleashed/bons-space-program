@@ -1,0 +1,20 @@
+{
+ "name": "Energia e combustível",
+ "icon": "bons_space_program:fuel_injector",
+ "category": "bons_space_program:blocks",
+ "sortnum": -2,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Os propulsores empurram quando um $(l:helm/helm)Timão$(/l), um canal, um computador ou um sinal de redstone manda; um sinal mais forte dá mais empuxo. Cada tipo também precisa do próprio combustível (próxima página). Um Giroscópio consome até 256 FE por tick (configurações do servidor); qualquer fonte de Forge Energy serve."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "O Propulsor de ar precisa de 32 FE por tick e ar. No ar rarefeito e no espaço, ele usa água, até 4 mB por tick.$(br2)O Propulsor potente não precisa de energia: queima oxigênio, 10 mB por tick com sinal máximo, e o dobro de hidrogênio. Encane os dois. Metano e flúor de um coletor de gás também servem, com metade da quantidade.$(br2)Os Propulsores nucleares usam vapor de um reator de fissão e o devolvem como água."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Sem gerador a bordo? Coloque um $(l:fuel_injector/fuel_injector)Injetor de combustível do propulsor$(/l) ao lado dos propulsores de ar e giroscópios e encane combustível líquido nele. Ele transforma o combustível em energia para cada bloco que toca. Cada propulsor mostra sua força e o consumo na dica de tela."
+  }
+ ]
+}

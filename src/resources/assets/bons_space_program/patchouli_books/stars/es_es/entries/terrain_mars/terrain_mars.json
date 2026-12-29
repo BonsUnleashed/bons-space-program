@@ -1,0 +1,16 @@
+{
+ "name": "Marte",
+ "icon": "minecraft:red_sand",
+ "category": "bons_space_program:items",
+ "sortnum": 23,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "En la superficie, Marte es tierras bajas de arena roja y terracota, altos páramos, casquetes polares y cañones de hasta unos 56 bloques de profundidad, bajo un volcán en escudo de más de 100 bloques. Allí arriba nada vive."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Dunas oscuras cubren partes de las tierras bajas. Provincias de basalto rompen el polvo claro y las paredes de los cañones muestran capas de roca. Los casquetes polares son mesetas de hielo estratificado cortadas por largas zanjas. Surcos poco profundos siguen tubos de lava altos; sus tragaluces llevan a las Oquedades."
+  }
+ ]
+}

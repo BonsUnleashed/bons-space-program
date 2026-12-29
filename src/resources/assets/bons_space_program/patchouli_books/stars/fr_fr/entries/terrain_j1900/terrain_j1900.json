@@ -1,0 +1,16 @@
+{
+ "name": "J-1900",
+ "icon": "minecraft:raw_iron_block",
+ "category": "bons_space_program:items",
+ "sortnum": 31,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "J-1900 possède des collines de nickel, des plaines de fer, des dunes noires de magnétite et des mesas coiffées de rouille. Des falaises rubanées montent vers y 260. Les grands cratères ont des fonds de métal sombre ; les cuvettes basses renferment des nappes planes de métal gelé, parsemées de collines en îles."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Quatre volcans de fer se dressent en x, z :$(br2)(900, -700) ; (-2300, 1500) ; (2800, 2300) ; (-900, -3300).$(br2)Leurs cônes sombres s'élèvent de 60 à 95 blocs au-dessus de la base, avec des langues de métal gelé sur les flancs et une lumière rouge dans les fosses sommitales."
+  }
+ ]
+}

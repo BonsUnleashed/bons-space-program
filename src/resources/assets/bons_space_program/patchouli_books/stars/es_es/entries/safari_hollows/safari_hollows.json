@@ -1,0 +1,108 @@
+{
+ "name": "Las Oquedades Marcianas",
+ "icon": "bons_space_program:suture_strider_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 11,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "La superficie de Marte no tiene vida. Los seis animales de este capítulo viven debajo, en las Oquedades: las Catedrales de Aeronos, los tubos de lava, las simas de grieta, el mar de salmuera y los jardines de fumarolas."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:suture_strider_spawn_egg",
+   "title": "Zanquilargo suturado",
+   "link_recipe": false,
+   "text": "El animal más alto de las Oquedades, sobre largas patas como zancos. Las manadas viven en las Catedrales de Aeronos y los tubos de lava y ramonean los sombreros gigantes de aeronos."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticado$(), es una montura terrestre: móntalo con la mano vacía, sin silla.$(br2)$(l)Domesticar$(): cultivo de ceniza, 8 corazones. Agáchate para acercarte.$(br2)$(l)Deja$(): proteína cultivada. Al cazador, raras veces una muestra de meteorito de ceniza."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cuidado",
+   "text": "Alimentado, una vez al día deja proteína cultivada, tras un minuto cargándote.$(br2)Ver $(l)Cuidar compañeros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:ravel_hound_spawn_egg",
+   "title": "Sabueso deshilado",
+   "link_recipe": false,
+   "text": "Seis patas y una cinta de músculo. Las jaurías de las Catedrales de Aeronos y los tubos de lava cazan cuchillas escarlata, y crías de zanquilargo cuando las hay."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticado$(), es un luchador veloz a tu lado.$(br2)$(l)Domesticar$(): cultivo de ceniza, 5 corazones.$(br2)$(l)Deja$(): proteína cultivada. Al cazador, raras veces una muestra de meteorito de ceniza."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cuidado",
+   "text": "Alimentado, una vez al día deja proteína cultivada, tras una cacería o un rato de guardia.$(br2)Ver $(l)Cuidar compañeros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:rift_hopper_spawn_egg",
+   "title": "Saltagrietas",
+   "link_recipe": false,
+   "text": "Un animal compacto construido en torno a un gran resorte. Sus grupos viven en las Catedrales de Aeronos y las simas de grieta y ramonean los sombreros de aeronos."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticado$(), es una montura: móntalo con la mano vacía y mantén saltar para cargar un salto largo.$(br2)$(l)Domesticar$(): cultivo de ceniza, 5 corazones. Agáchate para acercarte.$(br2)$(l)Deja$(): proteína cultivada. Al cazador, raras veces una muestra de meteorito de ceniza."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cuidado",
+   "text": "Alimentado, una vez al día deja proteína cultivada, tras cargarte o dar un salto.$(br2)Ver $(l)Cuidar compañeros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:cradleback_spawn_egg",
+   "title": "Lomocuna",
+   "link_recipe": false,
+   "text": "Una cámara sellada andante. Las manadas viven alrededor del mar de salmuera, sobre su calcita y su toba."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticado$(), es un portador de 27 casillas: la mano vacía lo abre.$(br2)$(l)Domesticar$(): cultivo pelágico, 8 corazones. Agáchate para acercarte.$(br2)$(l)Deja$(): corte de cultivo veteado. Al cazador, raras veces una muestra de meteorito pelágico."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cuidado",
+   "text": "Alimentado, una vez al día deja dos sales de salmuera, tras vadear dentro o junto al agua.$(br2)Ver $(l)Cuidar compañeros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:knuckleback_spawn_egg",
+   "title": "Lomonudillo",
+   "link_recipe": false,
+   "text": "Una cúpula acorazada del tamaño de un pulgar de los jardines de fumarolas. Camina hasta las luces ocres y las lame, y se hace un ovillo cuando un saltaguja se acerca a 4 bloques."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticado$(), es un guardián de bolsillo. Enroscado, recibe la cuarta parte del daño.$(br2)$(l)Domesticar$(): cultivo de ceniza, 3 corazones.$(br2)$(l)Deja$(): proteína cultivada. Al cazador, raras veces una muestra de meteorito de ceniza."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cuidado",
+   "text": "Alimentado, una vez al día deja polvo de hueso, cerca de luces de rana ocres o tras un rato de guardia.$(br2)Ver $(l)Cuidar compañeros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:needlejack_spawn_egg",
+   "title": "Saltaguja",
+   "link_recipe": false,
+   "text": "Un resorte de músculo y púas del tamaño de un gato. Las parejas acechan los jardines de fumarolas y cazan lomonudillos salvajes."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticado$(), es un hostigador que ataca a saltos.$(br2)$(l)Domesticar$(): cultivo de ceniza, 3 corazones.$(br2)$(l)Deja$(): proteína cultivada. Al cazador, raras veces una muestra de meteorito de ceniza."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cuidado",
+   "text": "Alimentado, una vez al día deja flechas, sus púas mudadas, tras una pelea o un rato de guardia.$(br2)Ver $(l)Cuidar compañeros$()."
+  }
+ ]
+}

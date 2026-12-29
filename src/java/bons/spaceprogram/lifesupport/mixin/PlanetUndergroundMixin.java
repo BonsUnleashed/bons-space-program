@@ -35,4 +35,21 @@ public abstract class PlanetUndergroundMixin {
             cir.setReturnValue(true);
         }
     }
+
+    /** 2.11.0: the rooms of a wonder hold air at room temperature, for people and for what grows and burns there. */
+    @Inject(method = "hasOxygen(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;)Z", at = @At("RETURN"),
+            cancellable = true, remap = false)
+    private static void bsp_life$wonderAir(ServerLevel level, BlockPos pos, CallbackInfoReturnable<Boolean> cir) {
+        if (!cir.getReturnValueZ() && bons.spaceprogram.wonders.Wonders.air(level, pos)) {
+            cir.setReturnValue(true);
+        }
+    }
+
+    @Inject(method = "getTemperature(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;)S", at = @At("RETURN"),
+            cancellable = true, remap = false)
+    private static void bsp_life$wonderWarmth(ServerLevel level, BlockPos pos, CallbackInfoReturnable<Short> cir) {
+        if ((cir.getReturnValueS() < 5 || cir.getReturnValueS() > 40) && bons.spaceprogram.wonders.Wonders.air(level, pos)) {
+            cir.setReturnValue((short) 20);
+        }
+    }
 }

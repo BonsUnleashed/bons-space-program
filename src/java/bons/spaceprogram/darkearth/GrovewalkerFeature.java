@@ -84,7 +84,9 @@ public final class GrovewalkerFeature extends Feature<NoneFeatureConfiguration> 
         g.m_7678_(pos.m_123341_() + 0.5, pos.m_123342_(), pos.m_123343_() + 0.5, yaw, 0.0F);
         g.m_5616_(yaw);                                          // setYHeadRot
         g.m_5618_(yaw);                                          // setYBodyRot
-        g.m_6518_(level, level.m_6436_(pos), MobSpawnType.CHUNK_GENERATION, null, null);
+        // T34 (2.14.1): not CHUNK_GENERATION. Respawning Animals refuses every creature marked that way while the game rule persistentAnimals is false
+        // (its default), persistent or not, so with that mod there was never a Grovewalker. STRUCTURE = put there on purpose, and it stays.
+        g.m_6518_(level, level.m_6436_(pos), MobSpawnType.STRUCTURE, null, null);
         level.m_47205_(g);                                       // addFreshEntityWithPassengers
     }
 }

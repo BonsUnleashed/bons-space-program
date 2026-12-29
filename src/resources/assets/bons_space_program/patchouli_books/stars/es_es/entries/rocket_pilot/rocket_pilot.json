@@ -1,0 +1,30 @@
+{
+ "name": "Piloto de cohete",
+ "icon": "bons_space_program:powerful_thruster_block",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Una segunda forma de volar desde el timón, para naves con un motor grande y giroscopios. Pulsa R en el timón para cambiar a este modo y volver. Tú apuntas la nave y ajustas el acelerador. Nada detiene la nave por ti: sigue a la deriva hasta que quemes en sentido contrario."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(li)Espacio y V: subir y bajar el acelerador$(li)X: motor apagado$(li)W y S: inclinar el morro hacia abajo y hacia arriba$(li)A y D: girar a la izquierda y a la derecha$(li)Q y E: alabeo$(li)H: cambiar la fijación$(li)Ratón: mirar alrededor$(br2)Suelta las teclas de inclinación y la nave conserva la dirección a la que apunta."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Fijaciones",
+   "text": "La computadora puede mantener el morro sobre una marca por ti. Con H las recorres:$(li)No$(li)Adelante: a lo largo de tu trayectoria$(li)Freno: en contra de tu trayectoria$(li)Objetivo: hacia el planeta elegido$(li)Arriba: opuesta al suelo"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gira y quema",
+   "text": "Para detenerte, pon la fijación en Freno, espera a que la nave se dé la vuelta y abre el acelerador hasta que tu velocidad sea casi cero. Empieza pronto: una nave rápida tarda en parar lo mismo que tardó en acelerar.$(br2)Para aterrizar, baja con Freno y reduce la velocidad antes de llegar al suelo."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "La bola",
+   "text": "La bola de la parte baja de la pantalla muestra hacia dónde apunta la nave: la mitad clara es arriba y la oscura es el suelo. Sus marcas son tu trayectoria, la dirección de frenado y tu objetivo."
+  }
+ ]
+}

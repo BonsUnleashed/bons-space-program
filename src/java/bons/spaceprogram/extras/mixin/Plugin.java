@@ -32,7 +32,8 @@ public final class Plugin implements IMixinConfigPlugin {
             // 2.6.17: also counts 2.6.16's getSettings hook (templates marked ignore_waterlogging are placed with liquids off)
             "SinglePoolElementMixin", new Hook(List.of("begin", "end", "liquids"),
                     "template extras are applied where their templates are placed, ignore_waterlogging templates keep liquids out"),
-            "WorldGenRegionMixin", new Hook(List.of("templateEntity"), "template extras' rules see the entities their templates add"));
+            "WorldGenRegionMixin", new Hook(List.of("templateEntity", "wonderStays"),
+                    "template extras' rules see the entities their templates add, a wonder keeps its blocks while the chunks round it are decorated"));
     private static final Map<String, Object[]> LATE = new ConcurrentHashMap<>();
 
     @Override

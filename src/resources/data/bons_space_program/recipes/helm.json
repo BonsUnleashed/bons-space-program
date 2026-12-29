@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "pattern": [
+    "ESE",
+    "BCB",
+    "BPB"
+  ],
+  "key": {
+    "E": {
+      "item": "create:electron_tube"
+    },
+    "S": {
+      "tag": "create:seats"
+    },
+    "C": {
+      "item": "bons_space_program:bridge_console"
+    },
+    "B": {
+      "tag": "forge:ingots/brass"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:helm"
+  }
+}

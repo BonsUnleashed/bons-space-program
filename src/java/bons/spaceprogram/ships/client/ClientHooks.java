@@ -43,6 +43,15 @@ public final class ClientHooks {
         if (!(level instanceof ClientLevel cl)) {
             return;
         }
+        // 2.8.10 (B1): the engines' own flames; switched off (or failed), Starlance's puffs below
+        if (EnginePlumes.on()) {
+            EnginePlumes.fire(cl, pos, exhaust, kind, power);   // every tick, or the flame dies and lights again
+            return;
+        }
+        // 2.10.0: the helm holds a ship with whispers of its side engines: below an eighth of its power only a puff now and then
+        if (power < 0.125F && cl.f_46441_.m_188501_() >= 8.0F * power) {
+            return;
+        }
         Minecraft mc = Minecraft.m_91087_();
         if (mc.f_91066_.m_231929_().m_231551_() == ParticleStatus.MINIMAL) {
             // nothing of it would be drawn (the types are not forced since 2.1.0): skip the ship lookup and the steam ray

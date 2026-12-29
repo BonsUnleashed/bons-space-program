@@ -1,0 +1,28 @@
+{
+ "name": "Botas magnéticas",
+ "icon": "bons_space_program:magnet_boot",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Botas magnéticas. Puxam você para os blocos abaixo, úteis como gravidade artificial no espaço."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/magnet_boots",
+   "text": "Com peças do Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/magnet_boots",
+   "text": "Com peças do Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:magnet_boots",
+   "flag": "mod:create",
+   "text": "Com peças do Create."
+  }
+ ]
+}

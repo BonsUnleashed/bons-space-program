@@ -1,0 +1,15 @@
+{
+ "name": "O último mergulho em Europa",
+ "icon": "minecraft:nautilus_shell",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Uma respiração depois$()$(br2)Sob o gelo, uma sonda perdida ainda envia os mesmos poucos segundos de som. O que a respondia? Nade até os destroços da sonda, visite uma estação ou um poço de perfuração e desça até um laboratório das fontes. Os locais podem ser visitados em qualquer ordem."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Leia os fragmentos recuperados com $(l)/spaceprogram survey$(). Depois de chegar a um laboratório, flutue a até três blocos de uma Fumarola abissal por cinco segundos. Mantenha os pés na água. Leve a gravação de volta a um toca-discos para ouvir o gelo responder."
+  }
+ ]
+}

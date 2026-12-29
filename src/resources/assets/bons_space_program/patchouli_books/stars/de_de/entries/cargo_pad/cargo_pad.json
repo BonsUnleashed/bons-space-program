@@ -1,0 +1,28 @@
+{
+ "name": "Frachtplattform",
+ "icon": "bons_space_program:cargo_pad",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Eine Landeplattform für Fracht. Eine an diese Plattform geschickte Landefähre setzt darauf auf und entleert sich in ihre 27 Plätze; die Plattform schiebt die Waren in Inventare daneben und darunter. Rechtsklick öffnet sie wie eine Truhe."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Unter einem Dach startet die Landefähre direkt unter dem Dach. Bei weniger als 4 freien Blöcken über der Plattform oder auf einem Schiff geht die Fracht direkt in die Plattform. Eine Landefähre, die auf Wasser niedergeht, sinkt und entlädt am Grund oder auf eine Plattform unter Wasser."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Um Fracht hierher zu schicken, rechtsklicke die Plattform mit einer $(l:flight_card/flight_card)Flugkarte$(/l) und lege die Karte mit den Waren in eine unbemannte Ad-Astra-Rakete."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Namen und Routen",
+   "text": "Gib einer Plattform einen Namen: Benenne den Plattform-Gegenstand vor dem Platzieren in einem Amboss um, oder sieh die Plattform an und tippe $(4)/spaceprogram cargo name Bohrlochstation$(). Karten, Meldungen und die Sendungsliste sagen dann \"Europa · Bohrlochstation\" statt Koordinaten.$(br2)$(4)/spaceprogram cargo$() listet deine Sendungen auf, zuerst die, die dich brauchen; klicke auf eine ID, um zu sehen, wo sie ist und was zu tun ist."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:cargo_pad"
+  }
+ ]
+}

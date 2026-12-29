@@ -1,0 +1,21 @@
+{
+ "name": "Saturno",
+ "icon": "minecraft:yellow_wool",
+ "category": "bons_space_program:items",
+ "sortnum": 26,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Saturno tiene cinco niveles de nubes, más tenues hacia arriba. Sus centros están cerca de y 24, 104, 208, 280 y 344; las bandas los suben y bajan. Finas estrías de gas cruzan las cubiertas, y claraboyas redondas atraviesan los cinco niveles a la vez."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Para ver el hexágono, viaja al norte hasta x 0, z -6500. Seis muros de nubes, de unos 600 bloques de largo cada uno, rodean un pozo que atraviesa todos los niveles. Hielo azul cubre su fondo muy abajo. Una niebla azul oscuro marca el hexágono; los cinturones tienen su propia bruma, más oscura."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Vetas de boro",
+   "text": "Busca boro entre el hidrógeno y el flúor. Apunta un $(l:gas_scoop/gas_scoop)colector de gas$(/l) con energía directamente hacia él. Si el tanque contiene otro fluido, vacíalo antes de cambiar. Dos ciclos completos al ritmo estándar dan suficiente para acero."
+  }
+ ]
+}

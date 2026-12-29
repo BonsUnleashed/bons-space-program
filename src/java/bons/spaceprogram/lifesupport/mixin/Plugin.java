@@ -38,7 +38,7 @@ public final class Plugin implements IMixinConfigPlugin {
             "ShipAirContextMixin", List.of("entityAir", "entityAirDone"),
             "ShipWarmthContextMixin", List.of("entityWarmth", "entityWarmthDone", "entityTemperature", "entityTemperatureDone"),
             "CosmicSuitThrustMixin", List.of("adAstraSuits"),
-            "PlanetUndergroundMixin", List.of("depthWarmth", "breathableBiome"));
+            "PlanetUndergroundMixin", List.of("depthWarmth", "breathableBiome", "wonderAir", "wonderWarmth"));
     /** Handlers that must be the first hook in their method (another mod cancels the same method at HEAD). */
     private static final Set<String> FIRST = Set.of("adAstraSuits");
     private static final Map<String, String> WHAT = Map.of(
@@ -49,7 +49,7 @@ public final class Plugin implements IMixinConfigPlugin {
             "ShipAirContextMixin", "ship bubbles are looked up for entities' air only",
             "ShipWarmthContextMixin", "ship bubbles are looked up for entities' temperature only",
             "CosmicSuitThrustMixin", "Ad Astra's space suits fly in Cosmic Horizons' space",
-            "PlanetUndergroundMixin", "Mars underground: temperature follows depth, Aeronos cathedral caves are breathable",
+            "PlanetUndergroundMixin", "Mars underground: temperature follows depth, Aeronos cathedral caves are breathable; so are the rooms of the wonders",
             "BubbleCellsAccessor", "a jumping ship's cabin air goes with it (distributor and normalizer bubble lists)");
 
     @Override

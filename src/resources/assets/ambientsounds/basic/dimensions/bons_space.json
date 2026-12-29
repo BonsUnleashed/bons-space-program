@@ -1,0 +1,16 @@
+{
+  "name": "bons_space",
+  "disable-all": true,
+  "biome-selector": {
+    "always": false
+  },
+  "dimension-names": [
+    "solar_system",
+    "alpha_system",
+    "b_1400_centauri",
+    "gaia_bh_1",
+    "mercury_wasteland",
+    "europa_lands",
+    "plutowastelands"
+  ]
+}

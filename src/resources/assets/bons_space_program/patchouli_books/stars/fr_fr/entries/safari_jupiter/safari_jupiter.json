@@ -1,0 +1,44 @@
+{
+ "name": "Jupiter",
+ "icon": "bons_space_program:spindrift_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 12,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Deux animaux indigènes flottent à l'air libre au-dessus des ponts nuageux de Jupiter."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:spindrift_spawn_egg",
+   "title": "Embrun",
+   "link_recipe": false,
+   "text": "Non pas un animal mais un essaim de particules lumineuses, flottant à l'air libre au-dessus des ponts. Il se disperse devant tout ce qui se déplace vite à moins de 6 blocs. Des animaux plus grands s'en nourrissent sans lui nuire."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Apprivoisé$(), c'est un soutien : une main vide vous donne Résistance pendant 30 secondes.$(br2)$(l)Apprivoisement$() : culture éthérée, 3 cœurs. Approchez accroupi.$(br2)$(l)Laisse$() : de la culture aromatique éthérée. Au chasseur, rarement un échantillon de météore éthéré."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gardé",
+   "text": "Nourri, il laisse une fois par jour de la poudre lumineuse, après un temps en l'air.$(br2)Voir $(l)Garder des compagnons$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:jovian_bell_spawn_egg",
+   "title": "Cloche jovienne",
+   "link_recipe": false,
+   "text": "Une cloche translucide aux tentacules traînants qui plane au-dessus des ponts de Jupiter. Elle foudroie tout ce qui est à moins de 12 blocs, joueurs et animaux compris, et ne poursuit jamais. Elle se nourrit d'embruns."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Apprivoisée$(), c'est une garde qui foudroie à distance.$(br2)$(l)Apprivoisement$() : culture éthérée, 8 cœurs. Gare à sa foudre.$(br2)$(l)Laisse$() : de la culture aromatique éthérée. Au chasseur, rarement un échantillon de météore éthéré."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gardée",
+   "text": "Nourrie, elle laisse une fois par jour de la poudre lumineuse, après un temps en l'air ou un coup porté.$(br2)Voir $(l)Garder des compagnons$()."
+  }
+ ]
+}

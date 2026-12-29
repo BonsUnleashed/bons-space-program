@@ -1,0 +1,60 @@
+{
+ "name": "Neptune",
+ "icon": "bons_space_program:spindrift_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 16,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Trois animaux indigènes flottent au-dessus des ponts de Neptune : un essaim, le troupeau qui s'en nourrit et le chasseur du troupeau."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:spindrift_spawn_egg",
+   "title": "Embrun",
+   "link_recipe": false,
+   "text": "Non pas un animal mais un essaim de particules lumineuses, flottant à l'air libre au-dessus des ponts. Il se disperse devant tout ce qui se déplace vite à moins de 6 blocs. Des animaux plus grands s'en nourrissent sans lui nuire."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Apprivoisé$(), c'est un soutien : une main vide vous donne Résistance pendant 30 secondes.$(br2)$(l)Apprivoisement$() : culture éthérée, 3 cœurs. Approchez accroupi.$(br2)$(l)Laisse$() : de la culture aromatique éthérée. Au chasseur, rarement un échantillon de météore éthéré."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gardé",
+   "text": "Nourri, il laisse une fois par jour de la poudre lumineuse, après un temps en l'air.$(br2)Voir $(l)Garder des compagnons$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:haze_comb_spawn_egg",
+   "title": "Alvéole de brume",
+   "link_recipe": false,
+   "text": "Un ballon vivant couvert de givre. Des troupeaux dérivent au-dessus des ponts et se nourrissent d'embruns. Quand un busard de verre approche à 20 blocs, le troupeau se resserre."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Apprivoisée$(), c'est une porteuse flottante à 9 emplacements : une main vide l'ouvre.$(br2)$(l)Apprivoisement$() : culture pélagique, 5 cœurs. Approchez accroupi.$(br2)$(l)Laisse$() : des œufs de perle pélagiques. Au chasseur, rarement un échantillon de météore pélagique."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gardée",
+   "text": "Nourrie, elle laisse une fois par jour de la gelée de brume, après une demi-minute en l'air ou sous la pluie.$(br2)Voir $(l)Garder des compagnons$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:glass_harrier_spawn_egg",
+   "title": "Busard de verre",
+   "link_recipe": false,
+   "text": "Un éclat de membrane vivante qui vole sur place. Il chasse les alvéoles de brume sauvages avec des dards."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Apprivoisé$(), c'est un tireur d'élite : ce que son dard touche brille pendant 5 secondes.$(br2)$(l)Apprivoisement$() : culture éthérée, 5 cœurs.$(br2)$(l)Laisse$() : de la culture aromatique éthérée. Au chasseur, rarement un échantillon de météore éthéré."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gardé",
+   "text": "Nourri, il laisse une fois par jour deux verres de mue, après un temps en vol ou une chasse.$(br2)Voir $(l)Garder des compagnons$()."
+  }
+ ]
+}

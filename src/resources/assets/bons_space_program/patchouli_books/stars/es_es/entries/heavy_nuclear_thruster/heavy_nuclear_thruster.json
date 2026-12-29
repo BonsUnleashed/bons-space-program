@@ -1,0 +1,19 @@
+{
+ "name": "Propulsor nuclear pesado",
+ "icon": "bons_space_program:heavy_nuclear_thruster_block",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Un motor de vapor de 3×3×3: 30 000 kN a señal máxima con 20 000 mB de vapor por tick, lo que produce un ensamblaje de combustible de fisión a máximo rendimiento. Dale su propio circuito de reactor. En modo POSICIÓN empuja en su centro; el modo GLOBAL es más amable con las naves grandes."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Colócalo contra un casco: su cara de empuje se apoya en el bloque que pulses. El vapor entra por cualquiera de sus 27 bloques; el agua sale por todos los lados menos el escape. Cualquier bloque admite la señal de redstone y una computadora. Romper cualquiera de sus bloques rompe todo el motor."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:heavy_nuclear_thruster"
+  }
+ ]
+}

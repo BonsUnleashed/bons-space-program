@@ -1,0 +1,32 @@
+{
+ "name": "Mât météo",
+ "icon": "bons_space_program:weather_mast",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Il fait le compte à rebours jusqu'à la prochaine tempête du monde où il se trouve. Un clic droit affiche le temps restant. Ses coupelles tournent plus vite à mesure que la tempête approche.$(br2)Il fonctionne sur tous les mondes qui ont une météo, la Terre comprise."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Accroupissez-vous et faites un clic droit, les deux mains vides, pour régler l'avance de l'avertissement : 30 secondes, ou 1, 2, 5 ou 10 minutes. De l'avertissement à la fin de la tempête, il sonne l'alerte, allume sa lampe et donne un signal de redstone maximal : fermez les portes, arrêtez le lancement.$(br2)Un comparateur lit les minutes restantes : 14 signifie moins d'une minute, 15 signifie que la tempête est là."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/weather_mast",
+   "text": "Avec les pièces d'Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/weather_mast",
+   "text": "Avec les pièces de Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/weather_mast",
+   "text": "Avec les pièces de Create.",
+   "flag": "mod:create"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "name": "Terre sombre",
+ "icon": "bons_space_program:dark_earth_lantern_fruit",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "La dernière étape de la chaîne à la vitesse de la lumière est Gaia BH-1, et la planète aux anneaux sur sa carte est un monde où l'on peut se poser : la Terre sombre. Foncez dessus depuis l'espace de Gaia et choisissez un site dans le menu d'atterrissage ; le premier est l'origine de la planète, dans une prairie dégagée."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "L'air est respirable et doux, et vous pesez le même poids que chez vous : aucune combinaison n'est nécessaire. Bas vers le sud se dresse le Disque, l'anneau lumineux du trou noir, qui ne bouge jamais. Une petite étoile blanche, le Soleil lointain, traverse le ciel ; son jour a la couleur du crépuscule."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Vous vous posez dans le Pré crépusculaire. À l'ouest s'étend le Bois des lanternes, où les arbres portent de pâles fruits-lanternes et où des bassins plongent dans le noir sous la canopée. À l'est, les Marais miroirs reflètent le Disque dans leurs eaux calmes. Loin au nord se dressent les éclats des hautes terres et la corne appelée le Veilleur."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "La vie est partout. Des troupeaux de luminecornes paissent dans la prairie ; approchez lentement, ou accroupi, et ils restent. Des meutes de rôdeurs crépusculaires les chassent depuis le bois mais vous laissent tranquille sauf si vous frappez le premier. Dans les marais patauge le marche-bosquet, un doux géant portant un bosquet sur le dos.$(br2)À environ 430 blocs à l'est du site, sur la rive des marais, se trouve le campement de la première expédition ; son journal de relevés raconte la suite."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Quand il pleut, les plantes répondent : la lumière monte des lanternes, les roseaux lumineux carillonnent, puis la brume s'étend sur l'eau.$(br2)Pour partir, volez au-dessus des nuages jusqu'à la limite de l'air (y 560) : vous ressortez dans l'espace de Gaia, près de la planète."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Retour à la Rive lointaine",
+   "text": "Emportez une longue-vue dans les Marais miroirs. $(l:disc_panorama/disc_panorama)L'autre côté du Disque$(/l) reprend le travail du premier relevé."
+  }
+ ]
+}

@@ -27,6 +27,11 @@ public abstract class CosmicRenderCopyMixin {
     @Redirect(method = EXECUTE, remap = false,
             at = @At(value = "INVOKE", target = "Lnet/minecraft/nbt/CompoundTag;m_6426_()Lnet/minecraft/nbt/CompoundTag;", remap = false))
     private static CompoundTag bsp_compat$compound(CompoundTag tag) {
+        // 2.8.10 (B3): without a shader pack the star box is handed out dimmed to the brightness of the planet's sky
+        CompoundTag stars = bons.spaceprogram.compat.client.PlanetSky.stars(tag);
+        if (stars != null) {
+            return stars;
+        }
         return CompatConfig.skipRenderCopies() ? tag : tag.m_6426_();
     }
 }

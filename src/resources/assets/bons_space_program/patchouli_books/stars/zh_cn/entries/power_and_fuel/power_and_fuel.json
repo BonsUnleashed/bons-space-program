@@ -1,0 +1,20 @@
+{
+ "name": "能量与燃料",
+ "icon": "bons_space_program:fuel_injector",
+ "category": "bons_space_program:blocks",
+ "sortnum": -2,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(l:helm/helm)操舵席$(/l)、频道、电脑或红石信号下达指令时，推进器产生推力；信号越强推力越大。每种还需要各自的燃料（见下一页）。陀螺仪每刻最多消耗 256 FE（服务器设置）；任何 Forge 能量来源均可。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "空气推进器每刻需要 32 FE 和空气。在稀薄空气和太空中改用水，每刻最多 4 mB。$(br2)强力推进器无需能量：它燃烧氧气，满信号时每刻 10 mB，并消耗两倍量的氢气。两者都要用管道输入。气体收集器产出的甲烷和氟也可使用，用量减半。$(br2)核动力推进器靠裂变反应堆的蒸汽运行，并将其以水的形式返还。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "船上没有发电机？在空气推进器和陀螺仪旁放置$(l:fuel_injector/fuel_injector)推进器燃料喷射器$(/l)，并用管道输入液体燃料。它为接触到的每个方块将燃料转化为能量。每种推进器的提示框会显示其推力和消耗。"
+  }
+ ]
+}

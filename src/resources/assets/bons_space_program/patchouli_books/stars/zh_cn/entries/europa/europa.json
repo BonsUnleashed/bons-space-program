@@ -1,0 +1,31 @@
+{
+ "name": "木卫二的海洋",
+ "icon": "bons_space_program:glimmerfin_bucket",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "在木卫二布满脊纹的冰层下有一片海洋，头顶是冰龙骨，还有穹顶状的气穴。微光鱼成群游动：可以煮熟，或用水桶捕捉。它们掉落微光鳞片；三片鳞片、一个铁粒和一块玻璃板可制成微光灯笼。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "雾凇漂母是带蜇刺触须的漂游水母。雾凇胶可制成黏液球，或在 Ad Astra 低温冷冻机中制成低温燃料。$(br2)潮翼鳐在开阔水域滑翔。它们的翼膜可像幻翼膜一样修补鞘翅。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "热泉爬虫生活在海床和热泉处。它们掉落热泉甲壳质（九个可合成一块）、硫磺硬壳（两个加煤炭可制成火药），以及稀有的热泉甲壳质盔甲纹饰锻造模板。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "空渊潜伏者是深水中稀有的伏击者。它的尖牙可制成潜伏者尖牙匕首，发光器官加八块玻璃可制成四个辉光灯。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:glimmer_lantern"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "成对的冰脊夹着开阔的冰间水道；混乱地带有倾斜的浮冰筏。水道上方偶尔升起帘幕般的冰雾喷流。海床上的热泉沿隆起的海脊分布：在原点周围 16 公里的勘测中约占 23%%。喷流不会托起任何东西。"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "name": "Urano",
+ "icon": "bons_space_program:spindrift_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 15,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Tres animales nativos flotan sobre las cubiertas de Urano: un enjambre, la manada que se alimenta de él y el cazador de la manada."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:spindrift_spawn_egg",
+   "title": "Espumaviento",
+   "link_recipe": false,
+   "text": "No es un animal, sino un enjambre de motas luminosas que flota en el aire sobre las cubiertas. Se dispersa ante lo que se mueve deprisa a 6 bloques o menos. Animales mayores se alimentan de él sin dañarlo."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticado$(), es de apoyo: la mano vacía te da Resistencia durante 30 segundos.$(br2)$(l)Domesticar$(): cultivo etéreo, 3 corazones. Agáchate para acercarte.$(br2)$(l)Deja$(): cultivo aromático etéreo. Al cazador, raras veces una muestra de meteorito etéreo."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cuidado",
+   "text": "Alimentado, una vez al día deja polvo de piedra luminosa, tras un rato en el aire.$(br2)Ver $(l)Cuidar compañeros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:haze_comb_spawn_egg",
+   "title": "Panal de bruma",
+   "link_recipe": false,
+   "text": "Un globo vivo escarchado. Las manadas derivan sobre las cubiertas y se alimentan de espumaviento. Cuando un aguilucho de cristal se acerca a 20 bloques, la manada se agrupa."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticado$(), es un portador flotante de 9 casillas: la mano vacía lo abre.$(br2)$(l)Domesticar$(): cultivo pelágico, 5 corazones. Agáchate para acercarte.$(br2)$(l)Deja$(): Huevas perladas pelágicas. Al cazador, raras veces una muestra de meteorito pelágico."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cuidado",
+   "text": "Alimentado, una vez al día deja gelatina de bruma, tras medio minuto en el aire o bajo la lluvia.$(br2)Ver $(l)Cuidar compañeros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:glass_harrier_spawn_egg",
+   "title": "Aguilucho de cristal",
+   "link_recipe": false,
+   "text": "Una esquirla flotante de membrana viva. Caza panales de bruma salvajes con dardos."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticado$(), es un tirador: lo que alcanza su dardo brilla 5 segundos.$(br2)$(l)Domesticar$(): cultivo etéreo, 5 corazones.$(br2)$(l)Deja$(): cultivo aromático etéreo. Al cazador, raras veces una muestra de meteorito etéreo."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cuidado",
+   "text": "Alimentado, una vez al día deja dos de cristal mudado, tras un rato en vuelo o una cacería.$(br2)Ver $(l)Cuidar compañeros$()."
+  }
+ ]
+}

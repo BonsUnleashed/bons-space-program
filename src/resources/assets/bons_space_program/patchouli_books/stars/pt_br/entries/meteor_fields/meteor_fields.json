@@ -1,0 +1,19 @@
+{
+ "name": "Campos de meteoros",
+ "icon": "bons_space_program:cinder_nodule",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Campos de meteoros flutuam entre os planetas dos quatro sistemas estelares: aglomerados de rocha flutuante com até duzentos blocos de largura, a alguns milhares de blocos uns dos outros. Nenhum fica perto de um planeta, de uma estrela ou do ponto onde as naves chegam a um sistema.$(br2)Perto de um campo, a barra de ação mostra o tipo e a distância."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Cada campo se forma em torno de um tipo de rocha, como os meteoros que caem na Terra: etérico (calcita e ametista, com um pouco de diamante), de cinzas (pedra-negra e magma, com ouro e redstone) ou pelágico (tufo e gelo, com lápis-lazúli e cobre). Rochas de ferro flutuam em todos os campos. Os nódulos dão as mesmas amostras que na Terra."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Nada vive num campo de meteoros. Naves colidem com as rochas como com qualquer chão."
+  }
+ ]
+}

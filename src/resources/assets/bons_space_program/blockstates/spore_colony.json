@@ -1,7 +1,15 @@
 {
   "variants": {
-    "": {
-      "model": "bons_space_program:block/living/spore_colony"
-    }
+    "": [
+      {
+        "model": "bons_space_program:block/living/spore_colony"
+      },
+      {
+        "model": "bons_space_program:block/living/spore_colony_b"
+      },
+      {
+        "model": "bons_space_program:block/living/spore_colony_c"
+      }
+    ]
   }
 }

@@ -355,7 +355,7 @@ public final class TemplateExtras {
                 } else {
                     created.m_19890_(entity.m_20185_(), entity.m_20186_(), entity.m_20189_(), entity.m_146908_(), entity.m_146909_());
                     // Keep the replacement's own drops. Mark only the actual Glacio keeper for its frost tell.
-                    if (entity instanceof Mob original && "ad_astra_more_structures:entities/glacio_boss".equals(original.m_5743_().toString()))
+                    if (entity instanceof Mob original && "ad_astra_more_structures:entities/glacio_boss".equals(String.valueOf(original.m_5743_())))   // null: no loot table
                         created.m_20049_("bsp_glacio_post");
                     target = created;
                 }

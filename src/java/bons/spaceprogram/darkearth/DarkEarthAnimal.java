@@ -332,7 +332,8 @@ public abstract class DarkEarthAnimal extends Animal implements GeoEntity {
 
         @Override
         public void m_8056_() {                                 // start
-            ticks = minTicks + mob.f_19796_.m_188503_(Math.max(1, maxTicks - minTicks));
+            // 2.14.0 (bug sweep O2-10): a goal is ticked every second tick, so the count is halved like vanilla's: rests lasted twice as long
+            ticks = this.m_183277_(minTicks + mob.f_19796_.m_188503_(Math.max(1, maxTicks - minTicks)));
             mob.m_21573_().m_26573_();
             mob.setMode(REST, 0);
         }
@@ -381,7 +382,7 @@ public abstract class DarkEarthAnimal extends Animal implements GeoEntity {
 
         @Override
         public void m_8056_() {
-            ticks = ticksMin + mob.f_19796_.m_188503_(Math.max(1, ticksMax - ticksMin));
+            ticks = this.m_183277_(ticksMin + mob.f_19796_.m_188503_(Math.max(1, ticksMax - ticksMin)));   // 2.14.0: as in RestGoal
             mob.m_21573_().m_26573_();
             mob.setMode(SPECIAL, 0);
         }

@@ -1,0 +1,28 @@
+{
+ "name": "Plataforma de carga",
+ "icon": "bons_space_program:cargo_pad",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Uma plataforma de pouso para cargas. Um módulo de carga enviado para ela desce sobre ela e esvazia nos 27 espaços; a plataforma empurra os itens para os inventários ao lado e abaixo. Clique com o botão direito para abrir como um baú."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Sob um telhado, o módulo começa logo abaixo dele. Com menos de 4 blocos livres acima da plataforma, ou em uma nave, a carga vai direto para a plataforma. Um módulo que desce na água afunda e descarrega no fundo, ou numa plataforma sob a água."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Para enviar carga até aqui, clique com o botão direito na plataforma com um $(l:flight_card/flight_card)Cartão de voo$(/l) e coloque o cartão em um foguete do Ad Astra sem tripulação junto com os itens."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Nomes e rotas",
+   "text": "Dê um nome a uma plataforma: renomeie o item numa bigorna antes de colocá-lo, ou olhe para a plataforma e digite $(4)/spaceprogram cargo name Estação do poço$(). Cartões, avisos e a lista de remessas passam a dizer \"Europa · Estação do poço\" em vez de coordenadas.$(br2)$(4)/spaceprogram cargo$() lista suas remessas, primeiro as que precisam de você; clique em um id para ver onde está e o que fazer."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:cargo_pad"
+  }
+ ]
+}

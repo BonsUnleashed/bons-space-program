@@ -1,0 +1,21 @@
+{
+ "name": "J-1407b",
+ "icon": "minecraft:pink_wool",
+ "category": "bons_space_program:items",
+ "sortnum": 32,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Acima das camadas de boro e argônio fica um largo pavimento de flúor. Longas fendas retas o cortam em três direções, e golfos amplos o interrompem. Faixas de latitude mudam a altura e a cor da camada; outros gases riscam a superfície."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "O pavimento tem cerca de cinco blocos de espessura, com fendas de cerca de 8 a 20 blocos de largura e quilômetros de comprimento. O gelo dos anéis repousa em depressões rasas: lentes de gelo compactado com núcleos azuis e pedregulhos de gelo por cima. Por uma fenda, você vê a camada inferior ou o núcleo."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Abaixo das fendas",
+   "text": "Procure boro abaixo do pavimento de flúor. Um $(l:gas_scoop/gas_scoop)Coletor de gás$(/l) energizado o coleta até três blocos à frente. Misture 25 mB com um lingote de ferro numa bacia aquecida do Create para fazer aço."
+  }
+ ]
+}

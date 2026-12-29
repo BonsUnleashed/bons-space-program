@@ -1,0 +1,16 @@
+{
+ "name": "Plutão",
+ "icon": "minecraft:blue_ice",
+ "category": "bons_space_program:items",
+ "sortnum": 29,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "As Planícies de Nitrogênio cobrem cerca de 27%% de um levantamento de 16 km ao redor da origem. Na bacia do coração, polígonos abaulados têm sulcos de gelo azul; blocos de gelo íngremes se erguem ao longo da margem. Terras altas vermelhas têm vales glaciais, faixas escuras e altas lâminas de tolina com topos nevados."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "O coração está centrado em x 900, z -600, com cerca de 3.000 blocos de largura. A origem fica dentro dele. Em x -1800, z 1500 há um criovulcão de 1.200 blocos de largura, com um poço fundo no cume e fluxos congelados de gelo azul. Plutão não tem plantas. Condores-da-geada, Estilhaços-gélidos e errantes caçam ali."
+  }
+ ]
+}

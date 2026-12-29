@@ -26,6 +26,8 @@ public final class GyroSource implements ForceSource {
     private static final double LEVEL_KD = 4.0;
     private volatile Vector3dc torque = NONE;
     private volatile double levelStrength;
+    /** 2.10.0: the torque (N m, each axis) it lends to the helm's hold on the ship ({@link ShipForces#hand}). */
+    private volatile double led;
     private final Vector3d world = new Vector3d();
     // physics thread scratch (LEVEL)
     private final Vector3d up = new Vector3d();
@@ -50,6 +52,19 @@ public final class GyroSource implements ForceSource {
     /** LEVEL mode: the most torque (N m) it may use to hold the ship upright while it has no command; 0 = off. */
     public void setLevel(double strength) {
         levelStrength = Math.max(0.0, strength);
+    }
+
+    public void setLed(double strength) {
+        led = Math.max(0.0, strength);
+    }
+
+    public double led() {
+        return led;
+    }
+
+    /** With gyro_limit_speed: a ship that turns this fast is only ever slowed by its gyros. */
+    static boolean tooFast(Vector3dc w) {
+        return ShipsConfig.on(ShipsConfig.GYRO_LIMIT_SPEED) && w.length() >= ShipsConfig.get(ShipsConfig.GYRO_MAX_SPEED);
     }
 
     /** 2.6.8 (S7), ShipForces: a commanded torque is applied at once; without one, the LEVEL limit joins the ship's leveller. */
@@ -90,13 +105,11 @@ public final class GyroSource implements ForceSource {
             }
             return;
         }
-        if (ShipsConfig.on(ShipsConfig.GYRO_LIMIT_SPEED)) {
-            Vector3dc w = ship.getAngularVelocity();
-            if (w.length() >= ShipsConfig.get(ShipsConfig.GYRO_MAX_SPEED)) {
-                ship.getTransform().getShipToWorldRotation().transform(t, world);
-                if (world.dot(w) >= 0.0) {
-                    return;
-                }
+        Vector3dc w = ship.getAngularVelocity();
+        if (tooFast(w)) {
+            ship.getTransform().getShipToWorldRotation().transform(t, world);
+            if (world.dot(w) >= 0.0) {
+                return;
             }
         }
         ship.applyBodyTorque(t);

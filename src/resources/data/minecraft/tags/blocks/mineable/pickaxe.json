@@ -60,7 +60,17 @@
     "bons_space_program:cargo_pad",
     "bons_space_program:glimmer_lantern",
     "bons_space_program:vent_chitin_block",
+    "bons_space_program:star_map_table",
+    "bons_space_program:bridge_console",
     "bons_space_program:lab_resonator",
+    "bons_space_program:helm",
+    "bons_space_program:landing_beacon",
+    "bons_space_program:docking_port",
+    "bons_space_program:flight_stick",
+    "bons_space_program:throttle_lever",
+    "bons_space_program:cockpit_switch",
+    "bons_space_program:cockpit_gauge",
+    "bons_space_program:channel_adapter",
     "bons_space_program:acid_crust_violet",
     "bons_space_program:acid_crust_green",
     "bons_space_program:acid_crust_yellow",
@@ -76,8 +86,11 @@
     "bons_space_program:mat_stone",
     "bons_space_program:ferro_stalk",
     "bons_space_program:ferro_spire_tip",
+    "bons_space_program:weather_mast",
+    "bons_space_program:alien_planter",
     "bons_space_program:nuclear_thruster_block",
     "bons_space_program:heavy_nuclear_thruster_block",
-    "bons_space_program:heavy_nuclear_thruster_part"
+    "bons_space_program:heavy_nuclear_thruster_part",
+    "bons_space_program:gilded_plating"
   ]
 }

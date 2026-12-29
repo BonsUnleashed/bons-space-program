@@ -1,0 +1,57 @@
+{
+ "name": "Cockpit-Steuerung",
+ "icon": "bons_space_program:flight_stick",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Baue dein eigenes Cockpit. Knüppel, Hebel und Schalter senden auf einem benannten Kanal, und jedes Triebwerk oder Gyroskop auf diesem Kanal folgt ihm genau, ganz ohne Redstone. All das funktioniert innerhalb eines Schiffs. Zum Fliegen mit dem Steuerstand brauchst du nichts davon."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Bedienelemente",
+   "text": "$(li)Steuerknüppel: Rechtsklick, um ihn zu greifen, dann mit den Bewegungstasten steuern. Erneuter Rechtsklick lässt ihn los.$(li)Schubhebel: Klicke entlang des Schlitzes, um ihn zu stellen.$(li)Cockpit-Schalter: an oder aus.$(li)Cockpit-Anzeige: zeigt einen Kanal oder das Tempo oder die Höhe des Schiffs."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Kanalwähler",
+   "text": "$(li)Rechtsklick in die Luft: den Namen eines Kanals eingeben.$(li)Rechtsklick auf einen Block: ihn auf diesen Kanal legen.$(li)Schleichen und Rechtsklick auf einen Block: dessen Kanal übernehmen.$(br2)Bei einem Gyroskop bestimmt die angeklickte Seite die Achse."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Kanaladapter",
+   "text": "Macht aus einem Kanal ein Redstone-Signal von 0 bis 15, für Maschinen, die keine Kanäle kennen. Nutze ihn für Maschinen aus Create und Clockwork, Türen oder Lampen.$(br2)Auch der Steuerstand sendet Kanäle, so lässt ein Adapter ihn Triebwerke anderer Mods steuern."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:flight_stick",
+   "recipe2": "bons_space_program:throttle_lever"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:cockpit_switch",
+   "recipe2": "bons_space_program:cockpit_gauge"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:channel_adapter"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/channel_tuner",
+   "text": "Der Kanalwähler mit Ad-Astra-Teilen."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/channel_tuner",
+   "text": "Der Kanalwähler mit Mekanism-Teilen.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:channel_tuner",
+   "flag": "mod:create",
+   "text": "Der Kanalwähler mit Create-Teilen."
+  }
+ ]
+}

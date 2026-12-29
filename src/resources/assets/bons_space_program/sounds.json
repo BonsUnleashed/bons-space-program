@@ -9834,5 +9834,253 @@
       }
     ],
     "subtitle": "bsp8.music"
+  },
+  "ship.engine_rocket": {
+    "subtitle": "subtitles.bons_space_program.ship.engine_rocket",
+    "sounds": [
+      {
+        "name": "bons_space_program:ship/engine_rocket",
+        "attenuation_distance": 72
+      }
+    ]
+  },
+  "ship.engine_rocket_hull": {
+    "subtitle": "subtitles.bons_space_program.ship.engine_rocket_hull",
+    "sounds": [
+      {
+        "name": "bons_space_program:ship/engine_rocket_hull",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "ship.engine_fan": {
+    "subtitle": "subtitles.bons_space_program.ship.engine_fan",
+    "sounds": [
+      {
+        "name": "bons_space_program:ship/engine_fan",
+        "attenuation_distance": 28
+      }
+    ]
+  },
+  "ship.engine_fan_hull": {
+    "subtitle": "subtitles.bons_space_program.ship.engine_fan_hull",
+    "sounds": [
+      {
+        "name": "bons_space_program:ship/engine_fan_hull",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "ship.engine_nuclear": {
+    "subtitle": "subtitles.bons_space_program.ship.engine_nuclear",
+    "sounds": [
+      {
+        "name": "bons_space_program:ship/engine_nuclear",
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "ship.engine_nuclear_hull": {
+    "subtitle": "subtitles.bons_space_program.ship.engine_nuclear_hull",
+    "sounds": [
+      {
+        "name": "bons_space_program:ship/engine_nuclear_hull",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "ship.ignite": {
+    "subtitle": "subtitles.bons_space_program.ship.ignite",
+    "sounds": [
+      {
+        "name": "bons_space_program:ship/ignite",
+        "attenuation_distance": 72
+      }
+    ]
+  },
+  "ship.ignite_hull": {
+    "sounds": [
+      {
+        "name": "bons_space_program:ship/ignite_hull",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "ship.shutdown": {
+    "subtitle": "subtitles.bons_space_program.ship.shutdown",
+    "sounds": [
+      {
+        "name": "bons_space_program:ship/shutdown",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "ship.shutdown_hull": {
+    "sounds": [
+      {
+        "name": "bons_space_program:ship/shutdown_hull",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "ship.low_fuel": {
+    "subtitle": "subtitles.bons_space_program.ship.low_fuel",
+    "sounds": [
+      {
+        "name": "bons_space_program:ship/low_fuel"
+      }
+    ]
+  },
+  "ship.gyro": {
+    "subtitle": "subtitles.bons_space_program.ship.gyro",
+    "sounds": [
+      {
+        "name": "bons_space_program:ship/gyro",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "ship.gravity": {
+    "subtitle": "subtitles.bons_space_program.ship.gravity",
+    "sounds": [
+      {
+        "name": "bons_space_program:ship/gravity",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "ship.cargo_in": {
+    "subtitle": "subtitles.bons_space_program.ship.cargo_in",
+    "sounds": [
+      {
+        "name": "bons_space_program:ship/cargo_in",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "ship.cargo_out": {
+    "subtitle": "subtitles.bons_space_program.ship.cargo_out",
+    "sounds": [
+      {
+        "name": "bons_space_program:ship/cargo_out",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "ship.mast_alert": {
+    "subtitle": "subtitles.bons_space_program.ship.mast_alert",
+    "sounds": [
+      {
+        "name": "bons_space_program:ship/mast_alert",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "space.void": {
+    "sounds": [
+      {
+        "name": "bons_space_program:space/void",
+        "stream": true
+      }
+    ]
+  },
+  "space.cabin": {
+    "sounds": [
+      {
+        "name": "bons_space_program:space/cabin",
+        "stream": true
+      }
+    ]
+  },
+  "space.creak": {
+    "subtitle": "subtitles.bons_space_program.space.creak",
+    "sounds": [
+      {
+        "name": "bons_space_program:space/creak1"
+      },
+      {
+        "name": "bons_space_program:space/creak2"
+      },
+      {
+        "name": "bons_space_program:space/creak3"
+      },
+      {
+        "name": "bons_space_program:space/creak4"
+      },
+      {
+        "name": "bons_space_program:space/creak5"
+      }
+    ]
+  },
+  "space.radio": {
+    "subtitle": "subtitles.bons_space_program.space.radio",
+    "sounds": [
+      {
+        "name": "bons_space_program:space/radio1"
+      },
+      {
+        "name": "bons_space_program:space/radio2"
+      },
+      {
+        "name": "bons_space_program:space/radio3"
+      },
+      {
+        "name": "bons_space_program:space/radio4"
+      },
+      {
+        "name": "bons_space_program:space/radio5"
+      },
+      {
+        "name": "bons_space_program:space/radio6"
+      }
+    ]
+  },
+  "music.slow_orbit": {
+    "sounds": [
+      {
+        "name": "bons_space_program:music/slow_orbit",
+        "stream": true
+      }
+    ]
+  },
+  "music.the_long_dark": {
+    "sounds": [
+      {
+        "name": "bons_space_program:music/the_long_dark",
+        "stream": true
+      }
+    ]
+  },
+  "music.pale_blue_dot": {
+    "sounds": [
+      {
+        "name": "bons_space_program:music/pale_blue_dot",
+        "stream": true
+      }
+    ]
+  },
+  "music.perihelion": {
+    "sounds": [
+      {
+        "name": "bons_space_program:music/perihelion",
+        "stream": true
+      }
+    ]
+  },
+  "music.cathedral": {
+    "sounds": [
+      {
+        "name": "bons_space_program:music/cathedral",
+        "stream": true
+      }
+    ]
+  },
+  "music.regolith": {
+    "sounds": [
+      {
+        "name": "bons_space_program:music/regolith",
+        "stream": true
+      }
+    ]
   }
 }

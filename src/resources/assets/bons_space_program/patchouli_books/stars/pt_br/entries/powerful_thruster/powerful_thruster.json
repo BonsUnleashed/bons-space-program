@@ -1,0 +1,32 @@
+{
+ "name": "Propulsor potente",
+ "icon": "bons_space_program:powerful_thruster_block",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "La crème de la crème: o propulsor de um bloco mais forte. Só o Propulsor nuclear pesado, um motor 3×3×3 a vapor, empurra mais."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "450 kN com sinal máximo. Não precisa de energia: queima oxigênio, 10 mB por tick com sinal máximo, e o dobro de hidrogênio. Encane os dois.$(br2)Metano líquido serve no lugar do hidrogênio e flúor líquido no lugar do oxigênio. Os dois são mais densos: metade da quantidade dá o mesmo empuxo."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/powerful_thruster",
+   "text": "Com peças do Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/powerful_thruster",
+   "text": "Com peças do Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:powerful_thruster",
+   "flag": "mod:create",
+   "text": "Com peças do Create."
+  }
+ ]
+}

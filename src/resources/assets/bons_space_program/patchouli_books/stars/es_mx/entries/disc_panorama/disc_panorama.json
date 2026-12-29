@@ -1,0 +1,15 @@
+{
+ "name": "El otro lado del Disco",
+ "icon": "minecraft:painting",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "En Orilla Lejana, el primer reconocimiento terminó con medio dibujo. Complétalo con un catalejo y la dirección de tu pantalla de depuración. No hace falta ningún shader.$(br2)Mira al sur en los Marjales Espejo. Inclina el catalejo un poco bajo el horizonte para trazar el reflejo."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Entra en un círculo de piedras de manada, o mira al este con el catalejo en el Bosque de Faroles. En las tierras altas del norte de la Cresta de Esquirlas, gira al norte y alza el catalejo hacia el Vigía. El orden lo eliges tú.$(br2)Revisa $(l)/spaceprogram survey$() y deja libres cuatro por dos bloques de pared para el panorama."
+  }
+ ]
+}

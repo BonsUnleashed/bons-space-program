@@ -1,0 +1,16 @@
+{
+ "name": "La Lune",
+ "icon": "minecraft:smooth_basalt",
+ "category": "bons_space_program:items",
+ "sortnum": 20,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Cinq mers de basalte sombre s'étendent parmi des hautes terres criblées de cratères. Leurs fonds portent des cratères fantômes, des crêtes ridées et des rainures sinueuses ; des fosses s'ouvrent sur des tubes de lave. Au-delà des montagnes annulaires se trouvent des cratères de toutes tailles, de la poussière et des champs de blocs. La surface n'a ni faune ni plantes."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Les mers ont de 1 200 à 2 500 blocs de large. Leurs centres, en x, z :$(br2)(700, -500) ; (-3200, 1800) ; (2600, 3400) ; (-1800, -3600) ; (4800, -1200).$(br2)L'origine se trouve dans la première mer, près de son anneau montagneux."
+  }
+ ]
+}

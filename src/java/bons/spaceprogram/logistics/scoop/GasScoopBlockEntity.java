@@ -49,7 +49,7 @@ public class GasScoopBlockEntity extends BlockEntity {
     };
     private boolean syncDue;
     private long nextSync;
-    private final Energy energy = new Energy(SpaceConfig.scoopEnergy());
+    private final Energy energy = new Energy(Math.max(SpaceConfig.scoopEnergy(), SpaceConfig.scoopFe() * CYCLE));   // 2.14.0: room for one cycle, whatever the settings
     private final IFluidHandler drainOnly = new IFluidHandler() {
         @Override
         public int getTanks() {

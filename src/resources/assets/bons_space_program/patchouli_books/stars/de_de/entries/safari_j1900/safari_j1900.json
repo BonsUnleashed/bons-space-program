@@ -1,0 +1,44 @@
+{
+ "name": "J-1900",
+ "icon": "bons_space_program:lode_grazer_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 18,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Zwei Tiere sind auf der Nickelwelt J-1900 heimisch, und man findet sie meist zusammen."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:lode_grazer_spawn_egg",
+   "title": "Erzgraser",
+   "link_recipe": false,
+   "text": "Ein kuhgroßer Weidegänger unter einem Magnetitpanzer. Herden ziehen über die Nickelebenen und raspeln rohes Nickelgestein in Funkenschauern ab. Fingerhutmäuler reiten auf seinem Rücken."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Gezähmt$() ist er ein Lastentier mit 18 Plätzen: Eine leere Hand öffnet ihn.$(br2)$(l)Zähmen$(): Glutkultur, 5 Herzen. Schleichend nähern.$(br2)$(l)Hinterlässt$(): Kultiviertes Protein. Einem Jäger selten eine Glut-Meteorprobe."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gehalten",
+   "text": "Gefüttert hinterlässt er einmal am Tag kultiviertes Protein, nahe rohem Nickelgestein oder mit Fracht an Bord.$(br2)Siehe $(l)Begleiter halten$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:thimblemaw_spawn_egg",
+   "title": "Fingerhutmaul",
+   "link_recipe": false,
+   "text": "Ein lebender Probenbeutel mit winzigen, behutsamen Fingern. Er klettert auf einen wilden Erzgraser und reitet eine halbe bis eine Minute mit."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Gezähmt$() ist er ein Bote: Benutze einen Gegenstand an ihm, um festzulegen, was er sammelt. Er hebt diesen Gegenstand in der Nähe auf und bringt ihn dir.$(br2)$(l)Zähmen$(): Glutkultur, 3 Herzen. Schleichend nähern.$(br2)$(l)Hinterlässt$(): Kultiviertes Protein. Einem Jäger selten eine Glut-Meteorprobe."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gehalten",
+   "text": "Gefüttert hinterlässt er einmal am Tag kultiviertes Protein, wenn sein Beutel etwas trägt.$(br2)Siehe $(l)Begleiter halten$()."
+  }
+ ]
+}

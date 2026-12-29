@@ -1,0 +1,16 @@
+{
+ "name": "Merkur",
+ "icon": "minecraft:basalt",
+ "category": "bons_space_program:items",
+ "sortnum": 21,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Dunkle Terrassen und lange gebogene Steilstufen durchziehen den Merkur. Große Krater haben flache Böden und Zentralberge; manche haben blasse Strahlen. Kleine weiße Mulden sprenkeln das Gestein; tiefe, enge Gruben auf den hohen Terrassen bergen Eis. Trockene Höhlen öffnen sich über dem Lavaufer."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Bei x 996, z 575 liegt ein 3.000 Blöcke breites Becken. Sein dunkler Boden neigt sich zu einem Lavameer am fernen Ring. Radiale Rinnen laufen vom Zentralkrater aus. Unterbrochene Ringgebirge umgeben es; jenseits des Beckens bleiben verstreute Lavateiche."
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "name": "Europa",
+ "icon": "bons_space_program:glimmerfin_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 13,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Nueve animales son nativos de Europa: ocho en el océano bajo el hielo y uno sobre el hielo."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:glimmerfin_spawn_egg",
+   "title": "Brillaleta",
+   "link_recipe": false,
+   "text": "Pececillos en bancos justo bajo el techo de hielo. Cuando uno ve un acechador hueco, avisa al banco y este se dispersa."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Cocínalas o atrapa una con un cubo de agua.$(br2)Sueltan escamas brillantes: tres escamas, una pepita de hierro y un panel de cristal hacen un farol centelleante."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:rime_drifter_spawn_egg",
+   "title": "Errante de escarcha",
+   "link_recipe": false,
+   "text": "Una medusa a la deriva en aguas abiertas. Sus zarcillos pican: Lentitud, escarcha y un poco de daño por congelación."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "La gelatina de escarcha da una bola de slime, o combustible criogénico en el criocongelador de Ad Astra."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:tidewing_spawn_egg",
+   "title": "Alamarea",
+   "link_recipe": false,
+   "text": "Una raya planeadora de aguas abiertas. Gira en amplios círculos y canta."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Su membrana repara élitros como la membrana de fantasma."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:ventcrawler_spawn_egg",
+   "title": "Reptafumarolas",
+   "link_recipe": false,
+   "text": "Un cangrejo del fondo marino y las fumarolas. Tras un susto vuelve a su zona de alimento. Golpea a uno y sus vecinos se unen a la pelea."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Suelta quitina de fumarola (nueve forman un bloque), costra de azufre (dos con carbón hacen pólvora) y, raras veces, la plantilla del adorno de armadura de quitina de fumarola."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:hollow_lurker_spawn_egg",
+   "title": "Acechador hueco",
+   "link_recipe": false,
+   "text": "El raro emboscador de las aguas profundas de Europa. Acecha a un buceador, se enrosca con un rugido y se lanza."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Sus colmillos sirven para la daga de colmillo de acechador, y su órgano luminoso con ocho cristales da cuatro lámparas luminosas."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:bellback_spawn_egg",
+   "title": "Leviatán campanado",
+   "link_recipe": false,
+   "text": "Una montura nadadora con aletas festoneadas y luminosas. Sus grupos viven en el océano abierto bajo el hielo."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticar$(): dale algas. Cada una lo cura, y uno salvaje te acepta 1 de cada 3 veces.$(br2)Ensíllalo para montarlo; su jinete respira bajo el agua. Los cristales de prismarina lo hacen criar."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:brine_button_spawn_egg",
+   "title": "Botón de salmuera",
+   "link_recipe": false,
+   "text": "Un nadador de bolsillo del océano y las fumarolas, en bancos."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticado$(), es un compañero de buceo: la mano vacía te da Respiración acuática durante un minuto.$(br2)$(l)Domesticar$(): cultivo pelágico, 3 corazones. Agáchate para acercarte.$(br2)$(l)Deja$(): Huevas perladas pelágicas. Al cazador, raras veces una muestra de meteorito pelágico."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cuidado",
+   "text": "Alimentado, una vez al día deja Huevas perladas pelágicas, tras nadar o ayudarte a respirar.$(br2)Ver $(l)Cuidar compañeros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:marrow_lantern_spawn_egg",
+   "title": "Farol de médula",
+   "link_recipe": false,
+   "text": "Un sanador flotante y luminoso del océano. Cura a un leviatán campanado herido a 8 bloques o menos."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticado$(), es un sanador: cuando estás herido, la mano vacía te da Regeneración.$(br2)$(l)Domesticar$(): cultivo pelágico, 8 corazones. Agáchate para acercarte.$(br2)$(l)Deja$(): Huevas perladas pelágicas. Al cazador, raras veces una muestra de meteorito pelágico."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cuidado",
+   "text": "Alimentado, una vez al día deja Huevas perladas pelágicas, tras curar o flotar en el agua.$(br2)Ver $(l)Cuidar compañeros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:silt_pilgrim_spawn_egg",
+   "title": "Peregrino del limo",
+   "link_recipe": false,
+   "text": "Un paciente animal de carga para un mundo de hielo y agua. Pequeños grupos recorren el hielo, y sabe nadar. Es el único animal de la superficie de Europa y rara vez se ve."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticado$(), es un portador de 18 casillas: la mano vacía lo abre.$(br2)$(l)Domesticar$(): cultivo pelágico, 5 corazones. Agáchate para acercarte.$(br2)$(l)Deja$(): corte de cultivo veteado. Al cazador, raras veces una muestra de meteorito pelágico."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cuidado",
+   "text": "Alimentado, una vez al día deja sal de salmuera, tras un rato en el agua o sobre el hielo.$(br2)Ver $(l)Cuidar compañeros$()."
+  }
+ ]
+}

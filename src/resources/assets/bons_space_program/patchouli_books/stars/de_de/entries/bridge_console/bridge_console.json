@@ -1,0 +1,33 @@
+{
+ "name": "Brückenkonsole",
+ "icon": "bons_space_program:bridge_console",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Platziere eine Brückenkonsole auf einem zusammengebauten Schiff. Damit siehst du den nächsten Übergang, die Höhengrenzen für die ganze Gruppe und wie viele Besatzungsmitglieder in der Nähe Luft oder Anzugschutz haben. Dein eigener Anzug wird separat geprüft."
+  },
+  {
+   "type": "patchouli:text",
+   "anchor": "display_row",
+   "text": "Nebeneinander stehende Konsolen mit gleicher Blickrichtung teilen sich eine Anzeige. Eine zeigt den Planeten unter dir und dein Tempo. Zwei ergänzen einen künstlichen Horizont: Der grüne Ring markiert, wohin das Schiff wirklich fliegt. Drei ergänzen die Route auf einer Karte des Systems. Vier oder mehr ergänzen den Zustand des Schiffs."
+  },
+  {
+   "type": "patchouli:text",
+   "anchor": "display_turn",
+   "text": "Beim Platzieren einer Konsole zeigt der Bildschirm zu dir. Um eine später zu drehen, schleiche und benutze sie mit leerer Hand an der Seite, die vorn sein soll. Der kleine Globus ist so gedreht wie der Planet draußen, und der bernsteinfarbene Funke daneben ist dein Schiff."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Der Rückkehrpunkt folgt der Landeeinstellung. Beim Abflug zeigt die Konsole den aktuellen Chunk als Vorschau. Der tatsächliche Start legt den neuen Rückkehrpunkt fest. Im Weltraum meldet sie den nächsten Planeten und den gemerkten Chunk oder den Bereich der ersten Landung."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Mit Create kannst du eine Anzeigenverknüpfung an die Konsole setzen und auf eine Tafel mit vier Zeilen richten. Lass Platz für alle vier Werte. Luft beschreibt die Besatzung jetzt. Sie kann nicht garantieren, dass die Kabine nach einem Übergang dicht bleibt."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:bridge_console"
+  }
+ ]
+}

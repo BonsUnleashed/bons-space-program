@@ -1,0 +1,32 @@
+{
+ "name": "Giroscópio",
+ "icon": "bons_space_program:gyro",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Gira a nave em que está. Cada par de lados opostos controla um eixo: leste contra oeste, cima contra baixo, sul contra norte. Um sinal de redstone de um lado gira a nave para um sentido, do lado oposto para o outro. Computadores do CC:Tweaked também podem controlá-lo."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "A chave inglesa ajusta a força dele em décimos. Ele só usa energia numa nave, até 256 FE por tick. Sem um Timão, um giroscópio gira a nave, mas não a mantém parada: pare uma rotação com o sinal oposto ou um indutor de arrasto.$(br2)Agache-se e use a chave inglesa para mudar para NIVELAR: enquanto não tiver sinal, ele mantém a nave em pé (ela ainda gira livremente para os lados), por um terço da energia."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/gyro",
+   "text": "Com peças do Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/gyro",
+   "text": "Com peças do Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:gyro",
+   "flag": "mod:create",
+   "text": "Com peças do Create."
+  }
+ ]
+}

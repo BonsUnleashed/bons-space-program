@@ -1,0 +1,16 @@
+{
+ "name": "Urano",
+ "icon": "minecraft:cyan_wool",
+ "category": "bons_space_program:items",
+ "sortnum": 27,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Una amplia cubierta de vapor verde azulado se extiende por Urano, sobre las cubiertas de metano y nitrógeno. Franjas pálidas cruzan la parte alta. Sus cinturones de norte a sur tienen formas más suaves que los de los otros gigantes, con poca subida y bajada."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Aquí y allá, un pozo irregular, de unos 70 a 200 bloques de ancho, atraviesa las tres cubiertas hasta el suelo del núcleo. El borde es más grueso que la nube que lo rodea. Los pozos están dispersos; no tienen un centro fijo."
+  }
+ ]
+}

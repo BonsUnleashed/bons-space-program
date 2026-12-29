@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "bons_space_program:wonder_orchard_below",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 124,
+    "separation": 56,
+    "salt": 2008322087,
+    "exclusion_zone": {
+      "other_set": "bons_space_program:wonders_moon",
+      "chunk_count": 16
+    }
+  }
+}

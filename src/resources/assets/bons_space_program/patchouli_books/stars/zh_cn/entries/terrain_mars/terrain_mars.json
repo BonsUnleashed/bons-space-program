@@ -1,0 +1,16 @@
+{
+ "name": "火星",
+ "icon": "minecraft:red_sand",
+ "category": "bons_space_program:items",
+ "sortnum": 23,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "火星表面是红沙与陶瓦的低地、高原荒地、极地冰冠和深达约 56 格的峡谷，上方耸立着一座高出 100 多格的盾状火山。地表没有任何生命。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "暗色沙丘填充部分低地。玄武岩区打破了明亮的沙尘，峡谷壁露出岩层。极冠隆起为层状冰高原，被长槽切割。浅沟沿着高位熔岩管延伸；其天窗坑通向空洞地带。"
+  }
+ ]
+}

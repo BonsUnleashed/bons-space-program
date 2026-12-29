@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GVG",
+    "GDG",
+    "STS"
+  ],
+  "key": {
+    "G": {
+      "tag": "forge:glass"
+    },
+    "V": {
+      "item": "ad_astra:vent"
+    },
+    "D": {
+      "tag": "minecraft:dirt"
+    },
+    "S": {
+      "tag": "forge:plates/steel"
+    },
+    "T": {
+      "item": "ad_astra:gas_tank"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:alien_planter"
+  }
+}

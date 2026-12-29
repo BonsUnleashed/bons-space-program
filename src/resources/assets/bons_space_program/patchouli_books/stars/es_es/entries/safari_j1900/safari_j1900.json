@@ -1,0 +1,44 @@
+{
+ "name": "J-1900",
+ "icon": "bons_space_program:lode_grazer_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 18,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Dos animales son nativos del mundo de níquel J-1900, y suelen encontrarse juntos."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:lode_grazer_spawn_egg",
+   "title": "Pastador imantado",
+   "link_recipe": false,
+   "text": "Un herbívoro del tamaño de una vaca bajo un caparazón de magnetita. Las manadas recorren las llanuras de níquel y raspan piedra de níquel en bruto entre chispas. Los fauces dedal viajan en su lomo."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticado$(), es un portador de 18 casillas: la mano vacía lo abre.$(br2)$(l)Domesticar$(): cultivo de ceniza, 5 corazones. Agáchate para acercarte.$(br2)$(l)Deja$(): proteína cultivada. Al cazador, raras veces una muestra de meteorito de ceniza."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cuidado",
+   "text": "Alimentado, una vez al día deja proteína cultivada, cerca de piedra de níquel en bruto o con carga a bordo.$(br2)Ver $(l)Cuidar compañeros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:thimblemaw_spawn_egg",
+   "title": "Fauces dedal",
+   "link_recipe": false,
+   "text": "Una bolsa de muestras viviente con dedos diminutos y cuidadosos. Trepa a un pastador imantado salvaje y viaja en él entre medio y un minuto."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticado$(), es un mensajero: usa un objeto en él para elegir qué recoge. Lo recoge cerca y te lo trae.$(br2)$(l)Domesticar$(): cultivo de ceniza, 3 corazones. Agáchate para acercarte.$(br2)$(l)Deja$(): proteína cultivada. Al cazador, raras veces una muestra de meteorito de ceniza."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cuidado",
+   "text": "Alimentado, una vez al día deja proteína cultivada, cuando lleva algo en su bolsa.$(br2)Ver $(l)Cuidar compañeros$()."
+  }
+ ]
+}

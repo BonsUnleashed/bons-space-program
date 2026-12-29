@@ -1,0 +1,23 @@
+{
+ "name": "Tarjeta de vuelo",
+ "icon": "bons_space_program:flight_card",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Indica a un cohete de Ad Astra sin tripulación dónde va su carga. Haz clic derecho con ella en una $(l:cargo_pad/cargo_pad)plataforma de carga$(/l): esa será el destino. Agáchate y haz clic derecho en una para fijarla como base de recuperación. Clic derecho al aire muestra los ajustes; agachado, los borra."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Pon la tarjeta en el cohete con los bienes y lánzalo con redstone. En lo alto del vuelo (y 600), un módulo desciende sobre la plataforma. Una plataforma en una nave de Valkyrien Skies pertenece a esa nave y se encuentra donde quiera que esté."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Lo que no se puede entregar vuelve: a la base de recuperación si la tarjeta tiene una, si no, al lugar de lanzamiento. El último jugador que usó la tarjeta recibe aviso de dónde fue la carga, al conectarse si estaba desconectado. /spaceprogram cargo muestra tus envíos."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:flight_card"
+  }
+ ]
+}

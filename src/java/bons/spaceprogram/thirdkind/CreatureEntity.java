@@ -75,7 +75,8 @@ public final class CreatureEntity extends TamableAnimal implements GeoEntity,Pla
     private boolean wasGrounded;
     private LivingEntity committedTarget;
     private ItemEntity courierTarget;
-    private Vec3 guardOrigin;
+    /** The guarded spot as CompanionNav.spot keeps it, and the world it was given in (2.14.0). */
+    private Vec3 guardOrigin;private String guardDim="";
     // Transient render-owned state; never accessed by a server ticker or serialized.
     public Object visualState;
     private double[] personality;
@@ -239,7 +240,10 @@ public final class CreatureEntity extends TamableAnimal implements GeoEntity,Pla
     public boolean supportResting(){return f_19804_.m_135370_(SUPPORT_REST);}
     public int fuel(){return f_19804_.m_135370_(FUEL);}
     public void setFuel(int n){f_19804_.m_135381_(FUEL,Math.max(0,Math.min(12,n)));}
-    public void setMode(int n){n=bons.spaceprogram.companions.CompanionPolicy.mode(n);f_19804_.m_135381_(MODE,n);m_21839_(n==STAY);guardOrigin=m_20182_();m_6710_(null);f_21344_.m_26573_();}   // 2.6.18 (lane companions, A14 d): also HOME 3, WORK 4
+    public void setMode(int n){mode(n);if(n==GUARD&&!m_9236_().m_5776_()){guardOrigin=bons.spaceprogram.companions.CompanionNav.spot(this);guardDim=m_9236_().m_46472_().m_135782_().toString();}}
+    /** The guarded spot in the world now, or null. */
+    private Vec3 guarded(){return bons.spaceprogram.companions.CompanionNav.world(m_9236_(),guardOrigin,guardDim);}
+    private void mode(int n){n=bons.spaceprogram.companions.CompanionPolicy.mode(n);f_19804_.m_135381_(MODE,n);m_21839_(n==STAY);guardOrigin=m_20182_();guardDim="";m_6710_(null);f_21344_.m_26573_();}   // 2.6.18 (lane companions, A14 d): also HOME 3, WORK 4
     public void beginAction(int a,int ticks){if(m_9236_().m_5776_())return;f_19804_.m_135381_(ACTION,a);bons.spaceprogram.companions.Companions.react(this,a);   // 2.6.18 (lane companions, A14 d m5): reaction voices
         double seconds=switch(a){case INTERACT->motion[2];case SPECIAL->motion[3];case GREET->motion.length>8?motion[8]:2.0;case STARTLE->motion.length>9?motion[9]:1.0;case HAPPY->motion.length>10?motion[10]:1.6;default->-1;};
         actionTicks=Math.max(1,seconds>0?(int)Math.round(seconds*20):ticks);}
@@ -248,11 +252,11 @@ public final class CreatureEntity extends TamableAnimal implements GeoEntity,Pla
     @Override public boolean m_7307_(Entity other){
         if(other==this)return true;
         UUID owner=m_21805_();
-        if(owner!=null&&(owner.equals(other.m_20148_())||(other instanceof TamableAnimal t&&owner.equals(t.m_21805_()))))return true;
+        if(owner!=null&&(owner.equals(other.m_20148_())||(other instanceof OwnableEntity o&&owner.equals(o.m_21805_()))))return true;   // 2.14.0: horses and the like too
         if(isWild()&&other instanceof CreatureEntity c&&c.isWild()&&c.species==species)return true;   // a wild herd sticks together
         return super.m_7307_(other);
     }
-    @Override public boolean m_7757_(LivingEntity target,LivingEntity owner){return species!=null&&species.fighter()&&validEnemy(target);}
+    @Override public boolean m_7757_(LivingEntity target,LivingEntity owner){return species!=null&&species.fighter()&&validEnemy(target)&&!(target instanceof net.minecraft.world.entity.animal.horse.AbstractHorse h&&h.m_30614_());}   // 2.14.0: no tame horse, as a wolf
     // 2.6.18 (lane companions, A14 b): breeding: two tame adults of one species and one owner, fed their culture by the owner
     @Override public AgeableMob m_142606_(ServerLevel level,AgeableMob mate){return bons.spaceprogram.companions.Breeding.offspring(this,level,mate);}
     @Override public boolean m_6898_(ItemStack stack){return bons.spaceprogram.companions.Breeding.food(this,stack);}
@@ -454,6 +458,10 @@ public final class CreatureEntity extends TamableAnimal implements GeoEntity,Pla
      *  inventory was deleted with the pet. (The Bellback and Veilwing are XenoMounts: their own dropEquipment.) */
     @Override protected void m_5907_(){super.m_5907_();if(m_9236_().m_5776_())return;
         for(int i=0;i<cargo.m_6643_();i++){ItemStack s=cargo.m_8016_(i);if(!s.m_41619_()&&!EnchantmentHelper.m_44924_(s))m_19983_(s);}}
+    /** 2.14.0: the game saves no passenger with the world, and a player's file never brings one back: a Veilkit on its owner's
+     *  shoulder was gone after a server stop or crash with the owner in the game. On a player it is saved like any animal. */
+    @Override public boolean m_142391_(){return m_20202_() instanceof Player?m_146911_()==null||m_146911_().m_146966_():super.m_142391_();}
+    @Override public boolean m_20223_(CompoundTag tag){return m_20202_() instanceof Player?m_20086_(tag):super.m_20223_(tag);}
     /** L6-02 (2.6.12): a player's own client learns its passengers only from this packet. */
     private static void sendPassengers(Player player){
         if(player instanceof ServerPlayer sp&&!sp.m_213877_()&&sp.f_8906_!=null)sp.f_8906_.m_9829_(new ClientboundSetPassengersPacket(sp));
@@ -467,10 +475,10 @@ public final class CreatureEntity extends TamableAnimal implements GeoEntity,Pla
         ListTag contents=new ListTag();for(int i=0;i<cargo.m_6643_();i++){if(cargo.m_8020_(i).m_41619_())continue;CompoundTag item=cargo.m_8020_(i).m_41739_(new CompoundTag());item.m_128405_("Slot",i);contents.add(item);}
         tag.m_128365_("XenoCargo",contents);tag.m_128365_("XenoFilter",filter.m_41739_(new CompoundTag()));
         bons.spaceprogram.companions.Trust.save(this,tag);   // 2.6.18 (lane companions, Q13 b): XenoTrust, the hearts a wild one has
-        if(guardOrigin!=null){tag.m_128347_("GuardX",guardOrigin.f_82479_);tag.m_128347_("GuardY",guardOrigin.f_82480_);tag.m_128347_("GuardZ",guardOrigin.f_82481_);}
+        if(guardOrigin!=null){tag.m_128347_("GuardX",guardOrigin.f_82479_);tag.m_128347_("GuardY",guardOrigin.f_82480_);tag.m_128347_("GuardZ",guardOrigin.f_82481_);tag.m_128359_("GuardDim",guardDim);}
     }
     @Override public void m_7378_(CompoundTag tag){
-        super.m_7378_(tag);setMode(tag.m_128451_("XenoMode"));setFuel(tag.m_128451_("XenoFuel"));   // 2.6.18: setMode keeps any known order (HOME, WORK)
+        super.m_7378_(tag);mode(tag.m_128451_("XenoMode"));setFuel(tag.m_128451_("XenoFuel"));   // 2.6.18: setMode keeps any known order (HOME, WORK)
         // A growth vat passes XenoVariantSeed so the released creature wears the variant its display copy showed.
         if(tag.m_128441_("XenoVariantSeed"))setXenoVariant(tag.m_128451_("XenoVariantSeed"));else if(tag.m_128441_("XenoVariant"))setXenoVariant(tag.m_128451_("XenoVariant"));
         // 2.7.0: wild flag and morph; a creature grown from a sample (Bons in a Lifetime 4.0.1 writes XenoHomeworld) wears its sample world's morph
@@ -484,7 +492,7 @@ public final class CreatureEntity extends TamableAnimal implements GeoEntity,Pla
         cargo.m_6211_();ListTag contents=tag.m_128437_("XenoCargo",10);for(int i=0;i<Math.min(contents.size(),cargo.m_6643_());i++){CompoundTag item=contents.m_128728_(i);int slot=item.m_128451_("Slot");if(slot>=0&&slot<cargo.m_6643_())cargo.m_6836_(slot,ItemStack.m_41712_(item));}
         filter=ItemStack.m_41712_(tag.m_128469_("XenoFilter"));if(!filter.m_41619_())filter.m_41764_(1);
         bons.spaceprogram.companions.Trust.load(this,tag);   // 2.6.18 (lane companions, Q13 b)
-        if(tag.m_128441_("GuardX")){double x=tag.m_128459_("GuardX"),y=tag.m_128459_("GuardY"),z=tag.m_128459_("GuardZ");if(Double.isFinite(x)&&Double.isFinite(y)&&Double.isFinite(z))guardOrigin=new Vec3(x,y,z);}
+        if(tag.m_128441_("GuardX")){double x=tag.m_128459_("GuardX"),y=tag.m_128459_("GuardY"),z=tag.m_128459_("GuardZ");if(Double.isFinite(x)&&Double.isFinite(y)&&Double.isFinite(z)){guardOrigin=new Vec3(x,y,z);guardDim=tag.m_128461_("GuardDim");}}
     }
 
     @Override public LivingEntity m_6688_(){Entity first=m_146895_();return species!=null&&species.mount()&&first instanceof Player p&&m_21830_(p)?p:null;}
@@ -661,14 +669,14 @@ public final class CreatureEntity extends TamableAnimal implements GeoEntity,Pla
                     if(ranged&&d<324){
                         if(c.species==Species.GLASS_HARRIER){double a=(++orbit)*.7;go(target.m_20185_()+Math.cos(a)*6,target.m_20186_()+2.5,target.m_20189_()+Math.sin(a)*6,1);}
                         else if(d<25){Vec3 away=c.m_20182_().m_82546_(target.m_20182_()).m_82541_();go(c.m_20185_()+away.f_82479_*3,c.m_20186_(),c.m_20189_()+away.f_82481_*3,.9);}else c.f_21344_.m_26573_();
-                    }else if(c.mode()!=GUARD||c.guardOrigin==null||target.m_20182_().m_82554_(c.guardOrigin)<100)c.f_21344_.m_5624_(target,c.species.role==Species.Role.PURSUER?1.25:1);
+                    }else if(c.mode()!=GUARD||c.guarded()==null||target.m_20182_().m_82554_(c.guarded())<100)c.f_21344_.m_5624_(target,c.species.role==Species.Role.PURSUER?1.25:1);
                     else c.m_6710_(null);
                 }return;
             }
             if(--nextPath>0)return;nextPath=20;
             // 2.6.18 (lane companions, A14 d: home, spacing, loaded walks; squared distances, 2.6.17's follow distance kept)
             LivingEntity owner=c.m_269323_();
-            Vec3 destination=bons.spaceprogram.companions.CompanionNav.destination(c,owner,c.guardOrigin);
+            Vec3 destination=bons.spaceprogram.companions.CompanionNav.destination(c,owner,c.mode()==GUARD?c.guarded():null);
             if(destination==null){if(c.mode()==bons.spaceprogram.companions.CompanionPolicy.HOME)c.f_21344_.m_26573_();return;}
             double distance=c.m_20182_().m_82557_(destination);
             if(distance>bons.spaceprogram.companions.CompanionNav.arrival(c)&&bons.spaceprogram.companions.CompanionNav.canRoute(c,destination,distance))go(destination.f_82479_,destination.f_82480_+(c.species.aerial()?1.7:0),destination.f_82481_,1.1);

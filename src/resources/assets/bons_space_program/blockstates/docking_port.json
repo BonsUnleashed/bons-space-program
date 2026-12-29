@@ -1,0 +1,50 @@
+{
+  "variants": {
+    "docked=false,facing=north": {
+      "model": "bons_space_program:block/docking_port"
+    },
+    "docked=false,facing=east": {
+      "model": "bons_space_program:block/docking_port",
+      "y": 90
+    },
+    "docked=false,facing=south": {
+      "model": "bons_space_program:block/docking_port",
+      "y": 180
+    },
+    "docked=false,facing=west": {
+      "model": "bons_space_program:block/docking_port",
+      "y": 270
+    },
+    "docked=false,facing=up": {
+      "model": "bons_space_program:block/docking_port",
+      "x": 270
+    },
+    "docked=false,facing=down": {
+      "model": "bons_space_program:block/docking_port",
+      "x": 90
+    },
+    "docked=true,facing=north": {
+      "model": "bons_space_program:block/docking_port_docked"
+    },
+    "docked=true,facing=east": {
+      "model": "bons_space_program:block/docking_port_docked",
+      "y": 90
+    },
+    "docked=true,facing=south": {
+      "model": "bons_space_program:block/docking_port_docked",
+      "y": 180
+    },
+    "docked=true,facing=west": {
+      "model": "bons_space_program:block/docking_port_docked",
+      "y": 270
+    },
+    "docked=true,facing=up": {
+      "model": "bons_space_program:block/docking_port_docked",
+      "x": 270
+    },
+    "docked=true,facing=down": {
+      "model": "bons_space_program:block/docking_port_docked",
+      "x": 90
+    }
+  }
+}

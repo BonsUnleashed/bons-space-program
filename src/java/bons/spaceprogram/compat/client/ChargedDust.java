@@ -18,7 +18,7 @@ import net.minecraftforge.client.event.RenderLevelStageEvent;
  * and its grains hop, sparks jump at the boots of a walking player, and a low pale glow hugs the horizon, strongest
  * towards the sun (drawn on the sky, behind the terrain's silhouette). Silent (no air). Not life.
  * Budget: glitter 5 and hops 3 a tick at the terminator's peak (a third at Decreased particles, none at Minimal), one or
- * two sparks a tick while walking, the glow 32 quads in one draw.
+ * two sparks a tick while walking, the glow 64 quads in one draw.
  */
 public final class ChargedDust {
     private static float factor;
@@ -102,6 +102,10 @@ public final class ChargedDust {
     /**
      * AFTER_PARTICLES: the low glow on the horizon, at 0.85 of the render distance and depth-tested, so nearer terrain
      * stands in front of it (2.6.18 photo review: drawn on the sky it was painted over by the pack's deferred sky).
+     *
+     * <p>2.14.0 (bug sweep T20): it fades out downwards too. Its foot was a straight cut two degrees under the horizon, behind the
+     * hills for who stands on the ground, but in plain view for who flies over it: a band hanging in the air. And it lies low:
+     * from high above there is none (gone at 96 blocks over the ground).
      */
     static void draw(RenderLevelStageEvent event) {
         if (factor <= 0.02F) {
@@ -115,11 +119,18 @@ public final class ChargedDust {
         float f = terminator(level, pt);
         float sx = SkyClient.sunX(level, pt) >= 0F ? 1F : -1F;   // east at sunrise, west at sunset
         float R = 0.85F * FarQuads.farDistance();
+        Vec3 cam = event.getCamera().m_90583_();
+        int ground = level.m_6924_(Heightmap.Types.MOTION_BLOCKING, Mth.m_14107_(cam.f_82479_), Mth.m_14107_(cam.f_82481_));
+        f *= 1F - smooth(20F, 96F, (float) (cam.f_82480_ - ground));
+        if (f <= 0.02F) {
+            return;
+        }
         if (!FarQuads.begin(event.getPoseStack(), true)) {
             return;
         }
         int segs = 32;
-        float low = -0.02F * R;
+        float under = -0.07F * R;
+        float foot = -0.01F * R;
         float high = 0.08F * R;   // at 0.85 of the render distance: about 5 degrees over the horizon
         for (int i = 0; i < segs; i++) {
             double a0 = i * Math.PI * 2.0 / segs;
@@ -134,7 +145,8 @@ public final class ChargedDust {
             float a = 0.34F * f;
             // a x (w along the horizon) x (1 at the foot -> 0 at the top) by the alpha ramp, one colour per quad (the owner's
             // pack flat-shades particle vertex colours); alpha stays low (the pack tints what lies behind a particle by it)
-            FarQuads.sheet(c0 * R, low, s0 * R, c1 * R, low, s1 * R, high, high, 0.70F, 0.78F, 0.95F, a, w0, w1, 1F, 0F, FarQuads.FULL_BRIGHT);
+            FarQuads.sheet(c0 * R, foot, s0 * R, c1 * R, foot, s1 * R, high, high, 0.70F, 0.78F, 0.95F, a, w0, w1, 1F, 0F, FarQuads.FULL_BRIGHT);
+            FarQuads.sheet(c0 * R, under, s0 * R, c1 * R, under, s1 * R, foot, foot, 0.70F, 0.78F, 0.95F, a, w0, w1, 0F, 1F, FarQuads.FULL_BRIGHT);
         }
         FarQuads.end();
     }

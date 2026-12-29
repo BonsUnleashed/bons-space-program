@@ -1,0 +1,46 @@
+{
+ "name": "Cuidar compañeros",
+ "icon": "bons_space_program:silk_skein",
+ "category": "bons_space_program:wildlife",
+ "priority": true,
+ "sortnum": 2,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Confianza visible$(). Cada cultivo que das a un animal salvaje llena un corazón sobre su cabeza. Es tuyo con el último corazón, a veces antes.$(br2)Un animal con corazones llenos te espera y no se aleja."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Alimentado y cuidado",
+   "text": "Un animal domesticado que ha comido deja algo una vez al día y no sufre daño. Dale resina de ascuas, savia de aurora, una vaina o su cultivo; un portador puede comer de su carga. Los envíos del mensajero no se tocan.$(br2)Luego hace lo propio de su especie: un guardatelar guarda un acopio, un lomocuna vadea. Su página dice qué deja."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Crías",
+   "text": "Da su cultivo a dos adultos domesticados de la misma especie y se buscarán. La cría es tuya.$(br2)Lleva el patrón de un progenitor y los colores del mundo en que nació. Crece en veinte minutos, más rápido con su cultivo."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Órdenes",
+   "text": "Agáchate y usa la mano vacía: seguir, quedarse o vigilar.$(br2)Asigna $(l)Órdenes de compañero$() en Controles y púlsala mirando a tu compañero: hogar, separación, trabajo, su habilidad. /companion hace lo mismo."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Trabajo",
+   "text": "Al trabajar, un guardatelar barre a su armario un tipo de objeto, el que tengas en la mano. Un fauces dedal lleva montones entre dos contenedores que le mostraste.$(br2)Un velito explora, un farol de médula cura a tus mascotas, un fauces bastión te protege y los portadores marchan en caravana."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Sostén una muestra. Elige Tomar o Traer y usa la cara del contenedor al cerrarse el panel. Agáchate y usa para cancelar. Elige cofres distintos a un máximo de 32 bloques entre sí y da la orden Trabajar. El fauces dedal conserva el envío para entregarlo. Aliméntalo a mano mientras trabaja."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Las mascotas que trabajan conservan su hogar guardado. Usa Estado para revisar el destino. El hogar debe estar cargado, en la misma dimensión y a 64 bloques o menos para que el animal camine hasta allí."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cargar y bajar",
+   "text": "Un portador muestra en el lomo lo que lleva.$(br2)Al bajar de una montura, te deja en suelo seguro a su lado cuando lo hay."
+  }
+ ]
+}

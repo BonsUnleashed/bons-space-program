@@ -1,0 +1,32 @@
+{
+ "name": "强力推进器",
+ "icon": "bons_space_program:powerful_thruster_block",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "顶级之作：最强的单格推进器。只有重型核动力推进器（一台 3×3×3 蒸汽引擎）推力更大。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "满信号时 450 kN。无需能量：它燃烧氧气，满信号时每刻 10 mB，并消耗两倍量的氢气。两者都要用管道输入。$(br2)液态甲烷可代替氢气，液氟可代替氧气。两者密度更大：一半用量即可产生相同推力。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/powerful_thruster",
+   "text": "使用 Ad Astra 零件时。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/powerful_thruster",
+   "text": "使用 Mekanism 零件时。",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:powerful_thruster",
+   "flag": "mod:create",
+   "text": "使用 Create 零件时。"
+  }
+ ]
+}

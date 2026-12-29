@@ -1,0 +1,28 @@
+{
+ "name": "Индуктор гравитации",
+ "icon": "bons_space_program:gravity_inducer_block",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Установленный на корабле, он притягивает к палубе свободные предметы, мобов и других существ на борту, чтобы они не уплыли в невесомости. Игроков он не притягивает: для этого носите $(l:magnetic_boots/magnetic_boots)магнитные ботинки$(/l)."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/gravity_inducer",
+   "text": "С деталями Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/gravity_inducer",
+   "text": "С деталями Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:gravity_inducer_block",
+   "flag": "mod:create",
+   "text": "С деталями Create."
+  }
+ ]
+}

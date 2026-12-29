@@ -1,0 +1,126 @@
+{
+ "name": "Europe",
+ "icon": "bons_space_program:glimmerfin_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 13,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Neuf animaux sont indigènes d'Europe : huit dans l'océan sous la glace, un sur la glace elle-même."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:glimmerfin_spawn_egg",
+   "title": "Luminageoire",
+   "link_recipe": false,
+   "text": "De petits poissons en bancs juste sous le plafond de glace. Quand l'un aperçoit un guetteur des creux, il alerte le banc, qui se disperse."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Faites-les cuire, ou attrapez-en une avec un seau d'eau.$(br2)Elles laissent des écailles scintillantes : trois écailles, une pépite de fer et une vitre font une lanterne scintillante."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:rime_drifter_spawn_egg",
+   "title": "Dériveur de givre",
+   "link_recipe": false,
+   "text": "Une méduse dérivante des eaux libres. Ses tentacules piquent : lenteur, givre et un peu de dégâts de gel."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "La gelée de givre donne une boule de slime, ou du carburant cryogénique dans le congélateur cryogénique d'Ad Astra."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:tidewing_spawn_egg",
+   "title": "Ailemarée",
+   "link_recipe": false,
+   "text": "Une raie planeuse des eaux libres. Elle tourne en larges cercles et chante."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Sa membrane répare les élytres comme une membrane de phantom."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:ventcrawler_spawn_egg",
+   "title": "Grimpe-évent",
+   "link_recipe": false,
+   "text": "Un crabe du fond marin et des évents. Après une frayeur, il retourne à son coin de nourriture. Frappez-en un et ses voisins se joignent au combat."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Il laisse de la chitine d'évent (neuf font un bloc), de la croûte de soufre (deux avec du charbon font de la poudre à canon) et, rarement, le modèle d'ornement d'armure en chitine d'évent."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:hollow_lurker_spawn_egg",
+   "title": "Guetteur des creux",
+   "link_recipe": false,
+   "text": "Le rare chasseur à l'affût des profondeurs d'Europe. Il traque un plongeur, se ramasse en rugissant, puis fond sur lui."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Ses crocs font la dague en croc de guetteur, et son organe lumineux avec huit verres fait quatre lampes lumineuses."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:bellback_spawn_egg",
+   "title": "Léviathan dos-de-cloche",
+   "link_recipe": false,
+   "text": "Une monture nageuse aux nageoires festonnées et lumineuses. Des groupes vivent dans l'océan ouvert sous la glace."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Apprivoisement$() : donnez-lui du varech. Chaque varech le soigne, et un sauvage vous accepte 1 fois sur 3.$(br2)Sellez-le pour le monter ; son cavalier respire sous l'eau. Les cristaux de prismarine le font se reproduire."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:brine_button_spawn_egg",
+   "title": "Bouton de saumure",
+   "link_recipe": false,
+   "text": "Un nageur de poche de l'océan et des évents, qui vit en bancs."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Apprivoisé$(), c'est un compagnon de plongée : une main vide vous donne Respiration aquatique pendant une minute.$(br2)$(l)Apprivoisement$() : culture pélagique, 3 cœurs. Approchez accroupi.$(br2)$(l)Laisse$() : des œufs de perle pélagiques. Au chasseur, rarement un échantillon de météore pélagique."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gardé",
+   "text": "Nourri, il laisse une fois par jour des œufs de perle pélagiques, après une baignade ou une aide à respirer.$(br2)Voir $(l)Garder des compagnons$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:marrow_lantern_spawn_egg",
+   "title": "Lanterne de moelle",
+   "link_recipe": false,
+   "text": "Une soigneuse flottante et lumineuse de l'océan. Elle soigne un dos-de-cloche blessé à moins de 8 blocs."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Apprivoisée$(), c'est une soigneuse : quand vous êtes blessé, une main vide vous donne Régénération.$(br2)$(l)Apprivoisement$() : culture pélagique, 8 cœurs. Approchez accroupi.$(br2)$(l)Laisse$() : des œufs de perle pélagiques. Au chasseur, rarement un échantillon de météore pélagique."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gardée",
+   "text": "Nourrie, elle laisse une fois par jour des œufs de perle pélagiques, après avoir guéri ou flotté dans l'eau.$(br2)Voir $(l)Garder des compagnons$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:silt_pilgrim_spawn_egg",
+   "title": "Pèlerin de vase",
+   "link_recipe": false,
+   "text": "Un patient animal de bât pour un monde de glace et d'eau. De petits groupes marchent sur la glace, et il sait nager. C'est le seul animal de la surface d'Europe, et on le voit rarement."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Apprivoisé$(), c'est un porteur à 18 emplacements : une main vide l'ouvre.$(br2)$(l)Apprivoisement$() : culture pélagique, 5 cœurs. Approchez accroupi.$(br2)$(l)Laisse$() : une pièce de culture persillée. Au chasseur, rarement un échantillon de météore pélagique."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gardé",
+   "text": "Nourri, il laisse une fois par jour du sel de saumure, après un moment dans l'eau ou sur la glace.$(br2)Voir $(l)Garder des compagnons$()."
+  }
+ ]
+}

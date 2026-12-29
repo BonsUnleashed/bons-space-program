@@ -32,7 +32,10 @@
     "ServerWeatherMixin",
     "AdAstraGravityCoverageMixin",
     "PiglinSuitGoldMixin",
-    "AdAstraLaunchPadTraderMixin"
+    "AdAstraLaunchPadTraderMixin",
+    "CosmicSpaceSizeMixin",
+    "DhFarViewMixin",
+    "DhRealLandMixin"
   ],
   "client": [
     "client.DepthFarScopeMixin",
@@ -45,9 +48,12 @@
     "client.CosmicDeadWeatherMixin",
     "client.CosmicWeatherEffectsMixin",
     "client.OculusPatchCacheMixin",
+    "client.OculusSpaceSizeMixin",
     "client.DhGasHideMixin",
+    "client.DhLateLandMixin",
     "client.DustFogMixin",
-    "client.VioletBoltMixin"
+    "client.VioletBoltMixin",
+    "client.SpaceMusicMixin"
   ],
   "injectors": {
     "defaultRequire": 0

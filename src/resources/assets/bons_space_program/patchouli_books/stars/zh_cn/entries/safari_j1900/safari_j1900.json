@@ -1,0 +1,44 @@
+{
+ "name": "J-1900",
+ "icon": "bons_space_program:lode_grazer_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 18,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "镍星球 J-1900 有两种原生动物，它们通常结伴出现。"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:lode_grazer_spawn_egg",
+   "title": "食磁兽",
+   "link_recipe": false,
+   "text": "一种披着磁铁矿外壳、牛一般大小的食草兽。兽群在镍原上行走，刮食粗镍石，迸出阵阵火花。顶针嘴骑在它背上。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)驯服后$()，它是有 18 个格子的货运动物：空手打开。$(br2)$(l)驯服方法$()：余烬培养物，5 颗心。潜行靠近。$(br2)$(l)留下$()：培养蛋白。猎杀者偶尔可得余烬陨石样本。"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "照料",
+   "text": "喂食后，它在粗镍石附近或载着货物时，每天留下一次培养蛋白。$(br2)参见$(l)照料同伴$()。"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:thimblemaw_spawn_egg",
+   "title": "顶针嘴",
+   "link_recipe": false,
+   "text": "一个有着细小灵巧手指的活体样本袋。它爬到野生食磁兽背上，骑上半分钟到一分钟。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)驯服后$()，它是信使：对它使用物品以选定收集目标。它会在附近捡起该物品带给你。$(br2)$(l)驯服方法$()：余烬培养物，3 颗心。潜行靠近。$(br2)$(l)留下$()：培养蛋白。猎杀者偶尔可得余烬陨石样本。"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "照料",
+   "text": "喂食后，当它的育囊中载有东西时，每天留下一次培养蛋白。$(br2)参见$(l)照料同伴$()。"
+  }
+ ]
+}

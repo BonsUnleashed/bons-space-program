@@ -1,0 +1,19 @@
+{
+ "name": "Champs de météores",
+ "icon": "bons_space_program:cinder_nodule",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Des champs de météores dérivent entre les planètes des quatre systèmes stellaires : des amas de rochers flottants larges de deux cents blocs au plus, espacés de quelques milliers de blocs. Aucun n'est proche d'une planète, d'une étoile ou du point d'arrivée des vaisseaux dans un système.$(br2)Près d'un champ, la barre d'action indique son type et sa distance."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Chaque champ est bâti autour d'un type de roche, comme les météores qui tombent sur Terre : éthéré (calcite et améthyste, avec un peu de diamant), cendré (roche noire et magma, avec de l'or et de la redstone) ou pélagique (tuf et glace, avec du lapis et du cuivre). Des rochers de fer dérivent dans tous les champs. Leurs nodules donnent les mêmes échantillons que sur Terre."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Rien ne vit dans un champ de météores. Les vaisseaux heurtent ses rochers comme n'importe quel sol."
+  }
+ ]
+}

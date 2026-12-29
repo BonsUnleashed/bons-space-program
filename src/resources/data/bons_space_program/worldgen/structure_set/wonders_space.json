@@ -1,0 +1,26 @@
+{
+  "structures": [
+    {
+      "structure": "bons_space_program:wonder_quiet_leviathan",
+      "weight": 1
+    },
+    {
+      "structure": "bons_space_program:wonder_hollow_moon",
+      "weight": 1
+    },
+    {
+      "structure": "bons_space_program:wonder_the_thaw",
+      "weight": 1
+    },
+    {
+      "structure": "bons_space_program:wonder_the_cloister",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 448,
+    "separation": 192,
+    "salt": 90602930
+  }
+}

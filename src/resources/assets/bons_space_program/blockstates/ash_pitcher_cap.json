@@ -1,7 +1,15 @@
 {
   "variants": {
-    "": {
-      "model": "bons_space_program:block/living/ash_pitcher_cap"
-    }
+    "": [
+      {
+        "model": "bons_space_program:block/living/ash_pitcher_cap"
+      },
+      {
+        "model": "bons_space_program:block/living/ash_pitcher_cap_b"
+      },
+      {
+        "model": "bons_space_program:block/living/ash_pitcher_cap_c"
+      }
+    ]
   }
 }

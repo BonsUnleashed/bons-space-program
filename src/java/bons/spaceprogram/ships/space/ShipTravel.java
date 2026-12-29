@@ -48,12 +48,12 @@ import org.valkyrienskies.mod.common.VSGameUtilsKt;
  */
 public final class ShipTravel {
     private static final Logger LOG = LogManager.getLogger("Bons Space Program");
-    static final double CAPTURE_RANGE = 128.0;
+    public static final double CAPTURE_RANGE = 128.0;
     static final double FREEZE_RANGE = 16.0;
     static final double HINT_RANGE = 256.0;
     static final double ARRIVAL_ABOVE_TOP = 120.0;
     static final double EXIT_MARGIN = 10.0;
-    static final double LANDED_CLIMB = 128.0;
+    public static final double LANDED_CLIMB = 128.0;
     /** Whole blocks (2.0.0 showed tenths, which changed every tick on a moving ship). */
     private static final DecimalFormat DISTANCE = new DecimalFormat("0");
 
@@ -179,7 +179,10 @@ public final class ShipTravel {
         long now = level.m_7654_().m_129921_();
         if (hint) {
             for (ServerPlayer player : level.m_8795_(p -> p.getClass() == ServerPlayer.class && !p.m_5833_())) {
-                WorldInfo.Nearest n = info.nearest(player.m_20185_(), player.m_20186_(), player.m_20189_(), sphere);
+                // on foot on a fast ship: where they really are, not where the server last heard of them
+                net.minecraft.world.phys.AABB real = bons.spaceprogram.ships.helm.Aboard.box(player);
+                net.minecraft.world.phys.Vec3 at = real == null ? player.m_20182_() : real.m_82399_();
+                WorldInfo.Nearest n = info.nearest(at.f_82479_, at.f_82480_, at.f_82481_, sphere);
                 if (n != null && n.distance() < HINT_RANGE) {
                     hints.put(player, n);
                 }
@@ -261,7 +264,8 @@ public final class ShipTravel {
                 }
                 record.pending = null;
             }
-            if (mode.openMenu && (record.commander == null || !record.commander.m_6084_() || record.commander.m_9236_() != level)) {
+            // 2.10.0: a ship its Navigator takes down has its landing spot already
+            if (mode.openMenu && !(record.guided && record.commander == null) && (record.commander == null || !record.commander.m_6084_() || record.commander.m_9236_() != level)) {
                 ServerPlayer previous = record.commander;
                 ServerPlayer nearestPlayer = playerAboard(ship, level);
                 if (previous != null && previous != nearestPlayer) {
@@ -462,18 +466,32 @@ public final class ShipTravel {
      * StarSystems.planetName), sent when the text changes (at most every HINT_MIN_GAP ticks) and repeated unchanged only
      * every HINT_REFRESH ticks so it does not fade; 2.0.0 sent it to every player near a planet every tick with the raw
      * dimension id, which also overwrote the wrench readout and the boots message.
+     * 2.14.0 (bug sweep T10): only while it comes nearer. Whoever had just left the Earth read "Entering Earth" all the way out.
+     * A player's place jumps back and forth by some blocks on a fast ship: they come nearer once they are HINT_TURN blocks
+     * nearer than they have been, and go away once they are as much further off again.
      */
     private static void sendHints(ServerLevel level, Map<ServerPlayer, WorldInfo.Nearest> hints) {
         long now = level.m_7654_().m_129921_();
         hints.forEach((player, n) -> {
-            String distance = DISTANCE.format(Math.max(n.distance() - CAPTURE_RANGE, 0.0));
-            String key = n.planet().dimension().m_135782_() + "|" + distance;
+            String planet = n.planet().dimension().m_135782_().toString();
             SentHint last = SENT_HINTS.get(player);
-            long since = last == null ? Long.MAX_VALUE : now - last.tick();
-            if (last != null && (key.equals(last.key()) ? since < HINT_REFRESH : since < HINT_MIN_GAP)) {
+            if (last == null || !last.planet().equals(planet)) {
+                last = new SentHint("", now - HINT_MIN_GAP, planet, n.distance(), false);
+            }
+            boolean nearer = last.nearer() ? n.distance() < last.turn() + HINT_TURN : n.distance() <= last.turn() - HINT_TURN;
+            double turn = nearer != last.nearer() ? n.distance() : nearer ? Math.min(last.turn(), n.distance()) : Math.max(last.turn(), n.distance());
+            if (!nearer) {
+                SENT_HINTS.put(player, new SentHint("", now - HINT_MIN_GAP, planet, turn, false));
                 return;
             }
-            SENT_HINTS.put(player, new SentHint(key, now));
+            String distance = DISTANCE.format(Math.max(n.distance() - CAPTURE_RANGE, 0.0));
+            String key = planet + "|" + distance;
+            long since = now - last.tick();
+            if (key.equals(last.key()) ? since < HINT_REFRESH : since < HINT_MIN_GAP) {
+                SENT_HINTS.put(player, new SentHint(last.key(), last.tick(), planet, turn, true));
+                return;
+            }
+            SENT_HINTS.put(player, new SentHint(key, now, planet, turn, true));
             player.m_5661_(Component.m_237110_("bons_space_program.message.planet.entering",
                     new Object[] {bons.spaceprogram.logistics.StarSystems.planetName(n.planet().dimension()), distance}), true);
         });
@@ -481,7 +499,8 @@ public final class ShipTravel {
         SENT_HINTS.keySet().removeIf(p -> p.m_9236_() == level && !hints.containsKey(p));
     }
 
-    private record SentHint(String key, long tick) {
+    /** {@code key}, {@code tick}: the text sent last; {@code nearer}: they come nearer; {@code turn}: the nearest they came since, or else the furthest they were. */
+    private record SentHint(String key, long tick, String planet, double turn, boolean nearer) {
     }
 
     private static final Map<ServerPlayer, SentHint> SENT_HINTS = new java.util.WeakHashMap<>();
@@ -489,6 +508,8 @@ public final class ShipTravel {
     private static final int HINT_MIN_GAP = 5;
     /** An unchanged hint is sent again after this many ticks (the action bar shows a text for 60 ticks). */
     private static final int HINT_REFRESH = 50;
+    /** Blocks nearer or further off before a player counts as having turned round. */
+    private static final double HINT_TURN = 10.0;
 
     private static boolean taken(Map<ResourceKey<Level>, ShipTeleporter> jumps, LoadedServerShip ship) {
         for (ShipTeleporter t : jumps.values()) {
@@ -522,7 +543,9 @@ public final class ShipTravel {
         ServerPlayer best = null;
         double bestDistance = Double.MAX_VALUE;
         for (ServerPlayer p : playersAboard(ship, level)) {
-            double d = p.m_20275_(cx, cy, cz);
+            net.minecraft.world.phys.AABB real = bons.spaceprogram.ships.helm.Aboard.box(p);
+            double d = (real == null ? p.m_20182_() : new net.minecraft.world.phys.Vec3(real.m_82399_().f_82479_, real.f_82289_, real.m_82399_().f_82481_))
+                    .m_82531_(cx, cy, cz);
             if (d < bestDistance) {
                 best = p;
                 bestDistance = d;
@@ -539,7 +562,9 @@ public final class ShipTravel {
             if (p.getClass() != ServerPlayer.class || p.m_5833_()) {
                 continue;
             }
-            net.minecraft.world.phys.AABB bb = p.m_20191_();
+            // 2.14.0: the server has somebody who walks the deck of a fast ship up to a second's way behind it
+            net.minecraft.world.phys.AABB real = bons.spaceprogram.ships.helm.Aboard.box(p);
+            net.minecraft.world.phys.AABB bb = real != null ? real : p.m_20191_();
             if (bb.f_82291_ < box.minX() - 10 || bb.f_82288_ > box.maxX() + 10 || bb.f_82292_ < box.minY() - 10 || bb.f_82289_ > box.maxY() + 10
                     || bb.f_82293_ < box.minZ() - 10 || bb.f_82290_ > box.maxZ() + 10) {
                 continue;

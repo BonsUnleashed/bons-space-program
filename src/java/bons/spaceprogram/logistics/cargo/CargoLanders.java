@@ -272,6 +272,9 @@ public final class CargoLanders {
             empty = pad.receive(hold);
             BlockPos p = pad.m_58899_();
             commit.block(level, p);
+            if (items(hold) != before) {
+                bons.spaceprogram.sound.PadSounds.in(level, p);   // 2.12.0 (N1)
+            }
             where = "cargo pad " + p.m_123341_() + " " + p.m_123342_() + " " + p.m_123343_();
             at = CargoNotices.pad(level.m_46472_(), p, pad.padName());
         } else {

@@ -1,0 +1,33 @@
+{
+ "name": "Domesticar",
+ "icon": "bons_space_program:cinder_culture",
+ "category": "bons_space_program:wildlife",
+ "priority": true,
+ "sortnum": 1,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Un animal salvaje se domestica con el cultivo de su familia: $(l)Ceniza$(), $(l)Pelágico$() o $(l)Etéreo$(), indicado en su página.$(br2)Cada cultivo que uses en él llena un corazón sobre su cabeza. Es tuyo al tercer corazón (pequeño), quinto (mediano) u octavo (grande), a veces antes."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "El acercamiento",
+   "text": "La mayoría de los animales salvajes huye de un jugador que se acerca a menos de 5 a 7 bloques. $(l)Agáchate$() y te dejarán acercarte.$(br2)Las especies luchadoras no huyen. Además devuelven los golpes, y la campana joviana ataca primero."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cultivos",
+   "text": "Un cultivo se hace con una muestra de meteorito. Las muestras salen de nódulos de meteorito, en la Tierra y en los campos de meteoritos, y a veces de un animal salvaje que mataste.$(br2)El descomponedor de Biomancy crea el cultivo. Sin Biomancy, fabrícalo con la muestra, polvo de hueso y un cubo de agua, o usa un cuenco de Create o la cámara de reacción de Mekanism."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Un animal domesticado",
+   "text": "Te sigue. Agáchate y usa la mano vacía para que siga, se quede o vigile el lugar.$(br2)Su cultivo lo cura y rellena su reserva de 12, que gastan los luchadores a distancia y los animales de apoyo.$(br2)Estas monturas no necesitan silla. Los portadores se abren como un cofre."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Tres monturas antiguas",
+   "text": "$(l)Trotador espinado$(): se domestica como un caballo, montándolo; necesita silla.$(br2)$(l)Leviatán campanado$(): alimentado con algas, acepta 1 de cada 3 veces.$(br2)$(l)Serafín alavelo$(): suelta patas de conejo cerca; tras cuatro a ocho te acepta."
+  }
+ ]
+}

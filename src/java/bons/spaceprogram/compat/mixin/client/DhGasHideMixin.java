@@ -23,7 +23,7 @@ import org.spongepowered.asm.mixin.injection.ModifyArg;
  * list ignoredRenderBlockCsv: this adds [compat] dh_lod_hidden_blocks to the names it starts from, before the set is
  * built and published to its worker threads. Nothing is written to Distant Horizons' config; an id that does not exist
  * is skipped by Distant Horizons itself (one warning). On Forge the wrapper class is BlockStateWrapper_forge (checked
- * with javap against Distant Horizons 3.3.2; Upstream.ONLY_IN keeps it to that version).
+ * with javap against Distant Horizons 3.3.2 and 3.5.0; Upstream.ONLY_IN keeps it to those versions).
  */
 @Mixin(targets = "com.seibel.distanthorizons.common.wrappers.block.BlockStateWrapper_forge", remap = false)
 public abstract class DhGasHideMixin {

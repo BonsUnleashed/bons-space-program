@@ -1,0 +1,60 @@
+{
+ "name": "Uranus",
+ "icon": "bons_space_program:spindrift_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 15,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Drei heimische Tiere schweben über Uranus' Decks: ein Schwarm, die Herde, die von ihm frisst, und der Jäger der Herde."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:spindrift_spawn_egg",
+   "title": "Gischtschwarm",
+   "link_recipe": false,
+   "text": "Nicht ein Tier, sondern ein Schwarm leuchtender Stäubchen, der in der offenen Luft über den Decks schwebt. Er weicht vor allem aus, was sich innerhalb von 6 Blöcken schnell bewegt. Größere Tiere fressen von ihm und schaden ihm nicht."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Gezähmt$() ist er ein Unterstützer: Eine leere Hand gibt dir für 30 Sekunden Resistenz.$(br2)$(l)Zähmen$(): Ätherische Kultur, 3 Herzen. Schleichend nähern.$(br2)$(l)Hinterlässt$(): Ätherische Aromakultur. Einem Jäger selten eine Ätherische Meteorprobe."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gehalten",
+   "text": "Gefüttert hinterlässt er einmal am Tag Leuchtsteinstaub, nach Zeit in der Höhe.$(br2)Siehe $(l)Begleiter halten$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:haze_comb_spawn_egg",
+   "title": "Dunstwabe",
+   "link_recipe": false,
+   "text": "Ein bereifter lebender Ballon. Herden treiben über die Decks und fressen Gischtschwärme. Kommt eine Glasweihe auf 20 Blöcke heran, rückt die Herde zusammen."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Gezähmt$() ist sie ein schwebendes Lastentier mit 9 Plätzen: Eine leere Hand öffnet sie.$(br2)$(l)Zähmen$(): Pelagische Kultur, 5 Herzen. Schleichend nähern.$(br2)$(l)Hinterlässt$(): Pelagischen Perlenrogen. Einem Jäger selten eine Pelagische Meteorprobe."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gehalten",
+   "text": "Gefüttert hinterlässt sie einmal am Tag Dunstgelee, nach einer halben Minute in der Höhe oder im Regen.$(br2)Siehe $(l)Begleiter halten$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:glass_harrier_spawn_egg",
+   "title": "Glasweihe",
+   "link_recipe": false,
+   "text": "Ein schwebender Splitter aus lebender Membran. Sie jagt wilde Dunstwaben mit Pfeilen."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Gezähmt$() ist sie ein Scharfschütze: Was ihr Pfeil trifft, leuchtet 5 Sekunden lang.$(br2)$(l)Zähmen$(): Ätherische Kultur, 5 Herzen.$(br2)$(l)Hinterlässt$(): Ätherische Aromakultur. Einem Jäger selten eine Ätherische Meteorprobe."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gehalten",
+   "text": "Gefüttert hinterlässt sie einmal am Tag zweimal abgeworfenes Glas, nach Zeit im Flug oder einer Jagd.$(br2)Siehe $(l)Begleiter halten$()."
+  }
+ ]
+}

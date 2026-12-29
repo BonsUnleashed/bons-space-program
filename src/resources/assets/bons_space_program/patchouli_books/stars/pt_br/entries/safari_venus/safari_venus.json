@@ -1,0 +1,71 @@
+{
+ "name": "Vênus",
+ "icon": "bons_space_program:bastion_maw_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 10,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Quatro animais são nativos de Vênus. O fogo não os fere, nem o ácido do ar."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:bastion_maw_spawn_egg",
+   "title": "Goela-baluarte",
+   "link_recipe": false,
+   "text": "Uma gigante blindada e lenta de Vênus que anda sozinha. Quando cai chuva ácida, os Javalis-de-fumarola a até 16 blocos se aproximam e ficam ao lado dela. Não caça nada e luta contra quem a atacar."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domada$(), é uma guarda pesada. Golpes na frente perdem dois terços da força, e o golpe dela arremessa o alvo para trás.$(br2)$(l)Como domar$(): Cultura de Cinzas, 8 corações.$(br2)$(l)Deixa$(): Proteína cultivada. Para quem caça, raramente uma Amostra de meteoro de cinzas."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sob cuidados",
+   "text": "Alimentada, uma vez por dia deixa uma Escama de tartaruga, uma placa solta, depois de um tempo de guarda ou de uma luta.$(br2)Veja $(l)Cuidando de companheiros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:choir_spindle_spawn_egg",
+   "title": "Fuso-cantor",
+   "link_recipe": false,
+   "text": "Um tripé alto de Vênus, sempre sozinho. Caça Javalis-de-fumarola com dardos à distância e, a cada crepúsculo, soa um acorde."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domado$(), é um guarda que atira dardos de longe; sua cultura os repõe.$(br2)$(l)Como domar$(): Cultura Etérica, 8 corações.$(br2)$(l)Deixa$(): Cultura aromática etérica. Para quem caça, raramente uma Amostra de meteoro etérico."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sob cuidados",
+   "text": "Alimentado, uma vez por dia deixa Fragmentos de ametista, quando canta ao crepúsculo.$(br2)Veja $(l)Cuidando de companheiros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:ossuary_duelist_spawn_egg",
+   "title": "Duelista-do-ossário",
+   "link_recipe": false,
+   "text": "Um andarilho solitário de Vênus cujos membros em lâmina se dobram numa bainha viva. Não caça nada e luta contra quem o atacar."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domado$(), é um lutador corpo a corpo ao seu lado.$(br2)$(l)Como domar$(): Cultura de Cinzas, 5 corações.$(br2)$(l)Deixa$(): Proteína cultivada. Para quem caça, raramente uma Amostra de meteoro de cinzas."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sob cuidados",
+   "text": "Alimentado, uma vez por dia deixa Ossos, depois de uma luta ou de um tempo de guarda.$(br2)Veja $(l)Cuidando de companheiros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:thornback_spawn_egg",
+   "title": "Andejo-espinhoso",
+   "link_recipe": false,
+   "text": "A montaria blindada de seis patas de Vênus. Rebanhos vagam pelas Terras Cinzentas e em nenhuma outra parte do planeta."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Como domar$(): como um cavalo. Monte com a mão vazia até ele aceitar você e depois coloque a sela.$(br2)O fogo não o fere, nem o ácido de Vênus."
+  }
+ ]
+}

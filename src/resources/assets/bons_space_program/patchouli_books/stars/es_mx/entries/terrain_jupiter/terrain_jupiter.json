@@ -1,0 +1,16 @@
+{
+ "name": "Júpiter",
+ "icon": "minecraft:white_wool",
+ "category": "bons_space_program:items",
+ "sortnum": 25,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Júpiter tiene tres cubiertas de gas sólido, veteadas con otros gases. Columnas tormentosas suben de la cubierta media en anchos yunques sobre la superior. Viaja al norte o al sur para cruzar cinturones oscuros y desgarrados y zonas de nubes más densas."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "La Gran Mancha Roja está centrada en x 2400, z -1800. Su óvalo abarca unos 3000 por 1600 bloques. Muros de nubes en espiral rodean un ojo de unos 480 bloques de ancho, abierto hacia lo profundo. Una niebla rojiza marca el territorio de la tormenta."
+  }
+ ]
+}

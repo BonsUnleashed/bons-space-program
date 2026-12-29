@@ -1,0 +1,33 @@
+{
+ "name": "舰桥控制台",
+ "icon": "bons_space_program:bridge_console",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "在已组装的飞船上放置舰桥控制台。用它查看下一次穿越、整个编队的垂直限制，以及附近有多少船员拥有空气或宇航服保护。你自己的宇航服会单独检查。"
+  },
+  {
+   "type": "patchouli:text",
+   "anchor": "display_row",
+   "text": "朝向相同、并排放置的控制台共用一个画面。一个显示下方的行星和你的速度。两个会多出地平仪：绿色圆环标出飞船实际前进的方向。三个会多出星系地图上的航线。四个及以上会多出飞船状态。"
+  },
+  {
+   "type": "patchouli:text",
+   "anchor": "display_turn",
+   "text": "放置控制台时，屏幕朝向你。之后想调转方向，就潜行并空手对着要作为正面的那一面使用。小星球的朝向与窗外的行星一致，旁边的琥珀色光点就是你的飞船。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "返回点依照着陆设置而定。出发时控制台显示当前区块作为预览，实际起飞时确定新的返回点。在太空中，它报告最近的行星以及记忆的区块或首次着陆范围。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "使用 Create 时，可在控制台上放置显示链接器，并指向一块四行的翻牌显示器。要留出全部四项读数的空间。空气读数描述船员当前状况，无法保证穿越之后舱室仍保持密封。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:bridge_console"
+  }
+ ]
+}

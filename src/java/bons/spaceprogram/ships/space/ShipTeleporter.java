@@ -1,6 +1,8 @@
 package bons.spaceprogram.ships.space;
 
 import bons.spaceprogram.ships.api.ShipTravelEvent;
+import bons.spaceprogram.ships.helm.Aboard;
+import bons.spaceprogram.ships.item.DeckHold;
 import it.unimi.dsi.fastutil.longs.Long2ObjectLinkedOpenHashMap;
 import it.unimi.dsi.fastutil.longs.LongArrayList;
 import it.unimi.dsi.fastutil.longs.LongOpenHashSet;
@@ -11,6 +13,7 @@ import java.util.Map;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.Vec3;
 import net.minecraftforge.common.MinecraftForge;
@@ -198,7 +201,7 @@ final class ShipTeleporter {
             });
         }
         for (Jump j : added) {
-            collectRiders(j.ship, origin, target, turn, shift);
+            collectRiders(j, added, origin, target, turn, shift);
         }
     }
 
@@ -221,7 +224,15 @@ final class ShipTeleporter {
                 }
             }
         }
-        boolean hold = ArrivalHold.enabled() && !crew.isEmpty();
+        // 2.14.0 (bug sweep T1): a loose animal (or a thing lying) aboard a ship nobody is on: held for a moment, too, or the
+        // ship had left it behind before it could be noted as aboard (ArrivalHold.aboard)
+        it.unimi.dsi.fastutil.longs.LongSet loose = new it.unimi.dsi.fastutil.longs.LongOpenHashSet();   // the chunks they arrive in
+        riders.forEach((e, rider) -> {
+            if (!(e instanceof ServerPlayer) && org.valkyrienskies.mod.common.util.EntityDragger.isDraggable(e) && !VSGameUtilsKt.isBlockInShipyard(from, e.m_20182_())) {
+                loose.add(new net.minecraft.world.level.ChunkPos(net.minecraft.core.BlockPos.m_274446_(rider.destination())).m_45588_());
+            }
+        });
+        boolean hold = ArrivalHold.enabled() && (!crew.isEmpty() || !loose.isEmpty());
         List<java.util.UUID> crewIds = new ArrayList<>();
         for (ServerPlayer p : crew) {
             crewIds.add(p.m_20148_());
@@ -234,7 +245,7 @@ final class ShipTeleporter {
                 continue;
             }
             LOG.info("Bons Space Program [ships]: ship {} ({}) -> {} {}{}", ship.getSlug(), ship.getId(), to.m_46472_().m_135782_(), fmt(j.pos),
-                    hold ? " (held until its crew is ready)" : "");
+                    !hold ? "" : crew.isEmpty() ? " (held for a moment: something loose is aboard)" : " (held until its crew is ready)");
             ship.setStatic(false);
             if (hold) {
                 teleport(ship, j.pos, j.rot, new Vector3d(), new Vector3d());
@@ -268,7 +279,7 @@ final class ShipTeleporter {
             riders.clear();
             if (hold) {
                 crew.removeIf(p -> p.m_9236_() != to);
-                ArrivalHold.hold(to, held, crew, later);
+                ArrivalHold.hold(to, held, crew, later, loose);
             }
         }
     }
@@ -434,14 +445,36 @@ final class ShipTeleporter {
         return velocity ? ship.getVelocity() : ship.getAngularVelocity();
     }
 
-    private void collectRiders(LoadedServerShip ship, Vector3dc origin, Vector3dc target, Quaterniondc turn, Vector3dc shift) {
+    private void collectRiders(Jump jump, List<Jump> group, Vector3dc origin, Vector3dc target, Quaterniondc turn, Vector3dc shift) {
+        LoadedServerShip ship = jump.ship;
+        // 2.14.0 (bug sweep O1-1): whoever stands on this ship goes with it, from their place ON it. The server's place of a
+        // player on foot is one to two ticks old: at 60 blocks a second they arrived 3 to 5 blocks below the deck they stood
+        // on, in the hold or under the keel, and from about 150 on they were not found at all and stayed behind.
+        // The same for the animal a player steers. Valkyrien Skies keeps the ship for 25 ticks after somebody has left it (a
+        // waystone, a pearl, a jump over board): only who is on it or close beside it by now comes along this way.
+        for (ServerPlayer p : from.m_6907_()) {
+            Entity root = p.m_20201_();
+            if (root.m_213877_() || root != p && root.m_6688_() != p || Aboard.carrier(root) != ship.getId()) {
+                continue;
+            }
+            Vector3d on = Aboard.place(root, ship);
+            if (!within(ship.getShipAABB(), on, ENTITY_COLLECT_RANGE)) {
+                continue;
+            }
+            // 2.14.0 (bug sweep T14): and with the feet on the deck as the ship lies there
+            Vector3d stands = root instanceof LivingEntity body ? DeckHold.stands(from, body, on, ship, jump.rot) : null;
+            Vector3d late = ship.getTransform().getShipToWorld().transformPosition(stands != null ? stands : on).sub(root.m_20185_(), root.m_20186_(), root.m_20189_());
+            // everybody on that animal is as late as the animal
+            Mapper mapper = new Mapper(from, new Vector3d(origin).sub(late), new Vector3d(target), new Quaterniond(turn), new Vector3d(shift));
+            riders.put(root, new Rider(mapper.apply(root), mapper));   // its own ship's group, whoever found them first
+        }
         AABBd world = new AABBd(ship.getWorldAABB());
         AABBic yard = ship.getShipAABB();
         if (yard != null) {
             AABB yardBox = new AABB(yard.minX() - SHIPYARD_ENTITY_RANGE, yard.minY() - SHIPYARD_ENTITY_RANGE, yard.minZ() - SHIPYARD_ENTITY_RANGE,
                     yard.maxX() + SHIPYARD_ENTITY_RANGE, yard.maxY() + SHIPYARD_ENTITY_RANGE, yard.maxZ() + SHIPYARD_ENTITY_RANGE);
             for (Entity e : from.m_6249_(null, yardBox, e -> true)) {
-                addRider(e, origin, target, turn, shift);
+                addRider(e, group, origin, target, turn, shift);
             }
             // where the ship was a tick ago counts too (a fast ship's riders lag a little behind its box)
             AABBd yardWorld = new AABBd(yard.minX(), yard.minY(), yard.minZ(), yard.maxX(), yard.maxY(), yard.maxZ())
@@ -451,11 +484,21 @@ final class ShipTeleporter {
         AABB around = new AABB(world.minX - ENTITY_COLLECT_RANGE, world.minY - ENTITY_COLLECT_RANGE, world.minZ - ENTITY_COLLECT_RANGE,
                 world.maxX + ENTITY_COLLECT_RANGE, world.maxY + ENTITY_COLLECT_RANGE, world.maxZ + ENTITY_COLLECT_RANGE);
         for (Entity e : from.m_6249_(null, around, e -> true)) {
-            addRider(e, origin, target, turn, shift);
+            addRider(e, group, origin, target, turn, shift);
+        }
+        for (ServerPlayer p : from.m_6907_()) {   // 2.14.0 (T14): the game's index of who is where can miss one (Aboard.around)
+            if (around.m_82390_(p.m_20182_())) {
+                addRider(p, group, origin, target, turn, shift);
+            }
         }
     }
 
-    private void addRider(Entity entity, Vector3dc origin, Vector3dc target, Quaterniondc turn, Vector3dc shift) {
+    private static boolean within(AABBic yard, Vector3dc at, double range) {
+        return yard != null && at.x() > yard.minX() - range && at.x() < yard.maxX() + range && at.y() > yard.minY() - range
+                && at.y() < yard.maxY() + range && at.z() > yard.minZ() - range && at.z() < yard.maxZ() + range;
+    }
+
+    private void addRider(Entity entity, List<Jump> group, Vector3dc origin, Vector3dc target, Quaterniondc turn, Vector3dc shift) {
         if (entity instanceof net.minecraftforge.entity.PartEntity<?>) {
             // 2.6.12 (space sweep 6 F2): Forge's Level.getEntities also returns the body parts of multipart mobs. A part
             // taken as a root became a fresh mob of its parent's type in the new world (EntityTravel copies by type): one
@@ -475,7 +518,20 @@ final class ShipTeleporter {
                 && !VSGameUtilsKt.isBlockInShipyard(from, root.m_20182_())) {
             return;
         }
-        Mapper mapper = new Mapper(from, new Vector3d(origin), new Vector3d(target), new Quaterniond(turn), new Vector3d(shift));
+        Vector3d start = new Vector3d(origin);
+        if (root instanceof LivingEntity body && !VSGameUtilsKt.isBlockInShipyard(from, root.m_20182_())) {
+            // 2.14.0 (bug sweep T14): whoever stands on a deck stands on it there, too, whichever way the ship lies then
+            Vector3dc at = new Vector3d(root.m_20185_(), root.m_20186_(), root.m_20189_());
+            for (Jump j : group) {
+                Vector3d on = j.ship.getTransform().getWorldToShip().transformPosition(new Vector3d(at));
+                Vector3d stands = within(j.ship.getShipAABB(), on, 3.0) ? DeckHold.stands(from, body, on, j.ship, j.rot) : null;
+                if (stands != null) {
+                    start.sub(j.ship.getTransform().getShipToWorld().transformPosition(stands).sub(at));
+                    break;
+                }
+            }
+        }
+        Mapper mapper = new Mapper(from, start, new Vector3d(target), new Quaterniond(turn), new Vector3d(shift));
         riders.put(root, new Rider(mapper.apply(root), mapper));
     }
 

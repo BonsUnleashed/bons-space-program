@@ -1,0 +1,16 @@
+{
+ "name": "Mercure",
+ "icon": "minecraft:basalt",
+ "category": "bons_space_program:items",
+ "sortnum": 21,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Des terrasses sombres et de longs escarpements courbes traversent Mercure. Les grands cratères ont des fonds plats et des pics ; certains ont des rayons pâles. De petits creux blancs parsèment la roche ; d'étroites fosses profondes sur les hautes terrasses renferment de la glace. Des grottes sèches s'ouvrent au-dessus du rivage de lave."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "En x 996, z 575 s'étend un bassin large de 3 000 blocs. Son fond sombre s'incline vers une mer de lave contre l'anneau opposé. Des sillons rayonnent du cratère central. Des anneaux montagneux brisés l'entourent ; des mares de lave éparses subsistent au-delà du bassin."
+  }
+ ]
+}

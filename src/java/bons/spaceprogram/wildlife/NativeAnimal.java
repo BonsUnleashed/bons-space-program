@@ -86,7 +86,7 @@ public class NativeAnimal extends PathfinderMob implements GeoEntity {
         // Mob calls registerGoals before the species field is assigned.
         if (!level.m_5776_()) setupGoals();
         // 2.8.7 (bug sweep A3): experience as the creatures these replaced gave (Monster 5; Animal / WaterAnimal 1 to 3)
-        f_21364_ = kind.hostile ? 5 : 1 + level.f_46441_.m_188503_(3);
+        f_21364_ = kind.hostile ? 5 : 1 + f_19796_.m_188503_(3);
     }
     ResourceLocation skin() { return skins[Math.floorMod(m_20148_().hashCode(),skins.length)]; }
     @Override protected void m_8097_() {

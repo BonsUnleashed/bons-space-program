@@ -1,0 +1,23 @@
+{
+ "name": "Animaux indigènes",
+ "icon": "bons_space_program:bellback_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "priority": true,
+ "sortnum": 0,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Les mondes vivants ont leurs propres animaux. Chaque monde a une entrée dans ce chapitre : où vivent ses animaux, comment ils se comportent, ce qu'ils laissent et comment apprivoiser ceux qui peuvent être gardés.$(br2)$(l:taming/taming)Apprivoisement$(/l) et $(l:companions/companions)Garder des compagnons$(/l) traitent de la vie avec un animal apprivoisé."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Ce qu'ils laissent",
+   "text": "Les animaux de la famille cendrée laissent de la protéine de culture. La famille pélagique laisse des œufs de perle pélagiques ou une pièce de culture persillée, la famille éthérée de la culture aromatique éthérée.$(br2)Les grands animaux en laissent davantage."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Échantillons",
+   "text": "Quand vous tuez vous-même, il y a une petite chance d'obtenir l'échantillon de météore de la famille : 5 sur 100 pour un petit animal, 10 pour un moyen, 15 pour un grand."
+  }
+ ]
+}

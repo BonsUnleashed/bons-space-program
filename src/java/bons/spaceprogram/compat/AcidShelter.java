@@ -48,7 +48,10 @@ public final class AcidShelter {
         if (memo != null && now >= memo[0] && now - memo[0] < MEMO_TICKS) {
             return memo[1] != 0L;
         }
-        boolean roof = roofAbove(level, entity.m_20185_(), entity.m_20191_().f_82292_, entity.m_20189_());
+        // 2.14.0 (bug sweep O2-1): on foot aboard a fast ship the server's own place lags behind the roof
+        AABB moved = entity instanceof net.minecraft.server.level.ServerPlayer sp ? bons.spaceprogram.ships.helm.Aboard.box(sp) : null;
+        boolean roof = moved == null ? roofAbove(level, entity.m_20185_(), entity.m_20191_().f_82292_, entity.m_20189_())
+                : roofAbove(level, (moved.f_82288_ + moved.f_82291_) / 2.0, moved.f_82292_, (moved.f_82290_ + moved.f_82293_) / 2.0);
         MEMO.put(entity, new long[] {now, roof ? 1L : 0L});
         return roof;
     }

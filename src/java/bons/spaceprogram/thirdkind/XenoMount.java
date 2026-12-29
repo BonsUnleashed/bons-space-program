@@ -412,7 +412,7 @@ public abstract class XenoMount extends TamableAnimal implements Saddleable, Con
             LivingEntity owner = m_269323_();
             if (other == owner) return true;
             if (owner != null) {
-                if (other instanceof TamableAnimal t && t.m_21830_(owner)) return true;
+                if (other instanceof net.minecraft.world.entity.OwnableEntity o && owner.m_20148_().equals(o.m_21805_())) return true;   // 2.14.0: horses too
                 return owner.m_7307_(other);
             }
         }

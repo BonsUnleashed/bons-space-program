@@ -1,0 +1,21 @@
+{
+ "name": "火星空洞",
+ "icon": "minecraft:smooth_basalt",
+ "category": "bons_space_program:items",
+ "sortnum": 24,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "火星地下，大教堂地带敞开为高阔的厅堂；别处岩石则收拢为管道和小室。裂谷区带有深邃的裂隙。层理分明的岩壁显出其规模，裂谷上横跨岩桥，大教堂沿壁有平台。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "一条蜿蜒的长廊从熔岩管通向卤水海岸。日光井照入部分大教堂。热泉花园有顶部嵌着岩浆块的黑色烟囱和阶梯状矿物池。生命只留在空洞中；火星表面依旧荒芜。"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "气穴",
+   "text": "不要脱下宇航服。埃罗诺斯大教堂有空气，而火星大部分地方没有。用 $(l)/spaceprogram air$() 查看你的确切位置。宇航服建议见$(l:reaching_space/reaching_space)抵达太空$(/l)。"
+  }
+ ]
+}

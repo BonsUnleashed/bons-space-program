@@ -45,6 +45,9 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
     volatile double peripheralPower;
     int creativeMax = CREATIVE_MAX;
     int signal;
+    /** 2.10.0: the ship channel this engine follows ("" = none); the whole group shares it, like the computer settings. */
+    String channel = "";
+    private long syncedAt;
     private boolean redstoneDirty = true;
     private ThrusterSource source;
     private int syncedStep = -1;
@@ -56,6 +59,13 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
     public float clientRequested;
     public ThrusterGroup.Limit clientLimit = ThrusterGroup.Limit.NONE;
     public boolean clientPeripheral;
+    /** 2.12.0 (N1), client: a burning group's propellant (or steam) is running out; what ShipSounds heard last tick. */
+    public boolean clientLow;
+    public float heardPower = -1.0F;
+    private boolean syncedLow;
+    /** The clients were told a power too small for one step, as from the last drop of fuel: they have to hear of its end, too. */
+    private boolean syncedWhisper;
+    private long glowUntil;
     private LazyOptional<IEnergyStorage> energyCap = LazyOptional.of(() -> new GroupEnergy(this));
     private LazyOptional<IFluidHandler> fluidCap = LazyOptional.of(() -> new GroupFluids(this));
     /** 2.6.1 (C8), nuclear thrusters: this block's share of its group's steam and the water waiting to leave (mB). */
@@ -136,6 +146,23 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
             peripheralMode = from.peripheralMode;
             peripheralPower = from.peripheralPower;
             m_6596_();
+        }
+    }
+
+    // ---- 2.10.0: channels (ships.helm.ShipBus) ------------------------------------------------------------------------
+
+    public String channel() {
+        return channel;
+    }
+
+    /** Put the whole group on {@code name} ("" = off). */
+    public void setChannel(String name) {
+        ThrusterGroup g = liveGroup();
+        for (ThrusterBlockEntity m : g == null ? java.util.List.of(this) : java.util.List.copyOf(g.members)) {
+            if (!m.channel.equals(name)) {
+                m.channel = name;
+                m.m_6596_();
+            }
         }
     }
 
@@ -227,8 +254,14 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
         if (m_58901_()) {
             return;
         }
-        boolean lit = g.power > 0.0;
+        // 2.14.0: the helm holds a ship with short whispers of its engines: the nozzle glows from 1/32 of its power on and
+        // goes out ten ticks after the last of it, not with every one
+        long time = level.m_46467_();
+        if (g.power >= 1.0 / 32.0) {
+            glowUntil = time + 10L;
+        }
         BlockState state = m_58900_();
+        boolean lit = time < glowUntil && time >= glowUntil - 10L;
         // 2.6.12 (space sweep 6 B9): only the two nuclear thrusters have a lit model (their glowing nozzle). For the others
         // every on / off was a block change sent to every client and a rebuilt chunk section, with nothing to see.
         if (kind().nuclear() && state.m_61143_(ThrusterBlock.LIT) != lit) {
@@ -243,10 +276,17 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
         if (group != g) {
             // the group fell apart during its own tick (B1): the next tick forms it again and syncs (the sync reads the field)
             syncedStep = -1;
-        } else if (step != syncedStep || requestedStep != syncedRequested || limit != syncedLimit) {
+        } else if ((step != syncedStep || requestedStep != syncedRequested || limit != syncedLimit || g.low != syncedLow || syncedWhisper && g.power <= 0.0)
+                // 2.10.0: a helm or a channel changes the power every tick; the clients hear of it five times a second,
+                // and at once when an engine starts or stops
+                && (g.taken() && channel.isEmpty() || !g.helmDriven(level.m_46467_()) && channel.isEmpty() || syncedStep < 0
+                || step == 0 != (syncedStep == 0) || level.m_46467_() - syncedAt >= 4L || level.m_46467_() < syncedAt)) {
+            syncedAt = level.m_46467_();
             syncedStep = step;
             syncedRequested = requestedStep;
             syncedLimit = limit;
+            syncedLow = g.low;
+            syncedWhisper = step == 0 && g.power > 0.0;
             sendSync();
         }
         if (water > 0) {
@@ -347,6 +387,7 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
         if (clientPower > 0.0F && f_58857_ != null) {
             ClientHooks.thrusterParticles(f_58857_, f_58858_, facing().m_122424_(), kind(), clientPower);
         }
+        bons.spaceprogram.sound.ShipSounds.engine(this);   // 2.12.0 (N1)
     }
 
     // ---- wrench ---------------------------------------------------------------------------------------------------------
@@ -357,7 +398,8 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
             return InteractionResult.PASS;
         }
         Player player = ctx.m_43723_();
-        if (kind() == ThrusterKind.CREATIVE && player != null && player.m_6047_()) {
+        // the sneak key, not the crouching pose: a flying player never has that pose, and a low ceiling gives it to everybody
+        if (kind() == ThrusterKind.CREATIVE && player != null && player.m_6144_()) {
             int next = creativeMax + CREATIVE_STEP;
             next = next > CREATIVE_MAX ? CREATIVE_STEP : next;
             // the whole group takes the new maximum (SHIPS-08: the group pushes with its first member's value, so setting
@@ -510,6 +552,9 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
         if (kind() == ThrusterKind.CREATIVE) {
             tag.m_128405_("CreativeMax", creativeMax);
         }
+        if (!channel.isEmpty()) {
+            tag.m_128359_("Channel", channel);
+        }
         if (kind().nuclear()) {
             tag.m_128356_("Steam", steam);
             tag.m_128405_("Water", water);
@@ -530,6 +575,7 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
             peripheralMode = tag.m_128471_("PeripheralMode");
             peripheralPower = Math.max(0.0, Math.min(1.0, tag.m_128459_("PeripheralPower")));
         }
+        channel = bons.spaceprogram.ships.helm.ShipBus.clean(tag.m_128461_("Channel"));
         energy = Math.max(0, stock.m_128451_("Energy"));
         ListTag list = stock.m_128437_("Tanks", Tag.f_178203_);
         for (int i = 0; i < tanks.length; i++) {
@@ -550,9 +596,11 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
     @Override
     protected void syncTag(CompoundTag tag) {
         tag.m_128344_("Mode", (byte) (global ? 1 : 0));
-        tag.m_128350_("CurrentPower", group == null ? 0.0F : (float) group.power);
+        // what rounds to no step is no power: a last whisper would stay on the clients, the step to 0 is never sent
+        tag.m_128350_("CurrentPower", group == null || group.power < 1.0 / 64.0 ? 0.0F : (float) group.power);
         tag.m_128350_("RequestedPower", group == null ? 0.0F : (float) group.requested);
         tag.m_128344_("Limit", (byte) (group == null ? ThrusterGroup.Limit.NONE : group.limit).ordinal());
+        tag.m_128379_("LowFuel", group != null && group.low);
         tag.m_128379_("Peripheral", peripheralMode);
         if (kind() == ThrusterKind.CREATIVE) {
             tag.m_128405_("CreativeMax", creativeMax);
@@ -568,6 +616,7 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
         ThrusterGroup.Limit[] limits = ThrusterGroup.Limit.values();
         clientLimit = limit >= 0 && limit < limits.length ? limits[limit] : ThrusterGroup.Limit.NONE;
         clientPeripheral = tag.m_128471_("Peripheral");
+        clientLow = tag.m_128471_("LowFuel");
         if (tag.m_128441_("CreativeMax")) {
             creativeMax = tag.m_128451_("CreativeMax");
         }

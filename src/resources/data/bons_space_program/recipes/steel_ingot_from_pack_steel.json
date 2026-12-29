@@ -2,7 +2,13 @@
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
     {
-      "tag": "forge:ingots/steel"
+      "type": "forge:difference",
+      "base": {
+        "tag": "forge:ingots/steel"
+      },
+      "subtracted": {
+        "item": "cosmos:steel_ingot"
+      }
     }
   ],
   "result": {

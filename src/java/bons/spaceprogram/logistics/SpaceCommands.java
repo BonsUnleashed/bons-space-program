@@ -117,6 +117,10 @@ public final class SpaceCommands {
                     + search.shipBlocked() + " slot(s) with a ship): ").m_7220_(Stations.failure(search.failure(), system)));
             return 0;
         }
+        if (Stations.nothingStays(system, spot, size)) {
+            source.m_81352_(Component.m_237113_("nothing can be built in open space while enable_empty_space_chunk is on (bons_space_program-server.toml)"));
+            return 0;
+        }
         UUID id = owner == null ? NOBODY : owner.m_20148_();
         Stations.Built b = Stations.place(system, planetKey, id, owner == null ? "/spaceprogram (nobody)" : owner.m_7755_().getString(),
                 template, size, spot, start);

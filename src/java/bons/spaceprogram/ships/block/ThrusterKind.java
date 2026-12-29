@@ -30,6 +30,9 @@ public enum ThrusterKind {
 
     public static final TagKey<Fluid> HYDROGEN = TagKey.m_203882_(Registries.f_256808_, new ResourceLocation("bons_space_program", "liquid_hydrogen"));
     public static final TagKey<Fluid> OXYGEN = TagKey.m_203882_(Registries.f_256808_, new ResourceLocation("bons_space_program", "liquid_oxygen"));
+    /** 2.12.0 (N4): the scooped gases as propellants, both denser than what they stand in for: half the volume a tick. */
+    public static final TagKey<Fluid> METHANE = TagKey.m_203882_(Registries.f_256808_, new ResourceLocation("bons_space_program", "liquid_methane"));
+    public static final TagKey<Fluid> FLUORINE = TagKey.m_203882_(Registries.f_256808_, new ResourceLocation("bons_space_program", "liquid_fluorine"));
     /** One block's share of each tank (Starlance: 10,000 mB per block of the group). */
     public static final int TANK_PER_BLOCK = 10_000;
 
@@ -110,6 +113,11 @@ public enum ThrusterKind {
         };
     }
 
+    /** 2.12.0 (N4): how much of this propellant a powerful thruster burns, against hydrogen or oxygen (1). */
+    public static double volume(Fluid fluid) {
+        return fluid.m_205067_(METHANE) || fluid.m_205067_(FLUORINE) ? 0.5 : 1.0;
+    }
+
     /** Whether tank {@code slot} takes {@code fluid}. */
     public boolean accepts(int slot, Fluid fluid) {
         if (fluid == null || fluid == Fluids.f_76191_) {
@@ -117,7 +125,8 @@ public enum ThrusterKind {
         }
         return switch (this) {
             case AIR -> slot == 0 && fluid == Fluids.f_76193_;
-            case POWERFUL -> slot == 0 ? fluid.m_205067_(HYDROGEN) : slot == 1 && fluid.m_205067_(OXYGEN);
+            case POWERFUL -> slot == 0 ? fluid.m_205067_(HYDROGEN) || fluid.m_205067_(METHANE)
+                    : slot == 1 && (fluid.m_205067_(OXYGEN) || fluid.m_205067_(FLUORINE));
             case CREATIVE, NUCLEAR, HEAVY_NUCLEAR -> false;
         };
     }

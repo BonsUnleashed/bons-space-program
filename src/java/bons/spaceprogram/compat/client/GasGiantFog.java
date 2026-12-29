@@ -68,7 +68,9 @@ public final class GasGiantFog {
         if (l == null) {
             return new float[] {260F - 170F * s, 0.55F * s};
         }
-        return new float[] {l[0] * (1F - 0.55F * s), Math.min(0.95F, l[1] + 0.35F * s)};
+        // 2.14.0 (bug sweep T24): never less than what the squall brings above the deck: just under it the layer itself is still thin
+        // (3,520 blocks), so the squall was gone between y 240 and about 210
+        return new float[] {Math.min(l[0] * (1F - 0.55F * s), 260F - 170F * s), Math.max(Math.min(0.95F, l[1] + 0.35F * s), 0.55F * s)};
     }
 
     public static void register() {
@@ -120,7 +122,7 @@ public final class GasGiantFog {
 
     /**
      * The layered fog's ramp for the terrain at camera height y: {start, end, w}, or null where there is none. Off Distant
-     * Horizons' path {end x 0.05, end, -1} as always; on it (DH draws the far terrain, no shader pack) the 2.6.18 fog_cost
+     * Horizons' path {end x 0.05 (eased in, nearOf), end, -1}; on it (DH draws the far terrain, no shader pack) the 2.6.18 fog_cost
      * ramp shared with DH's far fog (PlanetWeatherRenderer.dhRamp): under the decks, where the fog ends inside the render
      * distance, exactly the layer's; in the thin air just under the top deck it opens towards DH's own far fog instead of
      * leaving DH's far terrain sharp behind a fogged near terrain.
@@ -134,7 +136,7 @@ public final class GasGiantFog {
         if (PlanetWeatherRenderer.dhPath(farPlane)) {
             return PlanetWeatherRenderer.dhRamp(l[0], 0.05F, farPlane);
         }
-        return new float[] {l[0] * 0.05F, l[0], -1F};
+        return new float[] {PlanetWeatherRenderer.nearOf(l[0], l[0] * 0.05F, farPlane), l[0], -1F};
     }
 
     /** The render distance in blocks (Forge's fog event may come with a far plane another fog has pulled in already). */

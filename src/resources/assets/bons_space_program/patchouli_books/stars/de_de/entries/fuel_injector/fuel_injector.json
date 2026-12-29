@@ -1,0 +1,32 @@
+{
+ "name": "Triebwerks-Treibstoffinjektor",
+ "icon": "bons_space_program:fuel_injector",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Leite flüssigen Treibstoff hinein (Tank für 4.000 mB). Er verbrennt bis zu 20 mB pro Tick in einen Speicher von 32.000 FE und gibt bis zu 8.192 FE pro Tick an jeden berührten Block ab: zuerst an Lufttriebwerke und Gyroskope, dann an andere Maschinen."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Energie pro mB: Kryotreibstoff 2.048, Raketentreibstoff 1.126, Methan 240, Rohöl 205, Wasserstoff 80 und die Treibstoffe anderer Mods. Ein Lufttriebwerk bei vollem Signal verbrennt etwa 0,03 mB Raketentreibstoff pro Tick, ein Gyroskop etwa 0,23.$(br2)Mit Clockwork wandelt ein angeschlossener Gaskanal auch heißes Gas (über 370 K) in Energie um."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/fuel_injector",
+   "text": "Mit Ad-Astra-Teilen."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/fuel_injector",
+   "text": "Mit Mekanism-Teilen.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:fuel_injector",
+   "flag": "mod:create",
+   "text": "Mit Create-Teilen (ein Clockwork-Kanal statt der Pumpe, wenn Clockwork installiert ist)."
+  }
+ ]
+}

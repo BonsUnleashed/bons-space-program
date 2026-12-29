@@ -1,0 +1,21 @@
+{
+ "name": "Les Creux martiens",
+ "icon": "minecraft:smooth_basalt",
+ "category": "bons_space_program:items",
+ "sortnum": 24,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Sous Mars, le pays des cathédrales s'ouvre en hautes salles ; ailleurs, la roche se resserre autour de tubes et de petites chambres. Les provinces de faille portent de profonds gouffres. Des parois stratifiées donnent l'échelle, avec des ponts rocheux sur les failles et des balcons le long des cathédrales."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Une galerie sinueuse descend des tubes de lave vers les rives de saumure. Des puits de jour atteignent certaines cathédrales. Les jardins des évents ont des cheminées noires coiffées de magma et des bassins minéraux en terrasses. La vie reste dans les Creux ; la surface de Mars demeure nue."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Poches d'air",
+   "text": "Gardez votre combinaison. La cathédrale d'Aeronos a de l'air, mais pas la plus grande partie de Mars. Utilisez $(l)/spaceprogram air$() pour vérifier votre position exacte. Voir $(l:reaching_space/reaching_space)Atteindre l'espace$(/l) pour des conseils sur la combinaison."
+  }
+ ]
+}

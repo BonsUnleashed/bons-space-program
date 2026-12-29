@@ -13,11 +13,19 @@
         },
         {
             "type": "patchouli:text",
-            "text": "$(l)Steel from the clouds$()$(br2)On Saturn or J-1407b collect boron. At standard settings it gives 13 mB every five ticks. Two full cycles supply the 25 mB needed with one iron ingot in a heated Create basin for one Ad Astra steel ingot. Drain the old fluid before changing gas."
+            "text": "$(l)Steel from the clouds$()$(br2)On Saturn or J-1407b collect boron. At standard settings it gives 13 mB every five ticks. A bucket of it and four iron blocks make four steel blocks on a crafting table. With Create, 25 mB and one iron ingot in a heated basin make one steel ingot. Drain the old fluid before changing gas."
         },
         {
             "type": "patchouli:text",
-            "text": "With Create, in a basin (JEI shows each recipe): methane makes rocket fuel, more with oxygen; hydrogen and fluorine make rocket fuel; helium and an ice shard make cryo fuel; nitrogen and water make blue ice; argon and redstone make glowstone; ammonia pressed into bone meal makes more."
+            "text": "What the gases are good for:$(br2)Methane: rocket fuel in a Fuel Refinery, thruster fuel, or energy in a Fuel Injector.$(br)Helium: cryo fuel in a Fuel Refinery.$(br)Fluorine: burns in a Powerful Thruster in place of oxygen; with Mekanism, calcite makes it fluorite.$(br)Ammonia: more bone meal, and fast growth in an $(l:alien_planter/alien_planter)Alien Planter$(/l)."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Nitrogen: a bucket of it and four water buckets make four blue ice. Poured out, it freezes water to ice, turns lava to stone and puts out burning creatures.$(br)Argon: a bucket and four redstone make eight glowstone dust.$(br2)JEI shows every recipe."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "With Create, in a basin (JEI shows each recipe): methane makes rocket fuel, more with oxygen; hydrogen and fluorine make rocket fuel; helium and an ice shard make cryo fuel; nitrogen and water make blue ice; argon and redstone make glowstone; ammonia pressed into bone meal makes more, or fertilizer with Immersive Engineering."
         },
         {
             "type": "patchouli:crafting",

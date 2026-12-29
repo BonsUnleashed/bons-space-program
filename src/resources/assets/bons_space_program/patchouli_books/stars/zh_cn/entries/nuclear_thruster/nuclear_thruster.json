@@ -1,0 +1,23 @@
+{
+ "name": "核动力推进器",
+ "icon": "bons_space_program:nuclear_thruster_block",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "以 Mekanism 蒸汽代替能量运行：满信号时 300 kN，每刻消耗 200 mB 蒸汽。由设为输出冷却剂的裂变反应堆端口供给，或经由加压管道。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "每 1 mB 蒸汽离开时变为 1 mB 水，推入旁边的管道或储罐：用管道送回反应堆，闭环即告完成。无处接收的水会作为废气排掉。并排的核动力推进器像其他推进器一样共享信号和蒸汽。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "留意反应堆：推进器停歇时，它的蒸汽无处可去，堆芯会升温。请在同一蒸汽管线上保留一台汽轮机，或让逻辑适配器停止反应堆。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:nuclear_thruster"
+  }
+ ]
+}

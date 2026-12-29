@@ -1,5 +1,6 @@
 package bons.spaceprogram.worlds;
 
+import com.mojang.brigadier.arguments.DoubleArgumentType;
 import com.mojang.brigadier.arguments.IntegerArgumentType;
 import com.mojang.brigadier.builder.LiteralArgumentBuilder;
 import java.util.List;
@@ -18,14 +19,20 @@ import net.minecraft.world.phys.Vec3;
  * <li>/spaceprogram worlds meteors near - the nearest meteor field planned around the source position (2.6.0);</li>
  * <li>/spaceprogram worlds meteors list &lt;range&gt; - every field planned within range blocks, one METEOR_FIELD line each
  * (rigs force-load these), with the keep-out zone that refuses it, if any;</li>
- * <li>/spaceprogram worlds meteors stats - fields started and the time spent placing rocks in this run.</li></ul>
+ * <li>/spaceprogram worlds meteors stats - fields started and the time spent placing rocks in this run;</li>
+ * <li>/spaceprogram worlds space_size [size [confirm]] - how far apart this world's planets stand (2.13.0), and changing it.</li></ul>
  */
 public final class WorldsCommands {
     private WorldsCommands() {
     }
 
     public static void addTo(LiteralArgumentBuilder<CommandSourceStack> root) {
-        root.then(Commands.m_82127_("worlds").then(Commands.m_82127_("gaia")
+        root.then(Commands.m_82127_("worlds").then(Commands.m_82127_("space_size").executes(ctx -> size(ctx.getSource()))
+                        .then(Commands.m_82129_("size", DoubleArgumentType.doubleArg(1.0, 8.0))
+                                .executes(ctx -> size(ctx.getSource(), DoubleArgumentType.getDouble(ctx, "size"), false))
+                                .then(Commands.m_82127_("confirm")
+                                        .executes(ctx -> size(ctx.getSource(), DoubleArgumentType.getDouble(ctx, "size"), true)))))
+                .then(Commands.m_82127_("gaia")
                 .then(Commands.m_82127_("status").executes(ctx -> status(ctx.getSource())))
                 .then(Commands.m_82127_("place").executes(ctx -> place(ctx.getSource(), false))
                         .then(Commands.m_82127_("force").executes(ctx -> place(ctx.getSource(), true)))))
@@ -63,6 +70,42 @@ public final class WorldsCommands {
             source.m_288197_(() -> Component.m_237113_(text), false);
         }
         return found.size();
+    }
+
+    private static int size(CommandSourceStack source) {
+        double now = SpaceSize.of(source.m_81377_());
+        source.m_288197_(() -> Component.m_237113_("Space size in this world: " + now + " (new worlds: " + WorldsConfig.spaceSize() + ")"), false);
+        return 1;
+    }
+
+    private static int size(CommandSourceStack source, double to, boolean go) {
+        double now = SpaceSize.of(source.m_81377_());
+        if (to == now) {
+            source.m_81352_(Component.m_237113_("Space size is " + now + " already"));
+            return 0;
+        }
+        if (go && SpaceSizeMove.busy()) {
+            source.m_81352_(Component.m_237113_("The space size is being changed already"));
+            return 0;
+        }
+        SpaceSizeMove.Report r = SpaceSizeMove.run(source, to, go);
+        if (r.players() > 0) {
+            source.m_81352_(Component.m_237113_("Nobody may be in space while its size changes: " + r.players() + " still there"));
+            return 0;
+        }
+        if (!go) {
+            for (String line : r.lines()) {
+                source.m_288197_(() -> Component.m_237113_("Would move " + line), false);
+            }
+            for (String note : r.notes()) {
+                source.m_288197_(() -> Component.m_237113_("Note: " + note), false);
+            }
+        }
+        source.m_288197_(() -> Component.m_237113_(go ? "Getting ready to move " + r.ships() + " ships; nobody may go to space until it is done"
+                : "Space size " + now + " -> " + to + ": " + r.ships() + " ships would move with their planets; blocks cannot move, so " + r.stations()
+                        + " stations and anything else built in space would stay behind. Take ships off the ropes and bearings of such blocks first,"
+                        + " back the world up, then add 'confirm'."), go);
+        return 1;
     }
 
     private static ServerLevel gaia(CommandSourceStack source) {

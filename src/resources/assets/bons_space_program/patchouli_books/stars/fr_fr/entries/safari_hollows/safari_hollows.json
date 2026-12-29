@@ -1,0 +1,108 @@
+{
+ "name": "Les Creux martiens",
+ "icon": "bons_space_program:suture_strider_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 11,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "La surface de Mars est sans vie. Les six animaux de ce chapitre vivent en dessous, dans les Creux : les cathédrales d'Aeronos, les tubes de lave, les gouffres de faille, la mer de saumure et les jardins des évents."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:suture_strider_spawn_egg",
+   "title": "Arpenteur suturé",
+   "link_recipe": false,
+   "text": "Le plus grand animal des Creux, sur de longues pattes en échasses. Des troupeaux vivent dans les cathédrales d'Aeronos et les tubes de lave et broutent les chapeaux géants d'aeronos."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Apprivoisé$(), c'est une monture terrestre : montez-le avec une main vide, sans selle.$(br2)$(l)Apprivoisement$() : culture cendrée, 8 cœurs. Approchez accroupi.$(br2)$(l)Laisse$() : de la protéine de culture. Au chasseur, rarement un échantillon de météore cendré."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gardé",
+   "text": "Nourri, il laisse une fois par jour de la protéine de culture, après vous avoir porté une minute.$(br2)Voir $(l)Garder des compagnons$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:ravel_hound_spawn_egg",
+   "title": "Limier effiloché",
+   "link_recipe": false,
+   "text": "Six pattes et un ruban de muscle. Des meutes dans les cathédrales d'Aeronos et les tubes de lave chassent les fendoirs écarlates, et les petits des arpenteurs quand il y en a."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Apprivoisé$(), c'est un combattant rapide à vos côtés.$(br2)$(l)Apprivoisement$() : culture cendrée, 5 cœurs.$(br2)$(l)Laisse$() : de la protéine de culture. Au chasseur, rarement un échantillon de météore cendré."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gardé",
+   "text": "Nourri, il laisse une fois par jour de la protéine de culture, après une chasse ou un temps de garde.$(br2)Voir $(l)Garder des compagnons$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:rift_hopper_spawn_egg",
+   "title": "Sauteur des failles",
+   "link_recipe": false,
+   "text": "Un animal compact bâti autour d'un grand ressort. Des bandes vivent dans les cathédrales d'Aeronos et les gouffres de faille et broutent les chapeaux d'aeronos."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Apprivoisé$(), c'est une monture : montez-le avec une main vide, et maintenez la touche de saut pour charger un long bond.$(br2)$(l)Apprivoisement$() : culture cendrée, 5 cœurs. Approchez accroupi.$(br2)$(l)Laisse$() : de la protéine de culture. Au chasseur, rarement un échantillon de météore cendré."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gardé",
+   "text": "Nourri, il laisse une fois par jour de la protéine de culture, après vous avoir porté ou avoir bondi.$(br2)Voir $(l)Garder des compagnons$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:cradleback_spawn_egg",
+   "title": "Dos-berceau",
+   "link_recipe": false,
+   "text": "Un coffre-fort ambulant et scellé. Des troupeaux vivent autour de la mer de saumure, sur sa calcite et son tuf."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Apprivoisé$(), c'est un porteur à 27 emplacements : une main vide l'ouvre.$(br2)$(l)Apprivoisement$() : culture pélagique, 8 cœurs. Approchez accroupi.$(br2)$(l)Laisse$() : une pièce de culture persillée. Au chasseur, rarement un échantillon de météore pélagique."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gardé",
+   "text": "Nourri, il laisse une fois par jour deux sels de saumure, après avoir pataugé dans l'eau ou à côté.$(br2)Voir $(l)Garder des compagnons$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:knuckleback_spawn_egg",
+   "title": "Dos-noueux",
+   "link_recipe": false,
+   "text": "Un dôme cuirassé de la taille d'un pouce, dans les jardins des évents. Il va jusqu'aux lumières ocre des évents et les lèche, et se roule en boule quand un pique-aiguille approche à 4 blocs."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Apprivoisé$(), c'est un garde de poche. Roulé en boule, il ne subit qu'un quart des dégâts.$(br2)$(l)Apprivoisement$() : culture cendrée, 3 cœurs.$(br2)$(l)Laisse$() : de la protéine de culture. Au chasseur, rarement un échantillon de météore cendré."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gardé",
+   "text": "Nourri, il laisse une fois par jour de la poudre d'os, près des grenouillumières ocre ou après un temps de garde.$(br2)Voir $(l)Garder des compagnons$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:needlejack_spawn_egg",
+   "title": "Pique-aiguille",
+   "link_recipe": false,
+   "text": "Un ressort de muscle et de piquants de la taille d'un chat. Des couples rôdent dans les jardins des évents et chassent les dos-noueux sauvages."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Apprivoisé$(), c'est un escarmoucheur qui bondit pour attaquer.$(br2)$(l)Apprivoisement$() : culture cendrée, 3 cœurs.$(br2)$(l)Laisse$() : de la protéine de culture. Au chasseur, rarement un échantillon de météore cendré."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Gardé",
+   "text": "Nourri, il laisse une fois par jour des flèches, ses piquants tombés, après un combat ou un temps de garde.$(br2)Voir $(l)Garder des compagnons$()."
+  }
+ ]
+}

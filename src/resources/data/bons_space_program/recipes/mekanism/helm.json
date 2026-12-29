@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "pattern": [
+    "IWI",
+    "CBC",
+    "PAP"
+  ],
+  "key": {
+    "I": {
+      "tag": "forge:ingots/steel"
+    },
+    "W": {
+      "tag": "minecraft:wool"
+    },
+    "C": {
+      "tag": "forge:circuits/basic"
+    },
+    "B": {
+      "item": "bons_space_program:bridge_console"
+    },
+    "P": {
+      "tag": "forge:plates/steel"
+    },
+    "A": {
+      "tag": "forge:circuits/advanced"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:helm"
+  }
+}

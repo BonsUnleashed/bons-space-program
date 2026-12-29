@@ -1,0 +1,32 @@
+{
+ "name": "Стыковочный порт",
+ "icon": "bons_space_program:docking_port",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Соединяет два корабля. Поставьте по порту на каждый корпус кольцом наружу. Когда два кольца почти соприкоснутся, лицом к лицу и на малой скорости, порты защёлкнутся и стянут корабли. Лампы сменят янтарный цвет на зелёный. Порт может стоять и на земле."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Нажмите ПКМ по защёлкнутому порту или подайте на него сигнал редстоуна, и он отпустит. Оба корабля сразу свободны, так что отходите медленно.$(br2)Сцепленные корабли летят вместе. Приказ навигатора «Стыковка» сам выстроит корабль напротив свободного порта."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/docking_port",
+   "text": "С деталями Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/docking_port",
+   "text": "С деталями Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:docking_port",
+   "flag": "mod:create",
+   "text": "С деталями Create."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "name": "J-1900",
+ "icon": "bons_space_program:lode_grazer_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 18,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Dois animais são nativos do mundo de níquel J-1900, e costumam ser encontrados juntos."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:lode_grazer_spawn_egg",
+   "title": "Pastador-magnético",
+   "link_recipe": false,
+   "text": "Um herbívoro do tamanho de uma vaca sob uma carapaça de magnetita. Rebanhos andam pelas planícies de níquel e raspam pedra de níquel bruto em chuvas de faíscas. Bocas-de-dedal montam em suas costas."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domado$(), é um carregador com 18 espaços: a mão vazia o abre.$(br2)$(l)Como domar$(): Cultura de Cinzas, 5 corações. Agache-se para chegar perto.$(br2)$(l)Deixa$(): Proteína cultivada. Para quem caça, raramente uma Amostra de meteoro de cinzas."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sob cuidados",
+   "text": "Alimentado, uma vez por dia deixa Proteína cultivada, perto de pedra de níquel bruto ou com carga a bordo.$(br2)Veja $(l)Cuidando de companheiros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:thimblemaw_spawn_egg",
+   "title": "Boca-de-dedal",
+   "link_recipe": false,
+   "text": "Uma bolsa de amostras viva com dedos pequenos e cuidadosos. Sobe num Pastador-magnético selvagem e anda nele de meio a um minuto."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domado$(), é um mensageiro: use um item nele para escolher o que ele coleta. Ele pega esse item por perto e leva até você.$(br2)$(l)Como domar$(): Cultura de Cinzas, 3 corações. Agache-se para chegar perto.$(br2)$(l)Deixa$(): Proteína cultivada. Para quem caça, raramente uma Amostra de meteoro de cinzas."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sob cuidados",
+   "text": "Alimentado, uma vez por dia deixa Proteína cultivada, quando a bolsa carrega algo.$(br2)Veja $(l)Cuidando de companheiros$()."
+  }
+ ]
+}

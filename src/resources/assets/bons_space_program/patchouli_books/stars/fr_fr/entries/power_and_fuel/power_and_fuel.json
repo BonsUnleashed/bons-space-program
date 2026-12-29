@@ -1,0 +1,20 @@
+{
+ "name": "Énergie et carburant",
+ "icon": "bons_space_program:fuel_injector",
+ "category": "bons_space_program:blocks",
+ "sortnum": -2,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Les propulseurs poussent quand un $(l:helm/helm)poste de pilotage$(/l), un canal, un ordinateur ou un signal de redstone le leur demande ; un signal plus fort donne plus de poussée. Chaque type a aussi besoin de son propre carburant (page suivante). Un gyroscope consomme jusqu'à 256 FE par tick (réglages du serveur) ; toute source de Forge Energy convient."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Le propulseur à air a besoin de 32 FE par tick et d'air. Dans l'air raréfié et dans l'espace, il consomme de l'eau à la place, jusqu'à 4 mB par tick.$(br2)Le propulseur puissant n'a pas besoin d'énergie : il brûle de l'oxygène, 10 mB par tick à plein signal, et deux fois plus d'hydrogène. Amenez les deux par tuyau. Le méthane et le fluor d'un collecteur de gaz conviennent aussi, en quantité moitié moindre.$(br2)Les propulseurs nucléaires fonctionnent à la vapeur d'un réacteur à fission et la rendent en eau."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Pas de générateur à bord ? Placez un $(l:fuel_injector/fuel_injector)injecteur de carburant de propulseur$(/l) près des propulseurs à air et des gyroscopes et amenez-y du carburant liquide. Il transforme le carburant en énergie pour chaque bloc qu'il touche. Chaque propulseur indique sa force et sa consommation dans son infobulle."
+  }
+ ]
+}

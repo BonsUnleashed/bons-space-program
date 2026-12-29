@@ -1,7 +1,20 @@
 {
   "variants": {
-    "": {
-      "model": "bons_space_program:block/living/hive_mass"
-    }
+    "": [
+      {
+        "model": "bons_space_program:block/living/hive_mass"
+      },
+      {
+        "model": "bons_space_program:block/living/hive_mass",
+        "y": 180
+      },
+      {
+        "model": "bons_space_program:block/living/hive_mass_b"
+      },
+      {
+        "model": "bons_space_program:block/living/hive_mass_b",
+        "y": 180
+      }
+    ]
   }
 }

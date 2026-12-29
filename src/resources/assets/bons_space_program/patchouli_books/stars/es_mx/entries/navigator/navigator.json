@@ -1,0 +1,28 @@
+{
+ "name": "Navegador",
+ "icon": "bons_space_program:landing_beacon",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "El piloto automático del timón. Siéntate al timón, pulsa N y elige una orden. La nave la cumple sola y mientras tanto puedes caminar por ella. Donde no hay gravedad, la cubierta te sujeta como unas botas magnéticas. Pulsa cualquier tecla de vuelo en el timón y la nave vuelve a ser tuya al instante."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(li)Despegar: en línea recta hasta salir de la atmósfera$(li)Ir a un planeta: despegar si hace falta, cruzar el espacio, bajar y aterrizar$(li)Aterrizar aquí: bajar al terreno llano de debajo$(li)Aterrizar en una baliza: volar hasta ella y posarse$(li)Mantener posición: quedarse en el sitio$(li)Acoplar: alinearse con un puerto de acoplamiento libre"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Antes de partir, el navegador comprueba si los motores pueden sostener la nave, aquí y en el destino. Si no pueden, lo dice y se queda.$(br2)También necesita combustible para todo el viaje, así que mira primero el indicador."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Baliza de aterrizaje",
+   "text": "Marca una plataforma de aterrizaje. Ponla en el centro de un sitio llano y despejado, más grande que tu nave. Aparece con su nombre en la lista del navegador.$(br2)Ponle nombre con una etiqueta, o renómbrala en un yunque antes de colocarla."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:landing_beacon"
+  }
+ ]
+}

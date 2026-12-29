@@ -1,0 +1,71 @@
+{
+ "name": "Glacio",
+ "icon": "bons_space_program:censerling_spawn_egg",
+ "category": "bons_space_program:wildlife",
+ "sortnum": 17,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Cuatro animales de Glacio se pueden domesticar. Comparten sus campos nevados con manadas de pezuñabanicos, barrenas de neviza y colmilludos de morrena, y con los cazadores que siguen a las manadas."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:censerling_spawn_egg",
+   "title": "Incensarín",
+   "link_recipe": false,
+   "text": "Un diminuto recipiente andante que se abre como una campana. Vive sobre el permafrost y el musgo de escarcha de Glacio, y en ningún otro sitio."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticado$(), es de apoyo: la mano vacía te da Resistencia durante 30 segundos.$(br2)$(l)Domesticar$(): cultivo etéreo, 3 corazones. Agáchate para acercarte.$(br2)$(l)Deja$(): cultivo aromático etéreo. Al cazador, raras veces una muestra de meteorito etéreo."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cuidado",
+   "text": "Alimentado, una vez al día deja resina de incensario, cerca de campanillas de aurora.$(br2)Ver $(l)Cuidar compañeros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:loomkeeper_spawn_egg",
+   "title": "Guardatelar",
+   "link_recipe": false,
+   "text": "Un armario andante. Uno salvaje camina hacia cualquier objeto tirado a 6 bloques o menos y lo guarda dentro de sí. Lo que tomó cae cuando muere."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticado$(), es un portador de 9 casillas: la mano vacía lo abre.$(br2)$(l)Domesticar$(): cultivo pelágico, 5 corazones. Agáchate para acercarte.$(br2)$(l)Deja$(): Huevas perladas pelágicas. Al cazador, raras veces una muestra de meteorito pelágico."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cuidado",
+   "text": "Alimentado, una vez al día deja una madeja de seda, cuando su armario guarda un acopio.$(br2)Ver $(l)Cuidar compañeros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:veilkit_spawn_egg",
+   "title": "Velito",
+   "link_recipe": false,
+   "text": "Un diminuto oyente que lleva sus sentidos como un velo plegado. Vive en cualquier parte de Glacio, en la nieve o en una cueva, de día o de noche."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticado$(), es un explorador: la mano vacía lo sube a tu hombro, y te avisa de criaturas hostiles a 8 bloques o menos.$(br2)$(l)Domesticar$(): cultivo etéreo, 3 corazones. Agáchate para acercarte.$(br2)$(l)Deja$(): cultivo aromático etéreo. Al cazador, raras veces una muestra de meteorito etéreo."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cuidado",
+   "text": "Alimentado, una vez al día deja cultivo aromático etéreo, tras un minuto en tu hombro.$(br2)Ver $(l)Cuidar compañeros$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "bons_space_program:veilwing_spawn_egg",
+   "title": "Serafín alavelo",
+   "link_recipe": false,
+   "text": "Un volador enmascarado, parecido a una polilla, con cuatro alas en flecha. Camina y, más o menos una vez por minuto, alza un vuelo corto. Uno salvaje caza animales más pequeños que él y, raras veces, a un jugador."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Domesticar$(): suelta patas de conejo cerca de uno salvaje. Se las come y, tras cuatro a ocho, te acepta.$(br2)Ensíllalo para volar. El estofado de conejo lo hace criar."
+  }
+ ]
+}

@@ -68,6 +68,12 @@ public final class ShipsConfig {
     public static ForgeConfigSpec.IntValue ASSEMBLER_ENERGY;
     public static ForgeConfigSpec.IntValue ASSEMBLER_MAX_BLOCKS;
     public static ForgeConfigSpec.ConfigValue<List<? extends String>> ASSEMBLER_BLACKLIST;
+    // [Helm], 2.10.0
+    public static ForgeConfigSpec.BooleanValue HELM_ENABLED;
+    public static ForgeConfigSpec.BooleanValue HELM_HOLD_EMPTY;
+    public static ForgeConfigSpec.BooleanValue HELM_HOLD_CREW;
+    public static ForgeConfigSpec.DoubleValue HELM_MAX_TURN;
+    public static ForgeConfigSpec.DoubleValue NAVIGATOR_AIR_SPEED;
     // [Optimize]
     public static ForgeConfigSpec.BooleanValue EMPTY_SPACE_CHUNKS;
     // [Misc]
@@ -201,6 +207,22 @@ public final class ShipsConfig {
                         o -> o instanceof String);
         b.pop();
 
+        // 2.10.0
+        b.push("Helm");
+        HELM_ENABLED = b.comment("The helm flies ships. false: the seat still seats, it moves nothing.").define("helm_enabled", true);
+        HELM_HOLD_EMPTY = b.comment("A ship its helm was flying keeps flying itself when the pilot leaves the seat or the game: it stops and holds",
+                        "its place (or finishes the Navigator's order). false: its engines go off, as if nobody were there.")
+                .define("helm_holds_without_pilot", true);
+        HELM_HOLD_CREW = b.comment("Where there is no gravity the deck of a ship its helm flies holds those aboard, whichever way the ship lies: they can",
+                        "walk on the way, and whoever stands still keeps the place. It pulls them in from as far and as hard as magnetic boots",
+                        "do. Beyond that distance they float. false: only boots hold them.")
+                .define("helm_holds_crew", true);
+        HELM_MAX_TURN = b.comment("Fastest a helm turns a ship, radians per second (big ships turn as fast as their gyros and thrusters allow).")
+                .defineInRange("helm_max_turn", 0.9, 0.05, 6.0);
+        NAVIGATOR_AIR_SPEED = b.comment("Fastest the Navigator flies a ship inside a world with ground, blocks per second.")
+                .defineInRange("navigator_air_speed", 60.0, 5.0, 150.0);
+        b.pop();
+
         b.push("Optimize");
         EMPTY_SPACE_CHUNKS = b.comment("Do not load or save chunks in Cosmic Horizons' space worlds (less memory and disk at high speed);",
                         "then blocks can only be built on ships. Turn on Misc.enable_place_ship_platform with it. Off by default.")
@@ -250,6 +272,10 @@ public final class ShipsConfig {
                 .define("vs_real_height_range", true);
     }
 
+    /** 2.8.10 (B1): the engines' flames and the light they throw (client). */
+    public static ForgeConfigSpec.BooleanValue ENGINE_PLUMES;
+    public static ForgeConfigSpec.BooleanValue ENGINE_PLUME_LIGHT;
+
     /** CLIENT keys, inside [ships]. */
     public static void defineClient(ForgeConfigSpec.Builder k) {
         k.push("Optimize");
@@ -258,6 +284,12 @@ public final class ShipsConfig {
         AIR_THRUSTER_PARTICLES = k.comment("Air-jet particles per air or creative thruster per tick (Starlance drew 100, which fills the particle limit",
                         "with about 20 such thrusters).")
                 .defineInRange("air_thruster_particles", 20, 0, 100);
+        // 2.8.10 (B1)
+        ENGINE_PLUMES = k.comment("Engines burn with a flame of their own: a jet with shock diamonds in air, a wide violet bell in vacuum, short and",
+                        "smoky in thick gas, a star from far away. false = the older puffs of particles (then air_thruster_particles counts).")
+                .define("engine_plumes", true);
+        ENGINE_PLUME_LIGHT = k.comment("The flame lights the hull and the ground around it (at most ten lights at once, nearest first). Needs engine_plumes.")
+                .define("engine_plume_light", true);
         k.pop();
     }
 
