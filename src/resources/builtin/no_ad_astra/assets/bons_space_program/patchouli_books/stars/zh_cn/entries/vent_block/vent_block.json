@@ -1,0 +1,28 @@
+{
+  "name": "推进器通风格栅",
+  "icon": "bons_space_program:vent_block",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "一种推进器火焰可穿过的格栅。在喷口前方的船体上安装通风格栅，推进器即可从飞船内部点火。火焰仍会燃烧并推动它在格栅之外触及的一切。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/vent_block",
+      "text": "使用 Cosmic Horizons 零件时。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/vent_block",
+      "text": "使用 Mekanism 零件时。",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:vent_block",
+      "flag": "mod:create",
+      "text": "使用 Create 零件时。"
+    }
+  ]
+}

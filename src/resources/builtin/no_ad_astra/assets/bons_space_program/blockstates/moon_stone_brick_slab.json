@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "bons_space_program:block/stand_ins/moon_stone_brick_slab"
+    },
+    "type=double": {
+      "model": "bons_space_program:block/stand_ins/moon_stone_bricks"
+    },
+    "type=top": {
+      "model": "bons_space_program:block/stand_ins/moon_stone_brick_slab_top"
+    }
+  }
+}

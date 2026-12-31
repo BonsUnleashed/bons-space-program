@@ -5,14 +5,27 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "Un motor de vapor de 3×3×3: 30 000 kN a señal máxima con 20 000 mB de vapor por tick, lo que produce un ensamblaje de combustible de fisión a máximo rendimiento. Dale su propio circuito de reactor. En modo POSICIÓN empuja en su centro; el modo GLOBAL es más amable con las naves grandes."
+   "text": "Un motor de 3×3×3 que funciona con vapor de Mekanism en lugar de energía: 30 000 kN a señal máxima con 20 000 mB de vapor por tick, lo que produce un ensamblaje de combustible de fisión a máximo rendimiento. Dale su propio circuito de reactor con un $(l:steam_regulator/steam_regulator)regulador de vapor$(/l). En modo POSICIÓN empuja en su centro; el modo GLOBAL es más amable con las naves grandes."
   },
   {
    "type": "patchouli:text",
-   "text": "Colócalo contra un casco: su cara de empuje se apoya en el bloque que pulses. El vapor entra por cualquiera de sus 27 bloques; el agua sale por todos los lados menos el escape. Cualquier bloque admite la señal de redstone y una computadora. Romper cualquiera de sus bloques rompe todo el motor."
+   "text": "Colócalo contra un casco: su cara de empuje se apoya en el bloque que pulses, y en esa cara están los puertos.$(br2)$(l)Blanco$(), en el centro: entra vapor vivo.$(br)$(l)Azul$(), en las esquinas: sale el vapor usado.$(br)$(l)Verde$(), en los bordes: entra oxígeno líquido."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Un tubo presurizado desde un puerto azul hasta un lado azul de un $(l:steam_regulator/steam_regulator)regulador de vapor$(/l) cierra el circuito. Una tubería de agua en un puerto azul recibe lo mismo como agua. Lo que nada recoge se expulsa. Los demás lados no tienen puertos. Deja un bloque entre los tubos de vapor vivo y de vapor usado: contiguos se unen en una sola línea."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Sobrempuje$(): lleva oxígeno líquido a un puerto verde y a plena potencia el motor empuja la mitad más, con 200 mB de oxígeno por tick. Su llama se vuelve blanca y dorada. En el $(l:helm/helm)timón$(/l), en modo Cohete, mantén pulsada la tecla de empuje con el empuje al máximo. Sin oxígeno no cambia nada."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Vigila el reactor: con el motor apagado, su vapor no tiene adónde ir. Un regulador de vapor baja el quemado por sí solo; sin él, mantén una turbina en la misma línea. Cualquier bloque del motor admite la señal de redstone y una computadora, y un comparador lee cuánto vapor guarda. Romper cualquiera de sus bloques rompe todo el motor."
   },
   {
    "type": "patchouli:crafting",
+   "flag": "mod:mekanismgenerators",
    "recipe": "bons_space_program:heavy_nuclear_thruster"
   }
  ]

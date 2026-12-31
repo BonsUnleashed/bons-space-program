@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "bons_space_program:wonder_the_baths",
+      "weight": 1
+    },
+    {
+      "structure": "bons_space_program:wonder_ice_library",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 84,
+    "separation": 38,
+    "salt": 990335643
+  }
+}

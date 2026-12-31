@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "bons_space_program:iron_plating_button",
+    "bons_space_program:steel_plating_button",
+    "bons_space_program:desh_plating_button",
+    "bons_space_program:ostrum_plating_button",
+    "bons_space_program:calorite_plating_button",
+    "bons_space_program:glacian_button"
+  ]
+}

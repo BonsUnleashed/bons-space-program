@@ -1,0 +1,7 @@
+{
+  "type": "bons_space_program:moon_halls",
+  "seed_noise": "bons_space_program:landform_seed",
+  "height": "bons_space_program:moon/height",
+  "plains": "bons_space_program:moon/continents",
+  "output": "void"
+}

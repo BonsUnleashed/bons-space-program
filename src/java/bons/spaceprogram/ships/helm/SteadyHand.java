@@ -37,6 +37,8 @@ public final class SteadyHand {
     }
 
     private volatile Order order;
+    /** 2.19.0 (DS7): how hard the ship is to turn with what it carries docked (kg m2, ship axes); null: it carries nothing. */
+    private volatile Matrix3dc whole;
 
     // the physics thread's
     private boolean known;
@@ -63,6 +65,10 @@ public final class SteadyHand {
         return order;
     }
 
+    public void whole(Matrix3dc inertia) {
+        whole = inertia;
+    }
+
     public synchronized Seen take() {
         Seen s = new Seen(time, time > 0.0 ? new Vector3d(sum).div(time) : new Vector3d(), time > 0.0 ? load / time : 0.0);
         time = 0.0;
@@ -84,7 +90,9 @@ public final class SteadyHand {
             others.zero();
             return out;
         }
-        inertia.invert(inverse);
+        Matrix3dc all = whole;
+        Matrix3dc body = all == null ? inertia : all;
+        body.invert(inverse);
         if (known) {
             want.set(spin).sub(last).div(dt).sub(gave);
             if (want.isFinite()) {
@@ -103,7 +111,7 @@ public final class SteadyHand {
         }
         rate(o, rot, want);
         want.sub(spin).mul(o.spin).sub(others);
-        inertia.transform(want, out);
+        body.transform(want, out);
         out.x = Math.max(-cap, Math.min(cap, out.x));
         out.y = Math.max(-cap, Math.min(cap, out.y));
         out.z = Math.max(-cap, Math.min(cap, out.z));

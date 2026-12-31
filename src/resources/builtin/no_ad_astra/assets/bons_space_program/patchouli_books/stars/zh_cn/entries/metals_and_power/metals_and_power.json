@@ -1,0 +1,36 @@
+{
+  "name": "金属与电力",
+  "icon": "cosmos:steel_battery",
+  "category": "bons_space_program:blocks",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "钢由高炉炼成：放入铁锭即可。石英在高炉中会变成硅晶体。$(br2)切石机可将铁锭、钢锭、钛锭和镍锭切成板。$(br2)钛矿石位于月球和火星的岩石中，镍矿石位于金星的岩石中。"
+    },
+    {
+      "type": "patchouli:blasting",
+      "recipe": "bons_space_program:no_ad_astra/steel_ingot",
+      "recipe2": "bons_space_program:no_ad_astra/silicon_crystal"
+    },
+    {
+      "type": "patchouli:stonecutting",
+      "recipe": "bons_space_program:no_ad_astra/iron_plate",
+      "recipe2": "bons_space_program:no_ad_astra/steel_plate"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "太阳能",
+      "text": "Cosmic Horizons 的太阳能板和电池也能为本模组的机器、陀螺仪和推进器供电。把太阳能板或电池紧贴方块放置，或用电缆连到它。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:no_ad_astra/steel_battery",
+      "recipe2": "bons_space_program:no_ad_astra/cable"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "太阳能板会给它下方或旁边的电池充电。电缆从四个侧面向电池输电，只能从顶部和底部取电。$(br2)即使没有东西用电，电缆也会耗空电池，所以电池最好直接放在机器旁边。"
+    }
+  ]
+}

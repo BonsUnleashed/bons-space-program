@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TNT",
+    "GBG",
+    "TCT"
+  ],
+  "key": {
+    "T": {
+      "tag": "forge:plates/titanium"
+    },
+    "N": {
+      "item": "cosmos:steelengine"
+    },
+    "G": {
+      "item": "minecraft:bucket"
+    },
+    "B": {
+      "item": "minecraft:iron_block"
+    },
+    "C": {
+      "item": "cosmos:siliconchip"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:powerful_thruster_block"
+  }
+}

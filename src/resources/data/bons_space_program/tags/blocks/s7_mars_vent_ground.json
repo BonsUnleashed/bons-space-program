@@ -6,9 +6,15 @@
     "minecraft:magma_block",
     "minecraft:smooth_basalt",
     "minecraft:ochre_froglight",
-    "ad_astra:mars_stone",
+    {
+      "id": "ad_astra:mars_stone",
+      "required": false
+    },
     "cosmos:matian_sand",
-    "ad_astra:conglomerate",
+    {
+      "id": "ad_astra:conglomerate",
+      "required": false
+    },
     "minecraft:tuff"
   ]
 }

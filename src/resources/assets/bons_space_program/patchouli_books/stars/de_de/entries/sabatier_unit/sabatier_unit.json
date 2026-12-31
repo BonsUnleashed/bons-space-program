@@ -1,0 +1,36 @@
+{
+ "name": "Sabatier-Anlage",
+ "icon": "bons_space_program:sabatier_unit",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Treibstoff für den Heimweg von Mars oder Venus: Sie erzeugt Methan und Sauerstoff aus Wasser und dem Kohlendioxid der dortigen Luft.$(br2)Für jedes mB Methan braucht sie 2 mB Wasser und 1.200 FE und liefert außerdem 2 mB Sauerstoff, bis zu 20 mB Methan pro Sekunde. Mit weniger Strom arbeitet sie langsamer."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Sie atmet durch ihre Vorderseite ein. Diese Seite muss frei an der Luft liegen, nicht in einer Kabine und nicht an einem Block.$(br2)Von vorn gesehen kommt Sauerstoff am grünen Anschluss links heraus, Methan am orangen Anschluss rechts. Wasser geht am blauen Anschluss hinten hinein."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Ein $(item)Starttriebwerk$() verbrennt das Methan mit dem Sauerstoff, so wie es ist. Die $(item)Kraftstoffraffinerie$() macht daraus Raketentreibstoff.$(br2)Ist einer der beiden Tanks voll, wird der Rest dieses Gases abgelassen, und der andere füllt sich weiter."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/sabatier_unit",
+   "text": "Mit Teilen aus Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/sabatier_unit",
+   "text": "Mit Teilen aus Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/sabatier_unit",
+   "text": "Mit Teilen aus Create.",
+   "flag": "mod:create"
+  }
+ ]
+}

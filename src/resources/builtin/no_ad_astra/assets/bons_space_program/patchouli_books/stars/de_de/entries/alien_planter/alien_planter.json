@@ -1,0 +1,32 @@
+{
+  "name": "Alien-Pflanzkasten",
+  "icon": "bons_space_program:alien_planter",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Er zieht Pflanzen anderer Welten unter Glas, auf jeder Welt. Klicke ihn mit einer Pflanze rechts an und gib ihm dann Wasser: mit einem Eimer oder einem Rohr. Alle zwei Minuten wächst ein Ableger, eine neue Pflanze derselben Art, für 250 mB Wasser."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mit Knochenmehl oder eingeleitetem Ammoniak aus einem Gassammler geht es dreimal so schnell. Eine leere Hand nimmt die Ableger; schleiche mit beiden Händen leer, um auch die Pflanze herauszunehmen. Trichter bringen Knochenmehl und holen Ableger ab; ein Komparator zeigt, wie voll er ist.$(br2)Jeder Ableger gibt außerdem 200 mB Sauerstoff an einen Tank oder eine Maschine daneben."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/alien_planter",
+      "text": "Mit Cosmic-Horizons-Teilen."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/alien_planter",
+      "text": "Mit Mekanism-Teilen.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/alien_planter",
+      "text": "Mit Create-Teilen.",
+      "flag": "mod:create"
+    }
+  ]
+}

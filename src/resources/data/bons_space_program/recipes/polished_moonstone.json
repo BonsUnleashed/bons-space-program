@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "bons_space_program:moonstone"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:polished_moonstone",
+    "count": 4
+  }
+}

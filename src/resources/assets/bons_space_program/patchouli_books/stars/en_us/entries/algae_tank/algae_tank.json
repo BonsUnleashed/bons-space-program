@@ -1,0 +1,37 @@
+{
+  "name": "Algae Tank",
+  "icon": "bons_space_program:algae_tank",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Algae under a lamp turn water into the same amount of oxygen. They need three minutes to bloom. In full bloom one tank makes 25 mB a second. An $(item)Oxygen Distributor$() uses 20 for a cabin of up to 3,000 blocks."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It takes water at every side, from a pipe or a bucket, and gives its oxygen to every tank and machine that touches it. Its lamp needs 10 FE per tick.$(br2)Right-click a ripe tank with an empty hand to take $(item)Algae$() out. They can be eaten, and three make bone meal."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "The garden deck",
+      "text": "Every crop, flower, sapling and other plant in a cabin gives its $(item)Oxygen Distributor$() half a mB of oxygen every five seconds. 200 plants keep a small cabin in air.$(br2)Add a $(item)Water Recycler$() and the loop is closed: the crew breathes, the recycler gives the water back, the algae make oxygen of it again. Ships without a garden work as before."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/algae_tank",
+      "text": "With Ad Astra parts."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/algae_tank",
+      "text": "With Mekanism parts.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/algae_tank",
+      "text": "With Create parts.",
+      "flag": "mod:create"
+    }
+  ]
+}

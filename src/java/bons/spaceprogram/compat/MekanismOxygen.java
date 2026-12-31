@@ -1,6 +1,6 @@
 package bons.spaceprogram.compat;
 
-import earth.terrarium.adastra.common.blockentities.machines.OxygenLoaderBlockEntity;
+import bons.spaceprogram.lifesupport.Air;
 import mekanism.api.Action;
 import mekanism.api.chemical.gas.GasStack;
 import mekanism.api.chemical.gas.IGasHandler;
@@ -31,6 +31,7 @@ import org.apache.logging.log4j.Logger;
  * Mekanism is installed: registered only then) to both machines: one tank that accepts only mekanism:oxygen gas and
  * passes each mB on as 1 mB of mekanism:oxygen fluid through the machine's own Forge fluid capability of the same side
  * (the path a fluid pipe uses, Botarium's input-tank filter included). It never holds gas and gives none back.
+ * 2.21.0: without Ad Astra our own oxygen distributor gets the same input (Air.takesGas says which machine it is).
  */
 public final class MekanismOxygen {
     private static final Logger LOG = LogManager.getLogger("Bons Space Program");
@@ -46,16 +47,18 @@ public final class MekanismOxygen {
 
     public static void register() {
         MinecraftForge.EVENT_BUS.addGenericListener(BlockEntity.class, MekanismOxygen::attach);
-        LOG.info("Bons Space Program [compat]: Mekanism oxygen gas accepted by Ad Astra oxygen loaders and distributors (T5)");
+        LOG.info("Bons Space Program [compat]: Mekanism oxygen gas accepted by {} (T5)",
+                Air.AD_ASTRA ? "Ad Astra oxygen loaders and distributors" : "oxygen distributors");
     }
 
     private static void attach(AttachCapabilitiesEvent<BlockEntity> event) {
-        if (event.getObject() instanceof OxygenLoaderBlockEntity be && CompatConfig.mekanismGasIntoAdAstra()) {
+        BlockEntity be = event.getObject();
+        if (Air.it().takesGas(be) && CompatConfig.mekanismGasIntoAdAstra()) {
             Provider provider = new Provider(be);
             event.addCapability(KEY, provider);
             event.addListener(provider::invalidate);
             if (attached++ == 0) {
-                LOG.info("Bons Space Program [compat]: first Ad Astra oxygen machine with a Mekanism gas input ({})", be.getClass().getSimpleName());
+                LOG.info("Bons Space Program [compat]: first oxygen machine with a Mekanism gas input ({})", be.getClass().getSimpleName());
             }
         }
     }

@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "cosmos:steel_nugget",
+    {
+      "id": "#c:ostrum_nuggets",
+      "required": false
+    },
+    {
+      "id": "#forge:nuggets/ostrum",
+      "required": false
+    }
+  ]
+}

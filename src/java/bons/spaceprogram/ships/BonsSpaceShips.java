@@ -23,6 +23,8 @@ public final class BonsSpaceShips {
     public static void init(IEventBus mod) {
         ModContent.register(mod);
         bons.spaceprogram.ships.helm.HelmContent.register(mod);   // 2.10.0: the helm, the navigator, cockpit blocks
+        bons.spaceprogram.ships.reactor.ReactorContent.register(mod);   // 2.15.0: the Steam Regulator
+        bons.spaceprogram.ships.engine.EngineContent.register(mod);   // 2.17.0: boosters and maneuvering thrusters
         mod.addListener(BonsSpaceShips::commonSetup);
         MinecraftForge.EVENT_BUS.register(ServerEvents.class);
         MinecraftForge.EVENT_BUS.register(CommonEvents.class);

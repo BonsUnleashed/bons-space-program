@@ -1,0 +1,57 @@
+{
+ "name": "Tração de rover",
+ "icon": "bons_space_program:rover_drive",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "O timão sobre rodas",
+   "flag": "mod:trackwork",
+   "text": "O $(item)Timão$() também dirige uma nave apoiada nas rodas ou esteiras do Trackwork. Dê a ela uma tração de rover para a energia, sente-se, e o timão começa no modo de condução quando nenhum motor conseguiria erguer a nave. G liga e desliga o modo.$(br2)Feche a cabine, e ela guarda ar como qualquer nave."
+  },
+  {
+   "type": "patchouli:text",
+   "flag": "mod:trackwork",
+   "text": "$(li)W e S: frente e trás$(li)A e D: virar$(li)Espaço ou X: frear$(li)Roda do mouse: velocidade$(li)C: seguir sem as mãos$(li)L: faróis$(br2)Solte, e o rover vai parando e freia. Ele continua estacionado quando você se levanta."
+  },
+  {
+   "type": "patchouli:text",
+   "flag": "mod:trackwork",
+   "text": "A tração puxa FE de um cabo, ou clique nela com o botão direito com uma bateria carregada. Carga pesada e ladeira íngreme gastam mais. Onde o Create gira os eixos das rodas, não é preciso tração de rover.$(br2)Várias trações num rover dividem o trabalho."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Outra gravidade",
+   "flag": "mod:trackwork",
+   "text": "Na Lua, um rover pesa um sexto: lá o timão vira, acelera e freia com mais suavidade para ele não capotar, e as molas ficam mais macias. Freie cedo.$(br2)Para levar um rover junto, acople-o no porão com duas $(item)Portas de acoplagem$(). Ele viaja travado. Desacople e saia dirigindo."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sem timão",
+   "flag": "mod:trackwork",
+   "text": "Um $(item)Manche$() também dirige. Agachado, clique nele com o botão direito usando o $(item)Sintonizador de canal$() e depois na tração de rover: agora os dois usam o mesmo canal.$(br2)Pegue o manche e empurre-o para onde quer ir. Solte, e o rover freia.$(br2)Uma $(item)Alavanca do acelerador$() nesse canal define a velocidade máxima, e um $(item)Mostrador de cabine$() em stick.charge mostra a energia restante."
+  },
+  {
+   "type": "patchouli:text",
+   "flag": "!mod:trackwork",
+   "text": "Dá energia a um rover: uma nave sobre rodas ou esteiras do mod Trackwork, guiada pelo timão. O Trackwork não está instalado aqui, então não há rodas para girar."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/rover_drive",
+   "text": "Com peças do Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/rover_drive",
+   "text": "Com peças do Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/rover_drive",
+   "text": "Com peças do Create.",
+   "flag": "mod:create"
+  }
+ ]
+}

@@ -74,7 +74,9 @@ public final class HelmClient {
     static final KeyMapping NAVIGATOR = key("navigator", 78);      // N
     static final KeyMapping ROCKET = key("rocket", 82);            // R
     static final KeyMapping HOLD = key("hold", 72);                // H
-    private static final KeyMapping[] OURS = {ROLL_LEFT, ROLL_RIGHT, STOP, LOOK, DRIFT, NAVIGATOR, ROCKET, HOLD};
+    static final KeyMapping DRIVE = key("drive", 71);              // G (2.19.0)
+    static final KeyMapping LIGHTS = key("lights", 76);            // L (2.19.0)
+    private static final KeyMapping[] OURS = {ROLL_LEFT, ROLL_RIGHT, STOP, LOOK, DRIFT, NAVIGATOR, ROCKET, HOLD, DRIVE, LIGHTS};
     private static final int[] SPEEDS = {1, 2, 3, 5, 8, 12, 16, 20, 25, 30, 40, 50, 60, 80, 100, 125, 150, 200, 300, 400, 500};
     /** Ticks after a jump to another world in which the view goes along with the ship (it arrives turned). */
     private static final int SETTLE = 60;
@@ -177,7 +179,8 @@ public final class HelmClient {
     /** The ship turns to where the pilot looks. */
     private static boolean steers() {
         HelmNet.State s = fresh();
-        return s != null && settle <= 0 && !looking && s.order() == 0 && mode() != FlightComputer.Mode.ROCKET && (s.flags() & HelmNet.OTHER_PILOT) == 0
+        return s != null && settle <= 0 && !looking && s.order() == 0 && mode() != FlightComputer.Mode.ROCKET && mode() != FlightComputer.Mode.DRIVE
+                && (s.flags() & HelmNet.OTHER_PILOT) == 0
                 && (s.notes() & FlightComputer.HELD) == 0;
     }
 
@@ -189,6 +192,12 @@ public final class HelmClient {
         stateAt = System.currentTimeMillis();
         if (Float.isNaN(setSpeed)) {
             setSpeed = s.speed();
+        }
+        if (s.mode() == FlightComputer.Mode.DRIVE.ordinal() && (was == null ? seatedFor > 0 && seatedFor < 60 : was.mode() != s.mode())) {   // 2.19.0 (DS7)
+            var o = Minecraft.m_91087_().f_91066_;
+            Minecraft.m_91087_().f_91065_.m_93063_(Component.m_237110_("bons_space_program.helm.sit_drive", o.f_92085_.m_90863_(),
+                    o.f_92087_.m_90863_(), o.f_92086_.m_90863_(), o.f_92088_.m_90863_(),
+                    o.f_92089_.m_90863_(), o.f_92090_.m_90863_()), false);
         }
         if (was != null && was.order() != 0 && s.order() == 0) {
             lookAhead();   // the navigator is done: the view starts at the ship's nose, so nothing swings round
@@ -427,6 +436,12 @@ public final class HelmClient {
                 send(HelmNet.HOLD, (s.hold() + 1) % FlightComputer.Hold.values().length);
             }
         }
+        while (DRIVE.m_90859_()) {
+            send(HelmNet.MODE, (mode == FlightComputer.Mode.DRIVE ? FlightComputer.Mode.ASSIST : FlightComputer.Mode.DRIVE).ordinal());
+        }
+        while (LIGHTS.m_90859_()) {
+            send(HelmNet.LIGHTS, 0);
+        }
         while (NAVIGATOR.m_90859_()) {
             send(HelmNet.BOARD, 0);
         }
@@ -447,8 +462,8 @@ public final class HelmClient {
     /** Flying level nothing rolls: E opens the inventory as ever (Q never throws a thing away). */
     private static boolean flat() {
         HelmNet.State s = fresh();
-        return s != null && (s.flags() & HelmNet.ON_GROUND_WORLD) != 0 && (s.flags() & HelmNet.LEVELLED) != 0
-                && mode() != FlightComputer.Mode.ROCKET && stick == null;
+        return s != null && stick == null && (mode() == FlightComputer.Mode.DRIVE
+                || (s.flags() & HelmNet.ON_GROUND_WORLD) != 0 && (s.flags() & HelmNet.LEVELLED) != 0 && mode() != FlightComputer.Mode.ROCKET);
     }
 
     /** A key of the game or of another mod that the helm uses right now. The key to get up never is one. */

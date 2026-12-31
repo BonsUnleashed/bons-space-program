@@ -6,7 +6,7 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "Les vaisseaux et les nodules de Cosmic Horizons quittent l'Overworld à y 1 000 et arrivent dans l'espace de Sol. Les fusées Ad Astra partent à y 600 et ouvrent leur menu des planètes."
+   "text": "Les vaisseaux et les nodules de Cosmic Horizons quittent l'Overworld à y 1 000 et arrivent dans l'espace de Sol. Les fusées Ad Astra montent à y 600 : avec un équipage, vers les stations spatiales du monde quitté et d'une planète à sa lune ou retour, mais pas vers les autres planètes de Cosmic Horizons ; sans équipage, avec du fret, vers toutes les planètes."
   },
   {
    "type": "patchouli:text",

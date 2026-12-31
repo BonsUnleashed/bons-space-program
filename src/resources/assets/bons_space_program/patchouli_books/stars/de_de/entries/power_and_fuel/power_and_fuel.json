@@ -10,7 +10,12 @@
   },
   {
    "type": "patchouli:text",
-   "text": "Das Lufttriebwerk braucht 32 FE pro Tick und Luft. In dünner Luft und im Weltraum verbraucht es stattdessen Wasser, bis zu 4 mB pro Tick.$(br2)Das Starke Triebwerk braucht keine Energie: Es verbrennt Sauerstoff, 10 mB pro Tick bei vollem Signal, und doppelt so viel Wasserstoff. Leite beides hinein. Methan und Fluor aus einem Gassammler gehen auch, mit der halben Menge.$(br2)Die Atomtriebwerke laufen mit Dampf aus einem Spaltreaktor und geben ihn als Wasser zurück."
+   "text": "Das Lufttriebwerk braucht 32 FE pro Tick und Luft. In dünner Luft und im Weltraum verbraucht es stattdessen Wasser, bis zu 4 mB pro Tick.$(br2)Das Starke Triebwerk braucht keine Energie: Es verbrennt Sauerstoff, 10 mB pro Tick bei vollem Signal, und doppelt so viel Wasserstoff. Leite beides hinein. Methan und Fluor aus einem Gassammler gehen auch, mit der halben Menge.$(br2)Das Schwere Atomtriebwerk läuft mit Dampf aus einem Spaltreaktor und gibt ihn über einen $(l:steam_regulator/steam_regulator)Dampfregler$(/l) zurück."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Weitere Triebwerke",
+   "text": "$(li)$(l:launch_engine/launch_engine)Starttriebwerk$(/l): flüssiger Treibstoff und Sauerstoff, kein Titan$(li)$(l:jet_engine/jet_engine)Strahltriebwerk$(/l): flüssiger Treibstoff, nur in Luft$(li)$(l:solid_booster/solid_booster)Feststoffbooster$(/l): Festtreibstoff, brennt bis zum Ende$(li)$(l:heavy_rocket_engine/heavy_rocket_engine)Schweres Raketentriebwerk$(/l): Wasserstoff und Sauerstoff, 3×3×3$(li)$(l:maneuvering_thruster/maneuvering_thruster)Manövertriebwerk$(/l): Energie und Wasser, zum Drehen und Andocken"
   },
   {
    "type": "patchouli:text",

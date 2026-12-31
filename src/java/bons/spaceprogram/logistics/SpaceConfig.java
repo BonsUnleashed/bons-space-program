@@ -1,5 +1,6 @@
 package bons.spaceprogram.logistics;
 
+import bons.spaceprogram.lifesupport.Air;
 import java.util.List;
 import net.minecraftforge.common.ForgeConfigSpec;
 
@@ -138,8 +139,9 @@ public final class SpaceConfig {
     private SpaceConfig() {
     }
 
+    /** 2.21.0: stations and cargo rockets are Ad Astra's; without it there are none, whatever the config says. */
     public static boolean stations() {
-        return get(STATIONS, true);
+        return Air.AD_ASTRA && get(STATIONS, true);
     }
 
     public static int stationY() {
@@ -183,7 +185,7 @@ public final class SpaceConfig {
     }
 
     public static boolean cargo() {
-        return get(CARGO, true);
+        return Air.AD_ASTRA && get(CARGO, true);
     }
 
     public static boolean cargoReturn() {

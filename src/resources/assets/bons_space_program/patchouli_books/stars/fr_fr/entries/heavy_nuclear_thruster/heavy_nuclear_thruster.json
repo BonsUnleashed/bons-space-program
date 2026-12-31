@@ -5,14 +5,27 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "Un moteur 3×3×3 à vapeur : 30 000 kN à plein signal avec 20 000 mB de vapeur par tick, soit ce qu'un assemblage de combustible à fission produit à plein régime. Donnez-lui sa propre boucle de réacteur. En mode POSITION, il pousse en son centre ; le mode GLOBAL ménage les grands vaisseaux."
+   "text": "Un moteur 3×3×3 qui marche à la vapeur Mekanism au lieu de l'énergie : 30 000 kN à plein signal avec 20 000 mB de vapeur par tick, soit ce qu'un assemblage de combustible à fission produit à plein régime. Donnez-lui sa propre boucle de réacteur avec un $(l:steam_regulator/steam_regulator)régulateur de vapeur$(/l). En mode POSITION, il pousse en son centre ; le mode GLOBAL ménage les grands vaisseaux."
   },
   {
    "type": "patchouli:text",
-   "text": "Posez-le contre une coque : sa face de poussée se place sur le bloc cliqué. La vapeur entre par n'importe lequel de ses 27 blocs ; l'eau ressort par tous les côtés sauf la tuyère. Tout bloc accepte le signal de redstone et un ordinateur. Casser un de ses blocs casse tout le moteur."
+   "text": "Posez-le contre une coque : sa face de poussée se place sur le bloc cliqué, et c'est elle qui porte les ports.$(br2)$(l)Blanc$(), au milieu : entrée de vapeur vive.$(br)$(l)Bleu$(), aux coins : sortie de vapeur détendue.$(br)$(l)Vert$(), sur les bords : entrée d'oxygène liquide."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Un tube pressurisé d'un port bleu à un côté bleu d'un $(l:steam_regulator/steam_regulator)régulateur de vapeur$(/l) ferme la boucle. Un tuyau d'eau sur un port bleu reçoit la même chose sous forme d'eau. Ce que rien n'absorbe est évacué. Les autres côtés n'ont pas de ports. Laissez un bloc entre les tubes de vapeur vive et de vapeur détendue : côte à côte, ils se rejoignent en une seule ligne."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Surpoussée$() : amenez de l'oxygène liquide à un port vert et, à pleine puissance, le moteur pousse moitié plus fort, avec 200 mB d'oxygène par tick. Sa flamme devient blanc doré. Au $(l:helm/helm)poste de pilotage$(/l), en mode Fusée, maintenez la touche des gaz à pleine poussée. Sans oxygène, rien ne change."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Surveillez le réacteur : quand le moteur est à l'arrêt, sa vapeur n'a nulle part où aller. Un régulateur de vapeur réduit la combustion tout seul ; sans lui, gardez une turbine sur la même ligne. Tout bloc du moteur accepte le signal de redstone et un ordinateur, et un comparateur lit la quantité de vapeur qu'il contient. Casser un de ses blocs casse tout le moteur."
   },
   {
    "type": "patchouli:crafting",
+   "flag": "mod:mekanismgenerators",
    "recipe": "bons_space_program:heavy_nuclear_thruster"
   }
  ]

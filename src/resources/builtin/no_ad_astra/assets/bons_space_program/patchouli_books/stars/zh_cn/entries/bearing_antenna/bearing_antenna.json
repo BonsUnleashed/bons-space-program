@@ -1,0 +1,28 @@
+{
+  "name": "测向天线",
+  "icon": "bons_space_program:bearing_antenna",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "一座会转动的天线，为$(item)测向仪$()接收信号。装在船体上，前方留出四格空位，在基地则装在测向仪48格以内。$(br2)空手右键点击可查看前方是否无遮挡。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/bearing_antenna",
+      "text": "使用Cosmic Horizons部件。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/bearing_antenna",
+      "text": "使用Mekanism部件。",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/bearing_antenna",
+      "text": "使用Create部件。",
+      "flag": "mod:create"
+    }
+  ]
+}

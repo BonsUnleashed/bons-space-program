@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_single_face",
+  "textures": {
+    "texture": "bons_space_program:block/stand_ins/strophar_stem_inside"
+  }
+}

@@ -1,0 +1,57 @@
+{
+ "name": "Rover-Antrieb",
+ "icon": "bons_space_program:rover_drive",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Der Steuerstand auf Rädern",
+   "flag": "mod:trackwork",
+   "text": "Der $(item)Steuerstand$() fährt auch ein Schiff, das auf den Rädern oder Ketten von Trackwork steht. Gib ihm einen Rover-Antrieb für den Strom, setz dich, und er startet im Fahrmodus, wenn kein Triebwerk das Schiff heben könnte. G schaltet den Modus an und aus.$(br2)Ist seine Kabine geschlossen, hält das Schiff Luft wie jedes andere."
+  },
+  {
+   "type": "patchouli:text",
+   "flag": "mod:trackwork",
+   "text": "$(li)W und S: vorwärts und rückwärts$(li)A und D: lenken$(li)Leertaste oder X: bremsen$(li)Mausrad: Tempo$(li)C: weiterfahren, Hände weg$(li)L: Scheinwerfer$(br2)Lässt du los, rollt das Fahrzeug aus und bremst. Stehst du auf, bleibt es geparkt."
+  },
+  {
+   "type": "patchouli:text",
+   "flag": "mod:trackwork",
+   "text": "Der Antrieb bezieht FE aus einem Kabel, oder du rechtsklickst ihn mit geladener Batterie. Schwere Last und steile Hänge kosten mehr. Wo Create die Wellen der Räder dreht, braucht es keinen Rover-Antrieb.$(br2)Mehrere Antriebe an einem Rover teilen sich die Arbeit."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Andere Schwerkraft",
+   "flag": "mod:trackwork",
+   "text": "Auf dem Mond wiegt ein Rover ein Sechstel: Der Steuerstand lenkt, beschleunigt und bremst dort sanfter, damit er nicht umkippt, und seine Federung ist weicher. Bremse früh.$(br2)Um einen Rover mitzunehmen, docke ihn im Frachtraum mit zwei $(item)Andockstutzen$() an. Er fliegt verriegelt mit. Docke ab und fahr los."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Ohne Steuerstand",
+   "flag": "mod:trackwork",
+   "text": "Auch ein $(item)Steuerknüppel$() fährt. Klicke ihn schleichend mit dem $(item)Kanalwähler$() rechts an, dann den Rover-Antrieb: Nun teilen sich beide einen Kanal.$(br2)Nimm den Knüppel und drücke ihn dorthin, wohin du willst. Lässt du los, bremst der Rover.$(br2)Ein $(item)Schubhebel$() auf diesem Kanal bestimmt das Höchsttempo, eine $(item)Cockpit-Anzeige$() auf stick.charge zeigt den Reststrom."
+  },
+  {
+   "type": "patchouli:text",
+   "flag": "!mod:trackwork",
+   "text": "Er versorgt einen Rover mit Strom: ein Schiff auf den Rädern oder Ketten der Mod Trackwork, gefahren vom Steuerstand aus. Trackwork ist hier nicht installiert, also gibt es keine Räder zu drehen."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/rover_drive",
+   "text": "Mit Teilen aus Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/rover_drive",
+   "text": "Mit Teilen aus Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/rover_drive",
+   "text": "Mit Teilen aus Create.",
+   "flag": "mod:create"
+  }
+ ]
+}

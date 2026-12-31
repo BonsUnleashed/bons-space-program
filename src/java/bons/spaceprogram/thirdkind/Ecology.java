@@ -167,7 +167,7 @@ final class Ecology {
         for(int i=0;i<24;i++){
             BlockPos p=here.m_7918_(rnd.m_188503_(2*r+1)-r,rnd.m_188503_(9)-4,rnd.m_188503_(2*r+1)-r);
             if(!level.m_46749_(p))continue;
-            if(block.equals(String.valueOf(ForgeRegistries.BLOCKS.getKey(level.m_8055_(p).m_60734_()))))return p;
+            if(block.equals(bons.spaceprogram.standin.StandIns.key(level.m_8055_(p).m_60734_())))return p;   // 2.21.0: our stand-ins by Ad Astra's names
         }
         return null;
     }

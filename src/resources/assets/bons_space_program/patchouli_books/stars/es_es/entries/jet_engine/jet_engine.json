@@ -1,0 +1,28 @@
+{
+ "name": "Motor a reacción",
+ "icon": "bons_space_program:jet_engine",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "150 kN a señal máxima por muy poco: 3 mB de diésel por tick y nada de oxígeno, porque lo toma del aire. Funciona en la Tierra, en la Tierra Oscura y en el Nether. En el espacio y en los demás planetas se queda frío. Quema los mismos combustibles que el $(l:launch_engine/launch_engine)motor de lanzamiento$(/l).$(br2)Bueno para naves que se quedan en el cielo, o para ahorrar oxígeno en la subida."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/jet_engine",
+   "text": "Con piezas de Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/jet_engine",
+   "text": "Con piezas de Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:jet_engine",
+   "flag": "mod:create",
+   "text": "Con piezas de Create."
+  }
+ ]
+}

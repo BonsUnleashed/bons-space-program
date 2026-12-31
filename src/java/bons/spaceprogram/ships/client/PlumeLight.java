@@ -116,6 +116,8 @@ final class PlumeLight {
         double sz;
         double sum;
         float strength;
+        /** 2.15.0 (ND7): how far the flame has turned white-gold (0..1). */
+        float gold;
         int engines;
         double distance2;
         /** Mean nozzle mouth and direction in the engine's own frame. */
@@ -154,14 +156,14 @@ final class PlumeLight {
 
     /** One firing engine this tick. */
     static void add(ClientLevel level, EnginePlumes.Plume p, double distance2) {
-        if (p.kind == ThrusterKind.AIR || distance2 > SEEN || p.power < 0.01F || !on()) {
+        if (p.style.cold || distance2 > SEEN || p.power < 0.01F || !on()) {
             return;
         }
         int cell = p.kind.size() > 1 ? 5 : 4;   // engines within a few blocks share a light
         long id = p.ship == null ? -1L : p.ship.getId();
         int side = Direction.m_122366_(p.e.x, p.e.y, p.e.z).ordinal();
         long key = ((((id * 31 + Math.floorDiv((int) Math.floor(p.c.x), cell)) * 1_000_003L + Math.floorDiv((int) Math.floor(p.c.y), cell)) * 1_000_003L
-                + Math.floorDiv((int) Math.floor(p.c.z), cell)) * 31 + side) * 7 + p.kind.ordinal();
+                + Math.floorDiv((int) Math.floor(p.c.z), cell)) * 31 + side) * 16 + p.kind.ordinal();
         Light l = LIGHTS.get(key);
         if (l == null) {
             if (LIGHTS.size() >= MAX_KNOWN) {   // the nearest are chosen later (step)
@@ -184,6 +186,7 @@ final class PlumeLight {
         l.length = Math.max(l.length, Math.min(p.free, p.length(p.power)));
         l.distance2 = Math.min(l.distance2, distance2);
         // a faint bell lights less than a bright jet; the flare at ignition more
+        l.gold = p.gold;
         l.strength = (1F - 0.45F * p.expansion) * (1F + 0.8F * p.ignite) * (p.drowned ? 0.5F : 1F);
     }
 
@@ -576,9 +579,16 @@ final class PlumeLight {
             gain = pack ? (float) Math.cbrt(gain * gain * 6.25F) : gain * 2.1F * l.dark;
             float[] c = switch (l.kind) {
                 case CREATIVE -> ROSE;
-                case NUCLEAR, HEAVY_NUCLEAR -> CYAN;
+                case HEAVY_NUCLEAR -> CYAN;
+                case LAUNCH, SOLID, JET -> FIRE;   // 2.17.0
                 default -> BLUE;
             };
+            if (l.gold > 0.01F) {
+                float[] w = EnginePlumes.SHEATH_GOLD;
+                float k = l.gold;
+                c = new float[] {c[0] + (w[0] - c[0]) * k, c[1] + (w[1] - c[1]) * k, c[2] + (w[2] - c[2]) * k};
+                gain *= 1F + 0.25F * k;
+            }
             md.translation(-cam.f_82479_, -cam.f_82480_, -cam.f_82481_);
             if (l.ship != null) {
                 md.mul(new Matrix4d(l.ship.getRenderTransform().getShipToWorld()));
@@ -598,6 +608,7 @@ final class PlumeLight {
     private static final float[] BLUE = {0.62F, 0.74F, 1.00F};
     private static final float[] ROSE = {1.00F, 0.52F, 0.66F};
     private static final float[] CYAN = {0.52F, 0.88F, 1.00F};
+    private static final float[] FIRE = {1.00F, 0.72F, 0.42F};
 
     private static void faces(Faces s, Matrix4f m, float gain, float[] colour) {
         for (int f = 0; f < s.count; f++) {

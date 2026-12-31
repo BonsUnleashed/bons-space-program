@@ -1,0 +1,32 @@
+{
+ "name": "Маневровый двигатель",
+ "icon": "bons_space_program:maneuvering_thruster",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Четыре малые струи на одном блоке. Нажмите им на корпус корабля, и он встанет туда спиной к кораблю. Каждая струя бьёт в одну сторону и толкает корабль в другую с силой 20 кН, за 64 FE и 8 мБ воды за тик."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l:helm/helm)Штурвал$(/l) с их помощью поворачивает и движется вбок, и стыковаться становится намного легче. Ставьте их подальше от середины корабля: у носа и у кормы они поворачивают его лучше всего.$(br2)Без штурвала сигнал редстоуна с одной из сторон включает струю на этой стороне. Энергия и вода поступают сзади."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/maneuvering_thruster",
+   "text": "С деталями Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/maneuvering_thruster",
+   "text": "С деталями Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:maneuvering_thruster",
+   "flag": "mod:create",
+   "text": "С деталями Create."
+  }
+ ]
+}

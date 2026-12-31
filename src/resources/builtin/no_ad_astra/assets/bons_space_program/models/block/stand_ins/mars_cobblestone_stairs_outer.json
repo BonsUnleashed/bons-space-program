@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "bons_space_program:block/stand_ins/mars_cobblestone",
+    "side": "bons_space_program:block/stand_ins/mars_cobblestone",
+    "top": "bons_space_program:block/stand_ins/mars_cobblestone"
+  }
+}

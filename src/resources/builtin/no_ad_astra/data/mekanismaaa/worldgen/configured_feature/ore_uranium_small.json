@@ -1,0 +1,53 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanismaaa"
+    }
+  ],
+  "type": "mekanism:ore",
+  "config": {
+    "oreVeinType": {
+      "type": "uranium",
+      "index": 0
+    },
+    "targets": [
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "bons_space_program:mars_stone"
+        },
+        "state": {
+          "Name": "mekanismaaa:mars_uranium_ore"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "bons_space_program:mercury_stone"
+        },
+        "state": {
+          "Name": "mekanismaaa:mercury_uranium_ore"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "bons_space_program:venus_stone"
+        },
+        "state": {
+          "Name": "mekanismaaa:venus_uranium_ore"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "bons_space_program:glacio_stone"
+        },
+        "state": {
+          "Name": "mekanismaaa:glacio_uranium_ore"
+        }
+      }
+    ]
+  }
+}

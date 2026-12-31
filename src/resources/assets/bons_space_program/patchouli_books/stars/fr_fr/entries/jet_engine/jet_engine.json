@@ -1,0 +1,28 @@
+{
+ "name": "Moteur à réaction",
+ "icon": "bons_space_program:jet_engine",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "150 kN à plein signal pour très peu : 3 mB de diesel par tick, et pas d'oxygène, car il le prend dans l'air. Il marche sur la Terre, sur la Terre sombre et dans le Nether. Dans l'espace et sur les autres planètes, il reste froid. Il brûle les mêmes carburants que le $(l:launch_engine/launch_engine)moteur de lancement$(/l).$(br2)Parfait pour les vaisseaux qui restent dans le ciel, ou pour économiser l'oxygène à la montée."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/jet_engine",
+   "text": "Avec les pièces d'Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/jet_engine",
+   "text": "Avec les pièces de Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:jet_engine",
+   "flag": "mod:create",
+   "text": "Avec les pièces de Create."
+  }
+ ]
+}

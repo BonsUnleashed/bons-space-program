@@ -5,7 +5,7 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "La crème de la crème : le propulseur d'un seul bloc le plus fort. Seul le propulseur nucléaire lourd, un moteur 3×3×3 à vapeur, pousse plus fort."
+   "text": "La crème de la crème : le propulseur d'un seul bloc le plus fort que l'on puisse couper. Un $(l:solid_booster/solid_booster)booster à poudre$(/l) et les moteurs 3×3×3 poussent plus fort."
   },
   {
    "type": "patchouli:text",

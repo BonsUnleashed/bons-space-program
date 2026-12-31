@@ -1,0 +1,126 @@
+{
+  "name": "Europa",
+  "icon": "bons_space_program:glimmerfin_spawn_egg",
+  "category": "bons_space_program:wildlife",
+  "sortnum": 13,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Nove animais são nativos de Europa: oito no oceano sob o gelo, um sobre o próprio gelo."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bons_space_program:glimmerfin_spawn_egg",
+      "title": "Peixe-cintilante",
+      "link_recipe": false,
+      "text": "Peixinhos em cardumes logo abaixo do teto de gelo. Quando um vê um Tocaieiro-oco, avisa o cardume, que se dispersa."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Asse-os ou capture um com um balde de água.$(br2)Eles deixam escamas cintilantes: três escamas, uma pepita de ferro e uma vidraça formam uma Lanterna cintilante."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bons_space_program:rime_drifter_spawn_egg",
+      "title": "Errante-de-geada",
+      "link_recipe": false,
+      "text": "Uma água-viva à deriva em águas abertas. Seus filamentos ferroam: Lentidão, geada e um pouco de dano por congelamento."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A geleia de geada vira uma bola de slime."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bons_space_program:tidewing_spawn_egg",
+      "title": "Asa-maré",
+      "link_recipe": false,
+      "text": "Uma arraia planadora de águas abertas. Faz curvas amplas e canta."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sua membrana conserta élitros como a membrana de phantom."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bons_space_program:ventcrawler_spawn_egg",
+      "title": "Rasteja-fontes",
+      "link_recipe": false,
+      "text": "Um caranguejo do fundo do mar e das fontes. Depois de um susto, volta à área onde se alimenta. Ataque um e os vizinhos entram na briga."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Deixa quitina das fontes (nove formam um bloco), crosta de enxofre (duas com carvão viram pólvora) e, raramente, o molde de adorno de armadura de quitina das fontes."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bons_space_program:hollow_lurker_spawn_egg",
+      "title": "Tocaieiro-oco",
+      "link_recipe": false,
+      "text": "O raro emboscador das águas profundas de Europa. Persegue um mergulhador, enrola-se com um rugido e então dá o bote."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Suas presas formam a Adaga de presa de tocaieiro, e seu órgão luminoso com oito vidros vira quatro Lâmpadas luminosas."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bons_space_program:bellback_spawn_egg",
+      "title": "Leviatã-sineiro",
+      "link_recipe": false,
+      "text": "Uma montaria nadadora com nadadeiras recortadas e brilhantes. Bandos vivem no oceano aberto sob o gelo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Como domar$(): dê algas a ele. Cada alga o cura, e um selvagem aceita você 1 vez em cada 3.$(br2)Coloque uma sela para montar; quem monta respira debaixo d'água. Cristais de prismarinho o fazem procriar."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bons_space_program:brine_button_spawn_egg",
+      "title": "Botão-de-salmoura",
+      "link_recipe": false,
+      "text": "Um nadador de bolso do oceano e das fontes, em cardumes."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Domado$(), é um companheiro de mergulho: a mão vazia dá Respiração aquática por um minuto.$(br2)$(l)Como domar$(): Cultura Pelágica, 3 corações. Agache-se para chegar perto.$(br2)$(l)Deixa$(): Ovas-pérola pelágicas. Para quem caça, raramente uma Amostra de meteoro pelágico."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Sob cuidados",
+      "text": "Alimentado, uma vez por dia deixa Ovas-pérola pelágicas, depois de nadar ou ajudar você a respirar.$(br2)Veja $(l)Cuidando de companheiros$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bons_space_program:marrow_lantern_spawn_egg",
+      "title": "Lanterna-medular",
+      "link_recipe": false,
+      "text": "Uma curandeira flutuante e brilhante do oceano. Cura um Leviatã-sineiro ferido a até 8 blocos."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Domada$(), é uma curandeira: quando você está ferido, a mão vazia dá Regeneração.$(br2)$(l)Como domar$(): Cultura Pelágica, 8 corações. Agache-se para chegar perto.$(br2)$(l)Deixa$(): Ovas-pérola pelágicas. Para quem caça, raramente uma Amostra de meteoro pelágico."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Sob cuidados",
+      "text": "Alimentada, uma vez por dia deixa Ovas-pérola pelágicas, depois de se curar ou flutuar na água.$(br2)Veja $(l)Cuidando de companheiros$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "bons_space_program:silt_pilgrim_spawn_egg",
+      "title": "Peregrino-do-lodo",
+      "link_recipe": false,
+      "text": "Um paciente animal de carga para um mundo de gelo e água. Pequenos grupos andam pelo gelo, e ele sabe nadar. É o único animal da superfície de Europa, e uma visão rara."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Domado$(), é um carregador com 18 espaços: a mão vazia o abre.$(br2)$(l)Como domar$(): Cultura Pelágica, 5 corações. Agache-se para chegar perto.$(br2)$(l)Deixa$(): Corte marmorizado de cultura. Para quem caça, raramente uma Amostra de meteoro pelágico."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Sob cuidados",
+      "text": "Alimentado, uma vez por dia deixa Sal de salmoura, depois de um tempo na água ou no gelo.$(br2)Veja $(l)Cuidando de companheiros$()."
+    }
+  ]
+}

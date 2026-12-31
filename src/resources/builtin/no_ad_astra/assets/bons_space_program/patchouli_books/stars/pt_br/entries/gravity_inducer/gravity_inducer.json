@@ -1,0 +1,28 @@
+{
+  "name": "Indutor de gravidade",
+  "icon": "bons_space_program:gravity_inducer_block",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Colocado numa nave, ele puxa itens soltos, monstros e outras criaturas a bordo para o convés, para que não flutuem na gravidade zero. Ele não puxa jogadores: use $(l:magnetic_boots/magnetic_boots)Botas magnéticas$(/l) para isso."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/gravity_inducer",
+      "text": "Com peças do Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/gravity_inducer",
+      "text": "Com peças do Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:gravity_inducer_block",
+      "flag": "mod:create",
+      "text": "Com peças do Create."
+    }
+  ]
+}

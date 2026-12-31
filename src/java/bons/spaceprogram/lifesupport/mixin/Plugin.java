@@ -26,6 +26,7 @@ public final class Plugin implements IMixinConfigPlugin {
             "ShipWarmthContextMixin", List.of("ad_astra", "valkyrienskies"),
             "CosmicSuitThrustMixin", List.of("ad_astra", "cosmos"),
             "PlanetUndergroundMixin", List.of("ad_astra"),
+            "DistributorGardenMixin", List.of("ad_astra"),
             "BubbleCellsAccessor", List.of("ad_astra"));
     /** 2.4.0: accessor mixins and the members each must have added to its targets (checked in postApply). */
     private static final Map<String, List<String>> ACCESSORS = Map.of(
@@ -38,6 +39,7 @@ public final class Plugin implements IMixinConfigPlugin {
             "ShipAirContextMixin", List.of("entityAir", "entityAirDone"),
             "ShipWarmthContextMixin", List.of("entityWarmth", "entityWarmthDone", "entityTemperature", "entityTemperatureDone"),
             "CosmicSuitThrustMixin", List.of("adAstraSuits"),
+            "DistributorGardenMixin", List.of("plants"),
             "PlanetUndergroundMixin", List.of("depthWarmth", "breathableBiome", "wonderAir", "wonderWarmth"));
     /** Handlers that must be the first hook in their method (another mod cancels the same method at HEAD). */
     private static final Set<String> FIRST = Set.of("adAstraSuits");
@@ -50,6 +52,7 @@ public final class Plugin implements IMixinConfigPlugin {
             "ShipWarmthContextMixin", "ship bubbles are looked up for entities' temperature only",
             "CosmicSuitThrustMixin", "Ad Astra's space suits fly in Cosmic Horizons' space",
             "PlanetUndergroundMixin", "Mars underground: temperature follows depth, Aeronos cathedral caves are breathable; so are the rooms of the wonders",
+            "DistributorGardenMixin", "plants and algae in a cabin give back oxygen that its distributor uses (garden_deck)",
             "BubbleCellsAccessor", "a jumping ship's cabin air goes with it (distributor and normalizer bubble lists)");
 
     @Override

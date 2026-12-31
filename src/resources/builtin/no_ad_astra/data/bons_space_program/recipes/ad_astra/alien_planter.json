@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GVG",
+    "GDG",
+    "STS"
+  ],
+  "key": {
+    "G": {
+      "tag": "forge:glass"
+    },
+    "V": {
+      "item": "bons_space_program:vent"
+    },
+    "D": {
+      "tag": "minecraft:dirt"
+    },
+    "S": {
+      "tag": "forge:plates/steel"
+    },
+    "T": {
+      "item": "minecraft:bucket"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:alien_planter"
+  }
+}

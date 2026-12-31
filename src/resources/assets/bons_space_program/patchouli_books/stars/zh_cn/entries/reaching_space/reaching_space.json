@@ -6,7 +6,7 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "飞船和 Cosmic Horizons 的太空舱在 y 1,000 处离开主世界，进入太阳系太空。Ad Astra 火箭在 y 600 处离开并打开行星菜单。"
+   "text": "飞船和 Cosmic Horizons 的太空舱在 y 1,000 处离开主世界，进入太阳系太空。Ad Astra 火箭升至 y 600：载人时前往所离开世界的空间站，或往返于行星与其卫星之间，但不能前往 Cosmic Horizons 的其他行星；无人时可将货物运往任何行星。"
   },
   {
    "type": "patchouli:text",

@@ -1,0 +1,28 @@
+{
+  "name": "Inductor de gravedad",
+  "icon": "bons_space_program:gravity_inducer_block",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Colocado en una nave, atrae objetos sueltos, criaturas y otros seres a bordo hacia la cubierta, para que no floten en gravedad cero. No atrae a los jugadores: usa $(l:magnetic_boots/magnetic_boots)botas magnéticas$(/l) para eso."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/gravity_inducer",
+      "text": "Con piezas de Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/gravity_inducer",
+      "text": "Con piezas de Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:gravity_inducer_block",
+      "flag": "mod:create",
+      "text": "Con piezas de Create."
+    }
+  ]
+}

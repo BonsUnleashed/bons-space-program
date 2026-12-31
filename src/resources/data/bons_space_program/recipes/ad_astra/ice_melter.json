@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PTP",
+    "WCW",
+    "PLP"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/steel"
+    },
+    "T": {
+      "item": "ad_astra:gas_tank"
+    },
+    "W": {
+      "item": "ad_astra:steel_cable"
+    },
+    "C": {
+      "item": "ad_astra:etrionic_capacitor"
+    },
+    "L": {
+      "item": "minecraft:lightning_rod"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:ice_melter"
+  }
+}

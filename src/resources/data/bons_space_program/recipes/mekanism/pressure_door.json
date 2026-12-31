@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "pattern": [
+    "SKS",
+    "OCO",
+    "SKS"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:ingots/steel"
+    },
+    "K": {
+      "item": "minecraft:dried_kelp"
+    },
+    "O": {
+      "item": "minecraft:piston"
+    },
+    "C": {
+      "tag": "forge:circuits/basic"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:pressure_door",
+    "count": 4
+  }
+}

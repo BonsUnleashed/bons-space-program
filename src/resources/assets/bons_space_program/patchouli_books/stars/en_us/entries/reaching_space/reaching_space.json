@@ -6,7 +6,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Ships and Cosmic Horizons nodules leave the Overworld at y 1,000 and arrive in the space of Sol. Ad Astra rockets leave at y 600 and open their planet menu."
+      "text": "Ships and Cosmic Horizons nodules leave the Overworld at y 1,000 and arrive in the space of Sol. Ad Astra rockets climb to y 600: with crew to the space stations of the world they left, and from a planet to its moon or back, but not to Cosmic Horizons' other planets; unmanned with cargo to any planet."
     },
     {
       "type": "patchouli:text",

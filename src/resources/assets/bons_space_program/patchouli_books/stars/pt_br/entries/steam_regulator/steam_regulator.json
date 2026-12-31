@@ -1,0 +1,34 @@
+{
+ "name": "Regulador de vapor",
+ "icon": "bons_space_program:steam_regulator",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Fecha o ciclo entre um reator de fissão e um $(l:heavy_nuclear_thruster/heavy_nuclear_thruster)Propulsor nuclear pesado$(/l). Agache-se e clique com ele numa Porta do Reator de Fissão: o lado vermelho fica na porta. A porta pode continuar em entrada.$(br2)$(l)Branco$(): vapor para a porta branca do propulsor, sempre primeiro.$(br)$(l)Amarelo$(): o vapor que sobra, para uma turbina.$(br)$(l)Azul$(): o caminho de volta ao reator."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Leve um tubo pressurizado de uma porta azul do propulsor até um lado azul. O vapor usado volta ao reator e vira refrigerante de novo, então nada se perde. Deixe um bloco entre ele e o tubo que traz o vapor: tubos lado a lado se juntam numa linha só. Um cano com água, por exemplo dos condensadores da turbina, pode ir em qualquer lado menos o vermelho. Uma chave inglesa troca amarelo e azul."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "O Regulador também cuida da taxa de queima. Ele acompanha o vapor que a nave consome e nunca passa da taxa que você definir no reator, então uma nave parada quase não gasta combustível. Acima de 1.000 K ele queima menos, e nada a partir de 1.100 K. Na primeira vez, ligue o reator você mesmo."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Um $(l:helm/helm)Timão$(/l) e uma fileira de quatro $(l:bridge_console/bridge_console)Consoles da ponte$(/l) mostram o calor do núcleo, a taxa de queima, a água, os resíduos e quanto tempo o combustível dura. Um alarme toca a bordo quando algo vai mal, e a tela do navegador tem um botão que para o reator. Um comparador lê o vapor em reserva."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Fusão",
+   "flag": "mod:mekanismgenerators",
+   "text": "Ele também funciona numa Porta do Reator de Fusão. Encha o reator de água uma vez e acenda-o com o laser como sempre. Depois o Regulador define a taxa de injeção, em passos de 2 e nunca abaixo de 2, ou o plasma apagaria. Só isso já é vapor para muitos Propulsores nucleares pesados.$(br2)Um reator de fusão não pode ser ligado nem desligado pela ponte."
+  },
+  {
+   "type": "patchouli:crafting",
+   "flag": "mod:mekanismgenerators",
+   "recipe": "bons_space_program:steam_regulator"
+  }
+ ]
+}

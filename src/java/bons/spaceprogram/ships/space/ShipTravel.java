@@ -565,8 +565,9 @@ public final class ShipTravel {
             // 2.14.0: the server has somebody who walks the deck of a fast ship up to a second's way behind it
             net.minecraft.world.phys.AABB real = bons.spaceprogram.ships.helm.Aboard.box(p);
             net.minecraft.world.phys.AABB bb = real != null ? real : p.m_20191_();
-            if (bb.f_82291_ < box.minX() - 10 || bb.f_82288_ > box.maxX() + 10 || bb.f_82292_ < box.minY() - 10 || bb.f_82289_ > box.maxY() + 10
-                    || bb.f_82293_ < box.minZ() - 10 || bb.f_82290_ > box.maxZ() + 10) {
+            if ((bb.f_82291_ < box.minX() - 10 || bb.f_82288_ > box.maxX() + 10 || bb.f_82292_ < box.minY() - 10 || bb.f_82289_ > box.maxY() + 10
+                    || bb.f_82293_ < box.minZ() - 10 || bb.f_82290_ > box.maxZ() + 10)
+                    && !bons.spaceprogram.frontier.air.SafetyLines.holds(p, ship.getId())) {   // 2.19.0 (DS5): on its safety line
                 continue;
             }
             Entity root = p.m_20201_();

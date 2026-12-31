@@ -3,20 +3,33 @@
     {
       "type": "forge:mod_loaded",
       "modid": "mekanism"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanismgenerators"
     }
   ],
   "type": "minecraft:crafting_shaped",
   "pattern": [
-    "NNN",
-    "NHN",
-    "NNN"
+    "LDL",
+    "SVS",
+    "LTL"
   ],
   "key": {
-    "N": {
-      "item": "bons_space_program:nuclear_thruster_block"
+    "L": {
+      "tag": "forge:storage_blocks/lead"
     },
-    "H": {
+    "D": {
+      "item": "mekanism:pressure_disperser"
+    },
+    "S": {
       "tag": "forge:storage_blocks/steel"
+    },
+    "V": {
+      "item": "mekanismgenerators:turbine_valve"
+    },
+    "T": {
+      "item": "mekanismgenerators:turbine_vent"
     }
   },
   "result": {

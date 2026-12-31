@@ -1,0 +1,36 @@
+{
+  "name": "Metais e energia",
+  "icon": "cosmos:steel_battery",
+  "category": "bons_space_program:blocks",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "O aço sai de um alto-forno: coloque lingotes de ferro. Lá o quartzo vira cristais de silício.$(br2)Um cortador de pedras corta placas dos lingotes de ferro, aço, titânio e níquel.$(br2)O minério de titânio fica na rocha da Lua e de Marte, o de níquel na rocha de Vênus."
+    },
+    {
+      "type": "patchouli:blasting",
+      "recipe": "bons_space_program:no_ad_astra/steel_ingot",
+      "recipe2": "bons_space_program:no_ad_astra/silicon_crystal"
+    },
+    {
+      "type": "patchouli:stonecutting",
+      "recipe": "bons_space_program:no_ad_astra/iron_plate",
+      "recipe2": "bons_space_program:no_ad_astra/steel_plate"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Energia solar",
+      "text": "Os painéis solares e as baterias do Cosmic Horizons também alimentam as máquinas, os giroscópios e os propulsores deste mod. Coloque um painel ou uma bateria encostado no bloco, ou leve um cabo até ele."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:no_ad_astra/steel_battery",
+      "recipe2": "bons_space_program:no_ad_astra/cable"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Um painel solar carrega a bateria sobre a qual está ou que tem ao lado. Os cabos levam energia a uma bateria pelos quatro lados e só a retiram por cima e por baixo.$(br2)Um cabo esvazia a bateria mesmo quando nada usa a energia; por isso ela rende mais bem ao lado da máquina."
+    }
+  ]
+}

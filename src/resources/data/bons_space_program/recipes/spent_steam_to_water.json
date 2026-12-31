@@ -1,0 +1,17 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "type": "mekanism:rotary",
+  "gasInput": {
+    "amount": 1,
+    "gas": "bons_space_program:spent_steam"
+  },
+  "fluidOutput": {
+    "amount": 1,
+    "fluid": "minecraft:water"
+  }
+}

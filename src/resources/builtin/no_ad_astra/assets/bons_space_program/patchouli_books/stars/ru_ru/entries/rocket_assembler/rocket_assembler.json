@@ -1,0 +1,32 @@
+{
+  "name": "Сборщик ракет",
+  "icon": "bons_space_program:rocket_assembler",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Постройте корабль на зелёной передней грани сборщика, затем подайте на сборщик импульс редстоуна с любой другой стороны. Всё, соединённое с блоком перед ним, станет кораблём Valkyrien Skies, включая машины и их содержимое."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Боковая лампа показывает результат. Зелёный: готово. Жёлтый: попробуйте снова (чанк не загружен, не хватает энергии, работает другой сборщик). Красный: исправьте постройку (впереди ничего нет, корабль касается сборщика, слишком большой или есть блок, который нельзя собирать). С Jade посмотрите на него, чтобы прочитать причину."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/rocket_assembler",
+      "text": "С деталями Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/rocket_assembler",
+      "text": "С деталями Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:rocket_assembler",
+      "flag": "mod:create",
+      "text": "С деталями Create."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Visor de marcación",
+  "icon": "bons_space_program:bearing_scope",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Muestra lo que oye la $(item)Antena de marcación$() de la nave: de cada señal, la dirección de la que viene, nunca qué es ni a qué distancia está. Un haz ancho es una dirección aproximada.$(br)$(li)Eco: algo a la deriva en el espacio profundo$(li)Plataforma: una baliza de aterrizaje o una plataforma de carga$(li)Nave: otra nave, también una perdida"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pulsa $(item)Marcar$() para trazar una línea en el tablero. Sigue volando, mejor hacia un lado, y marca la misma señal otra vez. Las líneas se cruzan donde está.$(br2)Las líneas también aparecen en la $(item)Mesa de mapa estelar$() y la $(item)Consola de puente$(), y el piloto al $(item)Timón$() ve cada cruce con su distancia."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Oye hasta unos 4000 bloques. Lo lejano suena débil y su dirección es aproximada, así que acércate y vuelve a escuchar.$(br2)Desde el espacio, toda señal de un planeta parece venir del propio planeta. Aterriza y toma una marcación en tierra para encontrarlo."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/bearing_scope",
+      "text": "Con piezas de Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/bearing_scope",
+      "text": "Con piezas de Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/bearing_scope",
+      "text": "Con piezas de Create.",
+      "flag": "mod:create"
+    }
+  ]
+}

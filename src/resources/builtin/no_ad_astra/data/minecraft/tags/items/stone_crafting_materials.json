@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "bons_space_program:moon_cobblestone",
+    "bons_space_program:mars_cobblestone",
+    "bons_space_program:venus_cobblestone",
+    "bons_space_program:mercury_cobblestone",
+    "bons_space_program:glacio_cobblestone"
+  ]
+}

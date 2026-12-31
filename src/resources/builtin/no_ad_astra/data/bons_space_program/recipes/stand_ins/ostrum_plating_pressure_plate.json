@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "bons_space_program:ostrum_plating"
+    }
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "item": "bons_space_program:ostrum_plating_pressure_plate"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Propulsor potente",
+  "icon": "bons_space_program:powerful_thruster_block",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La crème de la crème: el propulsor de un bloque más fuerte que se puede apagar. Un $(l:solid_booster/solid_booster)acelerador sólido$(/l) y los motores de 3×3×3 empujan más."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "450 kN a señal máxima. No necesita energía: quema oxígeno, 10 mB por tick a señal máxima, y el doble de hidrógeno. Lleva ambos por tubería.$(br2)El metano líquido sirve en lugar del hidrógeno y el flúor líquido en lugar del oxígeno. Ambos son más densos: la mitad da el mismo empuje."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/powerful_thruster",
+      "text": "Con piezas de Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/powerful_thruster",
+      "text": "Con piezas de Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:powerful_thruster",
+      "flag": "mod:create",
+      "text": "Con piezas de Create."
+    }
+  ]
+}

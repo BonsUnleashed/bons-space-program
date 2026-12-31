@@ -1,0 +1,28 @@
+{
+ "name": "Acelerador sólido",
+ "icon": "bons_space_program:solid_booster",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "La forma barata de despegar: 900 kN de una sola tobera. Pon hasta ocho $(item)carcasas de acelerador sólido$() en línea recta detrás, por el lado hacia el que empuja, y llena cada una con cuatro de $(item)propelente sólido$(). Una carcasa llena arde diez segundos."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Lo enciende una señal de redstone, una computadora o un canal. A partir de ahí $(l)nada lo detiene$() hasta que se vacía la última carcasa. El $(l:helm/helm)timón$(/l) no enciende aceleradores por sí solo, pero gobierna con los demás motores mientras uno arde.$(br2)Las toberas contiguas se encienden juntas y comparten su propelente."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Haz clic derecho en una carcasa con propelente sólido para llenarla. Agáchate y haz clic derecho con la mano vacía para sacar uno. Las luces de su costado y un comparador muestran cuánto queda.$(br2)Apaga la señal antes de volver a llenarlo: se enciende con el primer propelente."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:solid_booster",
+   "recipe2": "bons_space_program:solid_booster_segment"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:solid_propellant"
+  }
+ ]
+}

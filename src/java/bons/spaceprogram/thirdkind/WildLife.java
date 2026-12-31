@@ -72,13 +72,16 @@ public final class WildLife {
     }
     /** A11 d (2.6.18): the small species that live as colonies. */
     static final Set<String> COLONY=Set.of("veilkit","thimblemaw");
-    /** Mod-bus setup (2.6.18, lane herds): A12 d's living umbrella answers Ad Astra's acid rain (a required mod). */
+    /** Mod-bus setup (2.6.18, lane herds): A12 d's living umbrella answers Ad Astra's acid rain; 2.21.0: without Ad Astra
+     *  OwnAir's acid rain asks {@link #umbrella} itself. */
     @SubscribeEvent public static void setup(net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent ev){
-        ev.enqueueWork(()->{
-            try{earth.terrarium.adastra.api.events.AdAstraEvents.AcidRainTickEvent.register(Umbrella::acid);}
+        if(bons.spaceprogram.lifesupport.Air.AD_ASTRA)ev.enqueueWork(()->{
+            try{UmbrellaRain.register();}
             catch(Throwable t){org.apache.logging.log4j.LogManager.getLogger("Bons Space Program").warn("Bons Space Program [wildlife]: the Bastion Maw's shelter from acid rain is off ({})",t.toString());}
         });
     }
+    /** This one stands under a Bastion Maw that has closed against the acid rain. */
+    public static boolean umbrella(net.minecraft.server.level.ServerLevel level,LivingEntity e){return Umbrella.sheltered(level,e);}
     @SubscribeEvent public static void placements(SpawnPlacementRegisterEvent ev){
         Menagerie.TYPES.forEach((species,type)->register(ev,type.get(),species.id));
         register(ev,XenoMod.THORNBACK.get(),"thornback");
@@ -117,7 +120,7 @@ public final class WildLife {
                 BlockPos below=pos.m_7495_();BlockState floor=level.m_8055_(below);
                 if(!floor.m_60783_(level,below,Direction.UP)&&!Flora.is(floor))return false;   // S5 covers count as floor
                 String[] want=WildTable.FLOOR.get(id);if(want==null)return true;
-                String key=String.valueOf(ForgeRegistries.BLOCKS.getKey(floor.m_60734_()));
+                String key=bons.spaceprogram.standin.StandIns.key(floor.m_60734_());   // 2.21.0: our stand-ins by Ad Astra's names
                 for(String w:want)if(w.equals(key))return true;
                 return false;
             }

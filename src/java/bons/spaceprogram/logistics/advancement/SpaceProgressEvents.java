@@ -1,7 +1,7 @@
 package bons.spaceprogram.logistics.advancement;
 
+import bons.spaceprogram.lifesupport.Air;
 import bons.spaceprogram.logistics.SpaceConfig;
-import earth.terrarium.adastra.api.systems.OxygenApi;
 import java.util.Iterator;
 import java.util.Map;
 import java.util.UUID;
@@ -71,7 +71,7 @@ public final class SpaceProgressEvents {
         }
         for (ServerPlayer p : server.m_6846_().m_11314_()) {
             ServerLevel level = p.m_284548_();
-            if (!p.m_5833_() && !OxygenApi.API.hasOxygen(level) && bons.spaceprogram.logistics.compat.VsBridge.onShip(p) && OxygenApi.API.hasOxygen(p)) {
+            if (!p.m_5833_() && !Air.it().world(level) && bons.spaceprogram.logistics.compat.VsBridge.onShip(p) && Air.it().around(p)) {
                 SpaceTriggers.OXYGENATED_CABIN.fire(p, Map.of("dimension", level.m_46472_().m_135782_().toString()));
             }
         }

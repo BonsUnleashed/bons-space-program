@@ -33,10 +33,12 @@ COMPILE_FILES = {
     'resourcefulconfig': ('resourcefulconfig-forge-1.20.1-2.1.2.jar', '46825dc0adc36c4b19591bb99f7d856bc2953749'),
     'distanthorizons': ('DistantHorizons-3.3.2-1.20.1-fabric-forge.jar', '558f68866e29de192fd4d03097a81d4373826f69'),
     'mekanism': ('Mekanism-1.20.1-10.4.13.69.jar', '6bc9fc9bb1fc5859d9d569ce8a1d9746476c1b3c'),
+    'mekanismgenerators': ('MekanismGenerators-1.20.1-10.4.13.69.jar', '427b3aa78d1e06f54937c4fbe39b6929b273ef2f'),
     'ad_astra_giselle_addon': ('Ad-Astra-Giselle-Addon-forge-1.20.1-6.20.jar', 'ce565f1dca2cb257b5ff089fc59755c714762424'),
     'friendsandfoes': ('friendsandfoes-forge-mc1.20.1-3.0.6.jar', 'f7279bf3afc605815f69b901809c4fadb00c0b7c'),
     'fowlplay': ('fowlplay-1.1.2+1.20.1-forge.jar', 'b486b036091fd7ba6317af9796aedccd39af4815'),
     'vs_clockwork': ('clockwork-0.5.6.jar', '725fbcf11619ecc206cf6f98cd10c6b4cd1db5d4'),
+    'trackwork': ('trackwork-1.20.1-1.2.3.jar', '458e00fcd2afb2fabf634edc118f8d651c8857f5'),
     'geckolib': ('geckolib-forge-1.20.1-4.8.4.jar', '50e1407869ef0e909e3bdda9328b8bd7db03fdc0'),
     'alexsmobs': ('alexsmobs-1.22.9.jar', 'dbf93d2f1da19e16739e91e8ea0fc6f4bc2f228f'),
     'born_in_chaos_v1': ('born_in_chaos_[Forge]1.20.1_1.7.5.jar', '4d616e1ccef4c55e14b04ca63228d826f4fdda5e'),
@@ -235,6 +237,8 @@ def classpath():
     first = [compile_access_jar(), CLIENT_LIBS / f'net/minecraftforge/forge/{FORGE}/forge-{FORGE}-client.jar',
              CLIENT_LIBS / f'net/minecraft/client/{MC_SRG}/client-{MC_SRG}-srg.jar',
              LIBS / f'net/minecraftforge/forge/{FORGE}/forge-{FORGE}-universal.jar']
+    if CLIENT_LIBS != LIBS:   # the libraries of a server have no LWJGL, and the drawing code calls it
+        first += [CLIENT_LIBS / f'org/lwjgl/{n}/3.3.1/{n}-3.3.1.jar' for n in ('lwjgl', 'lwjgl-opengl')]
     for p in first:
         if not p.is_file():
             raise SystemExit(f'missing {p}')

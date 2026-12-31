@@ -21,6 +21,12 @@
     },
     {
       "type": "patchouli:text",
+      "title": "Clockwork engines",
+      "flag": "mod:vs_clockwork",
+      "text": "The helm also flies the propellers and gas thrusters of Clockwork. The propeller has to turn and the gas has to flow, as without a helm; the helm then sets how hard each one pushes. After landing it keeps them from pushing until they stand still.$(br2)Click one with a $(item)Channel Tuner$() and the helm leaves it alone. Click again and it flies it."
+    },
+    {
+      "type": "patchouli:text",
       "title": "Warnings",
       "text": "$(li)Too heavy: the engines that push up cannot carry the ship here and keep it level. Add some, spread them evenly round its middle or take weight off.$(li)Nothing pushes left (or another way): no free engine points that way. In space the ship cannot stop a drift on that side.$(li)Out of fuel or energy: some engines get less than they ask for."
     },

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PTP",
+    "WBW",
+    "PCP"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/steel"
+    },
+    "T": {
+      "item": "minecraft:bucket"
+    },
+    "W": {
+      "tag": "forge:ingots/copper"
+    },
+    "B": {
+      "item": "minecraft:blast_furnace"
+    },
+    "C": {
+      "item": "cosmos:siliconchip"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:regolith_furnace"
+  }
+}

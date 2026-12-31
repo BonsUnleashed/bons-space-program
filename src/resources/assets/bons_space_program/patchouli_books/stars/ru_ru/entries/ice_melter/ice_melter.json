@@ -1,0 +1,32 @@
+{
+ "name": "Плавитель льда",
+ "icon": "bons_space_program:ice_melter",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Горячий зонд уходит в лёд и поднимает воду, до 10 мБ за такт, расход 60 FE.$(br2)Нужен лёд, снег или вечный лед не дальше 4 блоков внизу. Плавитель работает через пол или из-под корабля, который сел и стоит ровно."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Он смотрит на 36 блоков прямо под собой: чем больше среди них льда, тем быстрее работа. Лёд остаётся на месте.$(br2)Вода выходит из синего порта сзади. Поставьте к нему спина к спине $(item)Электролизёр$(), и ледяной мир наполнит баки водородом."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/ice_melter",
+   "text": "С деталями Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/ice_melter",
+   "text": "С деталями Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/ice_melter",
+   "text": "С деталями Create.",
+   "flag": "mod:create"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "外星种植箱",
+  "icon": "bons_space_program:alien_planter",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "它在玻璃罩下培育其他世界的植物，在任何世界都能用。手持植物右击它，再给它水：用桶或管道。每两分钟长出一根插条，即一株同种的新植物，消耗 250 mB 水。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "骨粉或从气体收集器用管道输入的氨可使速度变为三倍。空手取走插条；双手空着潜行还会取出植物。漏斗可送入骨粉并运走插条；比较器显示装满的程度。$(br2)每根插条还会向旁边的储罐或机器提供 200 mB 氧气。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/alien_planter",
+      "text": "使用 Cosmic Horizons 零件时。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/alien_planter",
+      "text": "使用 Mekanism 零件时。",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/alien_planter",
+      "text": "使用 Create 零件时。",
+      "flag": "mod:create"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Headlight",
+  "icon": "bons_space_program:headlight",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Put it on the hull, facing out. It throws a cone of light up to 28 blocks ahead.$(br2)At the helm, L switches all headlights of the ship. An empty hand switches one, and a redstone signal lights it too. On a ship with a $(item)Rover Drive$() the headlights take a little of its power."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:base/headlight"
+    }
+  ]
+}

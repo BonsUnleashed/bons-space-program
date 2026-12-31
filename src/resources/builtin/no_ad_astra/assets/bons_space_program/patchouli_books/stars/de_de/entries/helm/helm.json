@@ -1,0 +1,56 @@
+{
+  "name": "Steuerstand",
+  "icon": "bons_space_program:helm",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ein Pilotensitz mit Flugcomputer. Setze ihn so auf ein Schiff, dass der Sitz nach vorn blickt, und rechtsklicke, um dich zu setzen. Er findet jedes Triebwerk und Gyroskop auf dem Schiff selbst und rechnet aus, welche zünden müssen. Redstone ist nicht nötig. Halte Umschalt, um den Sitz zu verlassen."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)W und S: vor und zurück$(li)A und D: links und rechts$(li)Leertaste und V: hoch und runter$(li)Maus: wohin das Schiff zeigt$(li)Q und E: rollen, im Weltraum$(li)Mausrad: Tempo$(li)X: Vollstopp$(li)Linke Alt-Taste: umsehen$(li)C: weiterfliegen, Hände weg$(li)Z: freies Treiben an und aus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lass die Tasten los, und das Schiff hält an. Wo es Schwerkraft gibt, schwebt es dann waagerecht, auch nachdem du aufgestanden bist. Beim freien Treiben bremst nichts das Schiff, bis du es tust.$(br2)Nahe einem Planeten begrenzt der Steuerstand dein Tempo auf das, was die Triebwerke noch bremsen können."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Der Steuerstand verbraucht denselben Treibstoff und dieselbe Energie, die die Triebwerke schon immer brauchten. Er lässt jedes Triebwerk und Gyroskop in Ruhe, das ein Redstone-Signal hat, von einem Computer gesteuert wird oder auf einen Kanal gelegt ist; diese kannst du also für dich behalten.$(br2)Ein Schiff ohne Steuerstand funktioniert wie zuvor."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Triebwerke von Clockwork",
+      "flag": "mod:vs_clockwork",
+      "text": "Der Steuerstand steuert auch die Propeller und Gastriebwerke von Clockwork. Der Propeller muss sich drehen und das Gas muss strömen, wie ohne Steuerstand; er bestimmt dann, wie stark jedes schiebt. Nach der Landung lässt er sie nicht schieben, bis sie stillstehen.$(br2)Klicke eines mit einem $(item)Kanalwähler$() an, und der Steuerstand lässt es in Ruhe. Klicke noch einmal, und er steuert es wieder."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Warnungen",
+      "text": "$(li)Zu schwer: Die Triebwerke, die nach oben schieben, können das Schiff hier nicht tragen und gerade halten. Baue mehr ein, verteile sie gleichmäßig um die Mitte oder nimm Gewicht heraus.$(li)Nichts schiebt nach links (oder in eine andere Richtung): Kein freies Triebwerk wirkt dorthin. Im Weltraum kann das Schiff ein Treiben zu dieser Seite nicht stoppen.$(li)Kein Treibstoff oder keine Energie: Manche Triebwerke bekommen weniger, als sie anfordern."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Was ein Schiff braucht",
+      "text": "Zum Schweben braucht es Triebwerke, die nach oben schieben, mit mehr Schub, als das Schiff wiegt. Für volle Kontrolle baue welche für jede Richtung ein, vor und zurück, links und rechts, hoch und runter, und mindestens ein Gyroskop. Mit Triebwerken nur nach oben neigt es sich, um seitwärts zu fliegen, und das langsam. Ein Schiff mit einem großen Triebwerk kann den Raketenpilot-Modus nutzen."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/helm",
+      "text": "Mit Cosmic-Horizons-Teilen."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/helm",
+      "text": "Mit Mekanism-Teilen.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:helm",
+      "flag": "mod:create",
+      "text": "Mit Create-Teilen."
+    }
+  ]
+}

@@ -187,6 +187,7 @@ public final class CargoRockets {
             if (e instanceof ServerPlayer p) {
                 manned = true;
                 SpaceTriggers.ROCKET_LAUNCH.fire(p, Map.of("efficient_fuel", Boolean.toString(efficient), "tier", Integer.toString(rocket.tier())));
+                bons.spaceprogram.logistics.stations.CrewFlights.tell(p, rocket);
             }
         }
         if (!manned && SpaceConfig.cargo() && SpaceConfig.cargoForceLaunch()) {

@@ -1,0 +1,36 @@
+{
+ "name": "气闸面板",
+ "icon": "bons_space_program:airlock_panel",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "它把有两扇门的小房间变成气闸。将面板装在房间内的墙上，关上两扇门，此后照常使用门即可：两扇门绝不会同时打开。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "要开外门时，泵会先花三秒抽出空气。返回时，先充入空气，内门才打开。$(br2)绿灯：有空气。红灯：真空。黄灯：泵在运转。右键点击面板可不开门直接抽气。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "里面有人时，面板上的头盔灯会亮起：所有人都穿着密闭的航天服时为绿色，有人没穿时为红色。红色时它不会抽气，除非你潜行并使用面板或门。$(br2)它适用于$(item)气密门$()和Ad Astra的门。房间最多容纳400格空气，且不能有$(item)氧气分配器$()。比较器读数：有空气为15，真空为0。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/airlock_panel",
+   "text": "使用Ad Astra部件。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/airlock_panel",
+   "text": "使用Mekanism部件。",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/airlock_panel",
+   "text": "使用Create部件。",
+   "flag": "mod:create"
+  }
+ ]
+}

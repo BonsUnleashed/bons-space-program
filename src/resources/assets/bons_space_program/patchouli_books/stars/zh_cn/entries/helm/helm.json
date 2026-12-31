@@ -21,6 +21,12 @@
   },
   {
    "type": "patchouli:text",
+   "title": "Clockwork 引擎",
+   "flag": "mod:vs_clockwork",
+   "text": "操舵席也能控制 Clockwork 的螺旋桨和气体推进器。螺旋桨必须转动，气体必须流动，这与没有操舵席时一样；操舵席再决定每台的推力大小。着陆后，它会让这些引擎不产生推力，直到它们停下。$(br2)用$(item)频道调谐器$()点击其中一台，操舵席便不再控制它。再点一次则恢复控制。"
+  },
+  {
+   "type": "patchouli:text",
    "title": "警告信息",
    "text": "$(li)太重：向上推的引擎无法在此托起飞船并保持水平。请增加引擎，均匀分布在船身中部周围，或者减轻重量。$(li)没有向左（或其他方向）的推力：没有空闲的引擎指向那一侧。在太空中，飞船无法止住朝那一侧的漂移。$(li)燃料或能量耗尽：有些引擎得到的供给少于所需。"
   },
@@ -32,19 +38,19 @@
   {
    "type": "patchouli:crafting",
    "recipe": "bons_space_program:ad_astra/helm",
-   "text": "使用 Ad Astra 零件。"
+   "text": "使用 Ad Astra 零件时。"
   },
   {
    "type": "patchouli:crafting",
    "recipe": "bons_space_program:mekanism/helm",
-   "text": "使用 Mekanism 零件。",
+   "text": "使用 Mekanism 零件时。",
    "flag": "mod:mekanism"
   },
   {
    "type": "patchouli:crafting",
    "recipe": "bons_space_program:helm",
    "flag": "mod:create",
-   "text": "使用 Create 零件。"
+   "text": "使用 Create 零件时。"
   }
  ]
 }

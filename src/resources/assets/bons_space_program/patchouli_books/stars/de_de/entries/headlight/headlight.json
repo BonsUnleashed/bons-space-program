@@ -1,0 +1,15 @@
+{
+ "name": "Scheinwerfer",
+ "icon": "bons_space_program:headlight",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Setze ihn auf den Rumpf, nach außen gerichtet. Er wirft einen Lichtkegel bis zu 28 Blöcke weit nach vorn.$(br2)Am Steuerstand schaltet L alle Scheinwerfer des Schiffs. Eine leere Hand schaltet einen, und auch ein Redstone-Signal lässt ihn leuchten. Auf einem Schiff mit $(item)Rover-Antrieb$() nehmen die Scheinwerfer etwas von dessen Strom."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:base/headlight"
+  }
+ ]
+}

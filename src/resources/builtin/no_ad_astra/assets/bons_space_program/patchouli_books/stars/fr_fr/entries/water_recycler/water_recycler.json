@@ -1,0 +1,32 @@
+{
+  "name": "Recycleur d'eau",
+  "icon": "bons_space_program:water_recycler",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il retire de l'air d'une cabine l'humidité du souffle. Pour chaque mB d'oxygène que consomment les $(item)Distributeurs d'Oxygène$() de sa pièce, il rend un mB d'eau. Il consomme 10 FE par tick."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Placez-le dans la pièce, une $(item)Cuve à algues$() à côté, et le distributeur de l'autre côté de la cuve : l'eau va droit dans la cuve, l'oxygène droit dans le distributeur. Seule l'énergie est alors perdue.$(br2)Plusieurs recycleurs d'une même pièce se partagent l'eau."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/water_recycler",
+      "text": "Avec des pièces de Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/water_recycler",
+      "text": "Avec des pièces de Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/water_recycler",
+      "text": "Avec des pièces de Create.",
+      "flag": "mod:create"
+    }
+  ]
+}

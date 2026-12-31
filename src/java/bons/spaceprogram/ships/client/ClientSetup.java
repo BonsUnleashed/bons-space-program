@@ -84,6 +84,10 @@ public final class ClientSetup {
                     Network.CHANNEL.sendToServer(new Network.ToggleBoots(true));
                 }
             }
+            if (player != null && player.f_19797_ == 100) {
+                // 2.21.0: Valkyrien Skies' ray casts are first needed in the running game: only now the log can say whether our hook is in them
+                bons.spaceprogram.ships.mixin.Plugin.verifyLate();
+            }
         }
     }
 }

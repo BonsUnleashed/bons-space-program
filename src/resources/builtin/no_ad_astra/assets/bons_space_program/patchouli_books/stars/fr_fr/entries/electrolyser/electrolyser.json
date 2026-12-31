@@ -1,0 +1,32 @@
+{
+  "name": "Électrolyseur",
+  "icon": "bons_space_program:electrolyser",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il sépare l'eau en hydrogène liquide et oxygène liquide, deux pour un, comme les moteurs à hydrogène les brûlent.$(br2)À chaque tick, il tire 4 mB d'hydrogène et 2 mB d'oxygène de 4 mB d'eau et 340 FE."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Vu de face, l'oxygène sort par la prise verte à gauche, l'hydrogène par la prise orange à droite. L'eau entre par la prise bleue à l'arrière.$(br2)Quand l'un des deux réservoirs est plein, le surplus de ce gaz est relâché. Une cabine peut ainsi s'en servir pour le seul oxygène."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/electrolyser",
+      "text": "Avec des pièces de Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/electrolyser",
+      "text": "Avec des pièces de Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/electrolyser",
+      "text": "Avec des pièces de Create.",
+      "flag": "mod:create"
+    }
+  ]
+}

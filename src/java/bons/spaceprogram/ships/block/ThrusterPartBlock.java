@@ -73,6 +73,18 @@ public class ThrusterPartBlock extends Block implements EntityBlock {
         }
     }
 
+    /** 2.15.0 (ND8): a comparator at any block of the engine reads its steam. */
+    @Override
+    public boolean m_7278_(BlockState state) {
+        return kind.nuclear();
+    }
+
+    @Override
+    public int m_6782_(BlockState state, Level level, BlockPos pos) {
+        ThrusterBlockEntity c = level.m_7702_(pos) instanceof ThrusterPartBlockEntity be ? be.core() : null;
+        return c == null || !kind.nuclear() ? 0 : c.comparator();
+    }
+
     @Override
     public void m_5707_(Level level, BlockPos pos, BlockState state, Player player) {
         if (!level.f_46443_ && level.m_7702_(pos) instanceof ThrusterPartBlockEntity be) {

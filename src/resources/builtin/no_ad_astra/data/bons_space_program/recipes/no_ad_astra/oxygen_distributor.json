@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PVP",
+    "TCT",
+    "PFP"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/steel"
+    },
+    "V": {
+      "item": "bons_space_program:vent"
+    },
+    "T": {
+      "item": "minecraft:bucket"
+    },
+    "C": {
+      "item": "cosmos:siliconchip"
+    },
+    "F": {
+      "item": "minecraft:piston"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:oxygen_distributor",
+    "count": 1
+  }
+}

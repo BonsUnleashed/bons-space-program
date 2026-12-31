@@ -91,6 +91,12 @@ public final class FlightLaw {
     private final Vector3d air = new Vector3d();
     private final Vector3d lastAir = new Vector3d();
     private final Vector3d total = new Vector3d();
+    /** 2.17.0 (EN4): the push of what burns whatever the helm does, now and a tick ago (world), and its turn (ship axes). */
+    private final Vector3d fixed = new Vector3d();
+    private final Vector3d lastFixed = new Vector3d();
+    private final Vector3d fixedTurn = new Vector3d();
+    /** How much of a push against it {@link #push} still asks of the engines; 1 = as against anything else ({@link #letBurn}). */
+    private double holdsBack = 1.0;
     private final Vector3d airShip = new Vector3d();
     /** Where the air meets the hull, from the centre of mass (ship axes, blocks), and the outside turn that is always there. */
     private final Vector3d centre = new Vector3d();
@@ -143,6 +149,10 @@ public final class FlightLaw {
         this.gravity.set(gravity);
         lastAir.set(air);
         air.zero();
+        lastFixed.set(fixed);
+        fixed.zero();
+        fixedTurn.zero();
+        holdsBack = 1.0;
         double k = Math.sqrt((inertia.m00() + inertia.m11() + inertia.m22()) / 3.0 / this.mass);
         arm = Math.max(4.0, k);
         grip = STRAIGHT * arm;
@@ -157,6 +167,26 @@ public final class FlightLaw {
         if (push.isFinite()) {
             air.set(push);
         }
+    }
+
+    /** After {@link #body}: something pushes along (dx dy dz) with {@code newtons} at (ax ay az), and nobody can stop it (a booster). */
+    public void fixed(double dx, double dy, double dz, double ax, double ay, double az, double newtons) {
+        t1.set(dx, dy, dz).mul(newtons / mass);
+        rot.transform(t1);
+        fixed.add(t1);
+        t1.set(ax, ay, az).cross(dx * newtons, dy * newtons, dz * newtons);
+        inverse.transform(t1);
+        fixedTurn.add(t1);
+    }
+
+    /** What burns whatever the helm does gives the ship this now (world, blocks/s2); 0 without a booster. */
+    public Vector3dc burning() {
+        return fixed;
+    }
+
+    /** This tick {@link #push} asks the engines for only {@code share} of what they would have to push against a booster. */
+    public void letBurn(double share) {
+        holdsBack = Math.max(0.0, Math.min(1.0, share));
     }
 
     /** The hull's ends along the ship axes, from the centre of mass: the least and the greatest corner (blocks). */
@@ -201,12 +231,19 @@ public final class FlightLaw {
 
     /** Engine {@code i}: pushes along ({@code dx dy dz}) with {@code newtons} at ({@code ax ay az}) from the centre of mass. */
     public void engine(int i, double dx, double dy, double dz, double ax, double ay, double az, double newtons) {
+        engine(i, dx, dy, dz, ax, ay, az, newtons, NOTHING);
+    }
+
+    private static final Vector3dc NOTHING = new Vector3d();
+
+    /** ... that also turns the ship by itself ({@code twist}, N m), as a propeller does. */
+    public void engine(int i, double dx, double dy, double dz, double ax, double ay, double az, double newtons, Vector3dc twist) {
         double f = newtons / mass;
         int k = i * 3;
         force[k] = dx * f;
         force[k + 1] = dy * f;
         force[k + 2] = dz * f;
-        t1.set(ax, ay, az).cross(dx * newtons, dy * newtons, dz * newtons);
+        t1.set(ax, ay, az).cross(dx * newtons, dy * newtons, dz * newtons).add(twist);
         inverse.transform(t1);
         turn[k] = t1.x;
         turn[k + 1] = t1.y;
@@ -266,7 +303,8 @@ public final class FlightLaw {
         // two ticks of the same length, or nobody knows which order did what the ship shows
         boolean even = tick > 0.6 * TICK && Math.abs(tick - tickBefore) < 0.2 * tick;
         if (known && dt > 0.0 && !touching && even) {
-            t1.set(vel).sub(lastVel).div(tick).sub(didWorld).sub(gravity).sub(outside).fma(-0.5, air).fma(-0.5, lastAir);
+            t1.set(vel).sub(lastVel).div(tick).sub(didWorld).sub(gravity).sub(outside).fma(-0.5, air).fma(-0.5, lastAir)
+                    .fma(-0.5, fixed).fma(-0.5, lastFixed);
             if (t1.lengthSquared() < 250000.0) {
                 outside.fma(LEARN, t1);
                 limit(outside, MOST_OUTSIDE);
@@ -291,10 +329,10 @@ public final class FlightLaw {
                 }
             }
         }
-        total.set(outside).add(air);
+        total.set(outside).add(air).add(fixed);
         rot.transformInverse(air, airShip);
         airTurn(t1);
-        outsideTurn.set(steady).add(t1);
+        outsideTurn.set(steady).add(t1).add(fixedTurn);
         limitAirSpeed(t1);
         lean = 0.0;   // until it is told an attitude again
         spinAhead.set(spin);
@@ -574,6 +612,13 @@ public final class FlightLaw {
             wantPush.sub(gravity).sub(total);
         }
         rot.transformInverse(wantPush);
+        if (holdsBack < 1.0 && fixed.lengthSquared() > 1.0E-6) {
+            rot.transformInverse(fixed, t1).normalize();
+            double against = wantPush.dot(t1);
+            if (against < 0.0) {
+                wantPush.fma((holdsBack - 1.0) * against, t1);
+            }
+        }
         wholePush.set(wantPush);
         for (int j = 0; j < 3; j++) {
             double v = wantPush.get(j);

@@ -22,10 +22,13 @@ public final class SpaceTab {
                 bons.spaceprogram.feed.BonsThrusterFeed.tabItems(out);
                 bons.spaceprogram.logistics.Logistics.tabItems(out);
                 bons.spaceprogram.outpost.Outpost.tabItems(out);   // 2.12.0
+                bons.spaceprogram.standin.StandIns.machines(out);   // 2.21.0: nothing with Ad Astra
+                bons.spaceprogram.frontier.Frontier.tabItems(out);   // 2.19.0
                 out.m_246326_(bons.spaceprogram.ships.space.Bridge.ITEM.get());
                 out.m_246326_(bons.spaceprogram.ships.space.bridge.StarMapTable.ITEM.get());   // 2.8.10 (B8)
                 bons.spaceprogram.europa.EuropaLife.tabItems(out);
                 bons.spaceprogram.thirdkind.XenoMod.tabItems(out);
+                bons.spaceprogram.standin.StandIns.tabItems(out);   // 2.21.0: nothing with Ad Astra
             })
             .m_257652_());
 

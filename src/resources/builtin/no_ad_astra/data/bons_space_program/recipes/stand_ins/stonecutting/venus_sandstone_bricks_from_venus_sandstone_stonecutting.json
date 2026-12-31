@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "bons_space_program:venus_sandstone"
+  },
+  "result": "bons_space_program:venus_sandstone_bricks"
+}

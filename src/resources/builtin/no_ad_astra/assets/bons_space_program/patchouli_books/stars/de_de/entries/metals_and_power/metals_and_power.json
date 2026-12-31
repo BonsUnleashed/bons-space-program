@@ -1,0 +1,36 @@
+{
+  "name": "Metalle und Strom",
+  "icon": "cosmos:steel_battery",
+  "category": "bons_space_program:blocks",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Stahl kommt aus dem Schmelzofen: Lege Eisenbarren hinein. Quarz wird dort zu Siliziumkristallen.$(br2)Eine Steinsäge schneidet Platten aus Barren von Eisen, Stahl, Titan und Nickel.$(br2)Titanerz liegt im Gestein des Mondes und des Mars, Nickelerz in dem der Venus."
+    },
+    {
+      "type": "patchouli:blasting",
+      "recipe": "bons_space_program:no_ad_astra/steel_ingot",
+      "recipe2": "bons_space_program:no_ad_astra/silicon_crystal"
+    },
+    {
+      "type": "patchouli:stonecutting",
+      "recipe": "bons_space_program:no_ad_astra/iron_plate",
+      "recipe2": "bons_space_program:no_ad_astra/steel_plate"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Solarstrom",
+      "text": "Die Solarmodule und Batterien von Cosmic Horizons treiben auch die Maschinen, Gyroskope und Triebwerke dieser Mod an. Setze ein Modul oder eine Batterie direkt an den Block oder führe ein Kabel hin."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:no_ad_astra/steel_battery",
+      "recipe2": "bons_space_program:no_ad_astra/cable"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ein Solarmodul lädt die Batterie, auf oder neben der es steht. Kabel bringen einer Batterie Strom an ihren vier Seiten und holen ihn nur oben und unten ab.$(br2)Ein Kabel leert eine Batterie auch dann, wenn niemand den Strom braucht; am besten steht sie direkt neben der Maschine."
+    }
+  ]
+}

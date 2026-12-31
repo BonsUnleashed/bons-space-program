@@ -1,0 +1,32 @@
+{
+  "name": "Стартовый двигатель",
+  "icon": "bons_space_program:launch_engine",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Двигатель для первых запусков: 300 кН при полном сигнале, в воздухе и в космосе. Он сжигает жидкое топливо и жидкий кислород из собственных баков и не требует энергии. Титана в нём нет, поэтому его можно построить ещё до полёта на Луну."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "При полном сигнале он берёт 12 мБ кислорода и 8 мБ дизеля за тик. Он сжигает также керосин, биодизель, бензин и сжиженный газ. Более богатого топлива хватает дольше. Метан и этанол тоже подходят, но их нужно 14 и 20 мБ. Подведите топливо и кислород по трубам с любой стороны."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/launch_engine",
+      "text": "С деталями Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/launch_engine",
+      "text": "С деталями Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:launch_engine",
+      "flag": "mod:create",
+      "text": "С деталями Create."
+    }
+  ]
+}

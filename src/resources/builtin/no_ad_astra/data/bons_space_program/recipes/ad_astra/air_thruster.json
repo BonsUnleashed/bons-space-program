@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " F ",
+    "IRI",
+    " I "
+  ],
+  "key": {
+    "F": {
+      "item": "minecraft:piston"
+    },
+    "I": {
+      "tag": "forge:plates/iron"
+    },
+    "R": {
+      "tag": "forge:ingots/steel"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:air_thruster_block"
+  }
+}

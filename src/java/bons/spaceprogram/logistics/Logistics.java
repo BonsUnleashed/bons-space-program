@@ -1,5 +1,6 @@
 package bons.spaceprogram.logistics;
 
+import bons.spaceprogram.lifesupport.Air;
 import bons.spaceprogram.logistics.advancement.SpaceProgressEvents;
 import bons.spaceprogram.logistics.advancement.SpaceTriggers;
 import bons.spaceprogram.logistics.cargo.CargoLanders;
@@ -110,8 +111,10 @@ public final class Logistics {
     /** The logistics part of the mod's creative tab: gas scoop, cargo pad, flight card, the liquefied gases' buckets. */
     public static void tabItems(CreativeModeTab.Output out) {
         out.m_246326_(GAS_SCOOP_ITEM.get());
-        out.m_246326_(CARGO_PAD_ITEM.get());
-        out.m_246326_(FLIGHT_CARD.get());
+        if (Air.AD_ASTRA) {   // 2.21.0: both are about Ad Astra's rockets
+            out.m_246326_(CARGO_PAD_ITEM.get());
+            out.m_246326_(FLIGHT_CARD.get());
+        }
         for (GasFluids.Entry e : GasFluids.ENTRIES.values()) {
             out.m_246326_(e.bucket.get());
         }

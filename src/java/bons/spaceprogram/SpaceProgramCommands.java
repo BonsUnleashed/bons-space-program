@@ -9,7 +9,7 @@ import net.minecraftforge.event.RegisterCommandsEvent;
  * /spaceprogram cargo and /spaceprogram air (the caller's own air, temperature and acid-rain shelter) for every player;
  * the rest for operators, level 2:
  * <pre>
- *   status | station planet [owner]                         stations (logistics)
+ *   status | station planet [owner]                         stations (logistics; only with Ad Astra)
  *   ships reloadgravity | assemble | assemble-async | delete ship travel and assembly
  *   weather [dimension [storm|clear [ticks]]]                planet weather
  *   gravity at dimension pos | entity target                 gravity bubbles and what an entity feels
@@ -27,7 +27,9 @@ public final class SpaceProgramCommands {
         bons.spaceprogram.logistics.cargo.CargoCommands.addTo(root);
         bons.spaceprogram.compat.CompatCommands.addPublicTo(root);   // air (self) for every player; air <target> stays level 2
         LiteralArgumentBuilder<CommandSourceStack> admin = Commands.m_82127_("spaceprogram");
-        bons.spaceprogram.logistics.SpaceCommands.addTo(admin);
+        if (bons.spaceprogram.lifesupport.Air.AD_ASTRA) {   // 2.21.0
+            bons.spaceprogram.logistics.SpaceCommands.addTo(admin);
+        }
         LiteralArgumentBuilder<CommandSourceStack> ships = Commands.m_82127_("ships");
         bons.spaceprogram.ships.ShipsCommands.addTo(ships);
         admin.then(ships);

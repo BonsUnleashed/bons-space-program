@@ -1,0 +1,35 @@
+{
+  "name": "Colector de gas",
+  "icon": "bons_space_program:gas_scoop",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Colócalo mirando hacia el gas: la toma apunta adonde miras. En un mundo gaseoso convierte en líquido el gas hasta 3 bloques al frente, a un ritmo base de 10 mB por tick por 32 FE por tick. El rendimiento varía según el gas. También funciona en una nave que vuela entre las nubes."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Saca el líquido por tubería desde cualquier otro lado; introduce energía por cualquiera. Un clic derecho con la mano vacía o Jade muestran su estado y el gas al frente.$(br2)Júpiter: hidrógeno, helio, amoníaco. Saturno: hidrógeno, flúor, boro. Urano: metano, nitrógeno, vapor helado (agua). Neptuno: metano, amoníaco, vapor helado. J-1407b: argón, flúor, boro."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Acero de las nubes$()$(br2)Recoge boro en Saturno o J-1407b. Con los ajustes estándar da 13 mB cada cinco ticks. Un cubo de boro y cuatro bloques de hierro dan cuatro bloques de acero en una mesa de trabajo. Con Create, 25 mB y un lingote de hierro en un cuenco calentado dan un lingote de acero. Vacía el fluido anterior antes de cambiar de gas."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para qué sirven los gases:$(br2)Metano: combustible para propulsores o energía en un inyector de combustible.$(br)Flúor: arde en un propulsor potente en lugar del oxígeno; con Mekanism, la calcita lo convierte en fluorita.$(br)Amoníaco: más polvo de hueso, y crecimiento rápido en un $(l:alien_planter/alien_planter)macetero alienígena$(/l)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Nitrógeno: un cubo y cuatro cubos de agua dan cuatro bloques de hielo azul. Vertido, congela el agua, convierte la lava en piedra y apaga a las criaturas en llamas.$(br)Argón: un cubo y cuatro de redstone dan ocho de polvo de piedra luminosa.$(br2)JEI muestra cada receta."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Con Create, en un cuenco (JEI muestra cada receta): nitrógeno y agua dan hielo azul; argón y redstone dan piedra luminosa; el amoníaco prensado en polvo de hueso da más, o fertilizante con Immersive Engineering."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:gas_scoop"
+    }
+  ]
+}

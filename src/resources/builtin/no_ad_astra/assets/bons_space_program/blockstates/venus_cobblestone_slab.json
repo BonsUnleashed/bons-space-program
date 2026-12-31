@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "bons_space_program:block/stand_ins/venus_cobblestone_slab"
+    },
+    "type=double": {
+      "model": "bons_space_program:block/stand_ins/venus_cobblestone"
+    },
+    "type=top": {
+      "model": "bons_space_program:block/stand_ins/venus_cobblestone_slab_top"
+    }
+  }
+}

@@ -1,10 +1,14 @@
 package bons.spaceprogram.ships.client.bridge;
 
+import bons.spaceprogram.frontier.FrontierConfig;
+import bons.spaceprogram.frontier.bearing.Plot;
+import bons.spaceprogram.frontier.client.ScopeScreen;
 import bons.spaceprogram.ships.client.bridge.StarChart.Body;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
 import java.util.Locale;
+import java.util.function.UnaryOperator;
 import net.minecraft.network.chat.Component;
 import org.joml.Quaternionf;
 import org.joml.Vector3d;
@@ -35,6 +39,8 @@ final class SystemMap {
     boolean flat;
     private final Vector3d t = new Vector3d();
     private final Vector3f f = new Vector3f();
+    /** 2.19.0 (DS6): the names written so far, as boxes on the screen like in {@link #names}. */
+    private final List<float[]> taken = new ArrayList<>();
 
     SystemMap(Holo h, StarChart chart, ShipTrack track, Quaternionf turn, float ox, float oy, float oz, float reach, Body here, Body target) {
         this.h = h;
@@ -167,7 +173,80 @@ final class SystemMap {
         if (target != null) {
             course(ship, frame(chart.place(target, t), f), StarChart.drawn(target) * reach);
         }
+        bearings(p -> shipAt(p, new Vector3d()));   // 2.19.0 (DS6)
         spark(ship);
+    }
+
+    /**
+     * 2.19.0 (DS6): the lines of the bearing scope, each from where it was taken out to as far as a scope hears, laid through
+     * the map like the ship's own way; a mark where the lines to one signal cross. {@code place}: the world -> the unit map.
+     */
+    private void bearings(UnaryOperator<Vector3d> place) {
+        if (track.plot == null) {
+            return;
+        }
+        int parts = detail == 0 ? 6 : 14;
+        double most = FrontierConfig.range();
+        for (Plot.Line l : track.plot.lines(track.space)) {
+            int c = ScopeScreen.colour(l.kind());
+            Vector3d way = l.way();
+            Vector3f last = null;
+            for (int i = 0; i <= parts; i++) {
+                Vector3d p = place.apply(new Vector3d(way).mul(most * i * i / (parts * parts)).add(l.x(), l.y(), l.z()));
+                if (p.length() > 1.05) {
+                    last = null;
+                    continue;
+                }
+                Vector3f q = frame(p, new Vector3f());
+                if (last != null) {
+                    float light = 0.0030F * (1F - (i - 1F) / parts);
+                    h.ribbon(last.x, last.y, last.z, q.x, q.y, q.z, reach * 0.008F, light * (c >> 16 & 255), light * (c >> 8 & 255), light * (c & 255));
+                }
+                last = q;
+            }
+        }
+        for (Plot.Fix x : track.plot.fixes(track.space)) {
+            Vector3d p = place.apply(new Vector3d(x.x(), x.y(), x.z()));
+            if (p.length() > 1.05) {
+                continue;
+            }
+            int c = ScopeScreen.colour(x.kind());
+            Vector3f q = frame(p, new Vector3f());
+            float light = 0.0028F + 0.0011F * pulse(2.0);
+            h.glow(q.x, q.y, q.z, reach * 0.050F, light * (c >> 16 & 255), light * (c >> 8 & 255), light * (c & 255));
+            h.glow(q.x, q.y, q.z, reach * 0.018F, 1F, 1F, 1F);
+            if (names > 0F) {
+                markName(ScopeScreen.name(x.kind(), x.number()).getString(), q, names * 0.8F, c);
+            }
+        }
+    }
+
+    /** Below the mark, above it, or line by line further down: on the map of a whole system the marks lie close together. */
+    private void markName(String text, Vector3f mark, float s, int colour) {
+        float off = reach * 0.03F + s * 7F;
+        for (int i = 0; i < 9; i++) {
+            Vector3f at = new Vector3f(h.up).mul(i == 1 ? off : -off - s * 10F * Math.max(0, i - 1)).add(mark);
+            float[] box = box(at, text, s);
+            if (box == null) {
+                return;
+            }
+            boolean free = true;
+            for (int k = 0; k < taken.size() && free; k++) {
+                free = apart(box, taken.get(k));
+            }
+            if (free) {
+                taken.add(box);
+                h.label(text, at.x, at.y, at.z, s, colour);
+                return;
+            }
+        }
+    }
+
+    /** A name as the camera sees it: middle x, middle y, half width, half height; null behind the camera. */
+    private float[] box(Vector3f at, String text, float s) {
+        Vector3f v = new Vector3f(at).sub(h.cam);
+        float depth = -v.dot(new Vector3f(h.right).cross(h.up));
+        return depth < 0.05F ? null : new float[] {v.dot(h.right) / depth, v.dot(h.up) / depth, Holo.width(text) * s / 2F / depth, s * 5F / depth};
     }
 
     /**
@@ -280,6 +359,7 @@ final class SystemMap {
             Vector3f tip = frame(ahead, new Vector3f());
             h.ribbon(ship.x, ship.y, ship.z, tip.x, tip.y, tip.z, reach * 0.014F, 1F, 0.62F, 0.18F, 0.12F, 0.06F, 0F);
         }
+        bearings(p -> p.sub(root.at).mul(k));   // 2.19.0 (DS6)
         spark(ship);
     }
 
@@ -369,6 +449,7 @@ final class SystemMap {
                 best = new float[] {d[0], d[1] + d[3] + hh * 1.5F, hw, hh};
             }
             used[written++] = best;
+            taken.add(best);   // 2.19.0 (DS6)
             float x = best[0] * d[4];
             float y = best[1] * d[4];
             h.label(b.name, h.cam.x + h.right.x * x + h.up.x * y - back.x * d[4], h.cam.y + h.right.y * x + h.up.y * y - back.y * d[4],
@@ -388,6 +469,10 @@ final class SystemMap {
         float s = names * (b.parent != null ? 0.75F : 1F);
         float down = r + s * 7F;
         h.label(b.name, at.x - h.up.x * down, at.y - h.up.y * down, at.z - h.up.z * down, s, colour(b));
+        float[] box = box(new Vector3f(h.up).mul(-down).add(at), b.name, s);   // 2.19.0 (DS6)
+        if (box != null) {
+            taken.add(box);
+        }
     }
 
     /** Around the planet the viewer stands on. */

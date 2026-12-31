@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PFP",
+    "GTG",
+    "PCP"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/steel"
+    },
+    "F": {
+      "item": "minecraft:piston"
+    },
+    "G": {
+      "item": "minecraft:bucket"
+    },
+    "T": {
+      "item": "cosmos:steel_fueltank"
+    },
+    "C": {
+      "item": "cosmos:siliconchip"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:gas_scoop"
+  }
+}

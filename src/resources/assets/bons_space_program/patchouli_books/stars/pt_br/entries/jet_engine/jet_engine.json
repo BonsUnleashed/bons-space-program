@@ -1,0 +1,28 @@
+{
+ "name": "Motor a jato",
+ "icon": "bons_space_program:jet_engine",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "150 kN com sinal máximo por muito pouco: 3 mB de diesel por tick e nada de oxigênio, porque ele o tira do ar. Funciona na Terra, na Terra Sombria e no Nether. No espaço e nos outros planetas ele fica frio. Queima os mesmos combustíveis que o $(l:launch_engine/launch_engine)Motor de lançamento$(/l).$(br2)Bom para naves que ficam no céu, ou para poupar oxigênio na subida."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/jet_engine",
+   "text": "Com peças do Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/jet_engine",
+   "text": "Com peças do Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:jet_engine",
+   "flag": "mod:create",
+   "text": "Com peças do Create."
+  }
+ ]
+}

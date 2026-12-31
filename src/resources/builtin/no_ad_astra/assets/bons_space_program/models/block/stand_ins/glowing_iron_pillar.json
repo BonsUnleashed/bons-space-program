@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "bons_space_program:block/stand_ins/glowing_iron_pillar_top",
+    "side": "bons_space_program:block/stand_ins/glowing_iron_pillar"
+  }
+}

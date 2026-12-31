@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "bons_space_program:moon_stone_brick_wall",
+    "bons_space_program:mars_stone_brick_wall",
+    "bons_space_program:mercury_stone_brick_wall",
+    "bons_space_program:venus_stone_brick_wall",
+    "bons_space_program:glacio_stone_brick_wall",
+    "bons_space_program:permafrost_brick_wall"
+  ]
+}

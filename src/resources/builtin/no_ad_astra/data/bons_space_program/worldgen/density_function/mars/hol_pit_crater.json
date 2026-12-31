@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "bons_space_program:craters",
+    "scale": 0.83
+  }
+}

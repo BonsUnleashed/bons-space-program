@@ -1,0 +1,28 @@
+{
+  "name": "Llave inglesa",
+  "icon": "bons_space_program:wrench",
+  "category": "bons_space_program:items",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Permite cambiar el modo de los propulsores. En modo GLOBAL, los propulsores aplican la fuerza a toda la nave. En modo POSICIÓN, la aplican donde están. El modo POSICIÓN puede causar rotaciones no deseadas si los propulsores están desequilibrados, y ahí ayuda el modo GLOBAL. Por defecto están en modo POSICIÓN (se puede cambiar en la configuración)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/wrench",
+      "text": "Con piezas de Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/wrench",
+      "text": "Con piezas de Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:wrench",
+      "flag": "mod:create",
+      "text": "Con piezas de Create."
+    }
+  ]
+}

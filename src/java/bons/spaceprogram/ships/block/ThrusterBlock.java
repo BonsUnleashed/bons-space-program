@@ -118,6 +118,17 @@ public class ThrusterBlock extends DirectionalBlock implements EntityBlock {
         }
     }
 
+    /** 2.15.0 (ND8): a comparator reads the steam a nuclear thruster holds. */
+    @Override
+    public boolean m_7278_(BlockState state) {
+        return kind.nuclear();
+    }
+
+    @Override
+    public int m_6782_(BlockState state, Level level, BlockPos pos) {
+        return kind.nuclear() && level.m_7702_(pos) instanceof ThrusterBlockEntity be ? be.comparator() : 0;
+    }
+
     @Override
     public void m_5871_(ItemStack stack, BlockGetter level, List<Component> tooltip, TooltipFlag flag) {
         super.m_5871_(stack, level, tooltip, flag);

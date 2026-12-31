@@ -1,0 +1,63 @@
+{
+  "type": "minecraft:ore",
+  "config": {
+    "size": 48,
+    "discard_chance_on_air_exposure": 0.0,
+    "targets": [
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "cosmos:matian_sand"
+        },
+        "state": {
+          "Name": "bons_space_program:permafrost"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "bons_space_program:mars_stone"
+        },
+        "state": {
+          "Name": "bons_space_program:permafrost"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "bons_space_program:conglomerate"
+        },
+        "state": {
+          "Name": "bons_space_program:permafrost"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:smooth_basalt"
+        },
+        "state": {
+          "Name": "bons_space_program:permafrost"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:basalt"
+        },
+        "state": {
+          "Name": "bons_space_program:permafrost"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:blackstone"
+        },
+        "state": {
+          "Name": "bons_space_program:permafrost"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+ "name": "探测车驱动器",
+ "icon": "bons_space_program:rover_drive",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "车轮上的操舵席",
+   "flag": "mod:trackwork",
+   "text": "$(item)操舵席$()也能驾驶停在Trackwork车轮或履带上的飞船。装一个探测车驱动器供能，坐下后，如果没有引擎能托起飞船，操舵席就会以行车模式启动。G键开关该模式。$(br2)关好座舱，它就像任何飞船一样能存住空气。"
+  },
+  {
+   "type": "patchouli:text",
+   "flag": "mod:trackwork",
+   "text": "$(li)W和S：前进和后退$(li)A和D：转向$(li)空格或X：刹车$(li)鼠标滚轮：速度$(li)C：松手后继续行驶$(li)L：前照灯$(br2)松开按键，它会滑行一段后刹停。你起身后它保持驻车。"
+  },
+  {
+   "type": "patchouli:text",
+   "flag": "mod:trackwork",
+   "text": "驱动器从线缆获取FE，也可以用充好电的电池右键点击它。载重大、坡度陡时耗能更多。如果由Create带动车轮的传动杆，就不需要探测车驱动器。$(br2)同一辆车上的多个驱动器分担工作。"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "不同的重力",
+   "flag": "mod:trackwork",
+   "text": "在月球上，探测车只有六分之一的重量：为避免翻车，操舵席在那里转向、加速和刹车都更柔和，悬挂也更软。要提早刹车。$(br2)要带上探测车，用两个$(item)对接口$()把它对接在货舱里。运输途中它是锁住的。解除对接即可开走。"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "不用操舵席",
+   "flag": "mod:trackwork",
+   "text": "$(item)飞行摇杆$()也能驾驶。手持$(item)频道调谐器$()潜行右键点击摇杆，再右键点击探测车驱动器，两者便共用一个频道。$(br2)握住摇杆，朝想去的方向推。松手后探测车会刹车。$(br2)同一频道上的$(item)油门杆$()设定最高速度，频道为stick.charge的$(item)座舱仪表$()显示剩余电量。"
+  },
+  {
+   "type": "patchouli:text",
+   "flag": "!mod:trackwork",
+   "text": "它为探测车供能：探测车是装在Trackwork模组的车轮或履带上、由操舵席驾驶的飞船。这里没有安装Trackwork，因此没有车轮可驱动。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/rover_drive",
+   "text": "使用Ad Astra部件。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/rover_drive",
+   "text": "使用Mekanism部件。",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/rover_drive",
+   "text": "使用Create部件。",
+   "flag": "mod:create"
+  }
+ ]
+}

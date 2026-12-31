@@ -1,0 +1,37 @@
+{
+ "name": "Porte pressurisée",
+ "icon": "bons_space_program:pressure_door",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Une porte coulissante qui retient l'air. Posez ses blocs côte à côte et les uns sur les autres : ils s'unissent en une seule porte, jusqu'à 11 blocs de large et de haut, qui s'ouvre au milieu. Regardez vers le haut ou le bas en la posant et c'est une écoutille."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Faites un clic droit pour l'ouvrir. Elle se ferme seule après cinq secondes. Accroupi, faites un clic droit pour la maintenir ouverte. Un signal de redstone l'ouvre et la maintient ouverte.$(br2)Avec le vide d'un seul côté, ses voyants sont rouges : elle reste fermée et bourdonne. Accroupi, faites un clic droit pour l'ouvrir quand même."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Une fuite",
+   "text": "Laissez une porte ouverte entre deux pièces. Quand l'une d'elles est percée sur l'espace, la porte se ferme seule et sonne l'alarme, et l'autre pièce garde son air.$(br2)Sans Porte pressurisée entre elles, les pièces fuient comme avant."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/pressure_door",
+   "text": "Avec des pièces d'Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/pressure_door",
+   "text": "Avec des pièces de Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/pressure_door",
+   "text": "Avec des pièces de Create.",
+   "flag": "mod:create"
+  }
+ ]
+}

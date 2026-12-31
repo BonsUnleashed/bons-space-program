@@ -1,0 +1,28 @@
+{
+  "name": "Inductor de arrastre",
+  "icon": "bons_space_program:drag_inducer_block",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Aplica un arrastre artificial a tu nave al recibir redstone. Útil para detenerte por completo en el espacio."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/drag_inducer",
+      "text": "Con piezas de Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/drag_inducer",
+      "text": "Con piezas de Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:drag_inducer",
+      "flag": "mod:create",
+      "text": "Con piezas de Create."
+    }
+  ]
+}

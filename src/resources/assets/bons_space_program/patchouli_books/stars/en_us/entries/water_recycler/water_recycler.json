@@ -1,0 +1,32 @@
+{
+  "name": "Water Recycler",
+  "icon": "bons_space_program:water_recycler",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "It takes the damp of breath out of a cabin's air. For every mB of oxygen that the $(item)Oxygen Distributors$() of its room use, it gives one mB of water back. It needs 10 FE per tick."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Put it inside the room and set an $(item)Algae Tank$() beside it, and the distributor on the other side of the tank: the water goes straight into the tank, the oxygen straight into the distributor. Nothing is lost then but the power.$(br2)Several recyclers in one room share the water."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/water_recycler",
+      "text": "With Ad Astra parts."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/water_recycler",
+      "text": "With Mekanism parts.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/water_recycler",
+      "text": "With Create parts.",
+      "flag": "mod:create"
+    }
+  ]
+}

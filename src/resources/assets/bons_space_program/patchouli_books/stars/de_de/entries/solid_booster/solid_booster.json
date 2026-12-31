@@ -1,0 +1,28 @@
+{
+ "name": "Feststoffbooster",
+ "icon": "bons_space_program:solid_booster",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Der billige Weg nach oben: 900 kN aus einer Düse. Stelle bis zu acht $(item)Feststoffbooster-Gehäuse$() in gerader Reihe dahinter, auf die Seite, zu der sie schiebt, und fülle jedes mit vier $(item)Festtreibstoff$(). Ein volles Gehäuse brennt zehn Sekunden."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Ein Redstone-Signal, ein Computer oder ein Kanal zündet ihn. Von da an $(l)hält ihn nichts mehr auf$(), bis das letzte Gehäuse leer ist. Der $(l:helm/helm)Steuerstand$(/l) zündet Booster nicht von selbst, aber er steuert mit den anderen Triebwerken, während einer brennt.$(br2)Düsen nebeneinander zünden zusammen und teilen sich ihren Treibstoff."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Rechtsklicke ein Gehäuse mit Festtreibstoff, um es zu füllen. Schleiche und rechtsklicke mit leerer Hand, um einen herauszunehmen. Die Lampen an der Seite und ein Komparator zeigen, wie viel übrig ist.$(br2)Schalte das Signal ab, bevor du ihn wieder füllst: Er zündet beim ersten Treibstoff."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:solid_booster",
+   "recipe2": "bons_space_program:solid_booster_segment"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:solid_propellant"
+  }
+ ]
+}

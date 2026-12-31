@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "bons_space_program:moon_sand",
+    "bons_space_program:moon_stone",
+    "bons_space_program:moon_cobblestone",
+    "bons_space_program:mercury_stone",
+    "bons_space_program:mercury_cobblestone"
+  ]
+}

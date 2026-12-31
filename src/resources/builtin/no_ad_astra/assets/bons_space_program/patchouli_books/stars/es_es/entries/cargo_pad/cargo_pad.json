@@ -1,0 +1,29 @@
+{
+  "name": "Plataforma de carga",
+  "icon": "bons_space_program:cargo_pad",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Una plataforma de aterrizaje para carga. Un módulo de carga enviado aquí desciende sobre ella y se vacía en sus 27 casillas; la plataforma pasa los bienes a inventarios contiguos y de debajo. Haz clic derecho para abrirla como un cofre."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Bajo un techo, el módulo empieza justo debajo de él. Con menos de 4 bloques libres encima, o en una nave, la carga entra directamente en la plataforma. Un módulo que cae sobre agua se hunde y descarga en el fondo, o sobre una plataforma sumergida."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Para enviar carga aquí, haz clic derecho en la plataforma con una $(l:flight_card/flight_card)tarjeta de vuelo$(/l) y pon la tarjeta en un cohete de Ad Astra sin tripulación junto con los bienes."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Nombres y rutas",
+      "text": "Nombra una plataforma: renombra el objeto en un yunque antes de colocarlo, o mira la plataforma y escribe $(4)/spaceprogram cargo name Estación del pozo$(). Las tarjetas, los avisos y la lista de envíos dirán \"Europa · Estación del pozo\" en vez de coordenadas.$(br2)$(4)/spaceprogram cargo$() muestra tus envíos, primero los que te necesitan; haz clic en un ID para ver dónde está y qué hacer."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:cargo_pad"
+    }
+  ],
+  "flag": "mod:ad_astra"
+}

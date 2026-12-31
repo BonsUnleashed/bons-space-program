@@ -1,0 +1,20 @@
+{
+  "structures": [
+    {
+      "structure": "bons_space_program:mercury_soul_black_smith",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 40,
+    "separation": 16,
+    "salt": 416858615
+  },
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "cataclysm"
+    }
+  ]
+}

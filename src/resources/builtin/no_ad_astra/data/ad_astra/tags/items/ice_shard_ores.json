@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "bons_space_program:moon_ice_shard_ore",
+    {
+      "id": "#c:ice_shard_ores",
+      "required": false
+    },
+    {
+      "id": "#forge:ores/ice_shard",
+      "required": false
+    },
+    "bons_space_program:mars_ice_shard_ore",
+    "bons_space_program:glacio_ice_shard_ore",
+    "minecraft:packed_ice"
+  ]
+}

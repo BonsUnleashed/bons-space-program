@@ -143,7 +143,7 @@ public class NativeAnimal extends PathfinderMob implements GeoEntity {
                 && (k!=Kind.DUSK_CHIME || l.m_46803_(p)<=7);
         if (k==Kind.QUILTLING && (reason==MobSpawnType.NATURAL || reason==MobSpawnType.CHUNK_GENERATION)) {
             var floor=l.m_8055_(p.m_7495_()).m_60734_();
-            String key=String.valueOf(net.minecraftforge.registries.ForgeRegistries.BLOCKS.getKey(floor));
+            String key=bons.spaceprogram.standin.StandIns.key(floor);   // 2.21.0: our stand-ins by Ad Astra's names
             return key.equals("ad_astra:permafrost") || key.equals("bons_space_program:frost_moss")
                     || key.equals("minecraft:grass_block");
         }

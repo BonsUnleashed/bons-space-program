@@ -1,0 +1,28 @@
+{
+  "name": "Jet Engine",
+  "icon": "bons_space_program:jet_engine",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "150 kN at full signal for very little: 3 mB of diesel per tick, and no oxygen, because it takes that from the air. It works on Earth, on Dark Earth and in the Nether. In space and on the other planets it stays cold. It burns the same fuels as the $(l:launch_engine/launch_engine)Launch Engine$(/l).$(br2)Good for ships that stay in the sky, or to save oxygen on the way up."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/jet_engine",
+      "text": "With Cosmic Horizons parts."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/jet_engine",
+      "text": "With Mekanism parts.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:jet_engine",
+      "flag": "mod:create",
+      "text": "With Create parts."
+    }
+  ]
+}

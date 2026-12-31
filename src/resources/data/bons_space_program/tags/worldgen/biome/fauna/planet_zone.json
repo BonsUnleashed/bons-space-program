@@ -153,6 +153,7 @@
       "id": "cosmos:uranus_gas_lands",
       "required": false
     },
+    "#bons_space_program:planet/moon_caves",
     "bons_space_program:jupiter_belt",
     "bons_space_program:jupiter_storm",
     "bons_space_program:saturn_belt",

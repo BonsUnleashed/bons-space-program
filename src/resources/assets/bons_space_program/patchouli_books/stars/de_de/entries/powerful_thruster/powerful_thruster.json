@@ -5,7 +5,7 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "La crème de la crème: das stärkste Triebwerk in einem Block. Nur das Schwere Atomtriebwerk, ein 3×3×3-Antrieb mit Dampf, schiebt stärker."
+   "text": "La crème de la crème: das stärkste Triebwerk in einem Block, das man abschalten kann. Ein $(l:solid_booster/solid_booster)Feststoffbooster$(/l) und die 3×3×3-Triebwerke schieben stärker."
   },
   {
    "type": "patchouli:text",

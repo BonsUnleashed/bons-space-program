@@ -1,0 +1,19 @@
+{
+ "name": "Cuerda de seguridad",
+ "icon": "bons_space_program:safety_line",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Una cuerda para trabajar fuera. Haz clic derecho con ella en un bloque de la nave para engancharte y sal. Mide 24 bloques y te frena con suavidad al llegar al final.$(br2)Mantén clic derecho en el aire y te recoge. Agáchate y haz clic derecho para quitarla."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Aguanta en una nave que vuela y te lleva consigo cuando la nave va a otro mundo. Puedes guardarla y trabajar con las dos manos: sigue enganchada mientras la lleves. No rompas el bloque del que cuelga."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:base/safety_line"
+  }
+ ]
+}

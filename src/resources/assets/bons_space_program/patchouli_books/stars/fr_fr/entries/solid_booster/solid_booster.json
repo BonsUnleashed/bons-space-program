@@ -1,0 +1,28 @@
+{
+ "name": "Booster à poudre",
+ "icon": "bons_space_program:solid_booster",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Le moyen bon marché de décoller : 900 kN avec une seule tuyère. Alignez jusqu'à huit $(item)enveloppes de booster à poudre$() derrière elle, du côté vers lequel elle pousse, et remplissez chacune de quatre $(item)propergols solides$(). Une enveloppe pleine brûle dix secondes."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Un signal de redstone, un ordinateur ou un canal l'allume. Dès lors, $(l)rien ne l'arrête$() avant que la dernière enveloppe soit vide. Le $(l:helm/helm)poste de pilotage$(/l) n'allume pas les boosters de lui-même, mais il dirige avec les autres moteurs pendant que l'un d'eux brûle.$(br2)Des tuyères côte à côte s'allument ensemble et partagent leur propergol."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Clic droit sur une enveloppe avec du propergol solide pour la remplir. Accroupi, clic droit à main vide pour en retirer un. Les voyants sur son flanc et un comparateur montrent ce qu'il reste.$(br2)Coupez le signal avant de la remplir à nouveau : le booster s'allume au premier propergol."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:solid_booster",
+   "recipe2": "bons_space_program:solid_booster_segment"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:solid_propellant"
+  }
+ ]
+}

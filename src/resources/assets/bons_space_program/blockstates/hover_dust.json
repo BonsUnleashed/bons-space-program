@@ -1,0 +1,76 @@
+{
+ "variants": {
+  "hole=0": [
+   {
+    "model": "bons_space_program:block/moon_halls/hover_dust_0",
+    "y": 0
+   },
+   {
+    "model": "bons_space_program:block/moon_halls/hover_dust_0",
+    "y": 90
+   },
+   {
+    "model": "bons_space_program:block/moon_halls/hover_dust_0",
+    "y": 180
+   },
+   {
+    "model": "bons_space_program:block/moon_halls/hover_dust_0",
+    "y": 270
+   }
+  ],
+  "hole=1": [
+   {
+    "model": "bons_space_program:block/moon_halls/hover_dust_1",
+    "y": 0
+   },
+   {
+    "model": "bons_space_program:block/moon_halls/hover_dust_1",
+    "y": 90
+   },
+   {
+    "model": "bons_space_program:block/moon_halls/hover_dust_1",
+    "y": 180
+   },
+   {
+    "model": "bons_space_program:block/moon_halls/hover_dust_1",
+    "y": 270
+   }
+  ],
+  "hole=2": [
+   {
+    "model": "bons_space_program:block/moon_halls/hover_dust_2",
+    "y": 0
+   },
+   {
+    "model": "bons_space_program:block/moon_halls/hover_dust_2",
+    "y": 90
+   },
+   {
+    "model": "bons_space_program:block/moon_halls/hover_dust_2",
+    "y": 180
+   },
+   {
+    "model": "bons_space_program:block/moon_halls/hover_dust_2",
+    "y": 270
+   }
+  ],
+  "hole=3": [
+   {
+    "model": "bons_space_program:block/moon_halls/hover_dust_3",
+    "y": 0
+   },
+   {
+    "model": "bons_space_program:block/moon_halls/hover_dust_3",
+    "y": 90
+   },
+   {
+    "model": "bons_space_program:block/moon_halls/hover_dust_3",
+    "y": 180
+   },
+   {
+    "model": "bons_space_program:block/moon_halls/hover_dust_3",
+    "y": 270
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "cosmos:steel_ingot",
+    {
+      "id": "#c:steel_rods",
+      "required": false
+    },
+    {
+      "id": "#forge:rods/steel",
+      "required": false
+    }
+  ]
+}

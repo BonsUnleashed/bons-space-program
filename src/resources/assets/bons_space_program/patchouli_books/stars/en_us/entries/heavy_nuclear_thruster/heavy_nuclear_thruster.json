@@ -5,14 +5,27 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "A 3×3×3 engine on steam: 30,000 kN at full signal on 20,000 mB of steam per tick, which is what one fission fuel assembly makes at full burn. Give it its own reactor loop. In POSITION mode it pushes at its middle; GLOBAL mode is kinder to big ships."
+      "text": "A 3×3×3 engine that runs on Mekanism steam instead of energy: 30,000 kN at full signal on 20,000 mB of steam per tick, which is what one fission fuel assembly makes at full burn. Give it its own reactor loop with a $(l:steam_regulator/steam_regulator)Steam Regulator$(/l). In POSITION mode it pushes at its middle; GLOBAL mode is kinder to big ships."
     },
     {
       "type": "patchouli:text",
-      "text": "Place it against a hull: its push face sits on the block you click. Steam goes into any of its 27 blocks; water comes back out of every side except the exhaust. Any block takes the redstone signal and a computer. Breaking any block of it breaks the whole engine."
+      "text": "Place it against a hull: its push face sits on the block you click, and that face has the ports.$(br2)$(l)White$(), in the middle: live steam in.$(br)$(l)Blue$(), at the corners: spent steam back out.$(br)$(l)Green$(), at the edges: liquid oxygen in."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A pressurized tube from a blue port to a blue side of a $(l:steam_regulator/steam_regulator)Steam Regulator$(/l) closes the loop. A water pipe at a blue port gets the same as water. What nothing takes is vented. The other sides have no ports. Keep a block between the tubes for live and spent steam: side by side they join into one line."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Overdrive$(): pipe liquid oxygen into a green port and at full power the engine pushes half as hard again, on 200 mB of oxygen per tick. Its flame turns white-gold. At the $(l:helm/helm)Helm$(/l), in Rocket mode, keep the throttle key held at full throttle. Without oxygen nothing changes."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mind the reactor: with the engine quiet, its steam has nowhere to go. A Steam Regulator turns the burn down by itself; without one keep a turbine on the same line. Any block of the engine takes the redstone signal and a computer, and a comparator reads how much steam it holds. Breaking any block of it breaks the whole engine."
     },
     {
       "type": "patchouli:crafting",
+      "flag": "mod:mekanismgenerators",
       "recipe": "bons_space_program:heavy_nuclear_thruster"
     }
   ]

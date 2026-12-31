@@ -1,0 +1,15 @@
+{
+ "name": "Faro",
+ "icon": "bons_space_program:headlight",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ponlo en el casco, mirando hacia fuera. Lanza un cono de luz de hasta 28 bloques hacia delante.$(br2)En el timón, L enciende y apaga todos los faros de la nave. La mano vacía enciende y apaga uno solo, y una señal de redstone también lo enciende. En una nave con un $(item)Motor de róver$() los faros gastan un poco de su energía."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:base/headlight"
+  }
+ ]
+}

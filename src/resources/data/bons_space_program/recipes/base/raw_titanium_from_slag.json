@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MMM",
+    "MMM",
+    "MMM"
+  ],
+  "key": {
+    "M": {
+      "item": "bons_space_program:metal_slag"
+    }
+  },
+  "result": {
+    "item": "cosmos:raw_titanium"
+  }
+}

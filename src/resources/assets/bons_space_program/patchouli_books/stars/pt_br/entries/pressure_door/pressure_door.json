@@ -1,0 +1,37 @@
+{
+ "name": "Porta de pressão",
+ "icon": "bons_space_program:pressure_door",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Uma porta de correr que mantém o ar dentro. Coloque os blocos lado a lado e uns sobre os outros: eles se unem numa só porta, de até 11 blocos de largura e altura, que abre no meio. Olhe para cima ou para baixo ao colocar, e ela vira uma escotilha."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Clique com o botão direito para abrir. Ela fecha sozinha após cinco segundos. Agache-se e clique com o botão direito para mantê-la aberta. Um sinal de redstone a abre e a mantém aberta.$(br2)Com vácuo só de um lado, suas luzes ficam vermelhas: ela continua fechada e apita. Agache-se e clique com o botão direito para abrir mesmo assim."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Um vazamento",
+   "text": "Deixe uma porta aberta entre duas salas. Quando uma delas ganha um furo para o espaço, a porta fecha sozinha e soa o alarme, e a outra sala mantém o ar.$(br2)Salas sem uma Porta de pressão entre elas vazam como sempre."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/pressure_door",
+   "text": "Com peças do Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/pressure_door",
+   "text": "Com peças do Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/pressure_door",
+   "text": "Com peças do Create.",
+   "flag": "mod:create"
+  }
+ ]
+}

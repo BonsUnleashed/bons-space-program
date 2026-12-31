@@ -4,14 +4,18 @@ package bons.spaceprogram.ships.helm;
 import bons.spaceprogram.ships.block.GyroBlockEntity;
 import bons.spaceprogram.ships.block.ThrusterBlockEntity;
 import bons.spaceprogram.ships.block.ThrusterGroup;
+import bons.spaceprogram.ships.engine.ManeuveringThrusterBlockEntity;
+import bons.spaceprogram.ships.ShipsConfig;
 import bons.spaceprogram.ships.ship.ShipForces;
 import java.util.ArrayList;
 import java.util.IdentityHashMap;
 import java.util.List;
 import java.util.Map;
+import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.level.block.entity.BlockEntity;
+import org.joml.Matrix3d;
 import org.joml.Vector3d;
 import org.joml.Vector3dc;
 import org.valkyrienskies.core.api.ships.LoadedServerShip;
@@ -24,12 +28,18 @@ final class Engines {
     private static final int LOOK_AGAIN = 20;
     /** Ticks an engine keeps firing without a new word from the helm. */
     static final int LEASE = 5;
-    final List<ThrusterGroup> groups = new ArrayList<>();
+    /** The Channel Tuner's mark on an engine of Clockwork that the helm leaves alone (in Forge's data of its block entity). */
+    static final String ALONE = "bons_space_program:helm_alone";
+    final List<HelmEngine> groups = new ArrayList<>();
+    /** 2.17.0 (EN8): Clockwork's engines that push this ship. */
+    private List<OutsideEngines.Link> links = List.of();
+    /** 2.17.0 (EN4): boosters that burn now. */
+    private final List<HelmEngine> burning = new ArrayList<>();
     final List<GyroBlockEntity> gyros = new ArrayList<>();
     /** The groups and gyros the helm may use this tick. */
-    final List<ThrusterGroup> free = new ArrayList<>();
+    final List<HelmEngine> free = new ArrayList<>();
     final List<GyroBlockEntity> freeGyros = new ArrayList<>();
-    private final Map<ThrusterGroup, Double> supply = new IdentityHashMap<>();
+    private final Map<HelmEngine, Double> supply = new IdentityHashMap<>();
     /** The share of its full strength each free engine was given to the law with (its fuel and energy). */
     private double[] share = new double[0];
     /** An engine works below what it was asked for, because its supply falls short. */
@@ -41,7 +51,8 @@ final class Engines {
     private SteadyHand hand;
     int taken;
 
-    void look(ServerLevel level, LoadedServerShip ship) {
+    /** {@code held}: the helm flies the ship, or keeps Clockwork's engines from pushing since it has. */
+    void look(ServerLevel level, LoadedServerShip ship, boolean held) {
         long now = level.m_46467_();
         ShipForces forces = ShipForces.of(ship);
         hand = forces.hand;
@@ -54,7 +65,7 @@ final class Engines {
             lookedAt = now;
             groups.clear();
             gyros.clear();
-            Map<ThrusterGroup, Boolean> seen = new IdentityHashMap<>();
+            Map<HelmEngine, Boolean> seen = new IdentityHashMap<>();
             forces.eachPosition((pos, source) -> {
                 if (!level.m_46749_(pos)) {
                     return;
@@ -67,20 +78,44 @@ final class Engines {
                     }
                 } else if (be instanceof GyroBlockEntity g) {
                     gyros.add(g);
+                } else if (be instanceof ManeuveringThrusterBlockEntity m) {
+                    for (HelmEngine jet : m.jets()) {
+                        seen.put(jet, true);
+                        groups.add(jet);
+                    }
                 }
             });
             supply.keySet().removeIf(g -> !seen.containsKey(g));
         }
+        clockwork(level, ship, held, again);
         free.clear();
         freeGyros.clear();
+        burning.clear();
         taken = 0;
-        for (ThrusterGroup g : groups) {
+        for (HelmEngine g : groups) {
+            if (g.deaf()) {
+                if (g.burnsOn()) {
+                    burning.add(g);
+                }
+                continue;
+            }
             if (g.taken()) {
                 taken++;
                 continue;
             }
             g.helmWatch(now + 5);
             free.add(g);
+        }
+        for (OutsideEngines.Link l : links) {
+            if (!l.pushes()) {
+                if (held) {
+                    l.helm(0.0, now, false);   // it comes back to life gently; while nobody flies it starts as it always did
+                }
+            } else if (l.taken()) {
+                taken++;
+            } else {
+                free.add(l);
+            }
         }
         for (GyroBlockEntity g : gyros) {
             if (g.m_58901_()) {
@@ -94,8 +129,58 @@ final class Engines {
         }
     }
 
+    /** Clockwork's engines: what the physics thread has reported of this ship since the helm began to look. */
+    private void clockwork(ServerLevel level, LoadedServerShip ship, boolean held, boolean again) {
+        if (!ShipsConfig.on(ShipsConfig.HELM_FLIES_CLOCKWORK)) {
+            links = List.of();
+            return;
+        }
+        int known = links.size();
+        links = OutsideEngines.watch(ship.getId(), held);
+        if (again || links.size() != known) {
+            for (OutsideEngines.Link l : links) {
+                BlockEntity be = level.m_46749_(l.pos) ? level.m_7702_(l.pos) : null;
+                l.alone(be != null && be.getPersistentData().m_128471_(ALONE));
+            }
+        }
+    }
+
+    /** 2.17.0 (EN8): keep Clockwork's engines from pushing; false when none of them would push anyway. */
+    boolean hush(long now) {
+        boolean any = false;
+        for (OutsideEngines.Link l : links) {
+            l.helm(0.0, now, false);
+            any |= !l.taken() && l.pushes();
+        }
+        return any;
+    }
+
+    /** 2.17.0 (EN4): something aboard burns that nobody can stop. */
+    boolean burns() {
+        return !burning.isEmpty();
+    }
+
+    /** The helm holds engines of Clockwork. */
+    boolean outside() {
+        for (OutsideEngines.Link l : links) {
+            if (!l.taken() && l.pushes()) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /** The engines on the helm's screen. */
+    int count() {
+        int n = 0;
+        for (HelmEngine g : free) {
+            n += g.counts();
+        }
+        return n;
+    }
+
     /** What the group's fuel and energy pay for, falling at once and coming back slowly (a pipe that delivers in gulps). */
-    private double supplied(ThrusterGroup g) {
+    private double supplied(HelmEngine g) {
         double now = g.available();
         double was = supply.getOrDefault(g, now);
         double v = Math.min(now, was + 0.05);
@@ -103,8 +188,9 @@ final class Engines {
         return v;
     }
 
-    /** Hand the free engines to {@code law}. */
-    void load(FlightLaw law, LoadedServerShip ship) {
+    /** Hand the free engines to {@code law}. 2.19.0 (DS7): they push the ship with its {@code freight}. */
+    void load(FlightLaw law, LoadedServerShip ship, Freight freight) {
+        hand.whole(freight.loaded ? new Matrix3d(freight.inertia) : null);
         double torque = 0.0;
         for (GyroBlockEntity g : freeGyros) {
             torque += g.helmTorque();
@@ -113,19 +199,31 @@ final class Engines {
         if (share.length < free.size()) {
             share = new double[free.size() + 8];
         }
-        Vector3dc com = ship.getTransform().getPositionInShip();
+        Vector3dc middle = ship.getTransform().getPositionInShip();
+        Vector3dc com = freight.centre;
         Vector3dc scale = ship.getTransform().getShipToWorldScaling();
         Vector3d at = new Vector3d();
+        Vector3d d = new Vector3d();
+        Vector3d own = new Vector3d();
         for (int i = 0; i < free.size(); i++) {
-            ThrusterGroup g = free.get(i);
-            Direction d = g.pushes();
-            if (g.pushesAtCentreOfMass()) {
-                at.zero();
-            } else {
-                g.centre(at).sub(com).mul(scale);
+            HelmEngine g = free.get(i);
+            place(g, middle, com, scale, at);
+            g.way(d);
+            share[i] = supplied(g);
+            if (!g.twist(own)) {
+                own.zero();
             }
-            law.engine(i, d.m_122429_(), d.m_122430_(), d.m_122431_(), at.x, at.y, at.z, g.fullNewtons() * (share[i] = supplied(g)));
+            law.engine(i, d.x, d.y, d.z, at.x, at.y, at.z, g.fullNewtons() * share[i], own.mul(share[i]));
         }
+        for (HelmEngine g : burning) {
+            place(g, middle, com, scale, at);
+            g.way(d);
+            law.fixed(d.x, d.y, d.z, at.x, at.y, at.z, g.pushedNewtons());
+        }
+    }
+
+    private static void place(HelmEngine g, Vector3dc middle, Vector3dc com, Vector3dc scale, Vector3d at) {
+        (g.pushesAtCentreOfMass() ? at.set(middle) : g.centre(at)).sub(com).mul(scale);
     }
 
     /** What the gyros saw and did since the last tick. */
@@ -135,8 +233,8 @@ final class Engines {
         law.turned(seen);
     }
 
-    /** Fire what {@code law} decided. */
-    void fire(FlightLaw law, long now) {
+    /** Fire what {@code law} decided; engines that push to {@code boost} (null: none) go into Overdrive if they can (ND7). */
+    void fire(FlightLaw law, long now, Direction boost) {
         hand.order(law.hold());
         short_ = false;
         for (int i = 0; i < free.size(); i++) {
@@ -144,7 +242,8 @@ final class Engines {
             double p = law.power(i);
             short_ |= p >= 0.95 && share[i] < 0.9;
             p *= share[i];
-            free.get(i).helm(p >= 0.002 ? p : 0.0, now + LEASE);   // not a number: off
+            HelmEngine g = free.get(i);
+            g.helm(p >= 0.002 ? p : 0.0, now + LEASE, p >= 0.95 && pushes(g, boost));   // not a number: off
         }
         double x = quiet(law.gyroPower(0));
         double y = quiet(law.gyroPower(1));
@@ -154,8 +253,33 @@ final class Engines {
         }
     }
 
+    /** An engine of our own that pushes to {@code way}. */
+    private static boolean pushes(HelmEngine g, Direction way) {
+        return way != null && g instanceof ThrusterGroup t && t.pushes() == way;
+    }
+
     private static double quiet(double v) {
         return Math.abs(v) >= 0.001 ? v : 0.0;
+    }
+
+    /** 2.15.0 (ND7): an engine burns oxygen now. */
+    boolean overdriven() {
+        for (HelmEngine g : free) {
+            if (g.overdrive() > 0.01) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /** An engine that pushes to {@code way} has oxygen for Overdrive. */
+    boolean oxygen(Direction way) {
+        for (HelmEngine g : free) {
+            if (pushes(g, way) && g.overdriveReady()) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /** Engines off now, not when the lease runs out. */
@@ -164,8 +288,8 @@ final class Engines {
         if (hand != null) {
             hand.order(null);
         }
-        for (ThrusterGroup g : free) {
-            g.helm(0.0, now - 1);
+        for (HelmEngine g : free) {
+            g.helm(0.0, now - 1, false);
         }
         for (GyroBlockEntity g : freeGyros) {
             g.helm(0.0, 0.0, 0.0, 0.0, now - 1);
@@ -175,7 +299,7 @@ final class Engines {
     /** The emptiest fuel store among the free engines (0..1), or -1 when none keeps fuel. */
     double fuel() {
         double least = -1.0;
-        for (ThrusterGroup g : free) {
+        for (HelmEngine g : free) {
             double s = g.stock();
             if (s >= 0.0 && (least < 0.0 || s < least)) {
                 least = s;
@@ -199,8 +323,8 @@ final class Engines {
         if (short_) {
             return true;
         }
-        for (ThrusterGroup g : free) {
-            if (g.held() != ThrusterGroup.Limit.NONE && g.held() != ThrusterGroup.Limit.NO_SIGNAL) {
+        for (HelmEngine g : free) {
+            if (g.wanting()) {
                 return true;
             }
         }

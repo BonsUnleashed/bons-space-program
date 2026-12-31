@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "pattern": [
+    " C ",
+    "OKO",
+    "SRS"
+  ],
+  "key": {
+    "C": {
+      "tag": "forge:circuits/basic"
+    },
+    "O": {
+      "tag": "forge:ingots/osmium"
+    },
+    "K": {
+      "item": "mekanism:basic_fluid_tank"
+    },
+    "S": {
+      "tag": "forge:plates/steel"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:maneuvering_thruster",
+    "count": 2
+  }
+}

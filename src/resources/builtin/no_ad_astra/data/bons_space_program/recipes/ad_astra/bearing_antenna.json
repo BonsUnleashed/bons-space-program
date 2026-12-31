@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RRR",
+    "RCR",
+    " P "
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:iron_bars"
+    },
+    "C": {
+      "item": "cosmos:siliconchip"
+    },
+    "P": {
+      "tag": "forge:plates/steel"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:bearing_antenna"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PGP",
+    "WNW",
+    "PCP"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/steel"
+    },
+    "G": {
+      "tag": "forge:glass"
+    },
+    "W": {
+      "item": "ad_astra:steel_cable"
+    },
+    "N": {
+      "item": "minecraft:compass"
+    },
+    "C": {
+      "item": "ad_astra:etrionic_capacitor"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:bearing_scope"
+  }
+}

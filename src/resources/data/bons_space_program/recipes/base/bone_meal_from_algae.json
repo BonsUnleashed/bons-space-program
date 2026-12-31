@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "bons_space_program:algae"
+    },
+    {
+      "item": "bons_space_program:algae"
+    },
+    {
+      "item": "bons_space_program:algae"
+    }
+  ],
+  "result": {
+    "item": "minecraft:bone_meal"
+  }
+}

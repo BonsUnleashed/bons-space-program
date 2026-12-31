@@ -1,0 +1,32 @@
+{
+  "name": "Propulseur de manœuvre",
+  "icon": "bons_space_program:maneuvering_thruster",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Quatre petits jets sur un bloc. Cliquez sur la coque avec lui et il s'y pose, le dos au vaisseau. Chaque jet souffle d'un côté et pousse le vaisseau de l'autre avec 20 kN, pour 64 FE et 8 mB d'eau par tick."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Le $(l:helm/helm)poste de pilotage$(/l) s'en sert pour tourner et se déplacer de côté, ce qui facilite beaucoup l'amarrage. Placez-les loin du milieu du vaisseau : c'est près de la proue et de la poupe qu'ils le tournent le mieux.$(br2)Sans poste de pilotage, un signal de redstone sur un de ses côtés allume le jet de ce côté. L'énergie et l'eau entrent par l'arrière."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/maneuvering_thruster",
+      "text": "Avec les pièces de Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/maneuvering_thruster",
+      "text": "Avec les pièces de Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:maneuvering_thruster",
+      "flag": "mod:create",
+      "text": "Avec les pièces de Create."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+ "name": "Cuve à algues",
+ "icon": "bons_space_program:algae_tank",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Sous une lampe, les algues changent l'eau en autant d'oxygène. Il leur faut trois minutes pour proliférer. En pleine prolifération, une cuve donne 25 mB par seconde. Un $(item)Distributeur d'Oxygène$() en consomme 20 pour une cabine de 3 000 blocs au plus."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Elle reçoit l'eau par tous les côtés, d'un tuyau ou d'un seau, et donne son oxygène à tous les réservoirs et machines qui la touchent. Sa lampe consomme 10 FE par tick.$(br2)Faites un clic droit la main vide sur une cuve mûre pour en retirer des $(item)Algues$(). Elles se mangent, et trois donnent de la poudre d'os."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Le pont-jardin",
+   "text": "Chaque culture, fleur, pousse d'arbre ou autre plante d'une cabine donne à son $(item)Distributeur d'Oxygène$() un demi-mB d'oxygène toutes les cinq secondes. 200 plantes suffisent à une petite cabine.$(br2)Ajoutez un $(item)Recycleur d'eau$() et la boucle est bouclée : l'équipage respire, le recycleur rend l'eau, les algues en refont de l'oxygène. Les vaisseaux sans jardin fonctionnent comme avant."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/algae_tank",
+   "text": "Avec des pièces d'Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/algae_tank",
+   "text": "Avec des pièces de Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/algae_tank",
+   "text": "Avec des pièces de Create.",
+   "flag": "mod:create"
+  }
+ ]
+}

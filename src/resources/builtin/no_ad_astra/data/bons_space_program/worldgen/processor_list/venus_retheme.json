@@ -1,0 +1,84 @@
+{
+  "processors": [
+    {
+      "processor_type": "bons_space_program:block_swap",
+      "blocks": {
+        "minecraft:basalt": "bons_space_program:infernal_spire_block",
+        "minecraft:blackstone_slab": "bons_space_program:venus_stone_slab",
+        "minecraft:blackstone_stairs": "bons_space_program:venus_stone_stairs",
+        "minecraft:blackstone_wall": "bons_space_program:venus_stone_brick_wall",
+        "minecraft:chiseled_polished_blackstone": "bons_space_program:chiseled_venus_stone_bricks",
+        "minecraft:cracked_polished_blackstone_bricks": "bons_space_program:cracked_venus_stone_bricks",
+        "minecraft:crimson_button": "bons_space_program:calorite_plating_button",
+        "minecraft:crimson_door": "bons_space_program:strophar_door",
+        "minecraft:crimson_fence": "bons_space_program:strophar_fence",
+        "minecraft:crimson_fence_gate": "bons_space_program:strophar_fence_gate",
+        "minecraft:crimson_fungus": "bons_space_program:strophar_mushroom",
+        "minecraft:crimson_hyphae": "bons_space_program:strophar_stem",
+        "minecraft:crimson_nylium": "bons_space_program:venus_sand",
+        "minecraft:crimson_planks": "bons_space_program:strophar_planks",
+        "minecraft:crimson_pressure_plate": "bons_space_program:calorite_plating_pressure_plate",
+        "minecraft:crimson_roots": "bons_space_program:strophar_mushroom",
+        "minecraft:crimson_slab": "bons_space_program:strophar_slab",
+        "minecraft:crimson_stairs": "bons_space_program:strophar_stairs",
+        "minecraft:crimson_stem": "bons_space_program:strophar_stem",
+        "minecraft:crimson_trapdoor": "bons_space_program:strophar_trapdoor",
+        "minecraft:gilded_blackstone": "bons_space_program:venus_gold_ore",
+        "minecraft:nether_sprouts": "bons_space_program:strophar_mushroom",
+        "minecraft:nether_wart_block": "bons_space_program:strophar_cap",
+        "minecraft:netherrack": "bons_space_program:venus_stone",
+        "minecraft:polished_basalt": "bons_space_program:infernal_spire_block",
+        "minecraft:polished_blackstone_brick_slab": "bons_space_program:venus_stone_brick_slab",
+        "minecraft:polished_blackstone_brick_stairs": "bons_space_program:venus_stone_brick_stairs",
+        "minecraft:polished_blackstone_brick_wall": "bons_space_program:venus_stone_brick_wall",
+        "minecraft:polished_blackstone_bricks": "bons_space_program:venus_stone_bricks",
+        "minecraft:polished_blackstone_button": "bons_space_program:calorite_plating_button",
+        "minecraft:polished_blackstone_stairs": "bons_space_program:polished_venus_stone_stairs",
+        "minecraft:red_nether_brick_slab": "bons_space_program:venus_sandstone_brick_slab",
+        "minecraft:red_nether_brick_stairs": "bons_space_program:venus_sandstone_brick_stairs",
+        "minecraft:red_nether_bricks": "bons_space_program:venus_sandstone_bricks",
+        "minecraft:respawn_anchor": "bons_space_program:calorite_factory_block",
+        "minecraft:soul_soil": "bons_space_program:venus_sand",
+        "minecraft:warped_button": "bons_space_program:calorite_plating_button",
+        "minecraft:warped_door": "bons_space_program:aeronos_door",
+        "minecraft:warped_fence": "bons_space_program:aeronos_fence",
+        "minecraft:warped_fence_gate": "bons_space_program:aeronos_fence_gate",
+        "minecraft:warped_fungus": "bons_space_program:aeronos_mushroom",
+        "minecraft:warped_hyphae": "bons_space_program:aeronos_stem",
+        "minecraft:warped_nylium": "bons_space_program:venus_sand",
+        "minecraft:warped_planks": "bons_space_program:aeronos_planks",
+        "minecraft:warped_pressure_plate": "bons_space_program:calorite_plating_pressure_plate",
+        "minecraft:warped_slab": "bons_space_program:aeronos_slab",
+        "minecraft:warped_stairs": "bons_space_program:aeronos_stairs",
+        "minecraft:warped_stem": "bons_space_program:aeronos_stem",
+        "minecraft:warped_trapdoor": "bons_space_program:aeronos_trapdoor",
+        "minecraft:warped_wart_block": "bons_space_program:aeronos_cap"
+      }
+    },
+    {
+      "processor_type": "bons_space_program:condition",
+      "if_true": {
+        "type": "bons_space_program:matching_blocks",
+        "blocks": "minecraft:barrel"
+      },
+      "then": {
+        "processor_type": "bons_space_program:set_block",
+        "preserve_state": true,
+        "state_provider": {
+          "type": "minecraft:simple_state_provider",
+          "state": {
+            "Name": "minecraft:barrel",
+            "Properties": {
+              "facing": "north",
+              "open": "false"
+            }
+          }
+        },
+        "block_entity_modifier": {
+          "type": "minecraft:append_loot",
+          "loot_table": "bons_space_program:chests/venus/pygro_supplies"
+        }
+      }
+    }
+  ]
+}

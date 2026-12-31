@@ -10082,5 +10082,817 @@
         "stream": true
       }
     ]
+  },
+  "entity.rille_wraith.click": {
+    "subtitle": "subtitles.bons_space_program.entity.rille_wraith.click",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/rille_wraith/click1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "bons_space_program:entity/rille_wraith/click2",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "bons_space_program:entity/rille_wraith/click3",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "entity.rille_wraith.snarl": {
+    "subtitle": "subtitles.bons_space_program.entity.rille_wraith.snarl",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/rille_wraith/snarl1",
+        "attenuation_distance": 28
+      },
+      {
+        "name": "bons_space_program:entity/rille_wraith/snarl2",
+        "attenuation_distance": 28
+      },
+      {
+        "name": "bons_space_program:entity/rille_wraith/snarl3",
+        "attenuation_distance": 28
+      }
+    ]
+  },
+  "entity.rille_wraith.fold": {
+    "subtitle": "subtitles.bons_space_program.entity.rille_wraith.fold",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/rille_wraith/fold1",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "bons_space_program:entity/rille_wraith/fold2",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "entity.rille_wraith.screech": {
+    "subtitle": "subtitles.bons_space_program.entity.rille_wraith.screech",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/rille_wraith/screech1",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "bons_space_program:entity/rille_wraith/screech2",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "bons_space_program:entity/rille_wraith/screech3",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "entity.rille_wraith.strike": {
+    "subtitle": "subtitles.bons_space_program.entity.rille_wraith.strike",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/rille_wraith/strike1",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "bons_space_program:entity/rille_wraith/strike2",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "entity.rille_wraith.hurt": {
+    "subtitle": "subtitles.bons_space_program.entity.rille_wraith.hurt",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/rille_wraith/hurt1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "bons_space_program:entity/rille_wraith/hurt2",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "bons_space_program:entity/rille_wraith/hurt3",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "entity.rille_wraith.death": {
+    "subtitle": "subtitles.bons_space_program.entity.rille_wraith.death",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/rille_wraith/death",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "entity.rille_wraith.step": {
+    "subtitle": "subtitles.block.generic.footsteps",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/rille_wraith/step1",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "bons_space_program:entity/rille_wraith/step2",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "bons_space_program:entity/rille_wraith/step3",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "bons_space_program:entity/rille_wraith/step4",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "entity.rille_wraith.dig": {
+    "subtitle": "subtitles.bons_space_program.entity.rille_wraith.dig",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/rille_wraith/dig",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "entity.rille_wraith.rumble": {
+    "subtitle": "subtitles.bons_space_program.entity.rille_wraith.rumble",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/rille_wraith/rumble1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "bons_space_program:entity/rille_wraith/rumble2",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "entity.rille_wraith.emerge": {
+    "subtitle": "subtitles.bons_space_program.entity.rille_wraith.emerge",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/rille_wraith/emerge",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "entity.rille_wraith.knock": {
+    "subtitle": "subtitles.bons_space_program.entity.rille_wraith.knock",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/rille_wraith/knock",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "block.frost_feather.ring": {
+    "subtitle": "subtitles.bons_space_program.block.frost_feather.ring",
+    "sounds": [
+      {
+        "name": "bons_space_program:block/frost_feather/ring1"
+      },
+      {
+        "name": "bons_space_program:block/frost_feather/ring2"
+      },
+      {
+        "name": "bons_space_program:block/frost_feather/ring3"
+      },
+      {
+        "name": "bons_space_program:block/frost_feather/ring4"
+      },
+      {
+        "name": "bons_space_program:block/frost_feather/ring5"
+      }
+    ]
+  },
+  "block.frost_feather.break": {
+    "subtitle": "subtitles.bons_space_program.block.frost_feather.break",
+    "sounds": [
+      {
+        "name": "bons_space_program:block/frost_feather/break1"
+      },
+      {
+        "name": "bons_space_program:block/frost_feather/break2"
+      }
+    ]
+  },
+  "block.glass_beads.move": {
+    "subtitle": "subtitles.bons_space_program.block.glass_beads.move",
+    "sounds": [
+      {
+        "name": "bons_space_program:block/glass_beads/move1"
+      },
+      {
+        "name": "bons_space_program:block/glass_beads/move2"
+      },
+      {
+        "name": "bons_space_program:block/glass_beads/move3"
+      }
+    ]
+  },
+  "block.glass_beads.step": {
+    "subtitle": "subtitles.bons_space_program.block.glass_beads.step",
+    "sounds": [
+      {
+        "name": "bons_space_program:block/glass_beads/step1"
+      },
+      {
+        "name": "bons_space_program:block/glass_beads/step2"
+      },
+      {
+        "name": "bons_space_program:block/glass_beads/step3"
+      },
+      {
+        "name": "bons_space_program:block/glass_beads/step4"
+      },
+      {
+        "name": "bons_space_program:block/glass_beads/step5"
+      }
+    ]
+  },
+  "entity.stonefold.idle": {
+    "subtitle": "subtitles.bons_space_program.entity.stonefold.idle",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/stonefold/idle1"
+      },
+      {
+        "name": "bons_space_program:entity/stonefold/idle2"
+      },
+      {
+        "name": "bons_space_program:entity/stonefold/idle3"
+      }
+    ]
+  },
+  "entity.stonefold.fold": {
+    "subtitle": "subtitles.bons_space_program.entity.stonefold.fold",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/stonefold/fold1"
+      },
+      {
+        "name": "bons_space_program:entity/stonefold/fold2"
+      }
+    ]
+  },
+  "entity.stonefold.unfold": {
+    "subtitle": "subtitles.bons_space_program.entity.stonefold.unfold",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/stonefold/unfold1"
+      },
+      {
+        "name": "bons_space_program:entity/stonefold/unfold2"
+      }
+    ]
+  },
+  "entity.stonefold.hurt": {
+    "subtitle": "subtitles.bons_space_program.entity.stonefold.hurt",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/stonefold/hurt1"
+      },
+      {
+        "name": "bons_space_program:entity/stonefold/hurt2"
+      }
+    ]
+  },
+  "entity.stonefold.death": {
+    "subtitle": "subtitles.bons_space_program.entity.stonefold.death",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/stonefold/death"
+      }
+    ]
+  },
+  "entity.wink.dim": {
+    "subtitle": "subtitles.bons_space_program.entity.wink.dim",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/wink/dim1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "bons_space_program:entity/wink/dim2",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "bons_space_program:entity/wink/dim3",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "bons_space_program:entity/wink/dim4",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "entity.wink.hurt": {
+    "subtitle": "subtitles.bons_space_program.entity.wink.hurt",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/wink/hurt1"
+      },
+      {
+        "name": "bons_space_program:entity/wink/hurt2"
+      }
+    ]
+  },
+  "entity.scarp_springer.idle": {
+    "subtitle": "subtitles.bons_space_program.entity.scarp_springer.idle",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/scarp_springer/idle1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "bons_space_program:entity/scarp_springer/idle2",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "bons_space_program:entity/scarp_springer/idle3",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "entity.scarp_springer.leap": {
+    "subtitle": "subtitles.bons_space_program.entity.scarp_springer.leap",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/scarp_springer/leap1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "bons_space_program:entity/scarp_springer/leap2",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "entity.scarp_springer.land": {
+    "subtitle": "subtitles.bons_space_program.entity.scarp_springer.land",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/scarp_springer/land1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "bons_space_program:entity/scarp_springer/land2",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "bons_space_program:entity/scarp_springer/land3",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "entity.scarp_springer.hurt": {
+    "subtitle": "subtitles.bons_space_program.entity.scarp_springer.hurt",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/scarp_springer/hurt1"
+      },
+      {
+        "name": "bons_space_program:entity/scarp_springer/hurt2"
+      }
+    ]
+  },
+  "entity.scarp_springer.death": {
+    "subtitle": "subtitles.bons_space_program.entity.scarp_springer.death",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/scarp_springer/death"
+      }
+    ]
+  },
+  "entity.dust_skate.idle": {
+    "subtitle": "subtitles.bons_space_program.entity.dust_skate.idle",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/dust_skate/idle1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "bons_space_program:entity/dust_skate/idle2",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "bons_space_program:entity/dust_skate/idle3",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "entity.dust_skate.hurt": {
+    "subtitle": "subtitles.bons_space_program.entity.dust_skate.hurt",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/dust_skate/hurt1"
+      },
+      {
+        "name": "bons_space_program:entity/dust_skate/hurt2"
+      }
+    ]
+  },
+  "entity.dust_skate.death": {
+    "subtitle": "subtitles.bons_space_program.entity.dust_skate.death",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/dust_skate/death"
+      }
+    ]
+  },
+  "entity.beadback.idle": {
+    "subtitle": "subtitles.bons_space_program.entity.beadback.idle",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/beadback/idle1"
+      },
+      {
+        "name": "bons_space_program:entity/beadback/idle2"
+      },
+      {
+        "name": "bons_space_program:entity/beadback/idle3"
+      }
+    ]
+  },
+  "entity.beadback.glue": {
+    "subtitle": "subtitles.bons_space_program.entity.beadback.glue",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/beadback/glue1"
+      },
+      {
+        "name": "bons_space_program:entity/beadback/glue2"
+      }
+    ]
+  },
+  "entity.beadback.hurt": {
+    "subtitle": "subtitles.bons_space_program.entity.beadback.hurt",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/beadback/hurt1"
+      },
+      {
+        "name": "bons_space_program:entity/beadback/hurt2"
+      }
+    ]
+  },
+  "entity.beadback.death": {
+    "subtitle": "subtitles.bons_space_program.entity.beadback.death",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/beadback/death"
+      }
+    ]
+  },
+  "entity.rime_tailor.idle": {
+    "subtitle": "subtitles.bons_space_program.entity.rime_tailor.idle",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/rime_tailor/idle1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "bons_space_program:entity/rime_tailor/idle2",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "bons_space_program:entity/rime_tailor/idle3",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "entity.rime_tailor.comb": {
+    "subtitle": "subtitles.bons_space_program.entity.rime_tailor.comb",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/rime_tailor/comb1"
+      },
+      {
+        "name": "bons_space_program:entity/rime_tailor/comb2"
+      }
+    ]
+  },
+  "entity.rime_tailor.hurt": {
+    "subtitle": "subtitles.bons_space_program.entity.rime_tailor.hurt",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/rime_tailor/hurt1"
+      },
+      {
+        "name": "bons_space_program:entity/rime_tailor/hurt2"
+      }
+    ]
+  },
+  "entity.rime_tailor.death": {
+    "subtitle": "subtitles.bons_space_program.entity.rime_tailor.death",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/rime_tailor/death"
+      }
+    ]
+  },
+  "ambient.scarp_rifts": {
+    "sounds": [
+      {
+        "name": "bons_space_program:ambient/scarp_rifts",
+        "stream": true
+      }
+    ]
+  },
+  "ambient.false_sky": {
+    "sounds": [
+      {
+        "name": "bons_space_program:ambient/false_sky",
+        "stream": true
+      }
+    ]
+  },
+  "ambient.hovering_dust": {
+    "sounds": [
+      {
+        "name": "bons_space_program:ambient/hovering_dust",
+        "stream": true
+      }
+    ]
+  },
+  "ambient.moonstone_halls": {
+    "sounds": [
+      {
+        "name": "bons_space_program:ambient/moonstone_halls",
+        "stream": true
+      }
+    ]
+  },
+  "ambient.orange_glass_galleries": {
+    "sounds": [
+      {
+        "name": "bons_space_program:ambient/orange_glass_galleries",
+        "stream": true
+      }
+    ]
+  },
+  "ambient.first_frost": {
+    "sounds": [
+      {
+        "name": "bons_space_program:ambient/first_frost",
+        "stream": true
+      }
+    ]
+  },
+  "ship.reactor_alarm": {
+    "subtitle": "subtitles.bons_space_program.ship.reactor_alarm",
+    "sounds": [
+      {
+        "name": "bons_space_program:ship/low_fuel",
+        "pitch": 0.72
+      }
+    ]
+  },
+  "entity.unlisted_passenger.tap": {
+    "subtitle": "subtitles.bons_space_program.entity.unlisted_passenger.tap",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/unlisted_passenger/tap1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "bons_space_program:entity/unlisted_passenger/tap2",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "bons_space_program:entity/unlisted_passenger/tap3",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "bons_space_program:entity/unlisted_passenger/tap4",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "entity.unlisted_passenger.scrape": {
+    "subtitle": "subtitles.bons_space_program.entity.unlisted_passenger.scrape",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/unlisted_passenger/scrape1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "bons_space_program:entity/unlisted_passenger/scrape2",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "entity.unlisted_passenger.breath": {
+    "subtitle": "subtitles.bons_space_program.entity.unlisted_passenger.breath",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/unlisted_passenger/breath1",
+        "attenuation_distance": 12
+      },
+      {
+        "name": "bons_space_program:entity/unlisted_passenger/breath2",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "entity.unlisted_passenger.quills": {
+    "subtitle": "subtitles.bons_space_program.entity.unlisted_passenger.quills",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/unlisted_passenger/quills",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "entity.unlisted_passenger.cry": {
+    "subtitle": "subtitles.bons_space_program.entity.unlisted_passenger.cry",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/unlisted_passenger/cry1",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "bons_space_program:entity/unlisted_passenger/cry2",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "entity.unlisted_passenger.strike": {
+    "subtitle": "subtitles.bons_space_program.entity.unlisted_passenger.strike",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/unlisted_passenger/strike1",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "bons_space_program:entity/unlisted_passenger/strike2",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "entity.unlisted_passenger.hurt": {
+    "subtitle": "subtitles.bons_space_program.entity.unlisted_passenger.hurt",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/unlisted_passenger/hurt1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "bons_space_program:entity/unlisted_passenger/hurt2",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "entity.unlisted_passenger.death": {
+    "subtitle": "subtitles.bons_space_program.entity.unlisted_passenger.death",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/unlisted_passenger/death",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "entity.unlisted_passenger.step": {
+    "subtitle": "subtitles.block.generic.footsteps",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/unlisted_passenger/step1",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "bons_space_program:entity/unlisted_passenger/step2",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "bons_space_program:entity/unlisted_passenger/step3",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "bons_space_program:entity/unlisted_passenger/step4",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "entity.unlisted_passenger.lamp": {
+    "subtitle": "subtitles.bons_space_program.entity.unlisted_passenger.lamp",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/unlisted_passenger/lamp1",
+        "attenuation_distance": 12
+      },
+      {
+        "name": "bons_space_program:entity/unlisted_passenger/lamp2",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "entity.unlisted_passenger.tag": {
+    "subtitle": "subtitles.bons_space_program.entity.unlisted_passenger.tag",
+    "sounds": [
+      {
+        "name": "bons_space_program:entity/unlisted_passenger/tag",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "frontier.door_open": {
+    "subtitle": "subtitles.bons_space_program.frontier.door_open",
+    "sounds": [
+      {
+        "name": "bons_space_program:frontier/door_open1",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "bons_space_program:frontier/door_open2",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "frontier.door_shut": {
+    "subtitle": "subtitles.bons_space_program.frontier.door_shut",
+    "sounds": [
+      {
+        "name": "bons_space_program:frontier/door_shut1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "bons_space_program:frontier/door_shut2",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "frontier.refuse": {
+    "subtitle": "subtitles.bons_space_program.frontier.refuse",
+    "sounds": [
+      {
+        "name": "bons_space_program:frontier/refuse",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "frontier.leak": {
+    "subtitle": "subtitles.bons_space_program.frontier.leak",
+    "sounds": [
+      {
+        "name": "bons_space_program:frontier/leak",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "frontier.air_in": {
+    "subtitle": "subtitles.bons_space_program.frontier.air_in",
+    "sounds": [
+      {
+        "name": "bons_space_program:frontier/air_in",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "frontier.air_out": {
+    "subtitle": "subtitles.bons_space_program.frontier.air_out",
+    "sounds": [
+      {
+        "name": "bons_space_program:frontier/air_out",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "frontier.line_clip": {
+    "subtitle": "subtitles.bons_space_program.frontier.line_clip",
+    "sounds": [
+      {
+        "name": "bons_space_program:frontier/line_clip1"
+      },
+      {
+        "name": "bons_space_program:frontier/line_clip2"
+      }
+    ]
+  },
+  "frontier.line_free": {
+    "subtitle": "subtitles.bons_space_program.frontier.line_free",
+    "sounds": [
+      {
+        "name": "bons_space_program:frontier/line_free"
+      }
+    ]
+  },
+  "frontier.bearing": {
+    "subtitle": "subtitles.bons_space_program.frontier.bearing",
+    "sounds": [
+      {
+        "name": "bons_space_program:frontier/bearing",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "frontier.rover_motor": {
+    "subtitle": "subtitles.bons_space_program.frontier.rover_motor",
+    "sounds": [
+      {
+        "name": "bons_space_program:frontier/rover_motor",
+        "attenuation_distance": 28
+      }
+    ]
   }
 }

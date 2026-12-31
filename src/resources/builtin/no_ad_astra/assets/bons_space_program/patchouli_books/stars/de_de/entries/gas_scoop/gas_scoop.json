@@ -1,0 +1,35 @@
+{
+  "name": "Gassammler",
+  "icon": "bons_space_program:gas_scoop",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Platziere ihn mit Blick zum Gas: Der Einlass zeigt in deine Blickrichtung. Auf einer Gaswelt verflüssigt er Gas bis zu 3 Blöcke voraus, mit einer Grundrate von 10 mB pro Tick für 32 FE pro Tick. Der Ertrag hängt vom Gas ab. Er funktioniert auch auf einem Schiff, das durch die Wolken fliegt."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Leite die Flüssigkeit aus einer beliebigen anderen Seite ab; Energie geht in jede Seite. Rechtsklick mit leerer Hand oder Jade zeigt seinen Status und das Gas voraus.$(br2)Jupiter: Wasserstoff, Helium, Ammoniak. Saturn: Wasserstoff, Fluor, Bor. Uranus: Methan, Stickstoff, eisiger Dunst (Wasser). Neptun: Methan, Ammoniak, eisiger Dunst. J-1407b: Argon, Fluor, Bor."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Stahl aus den Wolken$()$(br2)Sammle auf Saturn oder J-1407b Bor. Bei Standardeinstellungen liefert er 13 mB alle fünf Ticks. Ein Eimer davon und vier Eisenblöcke ergeben an der Werkbank vier Stahlblöcke. Mit Create ergeben 25 mB und ein Eisenbarren in einem beheizten Becken einen Stahlbarren. Lass die alte Flüssigkeit ab, bevor du das Gas wechselst."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Wozu die Gase gut sind:$(br2)Methan: Treibstoff für Triebwerke oder Energie in einem Treibstoffinjektor.$(br)Fluor: brennt im Starken Triebwerk anstelle von Sauerstoff; mit Mekanism macht Calcit daraus Fluorit.$(br)Ammoniak: mehr Knochenmehl und schnelles Wachstum im $(l:alien_planter/alien_planter)Alien-Pflanzkasten$(/l)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Stickstoff: Ein Eimer davon und vier Wassereimer ergeben vier Blaueis. Ausgegossen gefriert er Wasser zu Eis, macht Lava zu Stein und löscht brennende Kreaturen.$(br)Argon: Ein Eimer und vier Redstone ergeben acht Leuchtsteinstaub.$(br2)JEI zeigt jedes Rezept."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mit Create im Becken (JEI zeigt jedes Rezept): Stickstoff und Wasser ergeben Blaueis; Argon und Redstone ergeben Leuchtstein; Ammoniak, in Knochenmehl gepresst, ergibt mehr davon, oder mit Immersive Engineering Dünger."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:gas_scoop"
+    }
+  ]
+}

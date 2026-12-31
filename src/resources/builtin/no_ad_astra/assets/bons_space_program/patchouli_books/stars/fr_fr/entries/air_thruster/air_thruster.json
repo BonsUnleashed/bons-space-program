@@ -1,0 +1,28 @@
+{
+  "name": "Propulseur à air",
+  "icon": "bons_space_program:air_thruster_block",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Un propulseur à hélice pour voler dans l'air : 7,5 kN à plein signal pour 32 FE par tick. Dans l'air raréfié et dans l'espace, il consomme de l'eau à la place, jusqu'à 4 mB par tick ; gardez donc un réservoir d'eau à bord."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/air_thruster",
+      "text": "Avec les pièces de Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/air_thruster",
+      "text": "Avec les pièces de Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:air_thruster",
+      "flag": "mod:create",
+      "text": "Avec les pièces de Create."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "操舵席",
+  "icon": "bons_space_program:helm",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "带飞行电脑的驾驶座。把它放在飞船上，让座位朝向前方，然后右击坐下。它会自行找到船上的所有推进器和陀螺仪，并算出该启动哪些。无需红石。按住 Shift 离开座位。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)W 和 S：前进和后退$(li)A 和 D：左移和右移$(li)空格和 V：上升和下降$(li)鼠标：飞船朝向$(li)Q 和 E：滚转（太空中）$(li)鼠标滚轮：速度$(li)X：完全停船$(li)左 Alt：环顾四周$(li)C：松手继续前进$(li)Z：开关自由漂移"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "松开按键，飞船就会停下。在有重力的地方，它随后会水平悬停，离开座位后也是如此。自由漂移时，除非你动手，否则没有任何东西给飞船制动。$(br2)在行星附近，操舵席会把速度限制在引擎还能刹住的范围内。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "操舵席使用的燃料和能量与引擎一直以来所用的相同。凡是接有红石信号、由电脑控制或设了频道的引擎和陀螺仪，它都不会干预，你可以把这些留给自己用。$(br2)没有操舵席的飞船照旧运作。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Clockwork 引擎",
+      "flag": "mod:vs_clockwork",
+      "text": "操舵席也能控制 Clockwork 的螺旋桨和气体推进器。螺旋桨必须转动，气体必须流动，这与没有操舵席时一样；操舵席再决定每台的推力大小。着陆后，它会让这些引擎不产生推力，直到它们停下。$(br2)用$(item)频道调谐器$()点击其中一台，操舵席便不再控制它。再点一次则恢复控制。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "警告信息",
+      "text": "$(li)太重：向上推的引擎无法在此托起飞船并保持水平。请增加引擎，均匀分布在船身中部周围，或者减轻重量。$(li)没有向左（或其他方向）的推力：没有空闲的引擎指向那一侧。在太空中，飞船无法止住朝那一侧的漂移。$(li)燃料或能量耗尽：有些引擎得到的供给少于所需。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "飞船需要什么",
+      "text": "要悬停，需要向上推的引擎，且推力大于飞船重量。要完全操控，就为前后、左右、上下每个方向都装上一些，并至少装一个陀螺仪。如果只有向上的引擎，飞船会靠倾斜来横向飞行，而且很慢。只有一台大引擎的飞船可以使用火箭驾驶模式。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/helm",
+      "text": "使用 Cosmic Horizons 零件时。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/helm",
+      "text": "使用 Mekanism 零件时。",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:helm",
+      "flag": "mod:create",
+      "text": "使用 Create 零件时。"
+    }
+  ]
+}

@@ -71,6 +71,7 @@ public final class ServerEvents {
         LandingChoosers.tick(server);
         ShipTravel.afterTick(server);
         bons.spaceprogram.ships.space.CrewReturn.tick(server);   // 2.6.0: crew members back from a logout during a hold
+        bons.spaceprogram.ships.helm.InSight.tick(server);   // 2.21.0: whoever is aboard a fast ship keeps it in sight
     }
 
     /** 2.4.0: arrival holds of this run end (ArrivalHold). */
@@ -78,6 +79,7 @@ public final class ServerEvents {
     public static void onServerStopped(net.minecraftforge.event.server.ServerStoppedEvent event) {
         ShipTravel.stopped();
         LandingChoosers.stopped();   // 2.6.8 (T1)
+        bons.spaceprogram.ships.helm.InSight.stopped();   // 2.21.0
     }
 
     /** SHIPS-03 (2.1.1): a landing commander who logs out gets Cosmic Horizons' planet entry back before the save. */

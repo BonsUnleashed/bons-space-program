@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:black_dye"
+    },
+    "G": {
+      "item": "minecraft:glowstone_dust"
+    },
+    "I": {
+      "tag": "forge:ingots/steel"
+    }
+  },
+  "pattern": [
+    "GG",
+    "#I"
+  ],
+  "result": {
+    "count": 8,
+    "item": "bons_space_program:small_black_industrial_lamp"
+  },
+  "show_notification": true
+}

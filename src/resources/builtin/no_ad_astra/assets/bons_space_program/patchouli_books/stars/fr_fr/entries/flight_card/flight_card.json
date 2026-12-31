@@ -1,0 +1,24 @@
+{
+  "name": "Carte de vol",
+  "icon": "bons_space_program:flight_card",
+  "category": "bons_space_program:items",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Indique à une fusée Ad Astra sans pilote où va sa cargaison. Faites un clic droit avec elle sur une $(l:cargo_pad/cargo_pad)plateforme cargo$(/l) : cette plateforme est la destination. Accroupi, faites un clic droit sur une plateforme pour en faire le retour de secours. Clic droit en l'air pour voir les réglages ; accroupi en l'air pour les effacer."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Placez la carte dans la fusée avec les marchandises et lancez la fusée à la redstone. Au sommet de son vol (y 600), un atterrisseur descend sur la plateforme. Une plateforme sur un vaisseau Valkyrien Skies appartient à ce vaisseau et est retrouvée où qu'il soit."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ce qui ne peut pas être livré revient : à la plateforme de retour de secours si la carte en a une, sinon au site de lancement. Le dernier joueur ayant utilisé la carte est informé de l'endroit où est allée la cargaison, à sa prochaine connexion s'il est hors ligne. /spaceprogram cargo liste vos expéditions."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:flight_card"
+    }
+  ],
+  "flag": "mod:ad_astra"
+}

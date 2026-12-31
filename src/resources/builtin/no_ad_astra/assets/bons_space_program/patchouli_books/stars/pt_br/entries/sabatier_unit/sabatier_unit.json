@@ -1,0 +1,36 @@
+{
+  "name": "Unidade Sabatier",
+  "icon": "bons_space_program:sabatier_unit",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Combustível para voltar de Marte ou Vênus: ela produz metano e oxigênio com água e o dióxido de carbono do ar de lá.$(br2)Para cada mB de metano, gasta 2 mB de água e 1.200 FE e ainda dá 2 mB de oxigênio, até 20 mB de metano por segundo. Com menos energia, trabalha mais devagar."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ela respira pela frente. Esse lado precisa estar livre, ao ar aberto, não numa cabine nem contra um bloco.$(br2)Vista de frente, o oxigênio sai pela saída verde à esquerda e o metano pela saída laranja à direita. A água entra pela entrada azul atrás."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Um $(item)Motor de lançamento$() queima o metano com o oxigênio do jeito que estão.$(br2)Quando um dos dois tanques enche, o resto desse gás é descartado e o outro continua enchendo."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/sabatier_unit",
+      "text": "Com peças do Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/sabatier_unit",
+      "text": "Com peças do Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/sabatier_unit",
+      "text": "Com peças do Create.",
+      "flag": "mod:create"
+    }
+  ]
+}

@@ -26,8 +26,12 @@
                 "blocks": [
                   "bons_space_program:air_thruster_block",
                   "bons_space_program:powerful_thruster_block",
-                  "bons_space_program:nuclear_thruster_block",
                   "bons_space_program:heavy_nuclear_thruster_block",
+                  "bons_space_program:launch_engine",
+                  "bons_space_program:jet_engine",
+                  "bons_space_program:solid_booster",
+                  "bons_space_program:maneuvering_thruster",
+                  "bons_space_program:heavy_rocket_engine",
                   "bons_space_program:creative_thruster_block"
                 ]
               }

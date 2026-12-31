@@ -5,7 +5,7 @@ import bons.spaceprogram.lifesupport.SuitCheck;
 import bons.spaceprogram.ships.ShipsConfig;
 import bons.spaceprogram.ships.space.bridge.ConsoleBlockEntity;
 import bons.spaceprogram.ships.space.bridge.StarMapTable;
-import earth.terrarium.adastra.api.systems.OxygenApi;
+import bons.spaceprogram.lifesupport.Air;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.nbt.CompoundTag;
@@ -163,6 +163,20 @@ public final class Bridge extends Block implements EntityBlock {
      * who aboard could breathe. Empty when the console is not on a ship or there is no crossing.
      */
     public static CompoundTag instruments(ServerLevel from,BlockPos pos){
+        return withReactor(crossing(from,pos),from,pos);
+    }
+    /** 2.15.0 (ND2): the reactors aboard, written over what {@code out} says of them. */
+    public static CompoundTag withReactor(CompoundTag out,ServerLevel from,BlockPos pos){
+        var reactor=reactor(from,pos);
+        if(reactor==null)out.m_128473_("reactor");
+        else out.m_128365_("reactor",reactor.tag());
+        return out;
+    }
+    private static bons.spaceprogram.ships.reactor.ReactorReading reactor(ServerLevel from,BlockPos pos){
+        var forces=bons.spaceprogram.ships.ship.ShipForces.at(from,pos);
+        return forces==null?null:forces.reactors.reading(from.m_46467_());
+    }
+    private static CompoundTag crossing(ServerLevel from,BlockPos pos){
         var out=new CompoundTag();
         LoadedServerShip ship=VSGameUtilsKt.getLoadedShipManagingPos(from,pos);
         if(ship==null || !SpaceWorlds.cosmosLoaded() || ShipsConfig.on(ShipsConfig.DISABLE_TELEPORT))return out;
@@ -178,7 +192,7 @@ public final class Bridge extends Block implements EntityBlock {
         var crew=new java.util.LinkedHashSet<ServerPlayer>();
         for(var hull:hulls)crew.addAll(ShipTravel.playersAboard(hull,from));
         int safe=0;
-        for(var p:crew)if(OxygenApi.API.hasOxygen(p) || SuitCheck.protectedInVacuum(p))safe++;
+        for(var p:crew)if(Air.it().around(p) || SuitCheck.protectedInVacuum(p))safe++;
         out.m_128379_("fits",ShipFit.misfit(hulls,to)==null);
         out.m_128405_("hulls",hulls.size());
         out.m_128405_("crew",crew.size());
@@ -186,6 +200,14 @@ public final class Bridge extends Block implements EntityBlock {
         return out;
     }
     public static List<MutableComponent> read(ServerLevel from,BlockPos pos){
+        var reactor=reactor(from,pos);
+        var lines=flight(from,pos);
+        if(reactor==null)return lines;
+        var all=new java.util.ArrayList<MutableComponent>(lines);
+        all.add(msg("reactor",bons.spaceprogram.ships.reactor.SteamRegulatorBlockEntity.line(reactor)));
+        return all;
+    }
+    private static List<MutableComponent> flight(ServerLevel from,BlockPos pos){
         // 2.8.7.5: the loaded ship itself. getShipManagingPos answers from the list of all ships, whose entries are never
         // LoadedServerShip, so every console said "Fit the console to a loaded ship." (the Create display source too)
         LoadedServerShip ship=VSGameUtilsKt.getLoadedShipManagingPos(from,pos);
@@ -207,7 +229,7 @@ public final class Bridge extends Block implements EntityBlock {
         for(var hull:hulls)crew.addAll(ShipTravel.playersAboard(hull,from));
         int air=0,suits=0,safe=0;
         for(var p:crew){
-            boolean oxygen=OxygenApi.API.hasOxygen(p), protection=SuitCheck.protectedInVacuum(p);
+            boolean oxygen=Air.it().around(p), protection=SuitCheck.protectedInVacuum(p);
             if(oxygen)air++;
             if(protection)suits++;
             if(oxygen||protection)safe++;

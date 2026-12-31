@@ -1,0 +1,32 @@
+{
+  "name": "Bloc aimant",
+  "icon": "bons_space_program:magnet_block",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Un aimant d'amarrage : son pôle nord est la face vers laquelle il pointe, son pôle sud le dos. Deux aimants à moins de 6 blocs, sur deux vaisseaux ou sur un vaisseau et le sol, se poussent ou s'attirent : les pôles identiques se repoussent, les pôles opposés s'attirent."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La redstone règle son intensité : 15 correspond au maximum, 8 à l'arrêt, et l'absence de signal au maximum inversé. Utilisez une paire pour tirer un petit vaisseau jusqu'à un quai et l'y maintenir."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/magnet_block",
+      "text": "Avec les pièces de Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/magnet_block",
+      "text": "Avec les pièces de Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:magnet_block",
+      "flag": "mod:create",
+      "text": "Avec les pièces de Create."
+    }
+  ]
+}

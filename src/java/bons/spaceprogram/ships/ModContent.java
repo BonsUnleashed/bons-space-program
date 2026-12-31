@@ -72,14 +72,20 @@ public final class ModContent {
             () -> new ThrusterBlock(ThrusterKind.POWERFUL, metal()));
     public static final RegistryObject<Block> CREATIVE_THRUSTER = block("creative_thruster_block",
             () -> new ThrusterBlock(ThrusterKind.CREATIVE, metal()));
-    // 2.6.1 (C8): the nuclear thrusters (1 block, 3 x 3 x 3): the big one is its core block (which has the item and draws
-    // the engine) plus invisible part blocks that fill the rest
-    public static final RegistryObject<Block> NUCLEAR_THRUSTER = block("nuclear_thruster_block",
-            () -> new ThrusterBlock(ThrusterKind.NUCLEAR, metal().m_278166_(PushReaction.BLOCK)));
+    // 2.6.1 (C8): the heavy nuclear thruster (3 x 3 x 3) is its core block (which has the item and draws the engine) plus
+    // invisible part blocks that fill the rest. 2.15.0: its one-block sister (nuclear_thruster_block) is gone (RemovedThrusters)
     public static final RegistryObject<Block> HEAVY_NUCLEAR_THRUSTER = bigThruster("heavy_nuclear_thruster_block", ThrusterKind.HEAVY_NUCLEAR,
             () -> ModContent.HEAVY_NUCLEAR_THRUSTER_PART);
     public static final RegistryObject<Block> HEAVY_NUCLEAR_THRUSTER_PART = part("heavy_nuclear_thruster_part", ThrusterKind.HEAVY_NUCLEAR,
             () -> ModContent.HEAVY_NUCLEAR_THRUSTER);
+    // 2.17.0 (EN1, EN4, EN5, EN6; the booster's casings and the maneuvering thruster are in engine.EngineContent)
+    public static final RegistryObject<Block> JET_ENGINE = block("jet_engine", () -> new ThrusterBlock(ThrusterKind.JET, metal()));
+    public static final RegistryObject<Block> LAUNCH_ENGINE = block("launch_engine", () -> new ThrusterBlock(ThrusterKind.LAUNCH, metal()));
+    public static final RegistryObject<Block> SOLID_BOOSTER = block("solid_booster", () -> new ThrusterBlock(ThrusterKind.SOLID, metal()));
+    public static final RegistryObject<Block> HEAVY_ROCKET_ENGINE = bigThruster("heavy_rocket_engine", ThrusterKind.HEAVY_ROCKET,
+            () -> ModContent.HEAVY_ROCKET_ENGINE_PART);
+    public static final RegistryObject<Block> HEAVY_ROCKET_ENGINE_PART = part("heavy_rocket_engine_part", ThrusterKind.HEAVY_ROCKET,
+            () -> ModContent.HEAVY_ROCKET_ENGINE);
     public static final RegistryObject<Block> DRAG_INDUCER = block("drag_inducer_block", () -> new DragInducerBlock(metal()));
     public static final RegistryObject<Block> GRAVITY_INDUCER = block("gravity_inducer_block", () -> new GravityInducerBlock(metal()));
     public static final RegistryObject<Block> GYRO = block("gyro", () -> new GyroBlock(BlockBehaviour.Properties.m_60926_(Blocks.f_50075_)
@@ -107,12 +113,18 @@ public final class ModContent {
             "powerful_thruster_block", POWERFUL_THRUSTER);
     public static final RegistryObject<BlockEntityType<ThrusterBlockEntity>> CREATIVE_THRUSTER_BE = thrusterBe(ThrusterKind.CREATIVE,
             "creative_thruster_block", CREATIVE_THRUSTER);
-    public static final RegistryObject<BlockEntityType<ThrusterBlockEntity>> NUCLEAR_THRUSTER_BE = thrusterBe(ThrusterKind.NUCLEAR,
-            "nuclear_thruster_block", NUCLEAR_THRUSTER);
     public static final RegistryObject<BlockEntityType<ThrusterBlockEntity>> HEAVY_NUCLEAR_THRUSTER_BE = thrusterBe(ThrusterKind.HEAVY_NUCLEAR,
             "heavy_nuclear_thruster_block", HEAVY_NUCLEAR_THRUSTER);
+    public static final RegistryObject<BlockEntityType<ThrusterBlockEntity>> JET_ENGINE_BE = thrusterBe(ThrusterKind.JET, "jet_engine", JET_ENGINE);
+    public static final RegistryObject<BlockEntityType<ThrusterBlockEntity>> LAUNCH_ENGINE_BE = thrusterBe(ThrusterKind.LAUNCH, "launch_engine",
+            LAUNCH_ENGINE);
+    public static final RegistryObject<BlockEntityType<ThrusterBlockEntity>> SOLID_BOOSTER_BE = thrusterBe(ThrusterKind.SOLID, "solid_booster",
+            SOLID_BOOSTER);
+    public static final RegistryObject<BlockEntityType<ThrusterBlockEntity>> HEAVY_ROCKET_ENGINE_BE = thrusterBe(ThrusterKind.HEAVY_ROCKET,
+            "heavy_rocket_engine", HEAVY_ROCKET_ENGINE);
     public static final RegistryObject<BlockEntityType<ThrusterPartBlockEntity>> THRUSTER_PART_BE = BLOCK_ENTITIES.register("thruster_part",
-            () -> BlockEntityType.Builder.m_155273_(ThrusterPartBlockEntity::new, HEAVY_NUCLEAR_THRUSTER_PART.get()).m_58966_(null));
+            () -> BlockEntityType.Builder.m_155273_(ThrusterPartBlockEntity::new, HEAVY_NUCLEAR_THRUSTER_PART.get(),
+                    HEAVY_ROCKET_ENGINE_PART.get()).m_58966_(null));
     public static final RegistryObject<BlockEntityType<DragInducerBlockEntity>> DRAG_INDUCER_BE = BLOCK_ENTITIES.register("drag_inducer_block",
             () -> BlockEntityType.Builder.m_155273_(DragInducerBlockEntity::new, DRAG_INDUCER.get()).m_58966_(null));
     public static final RegistryObject<BlockEntityType<GravityInducerBlockEntity>> GRAVITY_INDUCER_BE = BLOCK_ENTITIES.register(
@@ -144,9 +156,11 @@ public final class ModContent {
      */
     public static void tabItems(CreativeModeTab.Output out) {
         out.m_246326_(AIR_THRUSTER.get());
+        bons.spaceprogram.ships.engine.EngineContent.tabItems(out);   // 2.17.0
         out.m_246326_(POWERFUL_THRUSTER.get());
-        out.m_246326_(NUCLEAR_THRUSTER.get());
+        out.m_246326_(HEAVY_ROCKET_ENGINE.get());
         out.m_246326_(HEAVY_NUCLEAR_THRUSTER.get());
+        bons.spaceprogram.ships.reactor.ReactorContent.tabItems(out);   // 2.15.0
         out.m_246326_(CREATIVE_THRUSTER.get());
         out.m_246326_(VENT.get());
         out.m_246326_(DRAG_INDUCER.get());
@@ -253,8 +267,15 @@ public final class ModContent {
                     new Object[] {(long) kind.strength() / 1000, ShipsConfig.get(ShipsConfig.POWERFUL_THRUSTER_FUEL),
                             2 * ShipsConfig.get(ShipsConfig.POWERFUL_THRUSTER_FUEL)});
             case CREATIVE -> Component.m_237115_("bons_space_program.tooltip.creative_thruster");
-            case NUCLEAR, HEAVY_NUCLEAR -> Component.m_237110_("bons_space_program.tooltip." + kind.id,
+            case HEAVY_NUCLEAR -> Component.m_237110_("bons_space_program.tooltip." + kind.id,
                     new Object[] {(long) kind.strength() / 1000, kind.steamRate()});
+            case LAUNCH, HEAVY_ROCKET -> Component.m_237110_("bons_space_program.tooltip." + kind.id,
+                    new Object[] {(long) kind.strength() / 1000, kind.fuelRate(), kind.oxygenRate()});
+            case JET -> Component.m_237110_("bons_space_program.tooltip." + kind.id, new Object[] {(long) kind.strength() / 1000, kind.fuelRate()});
+            case SOLID -> Component.m_237110_("bons_space_program.tooltip." + kind.id, new Object[] {(long) kind.strength() / 1000,
+                    bons.spaceprogram.ships.engine.SolidBoosterSegmentBlock.FULL * ShipsConfig.get(ShipsConfig.SOLID_BOOSTER_GRAIN_TICKS) / 20});
+            case MANEUVERING -> Component.m_237110_("bons_space_program.tooltip." + kind.id, new Object[] {(long) kind.strength() / 1000,
+                    kind.energyRate(), ShipsConfig.get(ShipsConfig.MANEUVERING_THRUSTER_WATER)});
         };
         return c.m_130944_(ChatFormatting.ITALIC, ChatFormatting.GRAY);
     }

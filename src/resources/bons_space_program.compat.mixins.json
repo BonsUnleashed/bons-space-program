@@ -33,9 +33,14 @@
     "AdAstraGravityCoverageMixin",
     "PiglinSuitGoldMixin",
     "AdAstraLaunchPadTraderMixin",
+    "AdAstraLaunchPadTurnMixin",
     "CosmicSpaceSizeMixin",
     "DhFarViewMixin",
-    "DhRealLandMixin"
+    "DhRealLandMixin",
+    "GoneDimensionsMixin",
+    "OldChunkMixin",
+    "SavedStateMixin",
+    "PackOrderMixin"
   ],
   "client": [
     "client.DepthFarScopeMixin",

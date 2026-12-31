@@ -1,0 +1,28 @@
+{
+  "name": "Rejilla para propulsor",
+  "icon": "bons_space_program:vent_block",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Una rejilla que la llama de un propulsor atraviesa. Instala rejillas en el casco frente a las toberas y los propulsores podrán encenderse desde dentro de la nave. La llama aún quema y empuja lo que alcance más allá de la rejilla."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/vent_block",
+      "text": "Con piezas de Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/vent_block",
+      "text": "Con piezas de Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:vent_block",
+      "flag": "mod:create",
+      "text": "Con piezas de Create."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Rover Drive",
+  "icon": "bons_space_program:rover_drive",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "The helm on wheels",
+      "flag": "mod:trackwork",
+      "text": "The $(item)Helm$() also drives a ship that stands on the wheels or tracks of Trackwork. Give it a Rover Drive for the power, sit down, and the helm starts in Drive mode when no engine could lift the ship. G switches the mode on and off.$(br2)Close its cabin and it carries air like any ship."
+    },
+    {
+      "type": "patchouli:text",
+      "flag": "mod:trackwork",
+      "text": "$(li)W and S: forward and back$(li)A and D: steer$(li)Space or X: brake$(li)Mouse wheel: speed$(li)C: keep going, hands off$(li)L: headlights$(br2)Let go and it rolls out and brakes. It stays parked when you get up."
+    },
+    {
+      "type": "patchouli:text",
+      "flag": "mod:trackwork",
+      "text": "The drive takes FE from a cable, or right-click it with a charged battery. A heavy load and a steep slope take more. Where Create turns the shafts of the wheels, no Rover Drive is needed.$(br2)Several drives on one rover share the work."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Other gravity",
+      "flag": "mod:trackwork",
+      "text": "On the Moon a rover weighs a sixth: the helm steers, speeds up and brakes more gently there so that it does not tip over, and its springs are softer. Brake early.$(br2)To take a rover along, dock it in the hold with two $(item)Docking Ports$(). It rides down locked. Undock and drive off."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Without a helm",
+      "flag": "mod:trackwork",
+      "text": "A $(item)Flight Stick$() drives too. Sneak and right-click it with the $(item)Channel Tuner$(), then right-click the Rover Drive with it: now both share a channel.$(br2)Take the stick and push it where you want to go. Let go and the rover brakes.$(br2)A $(item)Throttle Lever$() on that channel sets the top speed, a $(item)Cockpit Gauge$() on stick.charge shows the power left."
+    },
+    {
+      "type": "patchouli:text",
+      "flag": "!mod:trackwork",
+      "text": "It gives power to a rover: a ship on the wheels or tracks of the mod Trackwork, driven from the Helm. Trackwork is not installed here, so there are no wheels to turn."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/rover_drive",
+      "text": "With Cosmic Horizons parts."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/rover_drive",
+      "text": "With Mekanism parts.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/rover_drive",
+      "text": "With Create parts.",
+      "flag": "mod:create"
+    }
+  ]
+}

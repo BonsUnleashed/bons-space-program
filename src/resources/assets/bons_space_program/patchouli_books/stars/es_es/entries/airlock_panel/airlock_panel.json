@@ -1,0 +1,36 @@
+{
+ "name": "Panel de esclusa",
+ "icon": "bons_space_program:airlock_panel",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Convierte una sala pequeña con dos puertas en una esclusa. Pon el panel en una pared de dentro, cierra las puertas y a partir de entonces úsalas como siempre: nunca quedan abiertas a la vez."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Pide la puerta exterior, y la bomba primero saca el aire durante tres segundos. A la vuelta, deja entrar el aire antes de que se abra la puerta interior.$(br2)Lámpara verde: aire. Roja: vacío. Ámbar: la bomba funciona. Haz clic derecho en el panel para bombear sin puerta."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "El casco del panel se ilumina mientras haya alguien dentro: verde si todos llevan el traje espacial cerrado, rojo si alguien no lo lleva. En ese caso no bombea, salvo que te agaches y uses el panel o la puerta.$(br2)Funciona con las $(item)Puertas de presión$() y con las puertas de Ad Astra. La sala puede tener hasta 400 bloques de aire y ningún $(item)Distribuidor de oxígeno$(). Un comparador da 15 con aire y 0 con vacío."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/airlock_panel",
+   "text": "Con piezas de Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/airlock_panel",
+   "text": "Con piezas de Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/airlock_panel",
+   "text": "Con piezas de Create.",
+   "flag": "mod:create"
+  }
+ ]
+}

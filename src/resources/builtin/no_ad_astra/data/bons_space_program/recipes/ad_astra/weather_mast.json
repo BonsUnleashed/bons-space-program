@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " F ",
+    "CRC",
+    "PEP"
+  ],
+  "key": {
+    "F": {
+      "item": "minecraft:piston"
+    },
+    "R": {
+      "tag": "forge:ingots/steel"
+    },
+    "C": {
+      "tag": "forge:ingots/copper"
+    },
+    "P": {
+      "tag": "forge:plates/iron"
+    },
+    "E": {
+      "item": "cosmos:siliconchip"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:weather_mast"
+  }
+}

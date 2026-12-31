@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PWP",
+    "CLC",
+    "PWP"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/steel"
+    },
+    "W": {
+      "item": "ad_astra:steel_cable"
+    },
+    "C": {
+      "item": "ad_astra:etrionic_capacitor"
+    },
+    "L": {
+      "item": "ad_astra:wheel"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:rover_drive"
+  }
+}

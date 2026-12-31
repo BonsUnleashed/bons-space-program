@@ -1,0 +1,23 @@
+{
+  "name": "Distribuidor de oxigênio",
+  "icon": "bons_space_program:oxygen_distributor",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ele mantém uma sala fechada quente e cheia de ar, até 6.000 blocos. O ar sai pela frente, ou por cima quando há algo na frente.$(br2)Também funciona a bordo de uma nave, e a nave leva o ar junto quando viaja para outro mundo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ele gasta oxigênio líquido e um pouco de energia, mais dos dois numa sala maior. Encane o oxigênio por qualquer lado, por exemplo de um $(l:electrolyser/electrolyser)Eletrolisador$(/l).$(br2)Sem canos, coloque baldes de oxigênio num baú ou barril ao lado ou em cima. Os baldes vazios vão para um recipiente embaixo dele."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ele também enche trajes espaciais: clique com o botão direito com a mão vazia para encher o que você veste, ou segure o peitoral na mão. Todas as máquinas deste mod que guardam oxigênio fazem isso."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:no_ad_astra/oxygen_distributor"
+    }
+  ]
+}

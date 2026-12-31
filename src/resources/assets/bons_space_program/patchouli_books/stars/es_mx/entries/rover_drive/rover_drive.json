@@ -1,0 +1,57 @@
+{
+ "name": "Motor de róver",
+ "icon": "bons_space_program:rover_drive",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "El timón sobre ruedas",
+   "flag": "mod:trackwork",
+   "text": "El $(item)Timón$() también conduce una nave apoyada en las ruedas u orugas de Trackwork. Ponle un motor de róver para la potencia, siéntate y el timón arrancará en modo conducción cuando ningún motor pueda levantar la nave. G activa y desactiva el modo.$(br2)Cierra la cabina y llevará aire como cualquier nave."
+  },
+  {
+   "type": "patchouli:text",
+   "flag": "mod:trackwork",
+   "text": "$(li)W y S: avanzar y retroceder$(li)A y D: girar$(li)Espacio o X: frenar$(li)Rueda del ratón: velocidad$(li)C: seguir sin manos$(li)L: faros$(br2)Suelta las teclas y rodará hasta frenar. Se queda aparcado cuando te levantas."
+  },
+  {
+   "type": "patchouli:text",
+   "flag": "mod:trackwork",
+   "text": "El motor toma FE de un cable, o haz clic derecho en él con una batería cargada. Una carga pesada o una cuesta empinada gastan más. Si Create hace girar los ejes de las ruedas, no hace falta un motor de róver.$(br2)Varios motores en un róver se reparten el trabajo."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Otra gravedad",
+   "flag": "mod:trackwork",
+   "text": "En la Luna, un róver pesa la sexta parte: allí el timón gira, acelera y frena con más suavidad para que no vuelque, y la suspensión es más blanda. Frena con antelación.$(br2)Para llevar un róver, acóplalo en la bodega con dos $(item)Puertos de acoplamiento$(). Baja bien sujeto. Desacopla y arranca."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sin timón",
+   "flag": "mod:trackwork",
+   "text": "Una $(item)Palanca de vuelo$() también conduce. Agachado, haz clic derecho en ella con el $(item)Sintonizador de canales$() y luego en el motor de róver: ahora comparten un canal.$(br2)Toma la palanca y empújala hacia donde quieras ir. Suéltala y el róver frena.$(br2)Una $(item)Palanca del acelerador$() en ese canal fija la velocidad máxima y un $(item)Indicador de cabina$() en stick.charge muestra la energía restante."
+  },
+  {
+   "type": "patchouli:text",
+   "flag": "!mod:trackwork",
+   "text": "Da potencia a un róver: una nave sobre las ruedas u orugas del mod Trackwork, conducida desde el timón. Trackwork no está instalado aquí, así que no hay ruedas que girar."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/rover_drive",
+   "text": "Con piezas de Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/rover_drive",
+   "text": "Con piezas de Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/rover_drive",
+   "text": "Con piezas de Create.",
+   "flag": "mod:create"
+  }
+ ]
+}

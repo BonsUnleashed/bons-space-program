@@ -2,8 +2,14 @@
   "replace": false,
   "values": [
     "minecraft:snow_block",
-    "ad_astra:permafrost",
-    "ad_astra:glacio_stone",
+    {
+      "id": "ad_astra:permafrost",
+      "required": false
+    },
+    {
+      "id": "ad_astra:glacio_stone",
+      "required": false
+    },
     "minecraft:packed_ice",
     "minecraft:blue_ice",
     "bons_space_program:frost_moss"

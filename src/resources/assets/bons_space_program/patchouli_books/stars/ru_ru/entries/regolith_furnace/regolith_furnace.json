@@ -1,0 +1,32 @@
+{
+ "name": "Реголитовая печь",
+ "icon": "bons_space_program:regolith_furnace",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Почти половина пыли Луны и Меркурия состоит из кислорода, связанного с металлом. Эта печь плавит пыль и выпускает кислород.$(br2)Нажмите по ней ПКМ грунтом с любого из этих миров или подавайте его воронкой и обеспечьте 60 FE за такт. Один блок занимает 8 секунд и даёт 500 мБ кислорода и один $(item)Металлический шлак$()."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Зелёный порт слева, если смотреть спереди, отдаёт кислород трубе, баку или двигателю рядом. Нажмите ПКМ крадучись с пустой рукой, чтобы забрать шлак, или поставьте под печь воронку.$(br2)$(item)Металлический шлак$() переплавляется в железные самородки. Из девяти штук шлака получается один необработанный титан."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/regolith_furnace",
+   "text": "С деталями Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/regolith_furnace",
+   "text": "С деталями Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/regolith_furnace",
+   "text": "С деталями Create.",
+   "flag": "mod:create"
+  }
+ ]
+}

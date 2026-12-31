@@ -1,0 +1,36 @@
+{
+ "name": "Schleusentafel",
+ "icon": "bons_space_program:airlock_panel",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Sie macht einen kleinen Raum mit zwei Türen zur Luftschleuse. Setze die Tafel innen an eine Wand, schließe die Türen und benutze sie fortan wie immer: Die beiden stehen nie zugleich offen."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Verlangst du die äußere Tür, pumpt die Pumpe zuerst drei Sekunden lang die Luft ab. Auf dem Rückweg lässt sie die Luft ein, bevor die innere Tür öffnet.$(br2)Grüne Lampe: Luft. Rot: Vakuum. Gelb: Die Pumpe läuft. Rechtsklicke die Tafel, um ohne Tür zu pumpen."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Der Helm auf der Tafel leuchtet, solange jemand im Raum ist: grün, wenn alle einen geschlossenen Raumanzug tragen, rot, wenn jemand keinen trägt. Dann pumpt sie nicht, außer du schleichst und benutzt die Tafel oder die Tür.$(br2)Sie arbeitet mit $(item)Drucktüren$() und mit den Türen von Ad Astra. Der Raum darf bis zu 400 Blöcke Luft fassen und keinen $(item)Sauerstoffverteiler$() haben. Ein Komparator liest 15 bei Luft und 0 bei Vakuum."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/airlock_panel",
+   "text": "Mit Teilen aus Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/airlock_panel",
+   "text": "Mit Teilen aus Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/airlock_panel",
+   "text": "Mit Teilen aus Create.",
+   "flag": "mod:create"
+  }
+ ]
+}

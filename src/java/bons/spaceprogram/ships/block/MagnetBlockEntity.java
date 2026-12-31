@@ -4,6 +4,7 @@ import bons.spaceprogram.ships.ModContent;
 import bons.spaceprogram.ships.ShipsConfig;
 import bons.spaceprogram.ships.ship.ForceSource;
 import bons.spaceprogram.ships.ship.MagnetSource;
+import bons.spaceprogram.standin.CosmicPower;
 import java.util.Collections;
 import java.util.Map;
 import java.util.Set;
@@ -165,6 +166,7 @@ public class MagnetBlockEntity extends ShipBlockEntity implements Wrenchable {
     }
 
     void serverTick(ServerLevel level) {
+        CosmicPower.draw(level, this, energy);
         if (takeComputerChange()) {
             m_6596_();
             if (!peripheralMode) {

@@ -1,0 +1,32 @@
+{
+  "name": "Docking Port",
+  "icon": "bons_space_program:docking_port",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Joins two ships. Put one port on each hull with the ring facing out. When two rings almost touch, face to face and slowly, the ports lock and draw the ships together. The lamps turn from amber to green. A port can also stand on the ground."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Right-click a locked port to let go, or give it a redstone signal. Both ships are free at once, so fly away slowly.$(br2)Locked ships travel together. The Dock order of the navigator lines the ship up with a free port for you."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/docking_port",
+      "text": "With Cosmic Horizons parts."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/docking_port",
+      "text": "With Mekanism parts.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:docking_port",
+      "flag": "mod:create",
+      "text": "With Create parts."
+    }
+  ]
+}

@@ -10,7 +10,12 @@
   },
   {
    "type": "patchouli:text",
-   "text": "Le propulseur à air a besoin de 32 FE par tick et d'air. Dans l'air raréfié et dans l'espace, il consomme de l'eau à la place, jusqu'à 4 mB par tick.$(br2)Le propulseur puissant n'a pas besoin d'énergie : il brûle de l'oxygène, 10 mB par tick à plein signal, et deux fois plus d'hydrogène. Amenez les deux par tuyau. Le méthane et le fluor d'un collecteur de gaz conviennent aussi, en quantité moitié moindre.$(br2)Les propulseurs nucléaires fonctionnent à la vapeur d'un réacteur à fission et la rendent en eau."
+   "text": "Le propulseur à air a besoin de 32 FE par tick et d'air. Dans l'air raréfié et dans l'espace, il consomme de l'eau à la place, jusqu'à 4 mB par tick.$(br2)Le propulseur puissant n'a pas besoin d'énergie : il brûle de l'oxygène, 10 mB par tick à plein signal, et deux fois plus d'hydrogène. Amenez les deux par tuyau. Le méthane et le fluor d'un collecteur de gaz conviennent aussi, en quantité moitié moindre.$(br2)Le propulseur nucléaire lourd fonctionne à la vapeur d'un réacteur à fission et la rend par un $(l:steam_regulator/steam_regulator)régulateur de vapeur$(/l)."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Autres moteurs",
+   "text": "$(li)$(l:launch_engine/launch_engine)Moteur de lancement$(/l) : carburant liquide et oxygène, sans titane$(li)$(l:jet_engine/jet_engine)Moteur à réaction$(/l) : carburant liquide, seulement dans l'air$(li)$(l:solid_booster/solid_booster)Booster à poudre$(/l) : propergol solide, brûle jusqu'au bout$(li)$(l:heavy_rocket_engine/heavy_rocket_engine)Moteur-fusée lourd$(/l) : hydrogène et oxygène, 3×3×3$(li)$(l:maneuvering_thruster/maneuvering_thruster)Propulseur de manœuvre$(/l) : énergie et eau, pour tourner et s'amarrer"
   },
   {
    "type": "patchouli:text",

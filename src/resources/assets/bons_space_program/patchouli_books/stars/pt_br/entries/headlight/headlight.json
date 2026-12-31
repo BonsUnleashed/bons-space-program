@@ -1,0 +1,15 @@
+{
+ "name": "Farol",
+ "icon": "bons_space_program:headlight",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ponha no casco, virado para fora. Ele lança um cone de luz até 28 blocos à frente.$(br2)No timão, L liga e desliga todos os faróis da nave. Uma mão vazia liga um só, e um sinal de redstone também o acende. Numa nave com $(item)Tração de rover$(), os faróis gastam um pouco da energia dela."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:base/headlight"
+  }
+ ]
+}

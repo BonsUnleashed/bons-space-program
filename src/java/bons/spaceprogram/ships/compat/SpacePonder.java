@@ -36,7 +36,7 @@ import org.joml.Vector3f;
  * <p>2.6.2 (the owner 2026-10-28: the thrusters that ran on electricity alone are gone): the four schematics hold powerful
  * thrusters where Starlance put thrusters (tools/swap_template_block.py), the flames are their blue ones and the
  * thrusters scene names fuel instead of energy; Thruster Power swaps in an air thruster, the one thruster left that
- * runs on the injector's energy, and is listed for it and the injector. The nuclear thrusters join the thrusters and
+ * runs on the injector's energy, and is listed for it and the injector. The heavy nuclear thruster joins the thrusters and
  * modes scenes.
  */
 public final class SpacePonder implements PonderPlugin {
@@ -55,12 +55,14 @@ public final class SpacePonder implements PonderPlugin {
 
     @Override
     public void registerScenes(PonderSceneRegistrationHelper<ResourceLocation> helper) {
-        helper.forComponents(id("air_thruster_block"), id("powerful_thruster_block"), id("nuclear_thruster_block"),
-                id("heavy_nuclear_thruster_block")).addStoryBoard("thrusters", SpacePonder::thrusters);
+        helper.forComponents(id("air_thruster_block"), id("powerful_thruster_block"), id("heavy_nuclear_thruster_block"),
+                id("launch_engine"), id("jet_engine"), id("heavy_rocket_engine"))   // 2.17.0
+                .addStoryBoard("thrusters", SpacePonder::thrusters);
         // the thrusters schematic again, as a scene of its own (scene id thruster_power)
         helper.forComponents(id("air_thruster_block"), INJECTOR).addStoryBoard("thrusters", SpacePonder::power);
-        helper.forComponents(id("air_thruster_block"), id("powerful_thruster_block"), id("nuclear_thruster_block"),
-                id("heavy_nuclear_thruster_block")).addStoryBoard("thruster_modes", SpacePonder::modes);
+        helper.forComponents(id("air_thruster_block"), id("powerful_thruster_block"), id("heavy_nuclear_thruster_block"),
+                id("launch_engine"), id("jet_engine"), id("heavy_rocket_engine"), id("solid_booster"))
+                .addStoryBoard("thruster_modes", SpacePonder::modes);
         helper.forComponents(id("drag_inducer_block")).addStoryBoard("drag_inducer", SpacePonder::dragInducer);
         helper.forComponents(id("gas_scoop")).addStoryBoard("gas_scoop", SpacePonder::scoop);
         helper.forComponents(id("rocket_assembler")).addStoryBoard("rocket_assembler", SpacePonder::rocketAssembler);
@@ -69,9 +71,10 @@ public final class SpacePonder implements PonderPlugin {
     @Override
     public void registerTags(PonderTagRegistrationHelper<ResourceLocation> helper) {
         helper.registerTag(TAG).addToIndex().item(ModContent.POWERFUL_THRUSTER.get(), true, false)
-                .title("Space Ships").description("Thrusters, their fuel injector, drag inducer and rocket assembler").register();
-        helper.addToTag(TAG).add(id("air_thruster_block")).add(id("powerful_thruster_block")).add(id("nuclear_thruster_block"))
-                .add(id("heavy_nuclear_thruster_block")).add(INJECTOR).add(id("drag_inducer_block")).add(id("rocket_assembler")).add(id("gas_scoop"));
+                .title("Space Ships").description("Thrusters, boosters, their fuel injector, drag inducer and rocket assembler").register();
+        helper.addToTag(TAG).add(id("air_thruster_block")).add(id("powerful_thruster_block"))
+                .add(id("heavy_nuclear_thruster_block")).add(id("launch_engine")).add(id("jet_engine")).add(id("heavy_rocket_engine"))
+                .add(id("solid_booster")).add(id("solid_booster_segment")).add(id("maneuvering_thruster")).add(INJECTOR).add(id("drag_inducer_block")).add(id("rocket_assembler")).add(id("gas_scoop"));
     }
 
     /** Air thruster energy at full signal as the server sets it (synced to clients; the default before a world opens). */

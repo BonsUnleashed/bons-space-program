@@ -5,7 +5,6 @@ import bons.spaceprogram.worlds.WorldsConfig;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
-import java.util.Optional;
 import java.util.WeakHashMap;
 import java.util.concurrent.ConcurrentHashMap;
 import net.minecraft.ChatFormatting;
@@ -32,6 +31,9 @@ import net.minecraftforge.server.ServerLifecycleHooks;
  * The wonders adrift in the star systems (2.11.0). Where one is follows from the world seed and its start chunk alone,
  * whichever wonder the set draws there, so a player close by can be told that something is out there before any of it has
  * been generated: "Unidentified echo: 640 m" on the action bar, as for a meteor field but without saying what it is.
+ *
+ * <p>2.16.0: several structure sets share deep space (the quiet places, the derelict ships). All of them are asked, and the
+ * distance is that to the edge of what is really there: a lifeboat is heard until one is almost beside it.
  */
 public final class WonderEcho {
     private static final int Y_MIN = 200;
@@ -39,7 +41,7 @@ public final class WonderEcho {
     /** Half the largest wonder, and what planets, stars and arrival points are kept clear by. */
     private static final int HALF = 128;
     private static final int HALF_HEIGHT = 90;
-    /** The ball a ship keeps out of: the largest wonder with a little of its corners. */
+    /** The ball a ship keeps out of, at most: the largest wonder with a little of its corners. */
     private static final double REACH = 160.0;
     private static final long SALT = 0x5BD1E995L;
     private static final int HINT_REFRESH = 50;
@@ -47,14 +49,14 @@ public final class WonderEcho {
     record Plan(int x, int y, int z) {
     }
 
-    /** The wonder placement of a star system, null where none can generate. */
+    /** One wonder placement of a star system. */
     private record Source(RandomSpreadStructurePlacement placement, ChunkGeneratorStructureState state, long seed) {
     }
 
     private record Hint(String text, long tick) {
     }
 
-    private static final Map<ServerLevel, Optional<Source>> SOURCES = new ConcurrentHashMap<>();
+    private static final Map<ServerLevel, List<Source>> SOURCES = new ConcurrentHashMap<>();
     private static final Map<ServerPlayer, Hint> HINTS = new WeakHashMap<>();
 
     private WonderEcho() {
@@ -77,20 +79,18 @@ public final class WonderEcho {
         return MeteorFields.blocked(level.m_46472_().m_135782_(), x, y, z, HALF + 16) ? null : new Plan(x, y, z);
     }
 
-    private static Source source(ServerLevel level) {
+    private static List<Source> sources(ServerLevel level) {
         return SOURCES.computeIfAbsent(level, l -> {
             ChunkGeneratorStructureState state = l.m_7726_().m_255415_();
+            List<Source> out = new ArrayList<>();
             for (Holder<StructureSet> set : state.m_255252_()) {
-                for (StructureSet.StructureSelectionEntry e : set.m_203334_().f_210003_()) {
-                    Structure s = e.f_210026_().m_203334_();
-                    if (s instanceof WonderStructure w && w.inSpace()
-                            && set.m_203334_().f_210004_() instanceof RandomSpreadStructurePlacement spread) {
-                        return Optional.of(new Source(spread, state, state.m_254887_()));
-                    }
+                if (set.m_203334_().f_210004_() instanceof RandomSpreadStructurePlacement spread && set.m_203334_().f_210003_().stream()
+                        .anyMatch(e -> e.f_210026_().m_203334_() instanceof WonderStructure w && w.inSpace())) {
+                    out.add(new Source(spread, state, state.m_254887_()));
                 }
             }
-            return Optional.empty();
-        }).orElse(null);
+            return List.copyOf(out);
+        });
     }
 
     static void clear() {
@@ -103,23 +103,21 @@ public final class WonderEcho {
         if (!(level instanceof ServerLevel server)) {
             return false;
         }
-        Source src = source(server);
-        if (src == null) {
-            return false;
-        }
-        int spacing = Math.max(1, src.placement().m_205003_());
-        for (int rx = Math.floorDiv(chunkX - 8, spacing); rx <= Math.floorDiv(chunkX + 8, spacing); rx++) {
-            for (int rz = Math.floorDiv(chunkZ - 8, spacing); rz <= Math.floorDiv(chunkZ + 8, spacing); rz++) {
-                ChunkPos start = src.placement().m_227008_(src.seed(), rx * spacing, rz * spacing);
-                if (Math.abs(start.f_45578_ - chunkX) <= 8 && Math.abs(start.f_45579_ - chunkZ) <= 8) {
-                    return true;
+        for (Source src : sources(server)) {
+            int spacing = Math.max(1, src.placement().m_205003_());
+            for (int rx = Math.floorDiv(chunkX - 8, spacing); rx <= Math.floorDiv(chunkX + 8, spacing); rx++) {
+                for (int rz = Math.floorDiv(chunkZ - 8, spacing); rz <= Math.floorDiv(chunkZ + 8, spacing); rz++) {
+                    ChunkPos start = src.placement().m_227008_(src.seed(), rx * spacing, rz * spacing);
+                    if (Math.abs(start.f_45578_ - chunkX) <= 8 && Math.abs(start.f_45579_ - chunkZ) <= 8) {
+                        return true;
+                    }
                 }
             }
         }
         return false;
     }
 
-    /** The nearest wonder adrift within {@code range} blocks (horizontally), as {x, y, z, distance}, or null. */
+    /** The nearest wonder adrift within {@code range} blocks (horizontally), as {x, y, z, distance, half its length}, or null. */
     static double[] nearest(ServerLevel level, double x, double y, double z, double range) {
         double[] best = null;
         for (double[] w : within(level, x, y, z, range)) {
@@ -132,19 +130,22 @@ public final class WonderEcho {
 
     /** Every wonder adrift within {@code range} blocks (horizontally), as {x, y, z, radius over all}: what a ship flies round. */
     public static List<double[]> adrift(ServerLevel level, double x, double y, double z, double range) {
-        List<double[]> out = within(level, x, y, z, range);
-        for (double[] w : out) {
-            w[3] = REACH;
+        List<double[]> out = new ArrayList<>();
+        for (double[] w : within(level, x, y, z, range)) {
+            out.add(new double[]{w[0], w[1], w[2], Math.min(REACH, w[4] * 1.5 + 16.0)});
         }
         return out;
     }
 
     private static List<double[]> within(ServerLevel level, double x, double y, double z, double range) {
         List<double[]> out = new ArrayList<>();
-        Source src = source(level);
-        if (src == null) {
-            return out;
+        for (Source src : sources(level)) {
+            within(level, src, x, y, z, range, out);
         }
+        return out;
+    }
+
+    private static void within(ServerLevel level, Source src, double x, double y, double z, double range, List<double[]> out) {
         int spacing = Math.max(1, src.placement().m_205003_());
         int k = (int) Math.ceil(range / (16.0 * spacing)) + 1;
         int rx0 = Math.floorDiv((int) Math.floor(x) >> 4, spacing);
@@ -161,11 +162,12 @@ public final class WonderEcho {
                 if (plan == null || absent(level, start)) {
                     continue;
                 }
+                WonderGround.Stand there = WonderGround.place(level, start);
+                double half = there == null ? HALF : Math.max(there.wonder().width(), there.wonder().depth()) / 2.0;
                 double dy = plan.y() - y;
-                out.add(new double[]{plan.x(), plan.y(), plan.z(), Math.sqrt(hx * hx + dy * dy + hz * hz)});
+                out.add(new double[]{plan.x(), plan.y(), plan.z(), Math.sqrt(hx * hx + dy * dy + hz * hz), half});
             }
         }
-        return out;
     }
 
     /** The start chunk is loaded and holds no wonder (something else refused it there): nothing to announce. */
@@ -193,7 +195,7 @@ public final class WonderEcho {
             HINTS.remove(player);
             return false;
         }
-        double edge = near[3] - HALF;
+        double edge = near[3] - near[4];
         if (edge <= 32.0) {                               // it can speak for itself now
             HINTS.remove(player);
             return true;

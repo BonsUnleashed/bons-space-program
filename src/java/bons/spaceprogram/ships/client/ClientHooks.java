@@ -38,14 +38,42 @@ public final class ClientHooks {
     private ClientHooks() {
     }
 
+    /** 2.15.0 (ND4): one client tick of a nuclear thruster's nozzle that is hot (0..1), firing or cooling down. */
+    public static void hotNozzle(Level level, BlockPos pos, Direction exhaust, ThrusterKind kind, float heat) {
+        if (level instanceof ClientLevel cl && EnginePlumes.on()) {
+            EnginePlumes.hot(cl, pos, exhaust, kind, heat);
+        }
+    }
+
+    /** 2.17.0 (EN2): one client tick of a maneuvering thruster: its jets' puffs and their hiss. */
+    public static void maneuvering(bons.spaceprogram.ships.engine.ManeuveringThrusterBlockEntity be) {
+        if (!(be.m_58904_() instanceof ClientLevel cl)) {
+            return;
+        }
+        float most = 0.0F;
+        for (Direction d : Direction.values()) {
+            float power = be.clientPower[d.ordinal()];
+            if (power <= 0.0F) {
+                continue;
+            }
+            most = Math.max(most, power);
+            if (EnginePlumes.on()) {
+                EnginePlumes.jet(cl, be.m_58899_(), be.facing(), d, power);
+            } else {
+                thrusterParticles(cl, be.m_58899_(), d, ThrusterKind.MANEUVERING, power, false);
+            }
+        }
+        bons.spaceprogram.sound.ShipSounds.jets(be, most);
+    }
+
     /** One client tick of a firing thruster's exhaust (power 0..1). */
-    public static void thrusterParticles(Level level, BlockPos pos, Direction exhaust, ThrusterKind kind, float power) {
+    public static void thrusterParticles(Level level, BlockPos pos, Direction exhaust, ThrusterKind kind, float power, boolean overdrive) {
         if (!(level instanceof ClientLevel cl)) {
             return;
         }
         // 2.8.10 (B1): the engines' own flames; switched off (or failed), Starlance's puffs below
         if (EnginePlumes.on()) {
-            EnginePlumes.fire(cl, pos, exhaust, kind, power);   // every tick, or the flame dies and lights again
+            EnginePlumes.fire(cl, pos, exhaust, kind, power, overdrive);   // every tick, or the flame dies and lights again
             return;
         }
         // 2.10.0: the helm holds a ship with whispers of its side engines: below an eighth of its power only a puff now and then
@@ -93,8 +121,14 @@ public final class ClientHooks {
                         E.y * power * 0.636 + vy, E.z * power * 0.636 + vz);
                 steam(cl, random, size, 8.0 * power);
             }
-            case AIR, CREATIVE -> {
-                int n = ShipsConfig.get(ShipsConfig.AIR_THRUSTER_PARTICLES);
+            // 2.17.0: fire and smoke
+            case LAUNCH, JET, SOLID -> {
+                plume(cl, random, size, net.minecraft.core.particles.ParticleTypes.f_123744_, 2, power, vx, vy, vz);
+                plume(cl, random, size, ModContent.THRUST_SMOKE.get(), kind == ThrusterKind.JET ? 1 : 2, power, vx, vy, vz);
+                steam(cl, random, size, kind.flameReach * power);
+            }
+            case AIR, CREATIVE, MANEUVERING -> {
+                int n = kind == ThrusterKind.MANEUVERING ? 1 : ShipsConfig.get(ShipsConfig.AIR_THRUSTER_PARTICLES);
                 for (int i = 0; i < n; i++) {
                     cl.m_7106_(ModContent.THRUST_AIR.get(), C.x, C.y, C.z, E.x * power * 0.118 + vx, E.y * power * 0.118 + vy,
                             E.z * power * 0.118 + vz);
@@ -103,8 +137,8 @@ public final class ClientHooks {
                     steam(cl, random, size, power);
                 }
             }
-            // 2.6.1 (C8): the nuclear thrusters blow a blue-hot core inside a plume of steam
-            case NUCLEAR, HEAVY_NUCLEAR -> {
+            // 2.6.1 (C8): the nuclear thruster blows a blue-hot core inside a plume of steam
+            case HEAVY_NUCLEAR, HEAVY_ROCKET -> {
                 plume(cl, random, size, ModContent.THRUST_BLUE.get(), size * size, power, vx, vy, vz);
                 plume(cl, random, size, ModContent.THRUST_SMOKE.get(), size * size, power * 0.8F, vx, vy, vz);
                 steam(cl, random, size, kind.flameReach * power);

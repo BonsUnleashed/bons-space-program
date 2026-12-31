@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/door_bottom_left",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "bottom": "bons_space_program:block/stand_ins/glacian_door_bottom",
+    "top": "bons_space_program:block/stand_ins/glacian_door_top"
+  }
+}

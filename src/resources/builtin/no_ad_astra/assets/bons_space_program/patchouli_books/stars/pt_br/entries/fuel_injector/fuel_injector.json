@@ -1,0 +1,32 @@
+{
+  "name": "Injetor de combustível do propulsor",
+  "icon": "bons_space_program:fuel_injector",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Encane combustível líquido nele (tanque de 4.000 mB). Ele queima até 20 mB por tick num reservatório de 32.000 FE e envia até 8.192 FE por tick a todo bloco que toca: primeiro propulsores de ar e giroscópios, depois outras máquinas."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Energia por mB: metano 240, petróleo bruto 205, hidrogênio 80, e os combustíveis de outros mods. Um propulsor de ar com sinal máximo queima cerca de 0,13 mB de metano por tick, um giroscópio cerca de 1,1.$(br2)Com o Clockwork, um duto de gás ligado a ele também transforma gás quente (acima de 370 K) em energia."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/fuel_injector",
+      "text": "Com peças do Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/fuel_injector",
+      "text": "Com peças do Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:fuel_injector",
+      "flag": "mod:create",
+      "text": "Com peças do Create (um duto do Clockwork no lugar da bomba quando o Clockwork está instalado)."
+    }
+  ]
+}

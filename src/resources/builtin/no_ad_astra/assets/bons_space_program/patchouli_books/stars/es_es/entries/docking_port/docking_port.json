@@ -1,0 +1,32 @@
+{
+  "name": "Puerto de acoplamiento",
+  "icon": "bons_space_program:docking_port",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Une dos naves. Pon un puerto en cada casco con el anillo hacia fuera. Cuando dos anillos casi se tocan, cara a cara y despacio, los puertos se enganchan y juntan las naves. Las luces pasan de ámbar a verde. Un puerto también puede estar en el suelo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Haz clic derecho en un puerto enganchado para soltarlo, o dale una señal de redstone. Las dos naves quedan libres a la vez, así que aléjate despacio.$(br2)Las naves enganchadas viajan juntas. La orden Acoplar del navegador alinea la nave con un puerto libre por ti."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/docking_port",
+      "text": "Con piezas de Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/docking_port",
+      "text": "Con piezas de Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:docking_port",
+      "flag": "mod:create",
+      "text": "Con piezas de Create."
+    }
+  ]
+}

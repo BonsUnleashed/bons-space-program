@@ -1,0 +1,524 @@
+{
+ "variants": {
+  "facing=up,length=0,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_stub"
+  },
+  "facing=up,length=0,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_stub"
+  },
+  "facing=up,length=0,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_stub"
+  },
+  "facing=up,length=0,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_stub"
+  },
+  "facing=up,length=1,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_1_0"
+  },
+  "facing=up,length=1,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_1_0"
+  },
+  "facing=up,length=1,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_1_0"
+  },
+  "facing=up,length=1,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_1_0"
+  },
+  "facing=up,length=2,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_2_0"
+  },
+  "facing=up,length=2,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_2_1"
+  },
+  "facing=up,length=2,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_2_1"
+  },
+  "facing=up,length=2,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_2_1"
+  },
+  "facing=up,length=3,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_3_0"
+  },
+  "facing=up,length=3,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_3_1"
+  },
+  "facing=up,length=3,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_3_2"
+  },
+  "facing=up,length=3,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_3_2"
+  },
+  "facing=up,length=4,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_4_0"
+  },
+  "facing=up,length=4,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_4_1"
+  },
+  "facing=up,length=4,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_4_2"
+  },
+  "facing=up,length=4,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_4_3"
+  },
+  "facing=down,length=0,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_stub",
+   "x": 180
+  },
+  "facing=down,length=0,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_stub",
+   "x": 180
+  },
+  "facing=down,length=0,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_stub",
+   "x": 180
+  },
+  "facing=down,length=0,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_stub",
+   "x": 180
+  },
+  "facing=down,length=1,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_1_0",
+   "x": 180
+  },
+  "facing=down,length=1,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_1_0",
+   "x": 180
+  },
+  "facing=down,length=1,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_1_0",
+   "x": 180
+  },
+  "facing=down,length=1,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_1_0",
+   "x": 180
+  },
+  "facing=down,length=2,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_2_0",
+   "x": 180
+  },
+  "facing=down,length=2,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_2_1",
+   "x": 180
+  },
+  "facing=down,length=2,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_2_1",
+   "x": 180
+  },
+  "facing=down,length=2,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_2_1",
+   "x": 180
+  },
+  "facing=down,length=3,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_3_0",
+   "x": 180
+  },
+  "facing=down,length=3,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_3_1",
+   "x": 180
+  },
+  "facing=down,length=3,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_3_2",
+   "x": 180
+  },
+  "facing=down,length=3,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_3_2",
+   "x": 180
+  },
+  "facing=down,length=4,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_4_0",
+   "x": 180
+  },
+  "facing=down,length=4,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_4_1",
+   "x": 180
+  },
+  "facing=down,length=4,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_4_2",
+   "x": 180
+  },
+  "facing=down,length=4,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_4_3",
+   "x": 180
+  },
+  "facing=north,length=0,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_stub",
+   "x": 90
+  },
+  "facing=north,length=0,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_stub",
+   "x": 90
+  },
+  "facing=north,length=0,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_stub",
+   "x": 90
+  },
+  "facing=north,length=0,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_stub",
+   "x": 90
+  },
+  "facing=north,length=1,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_1_0",
+   "x": 90
+  },
+  "facing=north,length=1,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_1_0",
+   "x": 90
+  },
+  "facing=north,length=1,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_1_0",
+   "x": 90
+  },
+  "facing=north,length=1,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_1_0",
+   "x": 90
+  },
+  "facing=north,length=2,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_2_0",
+   "x": 90
+  },
+  "facing=north,length=2,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_2_1",
+   "x": 90
+  },
+  "facing=north,length=2,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_2_1",
+   "x": 90
+  },
+  "facing=north,length=2,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_2_1",
+   "x": 90
+  },
+  "facing=north,length=3,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_3_0",
+   "x": 90
+  },
+  "facing=north,length=3,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_3_1",
+   "x": 90
+  },
+  "facing=north,length=3,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_3_2",
+   "x": 90
+  },
+  "facing=north,length=3,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_3_2",
+   "x": 90
+  },
+  "facing=north,length=4,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_4_0",
+   "x": 90
+  },
+  "facing=north,length=4,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_4_1",
+   "x": 90
+  },
+  "facing=north,length=4,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_4_2",
+   "x": 90
+  },
+  "facing=north,length=4,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_4_3",
+   "x": 90
+  },
+  "facing=south,length=0,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_stub",
+   "x": 90,
+   "y": 180
+  },
+  "facing=south,length=0,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_stub",
+   "x": 90,
+   "y": 180
+  },
+  "facing=south,length=0,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_stub",
+   "x": 90,
+   "y": 180
+  },
+  "facing=south,length=0,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_stub",
+   "x": 90,
+   "y": 180
+  },
+  "facing=south,length=1,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_1_0",
+   "x": 90,
+   "y": 180
+  },
+  "facing=south,length=1,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_1_0",
+   "x": 90,
+   "y": 180
+  },
+  "facing=south,length=1,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_1_0",
+   "x": 90,
+   "y": 180
+  },
+  "facing=south,length=1,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_1_0",
+   "x": 90,
+   "y": 180
+  },
+  "facing=south,length=2,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_2_0",
+   "x": 90,
+   "y": 180
+  },
+  "facing=south,length=2,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_2_1",
+   "x": 90,
+   "y": 180
+  },
+  "facing=south,length=2,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_2_1",
+   "x": 90,
+   "y": 180
+  },
+  "facing=south,length=2,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_2_1",
+   "x": 90,
+   "y": 180
+  },
+  "facing=south,length=3,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_3_0",
+   "x": 90,
+   "y": 180
+  },
+  "facing=south,length=3,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_3_1",
+   "x": 90,
+   "y": 180
+  },
+  "facing=south,length=3,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_3_2",
+   "x": 90,
+   "y": 180
+  },
+  "facing=south,length=3,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_3_2",
+   "x": 90,
+   "y": 180
+  },
+  "facing=south,length=4,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_4_0",
+   "x": 90,
+   "y": 180
+  },
+  "facing=south,length=4,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_4_1",
+   "x": 90,
+   "y": 180
+  },
+  "facing=south,length=4,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_4_2",
+   "x": 90,
+   "y": 180
+  },
+  "facing=south,length=4,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_4_3",
+   "x": 90,
+   "y": 180
+  },
+  "facing=west,length=0,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_stub",
+   "x": 90,
+   "y": 270
+  },
+  "facing=west,length=0,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_stub",
+   "x": 90,
+   "y": 270
+  },
+  "facing=west,length=0,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_stub",
+   "x": 90,
+   "y": 270
+  },
+  "facing=west,length=0,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_stub",
+   "x": 90,
+   "y": 270
+  },
+  "facing=west,length=1,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_1_0",
+   "x": 90,
+   "y": 270
+  },
+  "facing=west,length=1,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_1_0",
+   "x": 90,
+   "y": 270
+  },
+  "facing=west,length=1,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_1_0",
+   "x": 90,
+   "y": 270
+  },
+  "facing=west,length=1,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_1_0",
+   "x": 90,
+   "y": 270
+  },
+  "facing=west,length=2,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_2_0",
+   "x": 90,
+   "y": 270
+  },
+  "facing=west,length=2,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_2_1",
+   "x": 90,
+   "y": 270
+  },
+  "facing=west,length=2,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_2_1",
+   "x": 90,
+   "y": 270
+  },
+  "facing=west,length=2,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_2_1",
+   "x": 90,
+   "y": 270
+  },
+  "facing=west,length=3,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_3_0",
+   "x": 90,
+   "y": 270
+  },
+  "facing=west,length=3,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_3_1",
+   "x": 90,
+   "y": 270
+  },
+  "facing=west,length=3,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_3_2",
+   "x": 90,
+   "y": 270
+  },
+  "facing=west,length=3,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_3_2",
+   "x": 90,
+   "y": 270
+  },
+  "facing=west,length=4,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_4_0",
+   "x": 90,
+   "y": 270
+  },
+  "facing=west,length=4,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_4_1",
+   "x": 90,
+   "y": 270
+  },
+  "facing=west,length=4,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_4_2",
+   "x": 90,
+   "y": 270
+  },
+  "facing=west,length=4,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_4_3",
+   "x": 90,
+   "y": 270
+  },
+  "facing=east,length=0,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_stub",
+   "x": 90,
+   "y": 90
+  },
+  "facing=east,length=0,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_stub",
+   "x": 90,
+   "y": 90
+  },
+  "facing=east,length=0,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_stub",
+   "x": 90,
+   "y": 90
+  },
+  "facing=east,length=0,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_stub",
+   "x": 90,
+   "y": 90
+  },
+  "facing=east,length=1,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_1_0",
+   "x": 90,
+   "y": 90
+  },
+  "facing=east,length=1,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_1_0",
+   "x": 90,
+   "y": 90
+  },
+  "facing=east,length=1,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_1_0",
+   "x": 90,
+   "y": 90
+  },
+  "facing=east,length=1,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_1_0",
+   "x": 90,
+   "y": 90
+  },
+  "facing=east,length=2,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_2_0",
+   "x": 90,
+   "y": 90
+  },
+  "facing=east,length=2,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_2_1",
+   "x": 90,
+   "y": 90
+  },
+  "facing=east,length=2,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_2_1",
+   "x": 90,
+   "y": 90
+  },
+  "facing=east,length=2,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_2_1",
+   "x": 90,
+   "y": 90
+  },
+  "facing=east,length=3,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_3_0",
+   "x": 90,
+   "y": 90
+  },
+  "facing=east,length=3,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_3_1",
+   "x": 90,
+   "y": 90
+  },
+  "facing=east,length=3,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_3_2",
+   "x": 90,
+   "y": 90
+  },
+  "facing=east,length=3,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_3_2",
+   "x": 90,
+   "y": 90
+  },
+  "facing=east,length=4,part=0": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_4_0",
+   "x": 90,
+   "y": 90
+  },
+  "facing=east,length=4,part=1": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_4_1",
+   "x": 90,
+   "y": 90
+  },
+  "facing=east,length=4,part=2": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_4_2",
+   "x": 90,
+   "y": 90
+  },
+  "facing=east,length=4,part=3": {
+   "model": "bons_space_program:block/moon_halls/frost_feather_4_3",
+   "x": 90,
+   "y": 90
+  }
+ }
+}

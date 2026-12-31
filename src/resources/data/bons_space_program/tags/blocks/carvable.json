@@ -21,19 +21,60 @@
     "minecraft:red_terracotta",
     "minecraft:brown_terracotta",
     "minecraft:stone",
-    "ad_astra:moon_stone",
-    "ad_astra:mars_stone",
-    "ad_astra:venus_stone",
-    "ad_astra:mercury_stone",
-    "ad_astra:glacio_stone",
-    "ad_astra:permafrost",
-    "ad_astra:mars_sand",
-    "ad_astra:venus_sand",
-    "ad_astra:moon_sand",
-    "ad_astra:venus_sandstone",
-    "ad_astra:conglomerate",
+    {
+      "id": "ad_astra:moon_stone",
+      "required": false
+    },
+    {
+      "id": "ad_astra:mars_stone",
+      "required": false
+    },
+    {
+      "id": "ad_astra:venus_stone",
+      "required": false
+    },
+    {
+      "id": "ad_astra:mercury_stone",
+      "required": false
+    },
+    {
+      "id": "ad_astra:glacio_stone",
+      "required": false
+    },
+    {
+      "id": "ad_astra:permafrost",
+      "required": false
+    },
+    {
+      "id": "ad_astra:mars_sand",
+      "required": false
+    },
+    {
+      "id": "ad_astra:venus_sand",
+      "required": false
+    },
+    {
+      "id": "ad_astra:moon_sand",
+      "required": false
+    },
+    {
+      "id": "ad_astra:venus_sandstone",
+      "required": false
+    },
+    {
+      "id": "ad_astra:conglomerate",
+      "required": false
+    },
     "minecraft:deepslate",
     "minecraft:blackstone",
+    "bons_space_program:scarp_breccia",
+    "bons_space_program:nightfelt",
+    "bons_space_program:charged_dust",
+    "bons_space_program:anorthosite",
+    "bons_space_program:moonstone",
+    "bons_space_program:orange_glass_beads",
+    "bons_space_program:black_glass_beads",
+    "bons_space_program:hoar_rock",
     "minecraft:gray_concrete_powder",
     "bons_space_program:meteoric_iron",
     "bons_space_program:magnetite_sand",

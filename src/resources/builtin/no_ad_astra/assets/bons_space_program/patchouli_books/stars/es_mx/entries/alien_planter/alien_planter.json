@@ -1,0 +1,32 @@
+{
+  "name": "Macetero alienígena",
+  "icon": "bons_space_program:alien_planter",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Cultiva bajo cristal plantas de otros mundos, en cualquier mundo. Haz clic derecho con una planta y luego dale agua: con un cubo o una tubería. Cada dos minutos da un esqueje, una planta nueva del mismo tipo, por 250 mB de agua."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Con polvo de hueso o con amoníaco de un colector de gas por tubería va tres veces más rápido. La mano vacía toma los esquejes; agáchate con ambas manos vacías para llevarte también la planta. Las tolvas traen polvo de hueso y se llevan los esquejes; un comparador indica lo lleno que está.$(br2)Cada esqueje da además 200 mB de oxígeno a un tanque o una máquina contigua."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/alien_planter",
+      "text": "Con piezas de Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/alien_planter",
+      "text": "Con piezas de Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/alien_planter",
+      "text": "Con piezas de Create.",
+      "flag": "mod:create"
+    }
+  ]
+}

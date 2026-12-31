@@ -1,0 +1,24 @@
+{
+  "name": "飞行卡",
+  "icon": "bons_space_program:flight_card",
+  "category": "bons_space_program:items",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "告诉无人驾驶的 Ad Astra 火箭把货物送往何处。用它右键点击$(l:cargo_pad/cargo_pad)货运平台$(/l)：该平台即为目的地。潜行右键点击平台可将其设为回收点。对空右键查看设置；潜行对空右键清除设置。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "把卡和货物一起放进火箭，用红石发射。在飞行最高点（y 600），着陆器会降落到平台上。位于 Valkyrien Skies 飞船上的平台属于该飞船，无论飞船在哪里都能找到。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "无法送达的货物会退回：卡上若有回收点平台则送回那里，否则降落在发射场。最后使用此卡的玩家会收到货物去向的通知，若离线则在下次登录时通知。/spaceprogram cargo 列出你的货运。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:flight_card"
+    }
+  ],
+  "flag": "mod:ad_astra"
+}

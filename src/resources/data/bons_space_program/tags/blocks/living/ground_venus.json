@@ -4,9 +4,18 @@
     "cosmos:ashed_sulpher_stone",
     "cosmos:sulphuric_sand",
     "cosmos:sulpher_stone",
-    "ad_astra:venus_sand",
-    "ad_astra:venus_stone",
-    "ad_astra:venus_sandstone",
+    {
+      "id": "ad_astra:venus_sand",
+      "required": false
+    },
+    {
+      "id": "ad_astra:venus_stone",
+      "required": false
+    },
+    {
+      "id": "ad_astra:venus_sandstone",
+      "required": false
+    },
     "minecraft:basalt",
     "minecraft:blackstone"
   ]

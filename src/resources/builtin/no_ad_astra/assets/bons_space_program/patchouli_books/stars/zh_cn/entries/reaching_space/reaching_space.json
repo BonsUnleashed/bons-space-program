@@ -1,0 +1,24 @@
+{
+  "name": "抵达太空",
+  "icon": "cosmos:steel_suit_helmet",
+  "category": "bons_space_program:blocks",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "飞船和 Cosmic Horizons 的太空舱在 y 1,000 处离开主世界，进入太阳系太空。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在太空中，飞近行星即可降落。飞船会降落在它上次从该行星起飞的地点；首次降落则距该世界中央约 2,000 格。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l:terrain_glacio/terrain_glacio)霜原星$(/l)和$(l:dark_earth/dark_earth)暗地球$(/l)有空气。火星除$(l:terrain_hollows/terrain_hollows)空洞地带$(/l)中的局部气穴（如埃罗诺斯大教堂）外没有空气。用 $(l)/spaceprogram air$() 查看你所在之处。太空没有空气。请带上带氧气的全套宇航服，或在密封舱内运行氧气分配器。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "温度与氧气是两回事。霜原星寒冷，暗地球温和。在金星和水星上请带耐热宇航服。屋顶可阻挡金星的酸雨。$(br2)备用手册用一本书和一个铜锭即可合成。"
+    }
+  ]
+}

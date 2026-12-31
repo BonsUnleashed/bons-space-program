@@ -15,6 +15,22 @@
     {
       "structure": "bons_space_program:wonder_the_cloister",
       "weight": 1
+    },
+    {
+      "structure": "bons_space_program:wonder_dead_letters",
+      "weight": 1
+    },
+    {
+      "structure": "bons_space_program:wonder_allotments",
+      "weight": 1
+    },
+    {
+      "structure": "bons_space_program:wonder_quiet_ward",
+      "weight": 1
+    },
+    {
+      "structure": "bons_space_program:wonder_green_nave",
+      "weight": 1
     }
   ],
   "placement": {

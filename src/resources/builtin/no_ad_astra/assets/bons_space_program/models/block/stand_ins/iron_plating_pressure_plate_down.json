@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/pressure_plate_down",
+  "textures": {
+    "texture": "bons_space_program:block/stand_ins/iron_plating"
+  }
+}

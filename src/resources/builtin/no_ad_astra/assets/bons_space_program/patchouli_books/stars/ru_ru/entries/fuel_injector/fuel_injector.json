@@ -1,0 +1,32 @@
+{
+  "name": "Топливный инжектор двигателя",
+  "icon": "bons_space_program:fuel_injector",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Подайте в него жидкое топливо по трубам (бак 4000 мБ). Он сжигает до 20 мБ за тик в запас на 32 000 FE и отдаёт до 8192 FE за тик в каждый касающийся блок: сначала воздушные двигатели и гироскопы, затем прочие машины."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Энергия на мБ: метан 240, сырая нефть 205, водород 80, а также топливо других модов. Воздушный двигатель при полном сигнале сжигает около 0,13 мБ метана за тик, гироскоп — около 1,1.$(br2)С Clockwork подсоединённый газовый канал также превращает горячий газ (выше 370 K) в энергию."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/fuel_injector",
+      "text": "С деталями Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/fuel_injector",
+      "text": "С деталями Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:fuel_injector",
+      "flag": "mod:create",
+      "text": "С деталями Create (если установлен Clockwork, вместо насоса — канал Clockwork)."
+    }
+  ]
+}

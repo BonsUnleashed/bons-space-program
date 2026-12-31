@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "bons_space_program:ostrum_plating"
+    }
+  ],
+  "result": {
+    "item": "bons_space_program:ostrum_plating_button"
+  }
+}

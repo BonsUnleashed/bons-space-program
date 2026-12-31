@@ -1,7 +1,13 @@
 {
   "values": [
-    "ad_astra:moon_stone",
-    "ad_astra:mars_stone",
+    {
+      "id": "ad_astra:moon_stone",
+      "required": false
+    },
+    {
+      "id": "ad_astra:mars_stone",
+      "required": false
+    },
     "minecraft:packed_ice",
     "bons_space_program:spore_colony",
     "bons_space_program:jupiter_reef",

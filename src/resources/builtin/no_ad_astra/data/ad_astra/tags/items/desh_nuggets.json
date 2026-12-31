@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "cosmos:steel_nugget",
+    {
+      "id": "#c:desh_nuggets",
+      "required": false
+    },
+    {
+      "id": "#forge:nuggets/desh",
+      "required": false
+    }
+  ]
+}

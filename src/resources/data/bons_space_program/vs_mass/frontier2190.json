@@ -1,0 +1,50 @@
+[
+  {
+    "block": "bons_space_program:regolith_furnace",
+    "mass": 900
+  },
+  {
+    "block": "bons_space_program:sabatier_unit",
+    "mass": 700
+  },
+  {
+    "block": "bons_space_program:ice_melter",
+    "mass": 500
+  },
+  {
+    "block": "bons_space_program:electrolyser",
+    "mass": 600
+  },
+  {
+    "block": "bons_space_program:algae_tank",
+    "mass": 800
+  },
+  {
+    "block": "bons_space_program:water_recycler",
+    "mass": 400
+  },
+  {
+    "block": "bons_space_program:pressure_door",
+    "mass": 250
+  },
+  {
+    "block": "bons_space_program:airlock_panel",
+    "mass": 40
+  },
+  {
+    "block": "bons_space_program:bearing_antenna",
+    "mass": 80
+  },
+  {
+    "block": "bons_space_program:bearing_scope",
+    "mass": 200
+  },
+  {
+    "block": "bons_space_program:rover_drive",
+    "mass": 400
+  },
+  {
+    "block": "bons_space_program:headlight",
+    "mass": 30
+  }
+]

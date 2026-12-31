@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PGP",
+    "WNW",
+    "PCP"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/steel"
+    },
+    "G": {
+      "tag": "forge:glass"
+    },
+    "W": {
+      "tag": "forge:ingots/copper"
+    },
+    "N": {
+      "item": "minecraft:compass"
+    },
+    "C": {
+      "item": "cosmos:siliconchip"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:bearing_scope"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "cosmos:raw_titanium",
+    {
+      "id": "#c:raw_ostrum",
+      "required": false
+    },
+    {
+      "id": "#forge:raw_materials/ostrum",
+      "required": false
+    }
+  ]
+}

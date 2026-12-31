@@ -30,12 +30,13 @@ import org.valkyrienskies.mod.common.VSGameUtilsKt;
  * fractions carried to the next tick. Each member then pushes with p x strength x (ship scale volume) newtons.
  * {@link #limit} names what held the power below the request (Jade shows it, 2.1.0).
  */
-public final class ThrusterGroup {
+public final class ThrusterGroup implements bons.spaceprogram.ships.helm.HelmEngine {
     /** Why a group pushed less than it was asked to (or not at all). */
     public enum Limit {
         // 2.6.1 (C8) appends NO_STEAM (a nuclear thruster's steam store ran dry) and INCOMPLETE (a big thruster misses a
-        // part); the client gets the ordinal, so new reasons only ever go at the end
-        NONE, NO_SIGNAL, NO_ENERGY, NO_FUEL, NEEDS_WATER, NO_STEAM, INCOMPLETE;
+        // part); the client gets the ordinal, so new reasons only ever go at the end. 2.17.0: NO_AIR (a jet engine where
+        // there is none), SPENT (a solid booster without propellant)
+        NONE, NO_SIGNAL, NO_ENERGY, NO_FUEL, NEEDS_WATER, NO_STEAM, INCOMPLETE, NO_AIR, SPENT;
 
         public String key() {
             return name().toLowerCase(java.util.Locale.ROOT);
@@ -66,6 +67,9 @@ public final class ThrusterGroup {
     private Limit capped = Limit.NONE;
     // 2.10.0 (the helm): what a helm asks for, and until which game time it holds; redstone, a computer or a channel win
     private double helmPower;
+    /** 2.15.0 (ND7): the pilot holds the throttle key at full throttle; and the share of Overdrive reached last tick (0..1). */
+    private boolean helmHard;
+    volatile double overdrive;
     private long helmUntil = Long.MIN_VALUE;
     private long helmWatch = Long.MIN_VALUE;
     private double available = 1.0;
@@ -73,6 +77,10 @@ public final class ThrusterGroup {
     private double energyDebt;
     private final double[] fluidDebt = new double[2];
     private double steamDebt;
+    /** 2.17.0 (EN4): ticks since the booster was lit (it comes up over {@link #RISE}); and the seconds it still burns. */
+    private int solidAge = RISE;
+    volatile int burnSeconds = -1;
+    private static final int RISE = 8;
 
     private ThrusterGroup(ThrusterKind kind, Direction facing, boolean global) {
         this.kind = kind;
@@ -159,7 +167,121 @@ public final class ThrusterGroup {
                 m.m_6596_();
             }
         }
+        if (g.kind == ThrusterKind.SOLID) {
+            // 2.17.0: a booster that burns lights every nozzle it is joined with
+            boolean lit = false;
+            for (ThrusterBlockEntity m : g.members) {
+                lit |= m.ignited;
+            }
+            g.ignite(lit);
+        }
         return g;
+    }
+
+    // ---- 2.17.0 (EN4): the solid booster --------------------------------------------------------------------------------
+
+    private void ignite(boolean lit) {
+        for (ThrusterBlockEntity m : members) {
+            if (m.ignited != lit) {
+                m.ignited = lit;
+                m.markUnsaved();
+            }
+        }
+    }
+
+    /**
+     * One tick of the booster: the first signal lights it, and from then on it burns until the casings behind its nozzles are
+     * empty, whatever anybody says. The nozzles of a group burn from one stock, so they push alike and end together, however
+     * long the column behind each of them is. Returns the share of full power (0..1).
+     */
+    private double booster(ServerLevel level, double requested) {
+        ThrusterBlockEntity lead = members.get(0);
+        boolean was = lead.ignited;
+        if (!was && requested <= 0.0) {
+            if (burnSeconds < 0 || level.m_46467_() % 10L == 0L) {
+                countBurn(level);
+            }
+            return 0.0;
+        }
+        int n = members.size();
+        int stock = 0;
+        for (ThrusterBlockEntity m : members) {
+            if (m.burn <= 0) {
+                feed(level, m);
+            }
+            stock += m.burn;
+        }
+        if (stock <= 0) {
+            ignite(false);
+            burnSeconds = 0;
+            return 0.0;
+        }
+        if (!was) {
+            ignite(true);
+            solidAge = 0;
+        }
+        solidAge = Math.min(RISE, solidAge + 1);
+        double p = Math.min(1.0, stock / (double) n) * solidAge / RISE;
+        for (int left = Math.min(n, stock); left > 0; left--) {
+            ThrusterBlockEntity most = lead;
+            for (ThrusterBlockEntity m : members) {
+                if (m.burn > most.burn) {
+                    most = m;
+                }
+            }
+            most.burn--;
+            most.markUnsaved();
+        }
+        if (level.m_46467_() % 10L == 0L || !was) {
+            countBurn(level);
+        }
+        return p;
+    }
+
+    /** The next load of propellant for {@code m}: from its own column, else from the fullest one of the group. */
+    private void feed(ServerLevel level, ThrusterBlockEntity m) {
+        int ticks = ShipsConfig.get(ShipsConfig.SOLID_BOOSTER_GRAIN_TICKS);
+        if (bons.spaceprogram.ships.engine.SolidBoosterSegmentBlock.take(level, m.m_58899_(), facing)) {
+            m.burn += ticks;
+            return;
+        }
+        ThrusterBlockEntity best = null;
+        int most = 0;
+        for (ThrusterBlockEntity o : members) {
+            int has = o == m ? 0 : bons.spaceprogram.ships.engine.SolidBoosterSegmentBlock.count(level, o.m_58899_(), facing);
+            if (has > most) {
+                most = has;
+                best = o;
+            }
+        }
+        if (best != null && bons.spaceprogram.ships.engine.SolidBoosterSegmentBlock.take(level, best.m_58899_(), facing)) {
+            m.burn += ticks;
+        }
+    }
+
+    private void countBurn(ServerLevel level) {
+        long ticks = 0L;
+        for (ThrusterBlockEntity m : members) {
+            ticks += m.burn + (long) ShipsConfig.get(ShipsConfig.SOLID_BOOSTER_GRAIN_TICKS)
+                    * bons.spaceprogram.ships.engine.SolidBoosterSegmentBlock.count(level, m.m_58899_(), facing);
+        }
+        burnSeconds = (int) Math.min(100_000L, (ticks / members.size() + 10L) / 20L);
+    }
+
+    @Override
+    public boolean deaf() {
+        return kind == ThrusterKind.SOLID;
+    }
+
+    /** It pushes and cannot be told to stop: what the helm has to fly with, not what it flies. */
+    @Override
+    public boolean burnsOn() {
+        return kind == ThrusterKind.SOLID && power > 0.0;
+    }
+
+    /** Newtons of the whole group in the last tick. */
+    public double pushedNewtons() {
+        return throttle * members.size();
     }
 
     /** Run the group once per game tick (the first member to tick does it). */
@@ -189,7 +311,7 @@ public final class ThrusterGroup {
         double scale = shipScale(ship);
         int n = members.size();
         // 2.10.0: an engine on a channel follows it; one that nothing else drives may be driven by the ship's helm
-        taken = lead.peripheralMode || requested > 0.0 || !lead.channel.isEmpty();
+        taken = lead.peripheralMode || requested > 0.0 || !lead.channel.isEmpty() || kind == ThrusterKind.SOLID;
         if (!lead.peripheralMode && !lead.channel.isEmpty()) {
             requested = Math.max(requested, Math.max(0.0, bons.spaceprogram.ships.helm.ShipBus.read(ship, lead.channel, now)));
         } else if (!taken && now <= helmUntil) {
@@ -208,18 +330,33 @@ public final class ThrusterGroup {
             strength = kind.strength();
             p = 0.0;
             why = Limit.INCOMPLETE;
-        } else {
+        } else if (kind == ThrusterKind.SOLID) {
             strength = kind.strength();
+            // a ship that is held still (after a jump, until everybody aboard has the new world) goes nowhere: its booster
+            // neither burns nor lights meanwhile, or the propellant would be gone without a push
+            p = ship != null && ship.isStatic() ? 0.0 : booster(level, requested);
+            why = p > 0.0 ? Limit.NONE : burnSeconds == 0 ? Limit.SPENT : Limit.NO_SIGNAL;
+            requested = p;
+        } else if (kind.needsAir() && AirDensity.of(level) <= 0.0) {
+            strength = 0.0;
+            p = 0.0;
+            why = Limit.NO_AIR;
+        } else {
+            strength = kind.needsAir() ? kind.strength() * Math.min(1.0, AirDensity.of(level)) : kind.strength();
             p = afford(level, p, scale, n);
             if (why == Limit.NONE && p < requested) {
                 why = capped;
             }
         }
+        // 2.15.0 (ND7): only an engine that is told to give all it has. maxEach, which the helm and its navigator plan with,
+        // stays what the engine always gives
+        boolean hard = taken ? requested >= 0.95 : helmHard && now <= helmUntil;
+        overdrive = hard && p >= 0.9 && kind.nuclear() ? burnOxygen(p, scale, n) : 0.0;
         if (p > 0.0 && kind.hasFlame() && ShipsConfig.on(ShipsConfig.THRUSTER_FLAME_IMPACT)) {
             FlameImpact.tick(level, this, p, scale, ship);
         }
         power = p;
-        throttle = p * strength * scale;
+        throttle = p * strength * scale * (1.0 + overdrive * (ThrusterKind.overdrivePush() - 1.0));
         this.requested = requested;
         maxEach = strength * scale;
         publishedSize = n;
@@ -233,8 +370,49 @@ public final class ThrusterGroup {
 
     /** The ship's helm asks for {@code power} (0..1) until game time {@code until}; it must keep asking. */
     public void helm(double power, long until) {
+        helm(power, until, false);
+    }
+
+    /** {@code hard}: with Overdrive, if there is oxygen for it (the pilot's own full throttle; never the navigator's). */
+    public void helm(double power, long until, boolean hard) {
         helmPower = Math.max(0.0, Math.min(1.0, power));
         helmUntil = until;
+        helmHard = hard;
+    }
+
+    /** 2.15.0 (ND7): the share of Overdrive the engine reaches now (0..1). */
+    public double overdrive() {
+        return overdrive;
+    }
+
+    /** There is liquid oxygen aboard for Overdrive. */
+    public boolean overdriveReady() {
+        if (!kind.nuclear() || !ShipsConfig.on(ShipsConfig.NUCLEAR_OVERDRIVE)) {
+            return false;
+        }
+        Fluid oxygen = dominantFluid(0);
+        return oxygen != null && total(0, oxygen) > 0L;
+    }
+
+    /** Burn a tick's oxygen; returns the share of what Overdrive wants that there was (0..1). */
+    private double burnOxygen(double p, double scale, int n) {
+        double need = kind.overdriveRate() * p * scale * n;
+        if (!ShipsConfig.on(ShipsConfig.NUCLEAR_OVERDRIVE)) {
+            return 0.0;
+        }
+        if (need <= 0.0) {
+            return 1.0;
+        }
+        Fluid oxygen = dominantFluid(0);
+        long there = oxygen == null ? 0L : total(0, oxygen);
+        if (there <= 0L) {
+            return 0.0;
+        }
+        double share = Math.min(1.0, there / need);
+        fluidDebt[0] += need * share;
+        int take = (int) fluidDebt[0];
+        fluidDebt[0] -= drainFluid(0, oxygen, take);
+        return share;
     }
 
     /** A helm looks at this group: {@link #available} is kept up to date until {@code until}. */
@@ -281,6 +459,17 @@ public final class ThrusterGroup {
         return limit;
     }
 
+    @Override
+    public org.joml.Vector3d way(org.joml.Vector3d out) {
+        return out.set(facing.m_122429_(), facing.m_122430_(), facing.m_122431_());
+    }
+
+    /** Asked to push and something is missing (fuel, energy, water, steam, air, a part). */
+    @Override
+    public boolean wanting() {
+        return limit != Limit.NONE && limit != Limit.NO_SIGNAL;
+    }
+
     public double currentPower() {
         return power;
     }
@@ -303,11 +492,39 @@ public final class ThrusterGroup {
         if (kind.nuclear() && kind.steamBuffer() > 0) {
             return Math.min(1.0, totalSteam() / (double) steamCapacity());
         }
-        if (kind == ThrusterKind.POWERFUL && ShipsConfig.get(ShipsConfig.POWERFUL_THRUSTER_FUEL) > 0) {
-            double room = (double) ThrusterKind.TANK_PER_BLOCK * n;
-            return Math.min(1.0, Math.min(view(0).getAmount(), view(1).getAmount()) / room);
+        return kind.burns() ? Math.min(1.0, leastPropellant() / ((double) kind.tankSize() * n)) : -1.0;
+    }
+
+    /** The scarcer of the propellants it burns, mB. */
+    private long leastPropellant() {
+        long least = Long.MAX_VALUE;
+        for (int slot = 0; slot < 2; slot++) {
+            if ((slot == 0 ? kind.fuelRate() : kind.oxygenRate()) > 0) {
+                Fluid f = dominantFluid(slot);
+                least = Math.min(least, f == null ? 0L : total(slot, f));
+            }
         }
-        return -1.0;
+        return least;
+    }
+
+    /** How much of a tick's need at {@code amount} (engines x power) the propellants aboard cover (may be over 1). */
+    private double propellants(double amount) {
+        double share = Double.POSITIVE_INFINITY;
+        for (int slot = 0; slot < 2; slot++) {
+            int rate = slot == 0 ? kind.fuelRate() : kind.oxygenRate();
+            if (rate <= 0) {
+                continue;
+            }
+            Fluid f = dominantFluid(slot);
+            if (f == null) {
+                return 0.0;
+            }
+            double need = rate * amount * kind.volume(slot, f);
+            if (need > 0.0) {
+                share = Math.min(share, total(slot, f) / need);
+            }
+        }
+        return share;
     }
 
     /** The share of full power this tick's stock pays for; as {@link #afford} without paying. */
@@ -316,7 +533,7 @@ public final class ThrusterGroup {
             return 1.0;
         }
         double full = scale * n;
-        if (full <= 0.0 || kind.big() && members.get(0).incomplete) {
+        if (full <= 0.0 || kind.big() && members.get(0).incomplete || kind.needsAir() && AirDensity.of(level) <= 0.0) {
             return 0.0;
         }
         double share = 1.0;
@@ -332,14 +549,8 @@ public final class ThrusterGroup {
             if (thin > 0.0 && w > 0) {
                 share = Math.min(share, total(0, Fluids.f_76193_) / (w * thin * full));
             }
-        } else if (kind == ThrusterKind.POWERFUL) {
-            int f = ShipsConfig.get(ShipsConfig.POWERFUL_THRUSTER_FUEL);
-            if (f > 0) {
-                Fluid h = dominantFluid(0);
-                Fluid o = dominantFluid(1);
-                share = h == null || o == null ? 0.0 : Math.min(share, Math.min(total(1, o) / (f * full * ThrusterKind.volume(o)),
-                        total(0, h) / (2.0 * f * full * ThrusterKind.volume(h))));
-            }
+        } else if (kind.burns()) {
+            share = Math.min(share, propellants(full));
         }
         return Math.max(0.0, Math.min(1.0, share));
     }
@@ -355,13 +566,11 @@ public final class ThrusterGroup {
         if (kind.nuclear()) {
             return why == Limit.NO_STEAM;
         }
-        if (kind != ThrusterKind.POWERFUL || ShipsConfig.get(ShipsConfig.POWERFUL_THRUSTER_FUEL) <= 0) {
+        if (!kind.burns()) {
             return false;
         }
-        Fluid h = dominantFluid(0);
-        Fluid o = dominantFluid(1);
-        long left = h == null || o == null ? 0L : Math.min(total(0, h), total(1, o));
-        return left * (low ? 3L : 4L) < (long) ThrusterKind.TANK_PER_BLOCK * members.size();
+        long left = leastPropellant();
+        return left * (low ? 3L : 4L) < (long) kind.tankSize() * members.size();
     }
 
     /** What the group can pay for this tick, and pay it; {@link #capped} names the resource that limited it. */
@@ -382,10 +591,9 @@ public final class ThrusterGroup {
             }
         }
         Fluid fuel = null;
-        Fluid hydrogen = null;
         double needFuel = 0.0;
-        double needHydrogen = 0.0;
         double needSteam = 0.0;
+        boolean burns = kind.burns();
         if (kind.nuclear() && kind.steamRate() > 0) {
             needSteam = kind.steamRate() * p * scale * n;
             double s = totalSteam() / needSteam;
@@ -394,42 +602,23 @@ public final class ThrusterGroup {
                 why = Limit.NO_STEAM;
             }
         }
-        switch (kind) {
-            case AIR -> {
-                double density = AirDensity.of(level);
-                int w = ShipsConfig.get(ShipsConfig.AIR_THRUSTER_WATER);
-                if (density < 1.0 && w > 0) {
-                    fuel = Fluids.f_76193_;
-                    needFuel = w * (1.0 - density) * p * scale * n;
-                    double s = total(0, fuel) / needFuel;
-                    if (s < share) {
-                        share = s;
-                        why = Limit.NEEDS_WATER;
-                    }
+        if (kind == ThrusterKind.AIR) {
+            double density = AirDensity.of(level);
+            int w = ShipsConfig.get(ShipsConfig.AIR_THRUSTER_WATER);
+            if (density < 1.0 && w > 0) {
+                fuel = Fluids.f_76193_;
+                needFuel = w * (1.0 - density) * p * scale * n;
+                double s = total(0, fuel) / needFuel;
+                if (s < share) {
+                    share = s;
+                    why = Limit.NEEDS_WATER;
                 }
             }
-            case POWERFUL -> {
-                int f = ShipsConfig.get(ShipsConfig.POWERFUL_THRUSTER_FUEL);
-                if (f > 0) {
-                    Fluid h = dominantFluid(0);
-                    Fluid o = dominantFluid(1);
-                    if (h == null || o == null) {
-                        share = 0.0;
-                        why = Limit.NO_FUEL;
-                    } else {
-                        needFuel = f * p * scale * n * ThrusterKind.volume(o);   // 2.12.0 (N4): fluorine, half
-                        needHydrogen = 2.0 * f * p * scale * n * ThrusterKind.volume(h);   // methane, half
-                        double s = Math.min(total(1, o) / needFuel, total(0, h) / needHydrogen);
-                        if (s < share) {
-                            share = s;
-                            why = Limit.NO_FUEL;
-                        }
-                        fuel = o;
-                        hydrogen = h;
-                    }
-                }
-            }
-            default -> {
+        } else if (burns) {
+            double s = propellants(p * scale * n);
+            if (s < share) {
+                share = s;
+                why = Limit.NO_FUEL;
             }
         }
         share = Math.max(0.0, Math.min(1.0, share));
@@ -444,14 +633,17 @@ public final class ThrusterGroup {
             energyDebt -= drainEnergy(take);
         }
         if (fuel != null && needFuel > 0.0) {
-            int slot = kind == ThrusterKind.POWERFUL ? 1 : 0;
-            fluidDebt[slot] += needFuel * share;
-            int take = (int) fluidDebt[slot];
-            fluidDebt[slot] -= drainFluid(slot, fuel, take);
-            if (kind == ThrusterKind.POWERFUL) {
-                fluidDebt[0] += needHydrogen * share;
-                int takeH = (int) fluidDebt[0];
-                fluidDebt[0] -= hydrogen == null ? 0 : drainFluid(0, hydrogen, takeH);
+            fluidDebt[0] += needFuel * share;
+            int take = (int) fluidDebt[0];
+            fluidDebt[0] -= drainFluid(0, fuel, take);
+        }
+        for (int slot = 0; burns && slot < 2; slot++) {
+            int r = slot == 0 ? kind.fuelRate() : kind.oxygenRate();
+            Fluid f = r <= 0 ? null : dominantFluid(slot);
+            if (f != null) {
+                fluidDebt[slot] += r * p * scale * n * kind.volume(slot, f) * share;   // 2.12.0 (N4): fluorine and methane, half
+                int take = (int) fluidDebt[slot];
+                fluidDebt[slot] -= drainFluid(slot, f, take);
             }
         }
         if (needSteam > 0.0) {
@@ -678,7 +870,7 @@ public final class ThrusterGroup {
             if (!s.isEmpty() && !s.isFluidEqual(stack)) {
                 continue;
             }
-            int room = ThrusterKind.TANK_PER_BLOCK - s.getAmount();
+            int room = kind.tankSize() - s.getAmount();
             if (room <= 0) {
                 continue;
             }
@@ -729,14 +921,14 @@ public final class ThrusterGroup {
      * air_thruster_density: "dimension=density" entries, "namespace:*" and "*" allowed; first match wins. Answers are kept
      * per dimension until the config list changes (Forge hands out a new list object on every config reload).
      */
-    static final class AirDensity {
+    public static final class AirDensity {
         private static final java.util.Map<ResourceKey<Level>, Double> CACHE = new java.util.concurrent.ConcurrentHashMap<>();
         private static volatile List<? extends String> cachedFor;
 
         private AirDensity() {
         }
 
-        static double of(Level level) {
+        public static double of(Level level) {
             List<? extends String> entries = ShipsConfig.get(ShipsConfig.AIR_DENSITY);
             if (entries != cachedFor) {
                 CACHE.clear();

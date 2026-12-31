@@ -1,0 +1,32 @@
+{
+ "name": "Derretidor de hielo",
+ "icon": "bons_space_program:ice_melter",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Una sonda caliente baja al hielo y saca agua, hasta 10 mB por tick por 60 FE.$(br2)Necesita hielo, nieve o permafrost hasta 4 bloques debajo. Funciona a través de un suelo, o desde debajo de una nave que se haya posado y esté nivelada."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Mira los 36 bloques que tiene justo debajo: cuantos más sean de hielo, más rápido va. El hielo se queda donde está.$(br2)El agua sale por el puerto azul de atrás. Pon un $(item)Electrolizador$() espalda con espalda, y un mundo helado llenará los tanques de hidrógeno."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/ice_melter",
+   "text": "Con piezas de Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/ice_melter",
+   "text": "Con piezas de Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/ice_melter",
+   "text": "Con piezas de Create.",
+   "flag": "mod:create"
+  }
+ ]
+}

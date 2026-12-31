@@ -1,0 +1,32 @@
+{
+  "name": "Метеомачта",
+  "icon": "bons_space_program:weather_mast",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Она отсчитывает время до следующей бури в том мире, где стоит. Нажмите ПКМ, чтобы узнать время. Чем ближе буря, тем быстрее вращаются чашки.$(br2)Работает в любом мире с погодой, включая Землю."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Крадучись нажмите ПКМ пустыми обеими руками, чтобы выбрать, за сколько предупреждать: 30 секунд, 1, 2, 5 или 10 минут. От предупреждения до конца бури она подаёт сигнал тревоги, зажигает лампу и даёт полный сигнал редстоуна: закройте двери, отложите запуск.$(br2)Компаратор показывает оставшиеся минуты: 14 — меньше минуты, 15 — буря уже здесь."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/weather_mast",
+      "text": "С деталями Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/weather_mast",
+      "text": "С деталями Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/weather_mast",
+      "text": "С деталями Create.",
+      "flag": "mod:create"
+    }
+  ]
+}

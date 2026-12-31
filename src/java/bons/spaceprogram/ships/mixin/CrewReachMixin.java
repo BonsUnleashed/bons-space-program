@@ -13,7 +13,9 @@ import org.spongepowered.asm.mixin.injection.At;
 @Mixin(value = ServerGamePacketListenerImpl.class, remap = false)
 public abstract class CrewReachMixin {
     @WrapOperation(method = "m_6371_(Lnet/minecraft/network/protocol/game/ServerboundUseItemOnPacket;)V", remap = false,
-            at = @At(value = "INVOKE", remap = false, target = "Lnet/minecraft/server/level/ServerPlayer;canReach(Lnet/minecraft/core/BlockPos;D)Z"))
+            at = {@At(value = "INVOKE", remap = false, target = "Lnet/minecraft/server/level/ServerPlayer;canReach(Lnet/minecraft/core/BlockPos;D)Z"),
+                    // 2.21.0: what counts where Forge 47.4 has a yes to the first question from both of its answers; an older Forge does not ask it
+                    @At(value = "INVOKE", remap = false, target = "Lnet/minecraft/server/level/ServerPlayer;canReachRaw(Lnet/minecraft/core/BlockPos;D)Z")})
     private boolean bsp_ships$reach(ServerPlayer player, BlockPos pos, double pad, Operation<Boolean> original) {
         return original.call(player, pos, pad) || Aboard.reaches(player, pos, pad);
     }

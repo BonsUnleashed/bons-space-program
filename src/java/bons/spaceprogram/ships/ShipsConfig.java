@@ -47,11 +47,29 @@ public final class ShipsConfig {
     public static ForgeConfigSpec.DoubleValue POWERFUL_THRUSTER_STRENGTH;
     public static ForgeConfigSpec.IntValue POWERFUL_THRUSTER_ENERGY;
     public static ForgeConfigSpec.IntValue POWERFUL_THRUSTER_FUEL;
-    // [Thrusters], 2.6.1 (C8): the nuclear (steam) thrusters
-    public static ForgeConfigSpec.DoubleValue NUCLEAR_THRUSTER_STRENGTH;
-    public static ForgeConfigSpec.IntValue NUCLEAR_THRUSTER_STEAM;
+    // [Thrusters], 2.6.1 (C8): the nuclear (steam) thruster
     public static ForgeConfigSpec.DoubleValue HEAVY_NUCLEAR_THRUSTER_STRENGTH;
     public static ForgeConfigSpec.IntValue HEAVY_NUCLEAR_THRUSTER_STEAM;
+    // 2.15.0 (ND7, ND1)
+    public static ForgeConfigSpec.BooleanValue NUCLEAR_OVERDRIVE;
+    public static ForgeConfigSpec.DoubleValue NUCLEAR_OVERDRIVE_PUSH;
+    public static ForgeConfigSpec.IntValue HEAVY_NUCLEAR_OVERDRIVE_OXYGEN;
+    // 2.17.0 (EN1, EN2, EN4, EN5, EN6)
+    public static ForgeConfigSpec.DoubleValue LAUNCH_ENGINE_STRENGTH;
+    public static ForgeConfigSpec.IntValue LAUNCH_ENGINE_FUEL;
+    public static ForgeConfigSpec.IntValue LAUNCH_ENGINE_OXYGEN;
+    public static ForgeConfigSpec.DoubleValue JET_ENGINE_STRENGTH;
+    public static ForgeConfigSpec.IntValue JET_ENGINE_FUEL;
+    public static ForgeConfigSpec.ConfigValue<List<? extends String>> ENGINE_LIQUID_FUELS;
+    public static ForgeConfigSpec.DoubleValue HEAVY_ROCKET_ENGINE_STRENGTH;
+    public static ForgeConfigSpec.IntValue HEAVY_ROCKET_ENGINE_OXYGEN;
+    public static ForgeConfigSpec.DoubleValue SOLID_BOOSTER_STRENGTH;
+    public static ForgeConfigSpec.IntValue SOLID_BOOSTER_GRAIN_TICKS;
+    public static ForgeConfigSpec.DoubleValue MANEUVERING_THRUSTER_STRENGTH;
+    public static ForgeConfigSpec.IntValue MANEUVERING_THRUSTER_ENERGY;
+    public static ForgeConfigSpec.IntValue MANEUVERING_THRUSTER_WATER;
+    public static ForgeConfigSpec.BooleanValue REGULATOR_FOLLOWS;
+    public static ForgeConfigSpec.IntValue REGULATOR_RETURN;
     // [Gyro]
     public static ForgeConfigSpec.DoubleValue GYRO_STRENGTH;
     public static ForgeConfigSpec.IntValue GYRO_ENERGY;
@@ -74,6 +92,8 @@ public final class ShipsConfig {
     public static ForgeConfigSpec.BooleanValue HELM_HOLD_CREW;
     public static ForgeConfigSpec.DoubleValue HELM_MAX_TURN;
     public static ForgeConfigSpec.DoubleValue NAVIGATOR_AIR_SPEED;
+    /** 2.17.0 (EN8) */
+    public static ForgeConfigSpec.BooleanValue HELM_FLIES_CLOCKWORK;
     // [Optimize]
     public static ForgeConfigSpec.BooleanValue EMPTY_SPACE_CHUNKS;
     // [Misc]
@@ -161,17 +181,62 @@ public final class ShipsConfig {
                 .defineInRange("powerful_thruster_energy_consume_rate", 0, 0, Integer.MAX_VALUE);
         POWERFUL_THRUSTER_FUEL = b.comment("Powerful thruster oxygen use at full signal, mB per tick; hydrogen twice as much (default here: 10).")
                 .defineInRange("powerful_thruster_fuel_consume_rate", 10, 0, Integer.MAX_VALUE);
-        // 2.6.1 (C8): the nuclear thrusters make 1.5 kN per mB/t of steam, so one fuel assembly at full burn (20,000 mB/t)
-        // drives one heavy nuclear thruster (2.6.2: C8's large and heavy electric thrusters and their keys are gone)
-        NUCLEAR_THRUSTER_STRENGTH = b.comment("Nuclear thruster force at full signal, newtons.")
-                .defineInRange("nuclear_thruster_strength", 300000.0, 0.0, 1.0E9);
-        NUCLEAR_THRUSTER_STEAM = b.comment("Nuclear thruster steam use at full signal, mB per tick (Mekanism steam, e.g. from a fission",
-                        "reactor's coolant port; the same amount leaves as water).")
-                .defineInRange("nuclear_thruster_steam_consume_rate", 200, 0, Integer.MAX_VALUE);
+        // 2.6.1 (C8): 1.5 kN per mB/t of steam, so one fuel assembly at full burn (20,000 mB/t) drives one heavy nuclear
+        // thruster (2.6.2: C8's large and heavy electric thrusters and their keys are gone; 2.15.0: the one-block nuclear one's)
         HEAVY_NUCLEAR_THRUSTER_STRENGTH = b.comment("Heavy nuclear thruster (3 x 3 x 3) force at full signal, newtons.")
                 .defineInRange("heavy_nuclear_thruster_strength", 30000000.0, 0.0, 1.0E9);
-        HEAVY_NUCLEAR_THRUSTER_STEAM = b.comment("Heavy nuclear thruster steam use at full signal, mB per tick (the same amount leaves as water).")
+        HEAVY_NUCLEAR_THRUSTER_STEAM = b.comment("Heavy nuclear thruster steam use at full signal, mB per tick (Mekanism steam, e.g. from a fission reactor's",
+                        "coolant port; the same amount leaves again).")
                 .defineInRange("heavy_nuclear_thruster_steam_consume_rate", 20000, 0, Integer.MAX_VALUE);
+        // 2.15.0 (ND7)
+        NUCLEAR_OVERDRIVE = b.comment("Overdrive: a heavy nuclear thruster at full throttle that has liquid oxygen piped into it burns the oxygen and pushes",
+                        "harder while it lasts. At the helm: Rocket mode, full throttle, and the throttle key held. false: it takes no oxygen.")
+                .define("nuclear_thruster_overdrive", true);
+        NUCLEAR_OVERDRIVE_PUSH = b.comment("How hard Overdrive pushes, against the same engine at full throttle.")
+                .defineInRange("nuclear_thruster_overdrive_push", 1.5, 1.0, 5.0);
+        HEAVY_NUCLEAR_OVERDRIVE_OXYGEN = b.comment("Liquid oxygen a heavy nuclear thruster burns in Overdrive, mB per tick (its tank holds 160,000 mB).")
+                .defineInRange("heavy_nuclear_thruster_overdrive_oxygen_rate", 200, 0, Integer.MAX_VALUE);
+        // 2.17.0
+        LAUNCH_ENGINE_STRENGTH = b.comment("Launch engine force at full signal, newtons.").defineInRange("launch_engine_strength", 300000.0, 0.0, 1.0E9);
+        LAUNCH_ENGINE_FUEL = b.comment("Launch engine fuel use at full signal, mB of diesel per tick (engine_liquid_fuels has the others).")
+                .defineInRange("launch_engine_fuel_consume_rate", 8, 0, Integer.MAX_VALUE);
+        LAUNCH_ENGINE_OXYGEN = b.comment("Launch engine liquid oxygen use at full signal, mB per tick (liquid fluorine: half).")
+                .defineInRange("launch_engine_oxygen_consume_rate", 12, 0, Integer.MAX_VALUE);
+        JET_ENGINE_STRENGTH = b.comment("Jet engine force at full signal, newtons, where the air density (air_thruster_density) is 1 or more;",
+                        "less where it is lower, nothing where it is 0.")
+                .defineInRange("jet_engine_strength", 150000.0, 0.0, 1.0E9);
+        JET_ENGINE_FUEL = b.comment("Jet engine fuel use at full signal, mB of diesel per tick.")
+                .defineInRange("jet_engine_fuel_consume_rate", 3, 0, Integer.MAX_VALUE);
+        ENGINE_LIQUID_FUELS = b.comment("What the launch engine and the jet engine burn: \"#fluid_tag=volume\" or \"namespace:fluid=volume\", how much of it they",
+                        "use against diesel (1.0). The first entry that names a fluid counts.")
+                .defineListAllowEmpty(List.of("engine_liquid_fuels"), () -> List.of("#forge:lpg=0.55", "#forge:gasoline=0.67",
+                        "#ad_astra:efficient_fuel=0.5", "#forge:kerosene=0.9", "#forge:biodiesel=1.0", "#forge:diesel=1.0", "#ad_astra:fuel=0.9",
+                        "#forge:ethanol=2.5", "#forge:bioethanol=2.5"), o -> o instanceof String s && s.contains("="));
+        HEAVY_ROCKET_ENGINE_STRENGTH = b.comment("Heavy rocket engine (3 x 3 x 3) force at full signal, newtons.")
+                .defineInRange("heavy_rocket_engine_strength", 10000000.0, 0.0, 1.0E9);
+        HEAVY_ROCKET_ENGINE_OXYGEN = b.comment("Heavy rocket engine liquid oxygen use at full signal, mB per tick; liquid hydrogen twice as much (methane and",
+                        "fluorine: half, as in the powerful thruster).")
+                .defineInRange("heavy_rocket_engine_oxygen_consume_rate", 200, 0, 1000000);
+        SOLID_BOOSTER_STRENGTH = b.comment("Solid booster force while it burns, newtons per nozzle.")
+                .defineInRange("solid_booster_strength", 900000.0, 0.0, 1.0E9);
+        SOLID_BOOSTER_GRAIN_TICKS = b.comment("How long one solid propellant burns in one nozzle, ticks (a casing holds four).")
+                .defineInRange("solid_booster_ticks_per_propellant", 50, 1, 72000);
+        MANEUVERING_THRUSTER_STRENGTH = b.comment("Maneuvering thruster force of one of its four jets, newtons.")
+                .defineInRange("maneuvering_thruster_strength", 20000.0, 0.0, 1.0E9);
+        MANEUVERING_THRUSTER_ENERGY = b.comment("Maneuvering thruster energy use of one jet at full power, FE per tick.")
+                .defineInRange("maneuvering_thruster_energy_consume_rate", 64, 0, Integer.MAX_VALUE);
+        MANEUVERING_THRUSTER_WATER = b.comment("Maneuvering thruster water use of one jet at full power, mB per tick, in air as in space.")
+                .defineInRange("maneuvering_thruster_water_consume_rate", 8, 0, Integer.MAX_VALUE);
+        b.pop();
+
+        // 2.15.0 (ND1, the closed cycle)
+        b.push("SteamRegulator");
+        REGULATOR_FOLLOWS = b.comment("A Steam Regulator turns the reactor's burn rate down to the steam the ship takes (up to the rate set on the",
+                        "reactor's own screen), so an idle ship burns next to nothing; it also turns it down when the core gets too hot or",
+                        "the waste tank is full. false: the burn rate stays as it was set.")
+                .define("steam_regulator_follows_demand", true);
+        REGULATOR_RETURN = b.comment("Steam nobody needs that a Steam Regulator puts back into the reactor's coolant, mB per tick (0: none).")
+                .defineInRange("steam_regulator_return_rate", 20000, 0, Integer.MAX_VALUE);
         b.pop();
 
         b.push("Gyro");
@@ -221,6 +286,10 @@ public final class ShipsConfig {
                 .defineInRange("helm_max_turn", 0.9, 0.05, 6.0);
         NAVIGATOR_AIR_SPEED = b.comment("Fastest the Navigator flies a ship inside a world with ground, blocks per second.")
                 .defineInRange("navigator_air_speed", 60.0, 5.0, 150.0);
+        // 2.17.0 (EN8)
+        HELM_FLIES_CLOCKWORK = b.comment("The helm also flies Clockwork's propellers and gas thrusters: it turns down what they push with, as much as it",
+                        "needs, and counts on them. A Channel Tuner on one of them leaves it alone. false: they push as they are set.")
+                .define("helm_flies_clockwork", true);
         b.pop();
 
         b.push("Optimize");

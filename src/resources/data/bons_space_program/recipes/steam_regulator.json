@@ -1,0 +1,36 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanismgenerators"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LCL",
+    "VPV",
+    "LCL"
+  ],
+  "key": {
+    "L": {
+      "tag": "forge:ingots/lead"
+    },
+    "C": {
+      "tag": "forge:circuits/advanced"
+    },
+    "V": {
+      "item": "mekanismgenerators:turbine_valve"
+    },
+    "P": {
+      "item": "mekanismgenerators:fission_reactor_port"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:steam_regulator",
+    "count": 1
+  }
+}

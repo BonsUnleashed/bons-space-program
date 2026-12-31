@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SCS",
+    "SNS",
+    "SFS"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:plates/steel"
+    },
+    "C": {
+      "item": "cosmos:siliconchip"
+    },
+    "N": {
+      "item": "minecraft:blast_furnace"
+    },
+    "F": {
+      "item": "cosmos:steel_fueltank"
+    }
+  },
+  "result": {
+    "item": "cosmos:steelengine"
+  }
+}

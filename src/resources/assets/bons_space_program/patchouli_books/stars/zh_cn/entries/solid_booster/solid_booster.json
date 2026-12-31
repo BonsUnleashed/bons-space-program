@@ -1,0 +1,28 @@
+{
+ "name": "固体助推器",
+ "icon": "bons_space_program:solid_booster",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "便宜的升空方式：一个喷管 900 kN。在它后方，也就是它推向的那一侧，沿直线排列最多八个$(item)固体助推器壳体$()，每个装入四份$(item)固体推进剂$()。装满的壳体可燃烧十秒。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "红石信号、电脑或频道可将其点燃。从那一刻起$(l)便无法停下$()，直到最后一个壳体烧空。$(l:helm/helm)操舵席$(/l)不会自行点燃助推器，但在其燃烧时会用其他引擎操控飞船。$(br2)相邻的喷管会一起点燃，并共用推进剂。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "手持固体推进剂右键壳体即可装填。潜行并空手右键可取出一份。侧面的指示灯和比较器会显示剩余量。$(br2)再次装填前请先关闭信号：装入第一份推进剂时它就会点燃。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:solid_booster",
+   "recipe2": "bons_space_program:solid_booster_segment"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:solid_propellant"
+  }
+ ]
+}

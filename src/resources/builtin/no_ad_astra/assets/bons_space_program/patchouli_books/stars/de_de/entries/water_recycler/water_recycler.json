@@ -1,0 +1,32 @@
+{
+  "name": "Wasserrecycler",
+  "icon": "bons_space_program:water_recycler",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Er entzieht der Kabinenluft die Feuchte des Atems. Für jedes mB Sauerstoff, das die $(item)Sauerstoffverteiler$() seines Raums verbrauchen, gibt er ein mB Wasser zurück. Er braucht 10 FE pro Tick."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Stelle ihn in den Raum, setze einen $(item)Algentank$() daneben und den Verteiler an die andere Seite des Tanks: Das Wasser fließt direkt in den Tank, der Sauerstoff direkt in den Verteiler. Dann geht nichts verloren außer Strom.$(br2)Mehrere Recycler in einem Raum teilen sich das Wasser."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/water_recycler",
+      "text": "Mit Teilen aus Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/water_recycler",
+      "text": "Mit Teilen aus Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/water_recycler",
+      "text": "Mit Teilen aus Create.",
+      "flag": "mod:create"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "bons_space_program:mars_diamond_ore",
+    "bons_space_program:venus_gold_ore",
+    "bons_space_program:glacio_lapis_ore",
+    "bons_space_program:steel_door",
+    "bons_space_program:steel_trapdoor"
+  ]
+}

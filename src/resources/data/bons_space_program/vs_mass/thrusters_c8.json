@@ -1,9 +1,5 @@
 [
   {
-    "block": "bons_space_program:nuclear_thruster_block",
-    "mass": 400
-  },
-  {
     "block": "bons_space_program:heavy_nuclear_thruster_block",
     "mass": 600
   },

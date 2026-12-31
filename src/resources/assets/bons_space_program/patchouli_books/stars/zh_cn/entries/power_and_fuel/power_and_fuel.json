@@ -10,7 +10,12 @@
   },
   {
    "type": "patchouli:text",
-   "text": "空气推进器每刻需要 32 FE 和空气。在稀薄空气和太空中改用水，每刻最多 4 mB。$(br2)强力推进器无需能量：它燃烧氧气，满信号时每刻 10 mB，并消耗两倍量的氢气。两者都要用管道输入。气体收集器产出的甲烷和氟也可使用，用量减半。$(br2)核动力推进器靠裂变反应堆的蒸汽运行，并将其以水的形式返还。"
+   "text": "空气推进器每刻需要 32 FE 和空气。在稀薄空气和太空中改用水，每刻最多 4 mB。$(br2)强力推进器无需能量：它燃烧氧气，满信号时每刻 10 mB，并消耗两倍量的氢气。两者都要用管道输入。气体收集器产出的甲烷和氟也可使用，用量减半。$(br2)重型核动力推进器靠裂变反应堆的蒸汽运行，并通过$(l:steam_regulator/steam_regulator)蒸汽调节器$(/l)返还。"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "更多引擎",
+   "text": "$(li)$(l:launch_engine/launch_engine)发射引擎$(/l)：液体燃料和氧气，无需钛$(li)$(l:jet_engine/jet_engine)喷气引擎$(/l)：液体燃料，仅限空气中$(li)$(l:solid_booster/solid_booster)固体助推器$(/l)：固体推进剂，一直烧到用尽$(li)$(l:heavy_rocket_engine/heavy_rocket_engine)重型火箭引擎$(/l)：氢和氧，3×3×3$(li)$(l:maneuvering_thruster/maneuvering_thruster)机动推进器$(/l)：能量和水，用于转向和对接"
   },
   {
    "type": "patchouli:text",

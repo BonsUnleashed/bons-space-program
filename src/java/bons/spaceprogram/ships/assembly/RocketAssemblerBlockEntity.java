@@ -3,6 +3,7 @@ package bons.spaceprogram.ships.assembly;
 import bons.spaceprogram.ships.ModContent;
 import bons.spaceprogram.ships.ShipsConfig;
 import bons.spaceprogram.ships.block.EnergyBuffer;
+import bons.spaceprogram.standin.CosmicPower;
 import java.util.ArrayDeque;
 import java.util.ArrayList;
 import java.util.HashSet;
@@ -103,6 +104,7 @@ public class RocketAssemblerBlockEntity extends BlockEntity {
     }
 
     void serverTick(ServerLevel level) {
+        CosmicPower.draw(level, this, energy);
         if (redstoneDirty) {
             redstoneDirty = false;
             Direction front = front();

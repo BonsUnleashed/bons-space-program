@@ -1,0 +1,36 @@
+{
+ "name": "Panneau de sas",
+ "icon": "bons_space_program:airlock_panel",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Il fait un sas d'une petite pièce à deux portes. Posez le panneau sur un mur à l'intérieur, fermez les portes, puis utilisez-les comme d'habitude : elles ne sont jamais ouvertes ensemble."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Demandez la porte extérieure, et la pompe retire d'abord l'air pendant trois secondes. Au retour, elle fait entrer l'air avant l'ouverture de la porte intérieure.$(br2)Voyant vert : air. Rouge : vide. Orange : la pompe tourne. Un clic droit sur le panneau pompe sans porte."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Le casque du panneau s'allume tant que quelqu'un est à l'intérieur : vert si tous portent une combinaison spatiale fermée, rouge si quelqu'un n'en porte pas. Il refuse alors de pomper, sauf si vous utilisez le panneau ou la porte en étant accroupi.$(br2)Il fonctionne avec les $(item)Portes pressurisées$() et les portes d'Ad Astra. La pièce peut contenir jusqu'à 400 blocs d'air, mais pas de $(item)Distributeur d'Oxygène$(). Un comparateur lit 15 pour l'air et 0 pour le vide."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/airlock_panel",
+   "text": "Avec des pièces d'Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/airlock_panel",
+   "text": "Avec des pièces de Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/airlock_panel",
+   "text": "Avec des pièces de Create.",
+   "flag": "mod:create"
+  }
+ ]
+}

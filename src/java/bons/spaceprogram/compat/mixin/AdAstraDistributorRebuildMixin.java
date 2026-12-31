@@ -2,7 +2,8 @@ package bons.spaceprogram.compat.mixin;
 
 import bons.spaceprogram.compat.CompatConfig;
 import bons.spaceprogram.compat.DistributorLog;
-import earth.terrarium.adastra.common.blockentities.base.ContainerMachineBlockEntity;
+import bons.spaceprogram.standin.TheirDistributor;
+import earth.terrarium.adastra.common.blockentities.machines.OxygenDistributorBlockEntity;
 import earth.terrarium.adastra.common.config.MachineConfig;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
@@ -22,6 +23,8 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
  * firstTick sets it. So on that first server tick a distributor that was running (LIT travels in the block state) and
  * may run (redstone control) rebuilds at once; the normal tick right after decides as always (no energy or oxygen:
  * it clears the bubble and shuts down). Also after every chunk load, where it only refreshes the saved bubble early.
+ * 2.21.0: in a world that was played without Ad Astra before, what fed the machine of ours that stood there goes on feeding it
+ * (TheirDistributor), and that comes first.
  */
 @Mixin(targets = "earth.terrarium.adastra.common.blockentities.machines.OxygenDistributorBlockEntity", remap = false)
 public abstract class AdAstraDistributorRebuildMixin {
@@ -31,7 +34,8 @@ public abstract class AdAstraDistributorRebuildMixin {
     @Inject(method = "serverTick(Lnet/minecraft/server/level/ServerLevel;JLnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/BlockPos;)V",
             at = @At("HEAD"), remap = false)
     private void bsp_compat$rebuild(ServerLevel level, long time, BlockState state, BlockPos pos, CallbackInfo ci) {
-        ContainerMachineBlockEntity self = (ContainerMachineBlockEntity) (Object) this;
+        OxygenDistributorBlockEntity self = (OxygenDistributorBlockEntity) (Object) this;
+        TheirDistributor.tick(level, pos, self);
         int rate = MachineConfig.distributionRefreshRate;
         // a refresh tick rebuilds anyway (no second flood fill in the same tick)
         if (!self.isInitialized() && self.isLit() && self.canFunction() && CompatConfig.distributorRebuildOnLoad()

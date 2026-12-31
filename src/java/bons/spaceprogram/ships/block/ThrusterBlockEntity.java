@@ -5,6 +5,7 @@ import bons.spaceprogram.ships.ShipsConfig;
 import bons.spaceprogram.ships.client.ClientHooks;
 import bons.spaceprogram.ships.ship.ForceSource;
 import bons.spaceprogram.ships.ship.ThrusterSource;
+import bons.spaceprogram.standin.CosmicPower;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -63,6 +64,14 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
     public boolean clientLow;
     public float heardPower = -1.0F;
     private boolean syncedLow;
+    /** 2.15.0 (ND7), client: the engine is in Overdrive; the flame is longer and white. */
+    public boolean clientOverdrive;
+    private boolean syncedOverdrive;
+    private long overdriveUntil;
+    /** 2.15.0 (ND4), client: how hot the nozzle is (0..1): up within two seconds, down over a quarter of a minute. */
+    public float heat;
+    /** 2.15.0 (ND8): what a comparator last read here; -1: not looked at yet. */
+    private int comparator = -1;
     /** The clients were told a power too small for one step, as from the last drop of fuel: they have to hear of its end, too. */
     private boolean syncedWhisper;
     private long glowUntil;
@@ -74,8 +83,14 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
     /** 2.6.1 (C8), big thrusters: a part is missing (checked once a second, unloaded parts count as there). */
     boolean incomplete;
     private int shapeCheck;
-    private LazyOptional<?> steamCap;
-    private LazyOptional<IFluidHandler> waterCap = LazyOptional.of(() -> new GroupWater(this));
+    /** 2.17.0 (EN4), solid boosters: lit, and the ticks the load in this nozzle still burns; client: seconds the group has left. */
+    boolean ignited;
+    int burn;
+    public int clientBurn = -1;
+    private int syncedBurn = -1;
+    /** 2.15.0: what tubes and pipes find, by the {@link ThrusterShape.Port} they are at (last: no side asked for, all of it). */
+    private final LazyOptional<?>[] gasCaps = new LazyOptional<?>[ThrusterShape.Port.values().length + 1];
+    private final LazyOptional<?>[] fluidCaps = new LazyOptional<?>[ThrusterShape.Port.values().length + 1];
 
     public ThrusterBlockEntity(BlockPos pos, BlockState state) {
         super(ModContent.thrusterType(((ThrusterBlock) state.m_60734_()).kind()), pos, state);
@@ -250,6 +265,9 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
         // while the engines fired) or this thruster itself. The group stays in a local, and a thruster the blast removed
         // stops here (writing its state back would put the destroyed block back).
         ThrusterGroup g = group;
+        if (CosmicPower.on() && kind().takesEnergy()) {
+            CosmicPower.draw(level, this, new GroupEnergy(this));
+        }
         g.tick(level);
         if (m_58901_()) {
             return;
@@ -273,10 +291,15 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
         int step = (int) Math.round(g.power * 32.0);
         int requestedStep = (int) Math.round(g.requested * 32.0);
         ThrusterGroup.Limit limit = g.limit;
+        if (g.overdrive > 0.0) {
+            overdriveUntil = time + 10L;   // oxygen that comes in gulps does not make the flame flicker
+        }
+        boolean overdrive = g.power > 0.0 && time < overdriveUntil && time >= overdriveUntil - 10L;
         if (group != g) {
             // the group fell apart during its own tick (B1): the next tick forms it again and syncs (the sync reads the field)
             syncedStep = -1;
-        } else if ((step != syncedStep || requestedStep != syncedRequested || limit != syncedLimit || g.low != syncedLow || syncedWhisper && g.power <= 0.0)
+        } else if ((step != syncedStep || requestedStep != syncedRequested || limit != syncedLimit || g.low != syncedLow || syncedWhisper && g.power <= 0.0
+                || overdrive != syncedOverdrive || g.burnSeconds != syncedBurn && kind() == ThrusterKind.SOLID)
                 // 2.10.0: a helm or a channel changes the power every tick; the clients hear of it five times a second,
                 // and at once when an engine starts or stops
                 && (g.taken() && channel.isEmpty() || !g.helmDriven(level.m_46467_()) && channel.isEmpty() || syncedStep < 0
@@ -287,10 +310,45 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
             syncedLimit = limit;
             syncedLow = g.low;
             syncedWhisper = step == 0 && g.power > 0.0;
+            syncedOverdrive = overdrive;
+            syncedBurn = g.burnSeconds;
             sendSync();
         }
-        if (water > 0) {
+        if (groupWater() > 0L) {
             pushWater(level);
+        }
+        if (kind().nuclear()) {
+            tellComparators(level, group == g ? g : null);
+        }
+    }
+
+    /** 2.15.0 (ND8): 0 only without steam, 15 when the store is full. */
+    public int comparator() {
+        long cap = groupSteamCapacity();
+        long has = groupSteam();
+        return cap <= 0L || has <= 0L ? 0 : 1 + (int) (14L * Math.min(has, cap) / cap);
+    }
+
+    /** Comparators read again only when their number changes (the steam changes every tick). */
+    private void tellComparators(ServerLevel level, ThrusterGroup g) {
+        if (g == null) {
+            return;
+        }
+        long cap = g.steamCapacity();
+        long has = g.totalSteam();
+        int now = cap <= 0L || has <= 0L ? 0 : 1 + (int) (14L * Math.min(has, cap) / cap);
+        if (now == comparator) {
+            return;
+        }
+        comparator = now;
+        level.m_46717_(f_58858_, m_58900_().m_60734_());
+        if (m_58900_().m_60734_() instanceof BigThrusterBlock big) {
+            for (BlockPos off : ThrusterShape.parts(m_58900_())) {
+                BlockPos p = f_58858_.m_121955_(off);
+                if (level.m_46749_(p)) {
+                    level.m_46717_(p, big.part());
+                }
+            }
         }
     }
 
@@ -329,13 +387,36 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
         return best;
     }
 
+    /** 2.15.0: the tubes beside the engine whose line leads back into a reactor; looked up twice a second. */
+    private final it.unimi.dsi.fastutil.longs.LongOpenHashSet wayBack = new it.unimi.dsi.fastutil.longs.LongOpenHashSet();
+    private long wayBackAt = Long.MIN_VALUE / 2;
+
+    private boolean leadsBack(ServerLevel level, BlockPos n, BlockEntity be, boolean look) {
+        if (look) {
+            if (bons.spaceprogram.ships.reactor.ReactorPort.leadsBack(level, be)) {
+                wayBack.add(n.m_121878_());
+            } else {
+                wayBack.remove(n.m_121878_());
+            }
+        }
+        return wayBack.contains(n.m_121878_());
+    }
+
     /**
-     * Push the water this block holds into whatever takes water beside the engine (every outside face but the exhaust):
-     * a pipe back to the reactor closes the loop. What nobody takes stays until the store is full; then it vents.
+     * Push the group's water into whatever takes it at this engine's return ports (2.15.0; every outside face before that):
+     * a tube that leads to a Steam Regulator's way back gets it as spent steam, before any pipe; a pipe gets water. What
+     * nobody takes stays until the store is full; then it vents.
      */
     private void pushWater(ServerLevel level) {
-        int left = water;
-        for (ThrusterShape.Face face : ThrusterShape.surface(m_58900_())) {
+        int all = (int) Math.min(Integer.MAX_VALUE, groupWater());
+        int left = all;
+        long now = level.m_46467_();
+        boolean look = Math.abs(now - wayBackAt) >= 10L;
+        if (look) {
+            wayBackAt = now;
+        }
+        java.util.List<ThrusterShape.Face> pipes = null;
+        for (ThrusterShape.Face face : ThrusterShape.outlets(m_58900_())) {
             if (left <= 0) {
                 break;
             }
@@ -347,15 +428,30 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
             if (be == null || be instanceof ThrusterBlockEntity || be instanceof ThrusterPartBlockEntity) {
                 continue;
             }
-            IFluidHandler h = be.getCapability(ForgeCapabilities.FLUID_HANDLER, face.side().m_122424_()).orElse(null);
-            if (h != null) {
-                left -= Math.max(0, h.fill(new FluidStack(net.minecraft.world.level.material.Fluids.f_76193_, left), IFluidHandler.FluidAction.EXECUTE));
+            if (leadsBack(level, n, be, look)) {
+                left -= (int) bons.spaceprogram.ships.reactor.ReactorPort.pushSpent(be, face.side().m_122424_(), left);
+                continue;
             }
+            if (be instanceof bons.spaceprogram.ships.reactor.SteamRegulatorBlockEntity) {
+                left -= pour(be, face.side().m_122424_(), left);
+                continue;
+            }
+            pipes = pipes == null ? new java.util.ArrayList<>(4) : pipes;
+            pipes.add(face);
         }
-        if (left != water) {
-            water = Math.max(0, left);
-            markUnsaved();
+        for (int i = 0; pipes != null && left > 0 && i < pipes.size(); i++) {
+            ThrusterShape.Face face = pipes.get(i);
+            BlockEntity be = level.m_7702_(f_58858_.m_121955_(face.offset()).m_121945_(face.side()));
+            left -= be == null ? 0 : pour(be, face.side().m_122424_(), left);
         }
+        if (left < all) {
+            giveSpentSteam(all - Math.max(0, left), false);
+        }
+    }
+
+    private static int pour(BlockEntity be, Direction side, int water) {
+        IFluidHandler h = be.getCapability(ForgeCapabilities.FLUID_HANDLER, side).orElse(null);
+        return h == null ? 0 : Math.max(0, h.fill(new FluidStack(net.minecraft.world.level.material.Fluids.f_76193_, water), IFluidHandler.FluidAction.EXECUTE));
     }
 
     public long groupSteam() {
@@ -374,18 +470,57 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
         return g == null || max <= 0 ? 0L : g.receiveSteam(max, simulate);
     }
 
-    private LazyOptional<?> steamCap() {
-        LazyOptional<?> c = steamCap;
+    /** 2.15.0 (the closed cycle): the water waiting to leave, let out as spent steam when a tube draws on the engine. */
+    public long groupWater() {
+        ThrusterGroup g = liveGroup();
+        return g == null ? water : g.totalWater();
+    }
+
+    public long giveSpentSteam(long most, boolean simulate) {
+        ThrusterGroup g = liveGroup();
+        return g == null || most <= 0L ? 0L : g.drainWater((int) Math.min(Integer.MAX_VALUE, most), simulate);
+    }
+
+    /** 2.15.0: what the face {@code side} of this engine's block at {@code at} is marked for; null: nothing. */
+    public ThrusterShape.Port portAt(BlockPos at, Direction side) {
+        return ThrusterShape.port(m_58900_(), at.m_121996_(f_58858_), side);
+    }
+
+    private static int slot(ThrusterShape.Port port, Direction side) {
+        return side == null ? ThrusterShape.Port.values().length : port.ordinal();
+    }
+
+    /**
+     * Steam as Mekanism's tubes find it at the block {@code at} of this engine and its side: live steam in at the steam port,
+     * spent steam out at a return port, nothing anywhere else.
+     */
+    LazyOptional<?> gasAt(BlockPos at, Direction side) {
+        ThrusterShape.Port port = portAt(at, side);
+        if (port == ThrusterShape.Port.OXYGEN || port == null && side != null) {
+            return LazyOptional.empty();
+        }
+        int i = slot(port, side);
+        LazyOptional<?> c = gasCaps[i];
         if (c == null || !c.isPresent()) {
-            c = SteamPort.handler(this);
-            steamCap = c;
+            c = SteamPort.handler(this, port != ThrusterShape.Port.RETURN, side == null || port == ThrusterShape.Port.RETURN);
+            gasCaps[i] = c;
         }
         return c;
     }
 
     void clientTick() {
         if (clientPower > 0.0F && f_58857_ != null) {
-            ClientHooks.thrusterParticles(f_58857_, f_58858_, facing().m_122424_(), kind(), clientPower);
+            ClientHooks.thrusterParticles(f_58857_, f_58858_, facing().m_122424_(), kind(), clientPower, clientOverdrive && clientPower > 0.5F);
+        }
+        if (kind().glows() && (heat > 0.0F || clientPower > 0.0F) && f_58857_ != null) {
+            // 2.15.0 (ND4): the nozzle heats up with the throttle and cools down slowly after the flame has gone
+            float to = clientPower <= 0.0F ? 0.0F : Math.min(1.0F, (0.25F + 0.65F * clientPower) + (clientOverdrive ? 0.10F : 0.0F));
+            heat += (to - heat) * (to > heat ? 0.07F : 0.011F);
+            if (to <= 0.0F && heat < 0.02F) {
+                heat = 0.0F;
+            } else {
+                ClientHooks.hotNozzle(f_58857_, f_58858_, facing().m_122424_(), kind(), heat);
+            }
         }
         bons.spaceprogram.sound.ShipSounds.engine(this);   // 2.12.0 (N1)
     }
@@ -559,6 +694,10 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
             tag.m_128356_("Steam", steam);
             tag.m_128405_("Water", water);
         }
+        if (kind() == ThrusterKind.SOLID) {
+            tag.m_128379_("Ignited", ignited);
+            tag.m_128405_("Burn", burn);
+        }
     }
 
     @Override
@@ -586,6 +725,8 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
         }
         steam = Math.max(0L, tag.m_128454_("Steam"));
         water = Math.max(0, tag.m_128451_("Water"));
+        ignited = tag.m_128471_("Ignited");
+        burn = Math.max(0, tag.m_128451_("Burn"));
         redstoneDirty = true;
         shapeCheck = 0;
         if (group != null) {
@@ -601,7 +742,13 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
         tag.m_128350_("RequestedPower", group == null ? 0.0F : (float) group.requested);
         tag.m_128344_("Limit", (byte) (group == null ? ThrusterGroup.Limit.NONE : group.limit).ordinal());
         tag.m_128379_("LowFuel", group != null && group.low);
+        if (kind().nuclear()) {
+            tag.m_128379_("Overdrive", syncedOverdrive);
+        }
         tag.m_128379_("Peripheral", peripheralMode);
+        if (kind() == ThrusterKind.SOLID) {
+            tag.m_128405_("BurnSeconds", group == null ? -1 : group.burnSeconds);
+        }
         if (kind() == ThrusterKind.CREATIVE) {
             tag.m_128405_("CreativeMax", creativeMax);
         }
@@ -617,6 +764,8 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
         clientLimit = limit >= 0 && limit < limits.length ? limits[limit] : ThrusterGroup.Limit.NONE;
         clientPeripheral = tag.m_128471_("Peripheral");
         clientLow = tag.m_128471_("LowFuel");
+        clientOverdrive = tag.m_128471_("Overdrive");
+        clientBurn = tag.m_128441_("BurnSeconds") ? tag.m_128451_("BurnSeconds") : -1;
         if (tag.m_128441_("CreativeMax")) {
             creativeMax = tag.m_128451_("CreativeMax");
         }
@@ -652,20 +801,53 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
         if (kind().nuclear()) {
             // 2.6.1 (C8): steam in (Mekanism's gas capability, only with Mekanism), water out; no Forge Energy
             if (SteamPort.isGas(cap)) {
-                return steamCap().cast();
+                return gasAt(f_58858_, side).cast();
             }
             if (cap == ForgeCapabilities.FLUID_HANDLER) {
-                return waterCap.cast();
+                return fluidsAt(f_58858_, side).cast();
             }
             return super.getCapability(cap, side);
         }
-        if (cap == ForgeCapabilities.ENERGY) {
+        if (cap == ForgeCapabilities.ENERGY && kind().takesEnergy()) {
             return energyCap.cast();
         }
         if (cap == ForgeCapabilities.FLUID_HANDLER && kind().tanks > 0) {
-            return fluidCap.cast();
+            return kind().big() ? propellantAt(f_58858_, side).cast() : fluidCap.cast();
         }
         return super.getCapability(cap, side);
+    }
+
+    /**
+     * 2.15.0 (ND7): what pipes find at the block {@code at} of this engine and its side: oxygen in at an oxygen port, water out
+     * at a return port, nothing anywhere else.
+     */
+    LazyOptional<IFluidHandler> fluidsAt(BlockPos at, Direction side) {
+        ThrusterShape.Port port = portAt(at, side);
+        if (port == ThrusterShape.Port.STEAM || port == null && side != null) {
+            return LazyOptional.empty();
+        }
+        int i = slot(port, side);
+        LazyOptional<?> c = fluidCaps[i];
+        if (c == null || !c.isPresent()) {
+            c = LazyOptional.of(() -> new NuclearFluids(this, port != ThrusterShape.Port.OXYGEN, side == null || port == ThrusterShape.Port.OXYGEN));
+            fluidCaps[i] = c;
+        }
+        return c.cast();
+    }
+
+    /** 2.17.0 (EN6): the heavy rocket engine's pipes: fuel in at the middle of its back, oxygen in at the corners, nothing anywhere else. */
+    LazyOptional<IFluidHandler> propellantAt(BlockPos at, Direction side) {
+        ThrusterShape.Port port = portAt(at, side);
+        if (port == null && side != null) {
+            return LazyOptional.empty();
+        }
+        int i = slot(port, side);
+        LazyOptional<?> c = fluidCaps[i];
+        if (c == null || !c.isPresent()) {
+            c = LazyOptional.of(() -> side == null ? new GroupFluids(this) : new OneTank(this, port == ThrusterShape.Port.FUEL ? 0 : 1));
+            fluidCaps[i] = c;
+        }
+        return c.cast();
     }
 
     @Override
@@ -673,9 +855,14 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
         super.invalidateCaps();
         energyCap.invalidate();
         fluidCap.invalidate();
-        waterCap.invalidate();
-        if (steamCap != null) {
-            steamCap.invalidate();
+        for (LazyOptional<?>[] caps : new LazyOptional<?>[][] {gasCaps, fluidCaps}) {
+            for (int i = 0; i < caps.length; i++) {
+                LazyOptional<?> c = caps[i];
+                caps[i] = null;
+                if (c != null) {
+                    c.invalidate();
+                }
+            }
         }
     }
 
@@ -684,45 +871,65 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
         super.reviveCaps();
         energyCap = LazyOptional.of(() -> new GroupEnergy(this));
         fluidCap = LazyOptional.of(() -> new GroupFluids(this));
-        waterCap = LazyOptional.of(() -> new GroupWater(this));
-        steamCap = null;
     }
 
-    /** 2.6.1 (C8): a nuclear thruster group's water as one drain-only tank (pipes may pull it; the thrusters also push it). */
-    static final class GroupWater implements IFluidHandler {
+    /**
+     * 2.6.1 (C8): a nuclear thruster's water as a drain-only tank (pipes may pull it; the thruster also pushes it).
+     * 2.15.0 (ND7): liquid oxygen, fill only, behind the oxygen ports. Asked without a side it has both, the water first.
+     */
+    static final class NuclearFluids implements IFluidHandler {
         private final ThrusterBlockEntity be;
+        private final boolean water;
+        private final boolean oxygen;
 
-        GroupWater(ThrusterBlockEntity be) {
+        NuclearFluids(ThrusterBlockEntity be, boolean water, boolean oxygen) {
             this.be = be;
+            this.water = water;
+            this.oxygen = oxygen;
+        }
+
+        private boolean isWater(int tank) {
+            return water && tank == 0;
+        }
+
+        private boolean isOxygen(int tank) {
+            return oxygen && tank == (water ? 1 : 0);
         }
 
         @Override
         public int getTanks() {
-            return 1;
+            return water && oxygen ? 2 : 1;
         }
 
         @Override
         public FluidStack getFluidInTank(int tank) {
             ThrusterGroup g = be.liveGroup();
-            long n = g == null ? be.water : g.totalWater();
-            return tank != 0 || n <= 0 ? FluidStack.EMPTY
+            if (isOxygen(tank)) {
+                return g == null ? FluidStack.EMPTY : g.view(0);
+            }
+            long n = !isWater(tank) ? 0L : g == null ? be.water : g.totalWater();
+            return n <= 0 ? FluidStack.EMPTY
                     : new FluidStack(net.minecraft.world.level.material.Fluids.f_76193_, (int) Math.min(Integer.MAX_VALUE, n));
         }
 
         @Override
         public int getTankCapacity(int tank) {
             ThrusterGroup g = be.liveGroup();
-            return (int) Math.min(Integer.MAX_VALUE, g == null ? be.kind().steamBuffer() : g.steamCapacity());
+            if (isOxygen(tank)) {
+                return be.kind().tankSize() * (g == null ? 1 : g.size());
+            }
+            return !isWater(tank) ? 0 : (int) Math.min(Integer.MAX_VALUE, g == null ? be.kind().steamBuffer() : g.steamCapacity());
         }
 
         @Override
         public boolean isFluidValid(int tank, FluidStack stack) {
-            return false;
+            return isOxygen(tank) && be.kind().accepts(0, stack.getFluid());
         }
 
         @Override
         public int fill(FluidStack resource, FluidAction action) {
-            return 0;
+            ThrusterGroup g = be.liveGroup();
+            return !oxygen || g == null || resource.isEmpty() || !be.kind().accepts(0, resource.getFluid()) ? 0 : g.fill(0, resource, action.simulate());
         }
 
         @Override
@@ -736,11 +943,60 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
         @Override
         public FluidStack drain(int maxDrain, FluidAction action) {
             ThrusterGroup g = be.liveGroup();
-            if (g == null || maxDrain <= 0) {
+            if (!water || g == null || maxDrain <= 0) {
                 return FluidStack.EMPTY;
             }
             int took = g.drainWater(maxDrain, action.simulate());
             return took <= 0 ? FluidStack.EMPTY : new FluidStack(net.minecraft.world.level.material.Fluids.f_76193_, took);
+        }
+    }
+
+    /** 2.17.0: one tank of the group, fill only: what a pipe at a port that is for this propellant finds. */
+    static final class OneTank implements IFluidHandler {
+        private final ThrusterBlockEntity be;
+        private final int slot;
+
+        OneTank(ThrusterBlockEntity be, int slot) {
+            this.be = be;
+            this.slot = slot;
+        }
+
+        @Override
+        public int getTanks() {
+            return 1;
+        }
+
+        @Override
+        public FluidStack getFluidInTank(int tank) {
+            ThrusterGroup g = be.liveGroup();
+            return g == null || tank != 0 ? FluidStack.EMPTY : g.view(slot);
+        }
+
+        @Override
+        public int getTankCapacity(int tank) {
+            ThrusterGroup g = be.liveGroup();
+            return tank != 0 ? 0 : be.kind().tankSize() * (g == null ? 1 : g.size());
+        }
+
+        @Override
+        public boolean isFluidValid(int tank, FluidStack stack) {
+            return tank == 0 && be.kind().accepts(slot, stack.getFluid());
+        }
+
+        @Override
+        public int fill(FluidStack resource, FluidAction action) {
+            ThrusterGroup g = be.liveGroup();
+            return g == null || resource.isEmpty() || !be.kind().accepts(slot, resource.getFluid()) ? 0 : g.fill(slot, resource, action.simulate());
+        }
+
+        @Override
+        public FluidStack drain(FluidStack resource, FluidAction action) {
+            return FluidStack.EMPTY;
+        }
+
+        @Override
+        public FluidStack drain(int maxDrain, FluidAction action) {
+            return FluidStack.EMPTY;
         }
     }
 
@@ -808,7 +1064,7 @@ public class ThrusterBlockEntity extends ShipBlockEntity implements Wrenchable {
         @Override
         public int getTankCapacity(int tank) {
             ThrusterGroup g = be.liveGroup();
-            return ThrusterKind.TANK_PER_BLOCK * (g == null ? 1 : g.size());
+            return be.kind().tankSize() * (g == null ? 1 : g.size());
         }
 
         @Override

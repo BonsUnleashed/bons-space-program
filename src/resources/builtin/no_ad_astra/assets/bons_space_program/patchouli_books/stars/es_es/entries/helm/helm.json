@@ -1,0 +1,56 @@
+{
+  "name": "Timón",
+  "icon": "bons_space_program:helm",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Un asiento de piloto con computadora de vuelo. Colócalo en una nave de modo que el asiento mire hacia delante y haz clic derecho para sentarte. Encuentra por sí solo todos los propulsores y giroscopios de la nave y calcula cuáles encender. No hace falta redstone. Mantén Shift para dejar el asiento."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)W y S: adelante y atrás$(li)A y D: izquierda y derecha$(li)Espacio y V: arriba y abajo$(li)Ratón: hacia dónde apunta la nave$(li)Q y E: alabeo, en el espacio$(li)Rueda del ratón: velocidad$(li)X: parada total$(li)Alt izquierdo: mirar alrededor$(li)C: seguir avanzando, sin manos$(li)Z: deriva libre, sí o no"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Suelta las teclas y la nave se detiene. Donde hay gravedad se queda flotando nivelada, también cuando dejas el asiento. En deriva libre nada frena la nave hasta que lo hagas tú.$(br2)Cerca de un planeta, el timón limita tu velocidad a la que los motores aún pueden frenar."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El timón usa el mismo combustible y energía que los motores de siempre. No toca ningún motor ni giroscopio que tenga señal de redstone, esté controlado por una computadora o tenga un canal asignado, así que puedes reservarlos para ti.$(br2)Una nave sin timón funciona como antes."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Motores de Clockwork",
+      "flag": "mod:vs_clockwork",
+      "text": "El timón también pilota las hélices y los propulsores de gas de Clockwork. La hélice tiene que girar y el gas tiene que fluir, como sin timón; el timón decide entonces con cuánta fuerza empuja cada uno. Tras aterrizar no los deja empujar hasta que se paran.$(br2)Pulsa uno con un $(item)sintonizador de canales$() y el timón lo deja en paz. Púlsalo otra vez y vuelve a pilotarlo."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Avisos",
+      "text": "$(li)Demasiado peso: los motores que empujan hacia arriba no pueden sostener la nave aquí y mantenerla nivelada. Añade más, repártelos de forma pareja alrededor de su centro o quita peso.$(li)Nada empuja hacia la izquierda (u otro lado): ningún motor libre apunta en esa dirección. En el espacio, la nave no puede frenar una deriva hacia ese lado.$(li)Sin combustible o energía: algunos motores reciben menos de lo que piden."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Lo que necesita una nave",
+      "text": "Para flotar necesita motores que empujen hacia arriba con más fuerza de lo que pesa la nave. Para un control total, añade algunos en cada dirección (adelante y atrás, izquierda y derecha, arriba y abajo) y al menos un giroscopio. Si solo tiene motores hacia arriba, se inclina para volar de lado, y despacio. Una nave con un solo motor grande puede usar el modo Piloto de cohete."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/helm",
+      "text": "Con piezas de Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/helm",
+      "text": "Con piezas de Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:helm",
+      "flag": "mod:create",
+      "text": "Con piezas de Create."
+    }
+  ]
+}

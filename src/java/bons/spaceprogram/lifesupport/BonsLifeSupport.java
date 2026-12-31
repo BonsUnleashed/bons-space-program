@@ -8,7 +8,6 @@ import net.minecraftforge.event.server.ServerStoppedEvent;
 import net.minecraftforge.eventbus.api.EventPriority;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.DistExecutor;
-import net.minecraftforge.fml.ModList;
 import net.minecraftforge.fml.event.lifecycle.FMLLoadCompleteEvent;
 import org.apache.logging.log4j.Logger;
 
@@ -28,6 +27,7 @@ import org.apache.logging.log4j.Logger;
  * stop the per-level caches are dropped (LIFE-04).
  * 2.6.4: the arrival shield (ArrivalShield): nothing hurts or targets a player who arrives in a world until their game is
  * back in play there.
+ * 2.21.0: Ad Astra is optional; Air is the one door to whoever keeps the air (Ad Astra, or this mod itself: OwnAir).
  */
 public final class BonsLifeSupport {
     public static final String MODID = bons.spaceprogram.BonsSpaceProgram.MOD_ID;
@@ -56,36 +56,20 @@ public final class BonsLifeSupport {
         MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGHEST, ArrivalShield::damage);
         MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGHEST, ArrivalShield::target);
         MinecraftForge.EVENT_BUS.addListener(ArrivalShield::tick);
-        if (ModList.get().isLoaded("ad_astra")) {
-            // 2.4.0 (JOURNEY): a jumping ship's cabin air goes with it (CabinAir, ArrivalMap)
-            MinecraftForge.EVENT_BUS.addListener(CabinAir::travel);
-        }
+        Air.it().register();
         DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> ClientHooks::register);
     }
 
     /** After every mod's setup (as compat's fast paths): Ad Astra's event lists get the grace and the liquid oceans. */
     private static void loadComplete(FMLLoadCompleteEvent event) {
-        if (!ModList.get().isLoaded("ad_astra")) {
-            return;
-        }
-        event.enqueueWork(() -> {
-            try {
-                earth.terrarium.adastra.api.events.AdAstraEvents.OxygenTickEvent.register(Grace::tick);
-                earth.terrarium.adastra.api.events.AdAstraEvents.TemperatureTickEvent.register(Grace::tick);
-                earth.terrarium.adastra.api.events.AdAstraEvents.EnvironmentTickEvent.register(OceanWater::tick);
-                LOG.info("Bons Space Program [life support]: respawn grace and liquid oceans registered with Ad Astra");
-            } catch (LinkageError | RuntimeException e) {
-                LOG.warn("Bons Space Program [life support]: Ad Astra's events not reachable ({}); respawn grace and liquid oceans are off",
-                        e.toString());
-            }
-        });
+        event.enqueueWork(() -> Air.it().started());
     }
 
     private static void serverTick(TickEvent.ServerTickEvent event) {
         if (event.phase == TickEvent.Phase.START) {
             ShipSpace.reset();
-        } else if (ModList.get().isLoaded("ad_astra")) {
-            CabinAir.tick(event.getServer());
+        } else {
+            Air.it().tick(event.getServer());
             ArrivalMap.tick(event.getServer());
             SuitCheck.tick(event.getServer());   // 2.6.8 (space sweep 5 C1)
         }
@@ -96,8 +80,7 @@ public final class BonsLifeSupport {
         Grace.clear();
         ArrivalShield.clear();
         ShipSpace.reset();
-        if (ModList.get().isLoaded("ad_astra")) {
-            CabinAir.clear();
-        }
+        Air.it().stopped();
+        ArrivalMap.clear();
     }
 }

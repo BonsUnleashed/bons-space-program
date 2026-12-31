@@ -1,0 +1,23 @@
+{
+  "name": "Distributeur d'oxygène",
+  "icon": "bons_space_program:oxygen_distributor",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il garde une pièce fermée au chaud et remplie d'air, jusqu'à 6 000 blocs. L'air sort par l'avant, ou par le dessus si quelque chose se trouve devant.$(br2)Il fonctionne aussi à bord d'un vaisseau, et le vaisseau emporte son air quand il voyage vers un autre monde."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il consomme de l'oxygène liquide et un peu d'énergie, davantage dans une grande pièce. Amenez l'oxygène par tuyau de n'importe quel côté, par exemple depuis un $(l:electrolyser/electrolyser)Électrolyseur$(/l).$(br2)Sans tuyaux, mettez des seaux d'oxygène dans un coffre ou un tonneau à côté ou dessus. Les seaux vides vont dans un conteneur placé dessous."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il remplit aussi les combinaisons spatiales : un clic droit à main vide remplit celle que vous portez, ou tenez le plastron en main. Toutes les machines de ce mod qui contiennent de l'oxygène le font."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:no_ad_astra/oxygen_distributor"
+    }
+  ]
+}

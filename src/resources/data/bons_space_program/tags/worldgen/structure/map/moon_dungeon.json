@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "ad_astra:moon_dungeon"
+    {
+      "id": "ad_astra:moon_dungeon",
+      "required": false
+    }
   ]
 }

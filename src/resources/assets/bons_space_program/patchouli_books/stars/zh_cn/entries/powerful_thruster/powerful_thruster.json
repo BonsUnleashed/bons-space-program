@@ -5,7 +5,7 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "顶级之作：最强的单格推进器。只有重型核动力推进器（一台 3×3×3 蒸汽引擎）推力更大。"
+   "text": "顶级之作：可以关闭的单格推进器中最强的一种。$(l:solid_booster/solid_booster)固体助推器$(/l)和 3×3×3 引擎推力更大。"
   },
   {
    "type": "patchouli:text",

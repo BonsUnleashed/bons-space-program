@@ -34,7 +34,48 @@ final class SteamPort {
         return ON && bons.spaceprogram.ships.compat.MekanismSteam.isGas(cap);
     }
 
-    static LazyOptional<?> handler(ThrusterBlockEntity be) {
-        return ON ? bons.spaceprogram.ships.compat.MekanismSteam.handler(be) : LazyOptional.empty();
+    static LazyOptional<?> handler(ThrusterBlockEntity be, boolean live, boolean spent) {
+        return ON ? bons.spaceprogram.ships.compat.MekanismSteam.handler(new Engine(be, live, spent)) : LazyOptional.empty();
+    }
+
+    /**
+     * 2.15.0: one of the engine's ports. {@code live}: live steam goes in. {@code out}: spent steam comes out, for any tube that
+     * draws on the engine (into one that leads back to a reactor it pushes by itself).
+     */
+    private record Engine(ThrusterBlockEntity be, boolean live, boolean out) implements bons.spaceprogram.ships.reactor.GasPort {
+        @Override
+        public long steam() {
+            return live ? be.groupSteam() : 0L;
+        }
+
+        @Override
+        public long steamCapacity() {
+            return live ? be.groupSteamCapacity() : 0L;
+        }
+
+        @Override
+        public long takeSteam(long most, boolean simulate) {
+            return live ? be.receiveSteam(most, simulate) : 0L;
+        }
+
+        @Override
+        public long spent() {
+            return out ? be.groupWater() : 0L;
+        }
+
+        @Override
+        public long spentCapacity() {
+            return out ? be.groupSteamCapacity() : 0L;
+        }
+
+        @Override
+        public long giveSpent(long most, boolean simulate) {
+            return out ? be.giveSpentSteam(most, simulate) : 0L;
+        }
+
+        @Override
+        public boolean gone() {
+            return be.m_58901_();
+        }
     }
 }

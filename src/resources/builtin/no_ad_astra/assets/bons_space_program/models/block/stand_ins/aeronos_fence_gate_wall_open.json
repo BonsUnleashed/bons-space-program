@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_fence_gate_wall_open",
+  "textures": {
+    "texture": "bons_space_program:block/stand_ins/aeronos_planks"
+  }
+}

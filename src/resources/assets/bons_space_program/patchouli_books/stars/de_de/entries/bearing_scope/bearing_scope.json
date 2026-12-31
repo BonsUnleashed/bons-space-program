@@ -1,0 +1,36 @@
+{
+ "name": "Peilschirm",
+ "icon": "bons_space_program:bearing_scope",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Er zeigt, was die $(item)Peilantenne$() des Schiffs hört: für jedes Signal die Richtung, aus der es kommt, aber nie, was es ist oder wie weit entfernt. Ein breiter Strahl ist eine grobe Richtung.$(br)$(li)Echo: etwas, das im tiefen Raum treibt$(li)Landeplatz: eine Landebake oder Frachtplattform$(li)Schiff: ein anderes Schiff, auch ein verschollenes"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Drücke $(item)Peilen$(), um eine Linie auf die Karte zu zeichnen. Flieg weiter, am besten seitwärts, und peile dasselbe Signal erneut. Wo sich die Linien kreuzen, ist es.$(br2)Die Linien erscheinen auch auf dem $(item)Sternkartentisch$() und der $(item)Brückenkonsole$(), und der Pilot am $(item)Steuerstand$() sieht jeden Kreuzungspunkt mit seiner Entfernung."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Er hört etwa 4.000 Blöcke weit. Was weit weg ist, klingt schwach, und seine Richtung ist ungenau, also flieg näher heran und horche erneut.$(br2)Aus dem All scheint jedes Signal auf einem Planeten vom Planeten selbst zu kommen. Lande dort und peile am Boden, um es zu finden."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/bearing_scope",
+   "text": "Mit Teilen aus Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/bearing_scope",
+   "text": "Mit Teilen aus Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/bearing_scope",
+   "text": "Mit Teilen aus Create.",
+   "flag": "mod:create"
+  }
+ ]
+}

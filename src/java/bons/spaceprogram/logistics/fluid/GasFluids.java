@@ -1,6 +1,8 @@
 package bons.spaceprogram.logistics.fluid;
 
+import bons.spaceprogram.lifesupport.Air;
 import bons.spaceprogram.logistics.Logistics;
+import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
@@ -31,6 +33,7 @@ import net.minecraftforge.registries.RegistryObject;
  * tinted per gas. Hydrogen comes from the pack (#forge:hydrogen) and icy vapour condenses straight to water. Liquid
  * boron (2.1.0, STARS: one use for Cosmic Horizons' boron without extra mods) is molten boron at its melting point,
  * scooped at a quarter of the usual rate; the data part's steel_from_boron mixing recipe and #forge:boron use it.
+ * 2.21.0: without Ad Astra, whose liquid oxygen and hydrogen the machines and engines use otherwise, both are ours.
  */
 public final class GasFluids {
     /**
@@ -40,7 +43,7 @@ public final class GasFluids {
     public record Gas(String name, int color, int temperature, int density, int viscosity) {
     }
 
-    public static final List<Gas> GASES = List.of(
+    public static final List<Gas> GASES = gases(
             new Gas("methane", 0xFF7FC8A9, 111, 422, 120),
             new Gas("helium", 0xFFF3E7B0, 4, 125, 30),
             new Gas("ammonia", 0xFFB9C9E8, 240, 682, 270),
@@ -48,6 +51,15 @@ public final class GasFluids {
             new Gas("nitrogen", 0xFFB0D8F0, 77, 807, 160),
             new Gas("argon", 0xFFC7A8F0, 87, 1395, 280),
             new Gas("boron", 0xFF9DA889, 2349, 2080, 300));
+
+    private static List<Gas> gases(Gas... always) {
+        List<Gas> all = new ArrayList<>(List.of(always));
+        if (!Air.AD_ASTRA) {
+            all.add(new Gas("oxygen", 0xFF58C8EA, 90, 1141, 190));
+            all.add(new Gas("hydrogen", 0xFFF2F6FF, 20, 71, 13));
+        }
+        return List.copyOf(all);
+    }
 
     public static final ResourceLocation STILL = new ResourceLocation(Logistics.MOD_ID, "block/gas_still");
     public static final ResourceLocation FLOWING = new ResourceLocation(Logistics.MOD_ID, "block/gas_flow");

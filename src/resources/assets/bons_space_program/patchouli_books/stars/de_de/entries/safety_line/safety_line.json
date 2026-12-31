@@ -1,0 +1,19 @@
+{
+ "name": "Sicherungsleine",
+ "icon": "bons_space_program:safety_line",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ein Seil für Arbeiten draußen. Rechtsklicke damit einen Block des Schiffs, um dich einzuhaken, und geh dann hinaus. Es ist 24 Blöcke lang und bremst dich am Ende sanft.$(br2)Halte in der Luft die rechte Maustaste, und es zieht dich heran. Schleiche und rechtsklicke, um es abzunehmen."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Es hält an einem fliegenden Schiff und nimmt dich mit, wenn das Schiff zu einer anderen Welt reist. Du kannst es wegstecken und mit beiden Händen arbeiten: Es bleibt eingehakt, solange du es bei dir trägst. Baue den Block, an dem es hängt, nicht ab."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:base/safety_line"
+  }
+ ]
+}

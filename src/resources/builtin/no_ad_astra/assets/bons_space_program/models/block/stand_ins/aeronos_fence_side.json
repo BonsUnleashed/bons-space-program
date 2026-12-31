@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_side",
+  "textures": {
+    "texture": "bons_space_program:block/stand_ins/aeronos_planks"
+  }
+}

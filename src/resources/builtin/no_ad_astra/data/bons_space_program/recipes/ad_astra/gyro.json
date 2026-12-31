@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ICI",
+    "EFE",
+    "IRI"
+  ],
+  "key": {
+    "I": {
+      "tag": "forge:ingots/steel"
+    },
+    "C": {
+      "item": "cosmos:siliconchip"
+    },
+    "E": {
+      "tag": "forge:storage_blocks/iron"
+    },
+    "F": {
+      "item": "minecraft:piston"
+    },
+    "R": {
+      "tag": "forge:ingots/steel"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:gyro"
+  }
+}

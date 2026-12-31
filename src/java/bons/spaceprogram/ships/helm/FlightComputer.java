@@ -23,7 +23,6 @@ import org.joml.primitives.AABBdc;
 import org.joml.primitives.AABBic;
 import org.valkyrienskies.core.api.ships.DragController;
 import org.valkyrienskies.core.api.ships.LoadedServerShip;
-import org.valkyrienskies.core.api.ships.properties.ShipInertiaData;
 import org.valkyrienskies.core.impl.config.VSCoreConfig;
 
 /**
@@ -35,13 +34,14 @@ import org.valkyrienskies.core.impl.config.VSCoreConfig;
  * the ship stays level and its nose follows the view sideways; in space the nose follows the view everywhere.</li>
  * <li>DRIFT: the same steering, but the keys only push and nothing brakes.</li>
  * <li>ROCKET: throttle, tilt and hold directions, for a ship that is one big engine and some gyros.</li>
+ * <li>DRIVE (2.19.0): on wheels and tracks ({@link Driver}); the engines rest.</li>
  * </ul>
  * With the approach limit on, a ship never closes on a planet, or on the ground below it, faster than its engines can stop.
  */
 public final class FlightComputer {
     public enum State { STANDBY, FLYING, LANDED }
 
-    public enum Mode { ASSIST, DRIFT, ROCKET }
+    public enum Mode { ASSIST, DRIFT, ROCKET, DRIVE }
 
     /** What a rocket's nose holds on to. */
     public enum Hold { OFF, FORWARD, BRAKE, TARGET, UP }
@@ -52,7 +52,9 @@ public final class FlightComputer {
     // what the pilot is told
     public static final int TOO_HEAVY = 64, STARVED = 128, NO_ENGINES = 256, LIFT_FIRST = 512, SLOWED = 1024, TURNING_TO_BRAKE = 2048,
             NO_TURN = 4096, BURN_NOW = 8192, HELD = 16384, OTHER_ENGINES = 32768, TOO_HEAVY_THERE = 65536, DOCKED = 131072, GYRO_POWER = 262144,
-            AIR = 524288, OFF_CENTRE = 1048576;
+            AIR = 524288, OFF_CENTRE = 1048576, OVERDRIVE = 2097152, OVERDRIVE_READY = 4194304,
+            // 2.19.0 (DS7): on wheels
+            NO_WHEELS = 8388608, NO_DRIVE = 16777216, DRIVE_EMPTY = 33554432, WHEELS_ACROSS = 67108864;
     static final double DT = 0.05;
     /** Speed error to acceleration, and distance to speed when keeping a place (1/s). */
     private static final double FOLLOW = 1.5;
@@ -65,6 +67,9 @@ public final class FlightComputer {
     final FlightLaw law = new FlightLaw();
     final Engines engines = new Engines();
     final Navigator navigator = new Navigator(this);
+    /** 2.19.0 (DS7) */
+    final Driver driver = new Driver(this);
+    final Freight freight = new Freight();
     State state = State.STANDBY;
     Mode mode = Mode.ASSIST;
     Hold hold = Hold.OFF;
@@ -72,10 +77,18 @@ public final class FlightComputer {
     boolean level = true;
     double setSpeed = 20.0;
     double throttle;
+    /** 2.15.0 (ND7): the way the pilot wants Overdrive this tick (rocket mode, throttle key held at full throttle), or null. */
+    private Direction boost;
     boolean cruise;
     private boolean modeChosen;
     /** A docking port holds the ship and its engines are off: they start by themselves when it lets go (saved). */
     boolean moored;
+    /**
+     * 2.17.0 (EN8): this helm has flown engines of Clockwork, which push whenever nobody holds them. On the ground and switched
+     * off it goes on holding them, until they have all stood still for a while: then somebody else is in charge (saved).
+     */
+    boolean keeps;
+    private int stopped;
 
     // the pilot's last word
     int keys;
@@ -117,6 +130,8 @@ public final class FlightComputer {
     private final Vector3d spot = new Vector3d();
     private boolean spotKept;
     private boolean stopping;
+    /** The pilot has pressed X since the booster was lit: hold against it with all there is. */
+    private boolean braking;
     private int still;
     private int landedFor;
     double lastSpeed;
@@ -184,13 +199,27 @@ public final class FlightComputer {
     }
 
     void toggleCruise() {
-        cruise = !cruise && state == State.FLYING && mode != Mode.ROCKET;
+        cruise = !cruise && (mode == Mode.DRIVE || state == State.FLYING && mode != Mode.ROCKET);
     }
 
     void setMode(Mode m) {
         if (m == Mode.ROCKET && mode != m && state == State.FLYING && ground && info != null && !navigator.active() && !stands()) {
             tell(Component.m_237115_("bons_space_program.helm.no_rocket"), false);
             return;
+        }
+        if (m == Mode.DRIVE && mode != m) {   // 2.19.0 (DS7)
+            if (!driver.can()) {
+                tell(Component.m_237115_("bons_space_program.helm.no_wheels"), false);
+                return;
+            }
+            if (state == State.FLYING && !driver.stands()) {
+                tell(Component.m_237115_("bons_space_program.helm.land_first"), false);
+                return;
+            }
+            off();
+            moored = false;
+        } else if (mode == Mode.DRIVE && mode != m) {
+            driver.leave();
         }
         if (mode != m) {
             mode = m;
@@ -232,6 +261,7 @@ public final class FlightComputer {
         steer = false;
         cruise = false;
         alone = 0;
+        driver.leave();
         if (gotUp && !ShipsConfig.on(ShipsConfig.HELM_HOLD_EMPTY)) {
             off();
         } else if (gotUp && state == State.FLYING && info != null && !navigator.active()) {
@@ -262,7 +292,7 @@ public final class FlightComputer {
             } else {
                 setMode(Mode.ASSIST);
             }
-        } else if (!lifted() && liftRatio() < 1.05 && mainPush >= 10.5 * info.gravity()) {
+        } else if (!lifted() && liftRatio() < 1.05 && mainPush >= 10.5 * info.gravity() && !across()) {
             mode = Mode.ROCKET;   // rocket() keeps it standing on its engine
             hold = Hold.OFF;
         } else {
@@ -270,6 +300,16 @@ public final class FlightComputer {
         }
         modeChosen = chosen;
         alone = Math.max(alone, ALONE);
+    }
+
+    /**
+     * 2.17.0 (EN4): a booster burns and pushes another way than the main engine. A ship that stood up on its main engine now would
+     * lay the booster's push flat and shoot off sideways: it stays level until the booster is burnt out.
+     */
+    private boolean across() {
+        Vector3dc b = law.burning();
+        double push = b.length();
+        return push > 0.05 && law.rot.transform(main, new Vector3d()).dot(b) < 0.5 * push;
     }
 
     /** The pilot touches a flight key. */
@@ -292,6 +332,8 @@ public final class FlightComputer {
         level = old.level;
         throttle = old.throttle;
         moored = old.moored;
+        keeps |= old.keeps;
+        old.keeps = false;
         old.off();
         old.moored = false;
         fresh();
@@ -352,17 +394,17 @@ public final class FlightComputer {
             clearance = 1.0E6;
             groundSeen = Integer.MIN_VALUE;
         }
-        engines.look(world, ship);
-        ShipInertiaData mass = ship.getInertiaData();
-        law.body(mass.getShipMass(), mass.getMomentOfInertiaTensor(), ship.getTransform().getShipToWorldRotation(), ship.getVelocity(),
+        engines.look(world, ship, state == State.FLYING || keeps);
+        freight.weigh(world, ship);   // 2.19.0 (DS7): the ship with what stands docked in its hold
+        law.body(freight.mass, freight.inertia, ship.getTransform().getShipToWorldRotation(), freight.velocity,
                 ship.getAngularVelocity(), v1.set(0.0, -10.0 * info.gravity(), 0.0));
-        law.air(air(ship, mass.getShipMass()));
+        law.air(freight.air);
         AABBic yard = ship.getShipAABB();
         if (yard != null) {
-            Vector3dc c = ship.getTransform().getPositionInShip();
+            Vector3dc c = freight.centre;
             law.hull(yard.minX() - c.x(), yard.minY() - c.y(), yard.minZ() - c.z(), yard.maxX() - c.x(), yard.maxY() - c.y(), yard.maxZ() - c.z());
         }
-        engines.load(law, ship);
+        engines.load(law, ship, freight);
         lastSpeed = law.vel.length();
     }
 
@@ -370,7 +412,7 @@ public final class FlightComputer {
      * What Valkyrien Skies' air does to the ship right now (world, blocks/s2). It reports drag and lift before the multipliers
      * of its own settings, which make them ten times as strong as real air unless somebody has changed them.
      */
-    private static Vector3d air(LoadedServerShip ship, double mass) {
+    static Vector3d air(LoadedServerShip ship, double mass) {
         Vector3d out = new Vector3d();
         DragController c = ship.getDragController();
         if (c != null && mass > 0.0) {
@@ -396,6 +438,21 @@ public final class FlightComputer {
         double y = (yard.maxY() - yard.minY()) * k.y();
         double z = (yard.maxZ() - yard.minZ()) * k.z();
         return 0.5 * Math.sqrt(x * x + y * y + z * z);
+    }
+
+    /** Every tick this helm does not fly: Clockwork's engines, once flown by it, do not lift a ship that has landed. */
+    void keep(ServerLevel world, LoadedServerShip ship) {
+        if (keeps && ShipsConfig.on(ShipsConfig.HELM_ENABLED)) {
+            engines.look(world, ship, true);
+            hush(world.m_46467_());
+        }
+    }
+
+    private void hush(long now) {
+        if (keeps) {
+            stopped = engines.hush(now) ? 0 : stopped + 1;
+            keeps = stopped < 100;
+        }
     }
 
     void tick(ServerLevel world, LoadedServerShip ship, Direction facing, boolean piloted) {
@@ -430,6 +487,7 @@ public final class FlightComputer {
                 engines.rest(now);
                 firing = false;
             }
+            hush(now);
             navigator.held();
             return;
         }
@@ -440,7 +498,10 @@ public final class FlightComputer {
         if (now % 2L == 0L || clearance > 1.0E5) {
             clearance = ground ? measureClearance() : 1.0E6;
         }
-        if (mainPush > 0.0) {
+        if (!modeChosen && state != State.FLYING && driver.suits()) {
+            mode = Mode.DRIVE;   // 2.19.0 (DS7): it stands on wheels, and nothing lifts it
+            modeWorld = keptWorld;
+        } else if (mainPush > 0.0) {
             boolean arrived = !modeWorld.isEmpty() && !modeWorld.equals(keptWorld);
             if (!modeChosen && (state != State.FLYING || arrived)) {
                 Mode fits = onlyRocket() ? Mode.ROCKET : Mode.ASSIST;
@@ -452,6 +513,16 @@ public final class FlightComputer {
         if (!ShipsConfig.on(ShipsConfig.HELM_ENABLED)) {
             off();
             return;
+        }
+        if (mode == Mode.DRIVE) {   // 2.19.0 (DS7)
+            if (!navigator.active() && (ground || mainPush <= 0.0)) {
+                moored = false;
+                hush(now);
+                driver.drive(piloted);
+                return;
+            }
+            setMode(Mode.ASSIST);   // an order flies the ship, and in space its engines do
+            modeChosen = false;
         }
         boolean resting = ground && clearance < 1.2 && lastSpeed < 0.35 && (state == State.FLYING || grounded());
         alone = piloted ? 0 : alone + 1;
@@ -481,12 +552,15 @@ public final class FlightComputer {
             } else if (keys != 0) {
                 wake = true;
             }
+            // 2.17.0 (EN4): a booster lit on the ground carries the ship off, and with nobody steering it turns over
+            wake |= !resting && !docked && engines.burns() && (piloted || ShipsConfig.on(ShipsConfig.HELM_HOLD_EMPTY));
             if (!wake) {
                 if (state == State.LANDED && !resting && !docked && !moored && ++still > 40) {
                     state = State.STANDBY;   // it slid off or was pushed away: not landed any more
                     still = 0;
                 }
                 noteEngines();
+                hush(now);
                 return;
             }
             fresh();
@@ -513,6 +587,7 @@ public final class FlightComputer {
             law.forget();
             return;
         }
+        boost = null;
         if (navigator.active()) {
             navigator.tick();
         } else if (mode == Mode.ROCKET) {
@@ -527,7 +602,12 @@ public final class FlightComputer {
             return;
         }
         law.solve();
-        engines.fire(law, now);
+        engines.fire(law, now, boost);
+        if (engines.outside()) {
+            keeps = true;
+            stopped = 0;
+        }
+        notes |= boost != null && engines.overdriven() ? OVERDRIVE : 0;
         firing = true;
         speak();
     }
@@ -541,6 +621,25 @@ public final class FlightComputer {
 
     boolean aloft() {
         return state == State.FLYING;
+    }
+
+    // ---- on wheels (2.19.0, DS7) -----------------------------------------------------------------------------------------
+
+    /** The gyros alone turn it, as {@link #face} has just said: no engine pushes. */
+    void gyros() {
+        law.push(new Vector3d(), false);
+        law.solve();
+        engines.fire(law, now, null);
+        firing = true;
+    }
+
+    /** ... and rest again. */
+    void still() {
+        if (firing) {
+            engines.rest(now);
+            firing = false;
+        }
+        law.forget();
     }
 
     // ---- at a docking port -----------------------------------------------------------------------------------------------
@@ -558,6 +657,15 @@ public final class FlightComputer {
             return false;
         }
         return portGone >= grace() || ++portGone >= grace();
+    }
+
+    /** 2.17.0 (EN4): nobody is at the helm, and a booster carries the ship off: true when this helm has to steer it. */
+    boolean carried(ServerLevel w, LoadedServerShip s) {
+        if (s.isStatic() || s.getVelocity().lengthSquared() < 0.1 || !ShipsConfig.on(ShipsConfig.HELM_ENABLED) || !ShipsConfig.on(ShipsConfig.HELM_HOLD_EMPTY)) {
+            return false;
+        }
+        engines.look(w, s, keeps);
+        return engines.burns();
     }
 
     /** A port holds the ship and needs no engine for it: in space, or locked to something that stands on the ground. */
@@ -617,8 +725,8 @@ public final class FlightComputer {
     private boolean onlyRocket() {
         if (ground && main.y > 0.5) {
             int lifts = 0;
-            for (bons.spaceprogram.ships.block.ThrusterGroup g : engines.free) {
-                lifts += g.pushes().m_122430_() > 0 ? 1 : 0;
+            for (HelmEngine g : engines.free) {
+                lifts += g.way(v1).y > 0.5 ? 1 : 0;
             }
             if (lifts > 1) {
                 return false;
@@ -724,6 +832,7 @@ public final class FlightComputer {
         if ((news & STOP) != 0) {
             cruise = false;
             stopping = true;
+            braking = true;
             spotKept = false;
         }
         if (cruise && (keys & (MOVES & ~FORWARD)) != 0) {
@@ -754,6 +863,7 @@ public final class FlightComputer {
         Vector3d fwd = flat ? new Vector3d(heading) : new Vector3d(forward);
         Vector3d top = flat ? new Vector3d(WORLD_UP) : new Vector3d(up);
         Vector3d side = new Vector3d(fwd).cross(top).normalize();
+        letBurn(new Vector3d().fma(f, fwd).fma(r, side).fma(u, top));
         if (mode == Mode.DRIFT && !stopping) {
             turnToView(flat);
             Vector3d a = new Vector3d();
@@ -817,6 +927,40 @@ public final class FlightComputer {
         }
         if (ground) {
             touchdown(u < 0.0, moving);
+        }
+    }
+
+    /**
+     * 2.17.0 (EN4): a booster was lit to push the ship, so hands off is no order to hold against it: the helm keeps the ship
+     * straight and lets it go. It does hold back when the pilot asks for it (X, or a key the other way), when the booster pushes
+     * the ship down over ground, and as the ship gets too fast for the air or for a planet ahead.
+     */
+    private void letBurn(Vector3dc asked) {
+        Vector3dc b = law.burning();
+        double push = b.length();
+        braking &= push > 0.05 && asked.lengthSquared() == 0.0;
+        if (push <= 0.05 || braking || closing != null || asked.dot(b) < -0.1 * push || ground && b.y() < -0.3 * push) {
+            return;
+        }
+        double most = Math.min(ShipsConfig.get(ShipsConfig.MAX_SPEED), law.airSpeed());
+        if (!ground && limits) {
+            boolean sphere = ShipsConfig.on(ShipsConfig.SPHERE_PLANETS);
+            for (Planet p : info.planets()) {
+                Vector3d away = new Vector3d(pos).sub(p.position());
+                if (away.lengthSquared() < 1.0) {
+                    continue;
+                }
+                double in = -away.normalize().dot(b) / push;
+                if (in > 0.05) {
+                    most = Math.min(most, approachSpeed(p, p.surfaceDistance(pos.x, pos.y, pos.z, sphere) - Navigator.CAPTURE, away) / in);
+                }
+            }
+        }
+        double share = 10.0 * (law.vel.dot(b) / push / Math.max(1.0, most) - 0.9);
+        law.letBurn(share);
+        if (share < 1.0) {   // not back to where it hung, and not round to brake with the main engine
+            spotKept = false;
+            stopping = false;
         }
     }
 
@@ -1299,6 +1443,15 @@ public final class FlightComputer {
             burn = carry + (burn - carry) * Math.max(0.0, Math.min(1.0, (fastest + 1.0 - fast) / 3.0));
             notes |= AIR;
         }
+        if (throttle >= 0.999 && burn >= 0.95 * mainPush && (notes & AIR) == 0
+                && (!limits || held >= bons.spaceprogram.ships.block.ThrusterKind.overdrivePush() * burn)) {
+            Direction way = Direction.m_122366_(main.x, main.y, main.z);
+            if (key(UP) > 0.0) {
+                boost = way;
+            } else if (engines.oxygen(way)) {
+                notes |= OVERDRIVE_READY;
+            }
+        }
         law.pushShip(v2.set(main).mul(burn), false);
         if (ground) {
             if (clearance < 1.2 && throttle <= 0.0 && law.vel.length() < 0.3) {
@@ -1556,6 +1709,7 @@ public final class FlightComputer {
         tag.m_128359_("ModeWorld", modeWorld);
         tag.m_128379_("Cruise", cruise);
         tag.m_128379_("Moored", moored);
+        tag.m_128379_("Keeps", keeps);
         tag.m_128347_("Speed", setSpeed);
         tag.m_128347_("Throttle", throttle);
         CompoundTag nav = new CompoundTag();
@@ -1573,6 +1727,7 @@ public final class FlightComputer {
         modeWorld = tag.m_128461_("ModeWorld");
         cruise = tag.m_128471_("Cruise");
         moored = tag.m_128471_("Moored");
+        keeps = tag.m_128471_("Keeps");
         setSpeed = tag.m_128425_("Speed", 6) ? Math.max(1.0, tag.m_128459_("Speed")) : 20.0;
         throttle = Math.max(0.0, Math.min(1.0, tag.m_128459_("Throttle")));
         navigator.load(tag.m_128469_("Navigator"));

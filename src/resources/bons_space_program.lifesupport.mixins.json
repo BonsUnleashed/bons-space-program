@@ -13,7 +13,8 @@
     "ShipWarmthContextMixin",
     "CosmicSuitThrustMixin",
     "PlanetUndergroundMixin",
-    "BubbleCellsAccessor"
+    "BubbleCellsAccessor",
+    "DistributorGardenMixin"
   ],
   "injectors": {
     "defaultRequire": 0

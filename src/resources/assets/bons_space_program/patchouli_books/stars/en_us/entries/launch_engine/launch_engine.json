@@ -1,0 +1,32 @@
+{
+  "name": "Launch Engine",
+  "icon": "bons_space_program:launch_engine",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The engine for the first launches: 300 kN at full signal, in air and in space. It burns liquid fuel and liquid oxygen from its own tanks and needs no energy. There is no titanium in it, so you can build it before you have been to the Moon."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "At full signal it takes 12 mB of oxygen and 8 mB of diesel per tick. It also burns kerosene, biodiesel, gasoline, LPG and the fuels of Ad Astra. Richer fuels last longer. Methane and ethanol work too, but it takes 14 and 20 mB of them. Pipe fuel and oxygen in from any side."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/launch_engine",
+      "text": "With Ad Astra parts."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/launch_engine",
+      "text": "With Mekanism parts.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:launch_engine",
+      "flag": "mod:create",
+      "text": "With Create parts."
+    }
+  ]
+}

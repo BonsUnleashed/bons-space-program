@@ -1,0 +1,32 @@
+{
+  "name": "Elektrolyseur",
+  "icon": "bons_space_program:electrolyser",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Er spaltet Wasser in flüssigen Wasserstoff und flüssigen Sauerstoff, zwei zu eins, genau wie die Wasserstofftriebwerke sie verbrennen.$(br2)Jeden Tick macht er aus 4 mB Wasser und 340 FE 4 mB Wasserstoff und 2 mB Sauerstoff."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Von vorn gesehen kommt Sauerstoff am grünen Anschluss links heraus, Wasserstoff am orangen Anschluss rechts. Wasser geht am blauen Anschluss hinten hinein.$(br2)Ist einer der beiden Tanks voll, wird der Rest dieses Gases abgelassen. So kann eine Kabine ihn allein für den Sauerstoff nutzen."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/electrolyser",
+      "text": "Mit Teilen aus Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/electrolyser",
+      "text": "Mit Teilen aus Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/electrolyser",
+      "text": "Mit Teilen aus Create.",
+      "flag": "mod:create"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+ "name": "Booster sólido",
+ "icon": "bons_space_program:solid_booster",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "O jeito barato de sair do chão: 900 kN de um só bocal. Ponha até oito $(item)Carcaças de booster sólido$() em linha reta atrás dele, do lado para o qual ele empurra, e encha cada uma com quatro $(item)Propelentes sólidos$(). Uma carcaça cheia queima por dez segundos."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Um sinal de redstone, um computador ou um canal o acende. Daí em diante $(l)nada o para$() até a última carcaça esvaziar. O $(l:helm/helm)Timão$(/l) não acende boosters sozinho, mas dirige com os outros motores enquanto um queima.$(br2)Bocais lado a lado acendem juntos e dividem o propelente."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Clique com o botão direito numa carcaça com Propelente sólido para enchê-la. Agache e clique com o botão direito de mão vazia para tirar um. As luzes na lateral e um comparador mostram quanto resta.$(br2)Desligue o sinal antes de encher de novo: ele acende com o primeiro propelente."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:solid_booster",
+   "recipe2": "bons_space_program:solid_booster_segment"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:solid_propellant"
+  }
+ ]
+}

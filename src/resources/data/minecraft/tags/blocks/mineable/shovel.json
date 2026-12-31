@@ -7,6 +7,9 @@
     },
     "bons_space_program:blush_snow",
     "bons_space_program:magnetite_sand",
-    "bons_space_program:metal_frost"
+    "bons_space_program:metal_frost",
+    "bons_space_program:charged_dust",
+    "bons_space_program:orange_glass_beads",
+    "bons_space_program:black_glass_beads"
   ]
 }

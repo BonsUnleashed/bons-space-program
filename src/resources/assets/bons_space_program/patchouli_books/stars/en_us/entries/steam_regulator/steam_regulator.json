@@ -1,0 +1,34 @@
+{
+  "name": "Steam Regulator",
+  "icon": "bons_space_program:steam_regulator",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Closes the loop between a fission reactor and a $(l:heavy_nuclear_thruster/heavy_nuclear_thruster)Heavy Nuclear Thruster$(/l). Sneak and click a Fission Reactor Port with it: the red side sits on the port. The port itself can stay on input.$(br2)$(l)White$(): steam for the thruster's white port, always first.$(br)$(l)Yellow$(): steam that is left over, for a turbine.$(br)$(l)Blue$(): the way back into the reactor."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Run a pressurized tube from a blue port of the thruster to a blue side. Spent steam flows back into the reactor and is coolant again, so nothing is lost. Keep a block between it and the tube that brings the steam: tubes side by side join into one line. A pipe with water, from the turbine's condensers for example, may go to any side but the red one. A wrench swaps yellow and blue."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The Regulator also minds the burn rate. It follows the steam the ship takes and never goes above the rate you set in the reactor, so an idle ship hardly burns fuel. Above 1,000 K it burns less, and nothing from 1,100 K on. Start the reactor yourself the first time."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A $(l:helm/helm)Helm$(/l) and a row of four $(l:bridge_console/bridge_console)Bridge Consoles$(/l) show the core's heat, the burn rate, water, waste and how long the fuel lasts. An alarm sounds aboard when something is wrong, and the navigator's screen has a button that stops the reactor. A comparator reads the steam in reserve."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fusion",
+      "flag": "mod:mekanismgenerators",
+      "text": "It works on a Fusion Reactor Port, too. Fill the reactor with water once and light it with its laser as always. Then the Regulator sets the injection rate, in steps of 2 and never below 2, or the plasma would go out. That alone is steam for many Heavy Nuclear Thrusters.$(br2)A fusion reactor cannot be started or stopped from the bridge."
+    },
+    {
+      "type": "patchouli:crafting",
+      "flag": "mod:mekanismgenerators",
+      "recipe": "bons_space_program:steam_regulator"
+    }
+  ]
+}

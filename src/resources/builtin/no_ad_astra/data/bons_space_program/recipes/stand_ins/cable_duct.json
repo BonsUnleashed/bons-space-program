@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "forge:plates/steel"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "S": {
+      "tag": "forge:ingots/copper"
+    }
+  },
+  "pattern": [
+    "#C#",
+    "CSC",
+    "#C#"
+  ],
+  "result": {
+    "count": 2,
+    "item": "bons_space_program:cable_duct"
+  },
+  "show_notification": true
+}

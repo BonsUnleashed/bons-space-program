@@ -1,0 +1,283 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "bons_space_program:block/airlock_panel_box",
+    "box": "bons_space_program:block/airlock_panel_box",
+    "dark": "bons_space_program:block/frontier_dark",
+    "screen": "bons_space_program:block/airlock_panel_vacuum",
+    "lamp": "bons_space_program:block/airlock_panel_lamp_vacuum"
+  },
+  "elements": [
+    {
+      "from": [
+        3,
+        2,
+        13.0
+      ],
+      "to": [
+        13,
+        14,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            10,
+            12
+          ],
+          "texture": "#box"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            10,
+            12
+          ],
+          "texture": "#box"
+        },
+        "east": {
+          "uv": [
+            0,
+            12.5,
+            1.5,
+            15.5
+          ],
+          "texture": "#box"
+        },
+        "west": {
+          "uv": [
+            0,
+            12.5,
+            1.5,
+            15.5
+          ],
+          "texture": "#box"
+        },
+        "up": {
+          "uv": [
+            0,
+            12.5,
+            1.5,
+            15.5
+          ],
+          "texture": "#box"
+        },
+        "down": {
+          "uv": [
+            0,
+            12.5,
+            1.5,
+            15.5
+          ],
+          "texture": "#box"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        6.5,
+        12.6
+      ],
+      "to": [
+        12,
+        12.5,
+        13.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            1,
+            16,
+            15
+          ],
+          "texture": "#screen",
+          "forge_data": {
+            "block_light": 15,
+            "sky_light": 15
+          }
+        },
+        "east": {
+          "uv": [
+            3.0,
+            3.5,
+            3.4,
+            9.5
+          ],
+          "texture": "#dark"
+        },
+        "west": {
+          "uv": [
+            12.6,
+            3.5,
+            13.0,
+            9.5
+          ],
+          "texture": "#dark"
+        },
+        "up": {
+          "uv": [
+            4,
+            12.6,
+            12,
+            13.0
+          ],
+          "texture": "#dark"
+        },
+        "down": {
+          "uv": [
+            4,
+            3.0,
+            12,
+            3.4
+          ],
+          "texture": "#dark"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        3,
+        12.3
+      ],
+      "to": [
+        6.8,
+        5.6,
+        13.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            10,
+            0,
+            16,
+            6
+          ],
+          "texture": "#box"
+        },
+        "east": {
+          "uv": [
+            10,
+            9,
+            12,
+            11
+          ],
+          "texture": "#box"
+        },
+        "west": {
+          "uv": [
+            10,
+            9,
+            12,
+            11
+          ],
+          "texture": "#box"
+        },
+        "up": {
+          "uv": [
+            10,
+            9,
+            12,
+            11
+          ],
+          "texture": "#box"
+        },
+        "down": {
+          "uv": [
+            10,
+            9,
+            12,
+            11
+          ],
+          "texture": "#box"
+        }
+      }
+    },
+    {
+      "from": [
+        7.3,
+        3.6,
+        12.5
+      ],
+      "to": [
+        8.7,
+        5,
+        13.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#lamp",
+          "forge_data": {
+            "block_light": 15,
+            "sky_light": 15
+          }
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#lamp",
+          "forge_data": {
+            "block_light": 15,
+            "sky_light": 15
+          }
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#lamp",
+          "forge_data": {
+            "block_light": 15,
+            "sky_light": 15
+          }
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#lamp",
+          "forge_data": {
+            "block_light": 15,
+            "sky_light": 15
+          }
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#lamp",
+          "forge_data": {
+            "block_light": 15,
+            "sky_light": 15
+          }
+        }
+      }
+    }
+  ]
+}

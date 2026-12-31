@@ -1,0 +1,21 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "bons_space_program:block/moon_halls/orange_glass_beads"
+   },
+   {
+    "model": "bons_space_program:block/moon_halls/orange_glass_beads",
+    "y": 90
+   },
+   {
+    "model": "bons_space_program:block/moon_halls/orange_glass_beads",
+    "y": 180
+   },
+   {
+    "model": "bons_space_program:block/moon_halls/orange_glass_beads",
+    "y": 270
+   }
+  ]
+ }
+}

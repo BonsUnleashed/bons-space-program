@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "bons_space_program:mercury_cobblestone"
+  },
+  "result": "bons_space_program:mercury_cobblestone_stairs"
+}

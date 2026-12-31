@@ -1,0 +1,44 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanismaaa"
+    }
+  ],
+  "type": "mekanism:ore",
+  "config": {
+    "oreVeinType": {
+      "type": "osmium",
+      "index": 2
+    },
+    "targets": [
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "bons_space_program:moon_stone"
+        },
+        "state": {
+          "Name": "mekanismaaa:moon_osmium_ore"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "bons_space_program:mercury_stone"
+        },
+        "state": {
+          "Name": "mekanismaaa:mercury_osmium_ore"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "bons_space_program:glacio_stone"
+        },
+        "state": {
+          "Name": "mekanismaaa:glacio_osmium_ore"
+        }
+      }
+    ]
+  }
+}

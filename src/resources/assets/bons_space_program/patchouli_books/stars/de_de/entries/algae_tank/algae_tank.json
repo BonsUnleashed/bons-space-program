@@ -1,0 +1,37 @@
+{
+ "name": "Algentank",
+ "icon": "bons_space_program:algae_tank",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Algen unter einer Lampe machen aus Wasser ebenso viel Sauerstoff. Bis zur Blüte brauchen sie drei Minuten. In voller Blüte liefert ein Tank 25 mB pro Sekunde. Ein $(item)Sauerstoffverteiler$() verbraucht 20 für eine Kabine von bis zu 3.000 Blöcken."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Er nimmt an jeder Seite Wasser an, aus einem Rohr oder Eimer, und gibt seinen Sauerstoff an jeden Tank und jede Maschine weiter, die ihn berühren. Seine Lampe braucht 10 FE pro Tick.$(br2)Rechtsklicke einen reifen Tank mit leerer Hand, um $(item)Algen$() zu entnehmen. Man kann sie essen, und drei ergeben Knochenmehl."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Das Gartendeck",
+   "text": "Jede Feldfrucht, Blume, jeder Setzling und jede andere Pflanze in einer Kabine gibt ihrem $(item)Sauerstoffverteiler$() alle fünf Sekunden ein halbes mB Sauerstoff. 200 Pflanzen versorgen eine kleine Kabine mit Luft.$(br2)Mit einem $(item)Wasserrecycler$() ist der Kreislauf geschlossen: Die Crew atmet, der Recycler gibt das Wasser zurück, die Algen machen wieder Sauerstoff daraus. Schiffe ohne Garten funktionieren wie bisher."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/algae_tank",
+   "text": "Mit Teilen aus Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/algae_tank",
+   "text": "Mit Teilen aus Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/algae_tank",
+   "text": "Mit Teilen aus Create.",
+   "flag": "mod:create"
+  }
+ ]
+}

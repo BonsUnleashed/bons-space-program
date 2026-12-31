@@ -21,6 +21,12 @@
   },
   {
    "type": "patchouli:text",
+   "title": "Triebwerke von Clockwork",
+   "flag": "mod:vs_clockwork",
+   "text": "Der Steuerstand steuert auch die Propeller und Gastriebwerke von Clockwork. Der Propeller muss sich drehen und das Gas muss strömen, wie ohne Steuerstand; er bestimmt dann, wie stark jedes schiebt. Nach der Landung lässt er sie nicht schieben, bis sie stillstehen.$(br2)Klicke eines mit einem $(item)Kanalwähler$() an, und der Steuerstand lässt es in Ruhe. Klicke noch einmal, und er steuert es wieder."
+  },
+  {
+   "type": "patchouli:text",
    "title": "Warnungen",
    "text": "$(li)Zu schwer: Die Triebwerke, die nach oben schieben, können das Schiff hier nicht tragen und gerade halten. Baue mehr ein, verteile sie gleichmäßig um die Mitte oder nimm Gewicht heraus.$(li)Nichts schiebt nach links (oder in eine andere Richtung): Kein freies Triebwerk wirkt dorthin. Im Weltraum kann das Schiff ein Treiben zu dieser Seite nicht stoppen.$(li)Kein Treibstoff oder keine Energie: Manche Triebwerke bekommen weniger, als sie anfordern."
   },

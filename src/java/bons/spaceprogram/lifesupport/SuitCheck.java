@@ -1,7 +1,5 @@
 package bons.spaceprogram.lifesupport;
 
-import earth.terrarium.adastra.api.systems.OxygenApi;
-import earth.terrarium.adastra.common.items.armor.SpaceSuitItem;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
@@ -70,30 +68,30 @@ public final class SuitCheck {
                 double limit=departure(p,v);
                 boolean close=p.m_20186_()>=limit-160 && rising;
                 if((boarded && p.m_20186_()<limit-30 || close && now-WARNED.getOrDefault(p,now-EVERY)>=EVERY)
-                    && OxygenApi.API.hasOxygen(p.m_9236_()) && !protectedInVacuum(p)){
+                    && Air.it().world(p.m_9236_()) && !protectedInVacuum(p)){
                     WARNED.put(p,now);
                     p.m_5661_(Component.m_237115_("bsp8.launch."+missing(p)).m_130940_(ChatFormatting.RED),true);
                 }
             }
-            if(now%EVERY==0 && !OxygenApi.API.hasOxygen(p.m_9236_()) && !OxygenApi.API.hasOxygen(p) && !protectedInVacuum(p)){
+            if(now%EVERY==0 && !Air.it().world(p.m_9236_()) && !Air.it().around(p) && !protectedInVacuum(p)){
                 p.m_5661_(Component.m_237115_("bons_space_program.message.suit_warning.vacuum").m_130940_(ChatFormatting.RED),true);
             }
         }
     }
 
     private static double departure(ServerPlayer p,Entity vehicle){
-        if(vehicle instanceof earth.terrarium.adastra.common.entities.vehicles.Rocket)
-            return earth.terrarium.adastra.common.config.AdAstraConfig.atmosphereLeave;
+        double rocket=Air.it().rocketLeavesAt(vehicle);
+        if(!Double.isNaN(rocket))return rocket;
         var world=bons.spaceprogram.ships.space.SpaceWorlds.of(p.m_9236_());
         if(world.upper()!=null && world.atmosphereY()>0)return world.atmosphereY();
         return p.m_9236_().m_46472_().equals(net.minecraft.world.level.Level.f_46428_)?1000:560;
     }
     private static String missing(ServerPlayer p){
-        if(SpaceSuitItem.hasFullSet(p))return "tank";
+        if(Air.it().fullSuit(p))return "tank";
         for(EquipmentSlot slot:new EquipmentSlot[]{EquipmentSlot.HEAD,EquipmentSlot.CHEST,EquipmentSlot.LEGS,EquipmentSlot.FEET}){
             var stack=p.m_6844_(slot);
             ResourceLocation key=ForgeRegistries.ITEMS.getKey(stack.m_41720_());
-            if(stack.m_41619_() || !(stack.m_41720_() instanceof SpaceSuitItem)
+            if(stack.m_41619_() || !Air.it().adAstraSuit(stack)
                 && !(key!=null && key.m_135827_().equals("cosmos") && key.m_135815_().contains("_suit_")))
                 return slot.name().toLowerCase(java.util.Locale.ROOT);
         }
@@ -103,12 +101,12 @@ public final class SuitCheck {
     /** A Cosmic Horizons rocket or nodule, or an Ad Astra rocket. Never warn a descending lander. */
     private static boolean rocket(Entity vehicle) {
         ResourceLocation id = EntityType.m_20613_(vehicle.m_6095_());
-        return vehicle instanceof earth.terrarium.adastra.common.entities.vehicles.Rocket || id!=null && id.toString().equals("cosmos:rocket_seat");
+        return !Double.isNaN(Air.it().rocketLeavesAt(vehicle)) || id!=null && id.toString().equals("cosmos:rocket_seat");
     }
 
     /** A full space suit with oxygen in it, or a Space Breathing helmet. */
     public static boolean protectedInVacuum(ServerPlayer p) {
-        if (SpaceSuitItem.hasFullSet(p) && SpaceSuitItem.hasOxygen(p)) {
+        if (Air.it().fullSuit(p) && Air.it().suitBreathes(p)) {
             return true;
         }
         if (!looked) {

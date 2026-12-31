@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "pattern": [
+    "ILI",
+    "GKG",
+    "ITI"
+  ],
+  "key": {
+    "I": {
+      "tag": "forge:plates/iron"
+    },
+    "L": {
+      "item": "minecraft:glowstone"
+    },
+    "G": {
+      "tag": "forge:glass"
+    },
+    "K": {
+      "item": "minecraft:kelp"
+    },
+    "T": {
+      "item": "create:fluid_tank"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:algae_tank"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "forge:plates/steel"
+    },
+    "|": {
+      "item": "minecraft:iron_bars"
+    }
+  },
+  "pattern": [
+    "|||",
+    "# #",
+    "|||"
+  ],
+  "result": {
+    "count": 4,
+    "item": "bons_space_program:vent"
+  },
+  "show_notification": true
+}

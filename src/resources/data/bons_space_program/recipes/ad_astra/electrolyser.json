@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GTG",
+    "RCR",
+    "PWP"
+  ],
+  "key": {
+    "G": {
+      "tag": "forge:glass"
+    },
+    "T": {
+      "item": "ad_astra:gas_tank"
+    },
+    "R": {
+      "item": "ad_astra:steel_rod"
+    },
+    "C": {
+      "item": "ad_astra:etrionic_capacitor"
+    },
+    "P": {
+      "tag": "forge:plates/steel"
+    },
+    "W": {
+      "item": "ad_astra:steel_cable"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:electrolyser"
+  }
+}

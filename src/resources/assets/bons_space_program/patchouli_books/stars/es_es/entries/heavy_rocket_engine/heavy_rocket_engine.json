@@ -1,0 +1,19 @@
+{
+ "name": "Motor cohete pesado",
+ "icon": "bons_space_program:heavy_rocket_engine",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Un motor de 3×3×3 entre el $(l:powerful_thruster/powerful_thruster)propulsor potente$(/l) y el $(l:heavy_nuclear_thruster/heavy_nuclear_thruster)propulsor nuclear pesado$(/l): 10 000 kN a señal máxima, sin reactor. Quema 200 mB de oxígeno líquido y 400 mB de hidrógeno líquido por tick. También sirven el metano y el flúor, la mitad de cada uno."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Colócalo contra un casco: su cara de empuje se apoya en el bloque que pulses, y en esa cara están los puertos.$(br2)$(l)Naranja$(), en el centro: entra hidrógeno o metano.$(br)$(l)Verde$(), en las esquinas: entra oxígeno o flúor.$(br2)Los demás lados no tienen puertos. Sus tanques duran 40 segundos a plena potencia."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:heavy_rocket_engine"
+  }
+ ]
+}

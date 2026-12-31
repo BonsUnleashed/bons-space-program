@@ -1,0 +1,32 @@
+{
+  "name": "Mástil meteorológico",
+  "icon": "bons_space_program:weather_mast",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hace la cuenta atrás hasta la próxima tormenta del mundo en el que está. Haz clic derecho para leer el tiempo. Las cazoletas giran más rápido cuanto más cerca está la tormenta.$(br2)Funciona en todos los mundos con clima, la Tierra incluida."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Agáchate y haz clic derecho con ambas manos vacías para ajustar la antelación del aviso: 30 segundos, o 1, 2, 5 o 10 minutos. Desde el aviso hasta que pasa la tormenta suena una alerta, enciende su lámpara y da una señal de redstone máxima: cierra las puertas, detén el lanzamiento.$(br2)Un comparador lee los minutos restantes: 14 significa menos de un minuto, 15 que la tormenta ya está aquí."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/weather_mast",
+      "text": "Con piezas de Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/weather_mast",
+      "text": "Con piezas de Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/weather_mast",
+      "text": "Con piezas de Create.",
+      "flag": "mod:create"
+    }
+  ]
+}

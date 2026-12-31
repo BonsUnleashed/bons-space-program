@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "glow=on": {
+      "model": "bons_space_program:block/ship_lamp_on"
+    },
+    "glow=off": {
+      "model": "bons_space_program:block/ship_lamp_off"
+    },
+    "glow=alarm": {
+      "model": "bons_space_program:block/ship_lamp_alarm"
+    }
+  }
+}

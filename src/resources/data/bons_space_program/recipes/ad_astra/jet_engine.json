@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SFS",
+    "INI",
+    "SGS"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:plates/steel"
+    },
+    "F": {
+      "item": "ad_astra:fan"
+    },
+    "I": {
+      "tag": "forge:plates/iron"
+    },
+    "N": {
+      "item": "ad_astra:steel_engine"
+    },
+    "G": {
+      "item": "ad_astra:gas_tank"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:jet_engine"
+  }
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "block": "bons_space_program:launch_engine",
+    "mass": 100
+  },
+  {
+    "block": "bons_space_program:jet_engine",
+    "mass": 100
+  },
+  {
+    "block": "bons_space_program:solid_booster",
+    "mass": 150
+  },
+  {
+    "block": "bons_space_program:solid_booster_segment",
+    "mass": 250
+  },
+  {
+    "block": "bons_space_program:maneuvering_thruster",
+    "mass": 50
+  },
+  {
+    "block": "bons_space_program:heavy_rocket_engine",
+    "mass": 300
+  },
+  {
+    "block": "bons_space_program:heavy_rocket_engine_part",
+    "mass": 300
+  }
+]

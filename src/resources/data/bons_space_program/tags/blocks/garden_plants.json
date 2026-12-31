@@ -1,0 +1,250 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:sugar_cane",
+    "minecraft:cactus",
+    "minecraft:bamboo",
+    "minecraft:bamboo_sapling",
+    "minecraft:cocoa",
+    "minecraft:big_dripleaf",
+    "minecraft:big_dripleaf_stem",
+    "minecraft:moss_carpet",
+    "minecraft:glow_lichen",
+    "minecraft:spore_blossom",
+    "minecraft:hanging_roots",
+    "minecraft:chorus_plant",
+    "minecraft:chorus_flower",
+    {
+      "id": "bons_space_program:alien_planter",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:ash_lichen",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:ash_pitcher_cap",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:ash_pitcher_pod",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:ash_pitcher_stem",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:aurora_bell",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:bacterial_mat",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:brine_lantern",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:brine_mat_cyan",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:brine_mat_green",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:brine_mat_orange",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:brine_mat_yellow",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:cathedral_tendril",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:cinder_pitcher",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:dark_earth_duskcap",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:dark_earth_fen_spire",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:dark_earth_glow_reed",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:dark_earth_glow_reed_tip",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:dark_earth_lantern_fruit",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:dark_earth_lantern_vine",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:dark_earth_lumen_kelp",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:dark_earth_lumen_kelp_tip",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:dark_earth_veil_moss",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:drift_tassel",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:ember_cap",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:ember_fan",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:ferro_bloom",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:frost_bloom",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:frost_cap_cap",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:frost_cap_pod",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:frost_cap_stem",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:frost_comb",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:frost_moss",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:glass_bell",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:ice_fringe",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:ice_meadow",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:ice_root",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:lightreach",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:lightreach_bud",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:nickel_lichen",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:pearl_nest",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:ribbon_kelp",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:ribbon_kelp_tip",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:rift_whisker",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:rime_tuft",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:rust_crust",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:sailfern",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:silt_feather",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:sporeling",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:sulphur_sprout",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:sun_mat",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:tassel_strand",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:tassel_strand_tip",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:tendril_bulb",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:tube_plume",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:tube_worm",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:under_glow",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:velvet_sporebed",
+      "required": false
+    }
+  ]
+}

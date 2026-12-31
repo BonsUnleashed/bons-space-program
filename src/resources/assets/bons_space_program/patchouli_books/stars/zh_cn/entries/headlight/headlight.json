@@ -1,0 +1,15 @@
+{
+ "name": "前照灯",
+ "icon": "bons_space_program:headlight",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "装在船体上，朝外放置。它向前方投出一束锥形光，最远28格。$(br2)在操舵席上，L键开关飞船的所有前照灯。空手可开关单个灯，红石信号也能点亮它。在装有$(item)探测车驱动器$()的飞船上，灯会消耗它的一点电量。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:base/headlight"
+  }
+ ]
+}

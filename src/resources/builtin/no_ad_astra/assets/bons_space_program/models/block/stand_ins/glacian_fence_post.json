@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_post",
+  "textures": {
+    "texture": "bons_space_program:block/stand_ins/glacian_planks"
+  }
+}

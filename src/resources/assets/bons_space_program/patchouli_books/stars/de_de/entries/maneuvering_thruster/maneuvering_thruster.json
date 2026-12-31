@@ -1,0 +1,32 @@
+{
+ "name": "Manövertriebwerk",
+ "icon": "bons_space_program:maneuvering_thruster",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Vier kleine Düsen an einem Block. Klicke damit auf den Rumpf, und er sitzt dort mit der Rückseite zum Schiff. Jede Düse bläst zu einer Seite und schiebt das Schiff mit 20 kN zur anderen, für 64 FE und 8 mB Wasser pro Tick."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Der $(l:helm/helm)Steuerstand$(/l) dreht damit und bewegt das Schiff seitwärts, das macht das Andocken viel leichter. Setze sie weit weg von der Mitte des Schiffs: Nahe am Bug und am Heck drehen sie es am besten.$(br2)Ohne Steuerstand zündet ein Redstone-Signal an einer seiner Seiten die Düse auf dieser Seite. Energie und Wasser gehen durch die Rückseite hinein."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/maneuvering_thruster",
+   "text": "Mit Ad-Astra-Teilen."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/maneuvering_thruster",
+   "text": "Mit Mekanism-Teilen.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:maneuvering_thruster",
+   "flag": "mod:create",
+   "text": "Mit Create-Teilen."
+  }
+ ]
+}

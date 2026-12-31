@@ -1,0 +1,64 @@
+{
+ "variants": {
+  "axis=x,grain=0": {
+   "model": "bons_space_program:block/solid_booster_segment_0",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,grain=1": {
+   "model": "bons_space_program:block/solid_booster_segment_1",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,grain=2": {
+   "model": "bons_space_program:block/solid_booster_segment_2",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,grain=3": {
+   "model": "bons_space_program:block/solid_booster_segment_3",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,grain=4": {
+   "model": "bons_space_program:block/solid_booster_segment_4",
+   "x": 90,
+   "y": 90
+  },
+  "axis=y,grain=0": {
+   "model": "bons_space_program:block/solid_booster_segment_0"
+  },
+  "axis=y,grain=1": {
+   "model": "bons_space_program:block/solid_booster_segment_1"
+  },
+  "axis=y,grain=2": {
+   "model": "bons_space_program:block/solid_booster_segment_2"
+  },
+  "axis=y,grain=3": {
+   "model": "bons_space_program:block/solid_booster_segment_3"
+  },
+  "axis=y,grain=4": {
+   "model": "bons_space_program:block/solid_booster_segment_4"
+  },
+  "axis=z,grain=0": {
+   "model": "bons_space_program:block/solid_booster_segment_0",
+   "x": 90
+  },
+  "axis=z,grain=1": {
+   "model": "bons_space_program:block/solid_booster_segment_1",
+   "x": 90
+  },
+  "axis=z,grain=2": {
+   "model": "bons_space_program:block/solid_booster_segment_2",
+   "x": 90
+  },
+  "axis=z,grain=3": {
+   "model": "bons_space_program:block/solid_booster_segment_3",
+   "x": 90
+  },
+  "axis=z,grain=4": {
+   "model": "bons_space_program:block/solid_booster_segment_4",
+   "x": 90
+  }
+ }
+}

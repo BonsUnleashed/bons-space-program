@@ -1,19 +1,15 @@
 package bons.spaceprogram.lifesupport;
 
 import com.mojang.blaze3d.vertex.PoseStack;
-import earth.terrarium.adastra.api.systems.PlanetData;
-import earth.terrarium.adastra.client.utils.ClientData;
-import earth.terrarium.adastra.common.items.armor.SpaceSuitItem;
-import java.lang.reflect.Field;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.item.ItemStack;
+import net.minecraftforge.client.event.ClientPlayerNetworkEvent;
 import net.minecraftforge.client.event.RenderGuiOverlayEvent;
 import net.minecraftforge.client.gui.overlay.VanillaGuiOverlay;
 import net.minecraftforge.common.MinecraftForge;
@@ -23,15 +19,9 @@ import net.minecraftforge.event.entity.player.ItemTooltipEvent;
  * Client only: the oxygen line in a Cosmic Horizons chestplate's tooltip and Ad Astra's oxygen gauge for those suits;
  * 2.1.0 (HULL): under the gauge of any full suit (ours for Cosmic Horizons suits, Ad Astra's own for its suits) the words
  * vacuum / bubble / air and the temperature where the wearer stands. 2.6.0: those two lines also without a suit where the
- * world has no air of its own or on a ship (cabinReadout).
+ * world has no air of its own or on a ship (cabinReadout). 2.21.0: what is known and the gauge itself come from ClientAir.
  */
 public final class ClientHooks {
-    private static final ResourceLocation TANK_EMPTY = new ResourceLocation("ad_astra", "textures/gui/sprites/overlay/oxygen_tank_empty.png");
-    private static final ResourceLocation TANK = new ResourceLocation("ad_astra", "textures/gui/sprites/overlay/oxygen_tank.png");
-    private static Field barX;
-    private static Field barY;
-    private static Field barScale;
-    private static boolean configRead;
     /** 2.1.0 (COMPAT-03): Ad Astra's client classes failed to link once: the gauge and the line stay off, no crash per frame. */
     private static boolean broken;
     private static final boolean VS = net.minecraftforge.fml.ModList.get().isLoaded("valkyrienskies");
@@ -42,6 +32,7 @@ public final class ClientHooks {
     public static void register() {
         MinecraftForge.EVENT_BUS.addListener(ClientHooks::tooltip);
         MinecraftForge.EVENT_BUS.addListener(ClientHooks::overlay);
+        MinecraftForge.EVENT_BUS.addListener((ClientPlayerNetworkEvent.LoggingOut event) -> ClientAir.left());
     }
 
     private static void tooltip(ItemTooltipEvent event) {
@@ -49,19 +40,6 @@ public final class ClientHooks {
         if (capacity > 0) {
             event.getToolTip().add(Component.m_237113_("Oxygen: " + SuitTanks.amount(event.getItemStack()) + " / " + capacity + " mB")
                     .m_130940_(ChatFormatting.AQUA));
-        }
-    }
-
-    /** Where Ad Astra draws its own gauge (its client config: oxygenBarX / oxygenBarY / oxygenBarScale). */
-    private static void readAdAstraConfig() {
-        configRead = true;
-        try {
-            Class<?> c = Class.forName("earth.terrarium.adastra.client.config.AdAstraConfigClient");
-            barX = c.getField("oxygenBarX");
-            barY = c.getField("oxygenBarY");
-            barScale = c.getField("oxygenBarScale");
-        } catch (ReflectiveOperationException e) {
-            barX = null;
         }
     }
 
@@ -86,43 +64,34 @@ public final class ClientHooks {
         }
         ItemStack chest = player.m_6844_(EquipmentSlot.CHEST);
         int capacity = SuitTanks.capacity(chest);
-        boolean fullSet = SpaceSuitItem.hasFullSet(player);
+        boolean fullSet = Air.it().fullSuit(player);
         boolean ours = capacity > 0 && fullSet;
         // Ad Astra draws its own gauge for its suits (OverlayScreen: full set + a SpaceSuitItem chestplate, not with F3 open)
-        boolean adAstras = !ours && fullSet && chest.m_41720_() instanceof SpaceSuitItem && !mc.f_91066_.f_92063_;
+        boolean adAstras = !ours && fullSet && Air.it().adAstraSuit(chest) && !mc.f_91066_.f_92063_;
         boolean suit = ours || adAstras;
         // 2.6.0 (space sweep 4 C5): no full suit, but no air of the world's own here or standing on a ship: the two lines alone
         boolean cabin = !suit && !fullSet && LifeConfig.cabinHud() && !mc.f_91066_.f_92063_ && cabinReadout(player);
         if (!suit && !cabin) {
             return;
         }
-        if (!configRead) {
-            readAdAstraConfig();
-        }
-        int x = 5;
-        int y = 25;
-        float scale = 1.0F;
-        try {
-            if (barX != null) {
-                x = barX.getInt(null);
-                y = barY.getInt(null);
-                scale = barScale.getFloat(null);
-            }
-        } catch (IllegalAccessException ignored) {
-            // Ad Astra's defaults above
-        }
+        ClientAir known = ClientAir.it();
+        float[] place = known.place();
+        int x = (int) place[0];
+        int y = (int) place[1];
+        float scale = place[2];
         GuiGraphics graphics = event.getGuiGraphics();
         PoseStack pose = graphics.m_280168_();
         Font font = mc.f_91062_;
-        PlanetData local = ClientData.getLocalData();
+        ClientAir.Here local = known.here();
         pose.m_85836_();
         try {
             pose.m_85841_(scale, scale, scale);
             if (ours) {
                 double ratio = Math.min(1.0, (double) SuitTanks.amount(chest) / capacity);
-                int barHeight = (int) (ratio * 52.0);
-                graphics.m_280163_(TANK_EMPTY, x, y, 0.0F, 0.0F, 62, 52, 62, 52);
-                graphics.m_280163_(TANK, x, y + 52 - barHeight, 0.0F, 52 - barHeight, 62, barHeight, 62, 52);
+                int[] gas = known.gas();
+                int barHeight = 52 - gas[1] + (int) (ratio * (gas[1] - gas[0]));
+                graphics.m_280163_(known.tankEmpty(), x, y, 0.0F, 0.0F, 62, 52, 62, 52);
+                graphics.m_280163_(known.tank(), x, y + 52 - barHeight, 0.0F, 52 - barHeight, 62, barHeight, 62, 52);
                 String text = String.format("%.1f%%", ratio * 100.0);
                 int color = ratio <= 0.0 ? 0xDC143C : 0xFFFFFF;
                 if (local != null && local.oxygen()) {
@@ -146,11 +115,11 @@ public final class ClientHooks {
      * world itself has air (Ad Astra's API on the client: its synced planet records and this mod's atmosphere table).
      * Nothing before Ad Astra's first packet (compat's join seed stands in for it then).
      */
-    private static void status(GuiGraphics graphics, Font font, LocalPlayer player, PlanetData local, int x, int y) {
-        if (local == null || local == bons.spaceprogram.compat.AdAstraFastPaths.JOIN_SEED) {
+    private static void status(GuiGraphics graphics, Font font, LocalPlayer player, ClientAir.Here local, int x, int y) {
+        if (local == null || !local.said()) {
             return;
         }
-        boolean worldAir = earth.terrarium.adastra.api.systems.OxygenApi.API.hasOxygen(player.m_9236_());
+        boolean worldAir = Air.it().world(player.m_9236_());
         String key;
         int color;
         if (!local.oxygen()) {
@@ -177,7 +146,7 @@ public final class ClientHooks {
      * breathable air of its own (a cabin, a base, a station) or the player stands on a Valkyrien Skies ship.
      */
     private static boolean cabinReadout(LocalPlayer player) {
-        if (!earth.terrarium.adastra.api.systems.OxygenApi.API.hasOxygen(player.m_9236_()) && !breathableBiome(player)) {
+        if (!Air.it().world(player.m_9236_()) && !breathableBiome(player)) {
             return true;
         }
         return VS && (ShipSpace.standsOnShip(player) || ShipSpace.seatedOnShip(player));   // 2.6.8 (J8): seated crew too

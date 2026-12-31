@@ -1,0 +1,44 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:ice",
+    "minecraft:snow_block",
+    "minecraft:powder_snow",
+    {
+      "id": "ad_astra:permafrost",
+      "required": false
+    },
+    {
+      "id": "cosmos:highly_compressed_ice",
+      "required": false
+    },
+    {
+      "id": "cosmos:compressed_frozen_moon_claydust",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:raft_ice",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:salt_stained_ice",
+      "required": false
+    },
+    {
+      "id": "bons_space_program:blush_snow",
+      "required": false
+    },
+    {
+      "id": "ad_astra:moon_ice_shard_ore",
+      "required": false
+    },
+    {
+      "id": "ad_astra:mars_ice_shard_ore",
+      "required": false
+    },
+    {
+      "id": "ad_astra:glacio_ice_shard_ore",
+      "required": false
+    }
+  ]
+}

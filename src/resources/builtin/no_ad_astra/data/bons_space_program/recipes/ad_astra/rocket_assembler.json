@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SCS",
+    "LPL",
+    "SES"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:plates/steel"
+    },
+    "C": {
+      "item": "cosmos:siliconchip"
+    },
+    "L": {
+      "tag": "forge:ingots/copper"
+    },
+    "P": {
+      "item": "cosmos:steel_landing_pad_off"
+    },
+    "E": {
+      "tag": "forge:storage_blocks/iron"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:rocket_assembler"
+  }
+}

@@ -56,6 +56,9 @@ import org.valkyrienskies.mod.common.VSGameUtilsKt;
  * <p>A thruster reports once per client tick ({@link #fire}); its flame grows and dies over a few ticks. Jet and core are
  * strips turned to the camera with looping textures (tools/make_plume_textures.py), the bell is a real surface of
  * revolution, brightest where the eye looks through most of it. Switches: engine_plumes, engine_plume_light.
+ *
+ * <p>2.15.0: the inside of a nuclear engine's nozzle glows with its heat, long after the flame has gone ({@link #hot}, ND4);
+ * in Overdrive its flame is longer and white-gold (ND7).
  */
 public final class EnginePlumes {
     private static final Logger LOG = LogManager.getLogger("Bons Space Program");
@@ -66,6 +69,7 @@ public final class EnginePlumes {
     private static final Long2ObjectOpenHashMap<Plume> PLUMES = new Long2ObjectOpenHashMap<>();
     private static final List<Plume> ORDER = new ArrayList<>();
     private static final List<Spark> SPARKS = new ArrayList<>();
+    private static final Long2ObjectOpenHashMap<Hot> HOT = new Long2ObjectOpenHashMap<>();
     private static final float[] COS = new float[BELL_SEGMENTS + 1];
     private static final float[] SIN = new float[BELL_SEGMENTS + 1];
     private static final float[][] GRID = new float[(BELL_RINGS + 1) * (BELL_SEGMENTS + 1)][8];
@@ -85,10 +89,76 @@ public final class EnginePlumes {
         }
     }
 
+    /** 2.17.0: what each engine's flame looks like (until 2.16 these numbers stood in a switch each). */
+    enum Style {
+        /** Cold gas: lit by the day, no glowing core, no light of its own. */
+        AIR(3.0F, 0.75F, 0.45F, 0.55F, true, false, 0F, 0F, 0F, SHEATH_COLD, CORE_WARM, SHEATH_COLD),
+        PUFF(2.1F, 0.40F, 0.22F, 0.24F, true, false, 0F, 0F, 0F, SHEATH_COLD, CORE_WARM, SHEATH_COLD),
+        HYDROGEN(7.0F, 1.05F, 1F, 0.55F, false, false, 0.42F, 0.80F, 0.15F, SHEATH_BLUE, CORE_WARM, BELL_VIOLET),
+        CREATIVE(6.0F, 1.05F, 1F, 0.55F, false, false, 0.42F, 0.80F, 0.15F, SHEATH_ROSE, CORE_ROSE, BELL_ROSE),
+        NUCLEAR(24.0F, 3.3F, 2.7F, 1.65F, false, true, 0.9F, 0.95F, 0.36F, SHEATH_CYAN, CORE_CYAN, BELL_CYAN),
+        /** Kerosene and oxygen: a yellow flame with a sooty tail. */
+        KEROSENE(8.5F, 1.15F, 1F, 0.60F, false, false, 0.60F, 0.52F, 0.20F, SHEATH_ORANGE, CORE_YELLOW, BELL_AMBER),
+        /** A jet engine's afterburner: short and blue with a warm heart. */
+        AFTERBURNER(4.6F, 0.80F, 0.6F, 0.50F, false, false, 0.30F, 0.70F, 0.10F, SHEATH_DUSK, CORE_WARM, BELL_AMBER),
+        /** Solid propellant: the brightest of all, and a wall of white smoke. */
+        SOLID(9.5F, 1.35F, 1F, 0.75F, false, false, 1.30F, 0.90F, 0.46F, SHEATH_ORANGE, CORE_WHITE, BELL_AMBER),
+        HEAVY_HYDROGEN(20.0F, 3.0F, 2.7F, 1.65F, false, true, 0.60F, 0.96F, 0.26F, SHEATH_BLUE, CORE_WARM, BELL_VIOLET);
+
+        /** The visible length at full power, half the width of its strip, the size of its vacuum bell and of its mouth, blocks. */
+        final float length;
+        final float half;
+        final float bellSize;
+        final float mouth;
+        final boolean cold;
+        /** Its exhaust is water: frost in vacuum. */
+        final boolean frost;
+        /** The smoke or steam behind it: puffs a tick, brightness, opacity. */
+        final float smoke;
+        final float grey;
+        final float alpha;
+        final float[] sheath;
+        final float[] core;
+        final float[] bell;
+
+        Style(float length, float half, float bellSize, float mouth, boolean cold, boolean frost, float smoke, float grey, float alpha,
+                float[] sheath, float[] core, float[] bell) {
+            this.length = length;
+            this.half = half;
+            this.bellSize = bellSize;
+            this.mouth = mouth;
+            this.cold = cold;
+            this.frost = frost;
+            this.smoke = smoke;
+            this.grey = grey;
+            this.alpha = alpha;
+            this.sheath = sheath;
+            this.core = core;
+            this.bell = bell;
+        }
+
+        static Style of(ThrusterKind kind) {
+            return switch (kind) {
+                case AIR -> AIR;
+                case POWERFUL -> HYDROGEN;
+                case CREATIVE -> CREATIVE;
+                case HEAVY_NUCLEAR -> NUCLEAR;
+                case LAUNCH -> KEROSENE;
+                case JET -> AFTERBURNER;
+                case SOLID -> SOLID;
+                case HEAVY_ROCKET -> HEAVY_HYDROGEN;
+                case MANEUVERING -> PUFF;
+            };
+        }
+    }
+
     /** One engine's flame. */
     static final class Plume {
         final long key;
+        /** The block it comes out of (packed): the four jets of a maneuvering thruster share one, their keys differ. */
+        final long pos;
         ThrusterKind kind;
+        Style style = Style.HYDROGEN;
         /** Nozzle centre and exhaust direction in level coordinates (the shipyard's on a ship). */
         final Vector3d c = new Vector3d();
         final Vector3d e = new Vector3d();
@@ -120,9 +190,13 @@ public final class EnginePlumes {
         float distance;
         /** Sky and block light at the nozzle, 0..1: the cold-gas jet is lit, not glowing. */
         float lit = 1F;
+        /** 2.15.0 (ND7): oxygen burns in it (0..1). */
+        boolean overdrive;
+        float gold;
 
-        Plume(long key) {
+        Plume(long key, long pos) {
             this.key = key;
+            this.pos = pos;
         }
 
         int size() {
@@ -135,21 +209,15 @@ public final class EnginePlumes {
 
         /** The visible length at full freedom, blocks. */
         float length(float p) {
-            float base = switch (kind) {
-                case POWERFUL -> 7.0F;
-                case CREATIVE -> 6.0F;
-                case NUCLEAR -> 8.0F;
-                case HEAVY_NUCLEAR -> 24.0F;
-                case AIR -> 3.0F;
-            };
+            float base = style.length;
             float thick = pressure > 1.4F ? 1F / (1F + 0.22F * (pressure - 1.4F)) : 1F;   // thick gas stops a jet sooner
             float wet = drowned ? 0.35F : 1F;
-            return base * (0.35F + 0.65F * p) * (1F + 0.55F * expansion) * thick * wet;
+            return base * (0.35F + 0.65F * p) * (1F + 0.55F * expansion) * thick * wet * (1F + 0.35F * gold);
         }
 
         /** Half the width of the jet's strip (its texture holds the widened tail), blocks. */
         float halfWidth(float p) {
-            float base = kind.size() > 1 ? 3.3F : kind == ThrusterKind.AIR ? 0.75F : 1.05F;
+            float base = style.half;
             return base * (0.75F + 0.25F * p) * (1F + 1.1F * expansion);
         }
 
@@ -157,6 +225,17 @@ public final class EnginePlumes {
         float nozzle() {
             return kind.size() * 0.5F - 0.12F;
         }
+    }
+
+    /** 2.15.0 (ND4): the inside of a nozzle that is hot. */
+    private static final class Hot {
+        final Vector3d c = new Vector3d();
+        Direction exhaust;
+        ClientShip ship;
+        ThrusterKind kind;
+        float heat;
+        float heatO;
+        long seen;
     }
 
     /** A grain of frost from a steam engine in vacuum. */
@@ -203,22 +282,35 @@ public final class EnginePlumes {
     }
 
     /** One client tick of a firing thruster (from its block entity's client tick). */
-    static void fire(ClientLevel level, BlockPos pos, Direction exhaust, ThrusterKind kind, float power) {
+    static void fire(ClientLevel level, BlockPos pos, Direction exhaust, ThrusterKind kind, float power, boolean overdrive) {
+        fire(level, pos.m_121878_(), pos, exhaust, kind, power, overdrive);
+    }
+
+    /** 2.17.0 (EN2): one of the four jets of a maneuvering thruster whose back is on the hull against {@code facing}. */
+    static void jet(ClientLevel level, BlockPos pos, Direction facing, Direction exhaust, float power) {
+        long key = pos.m_121878_() ^ (exhaust.ordinal() + 1) * 0x9E3779B97F4A7C15L;
+        Plume p = fire(level, key, pos, exhaust, ThrusterKind.MANEUVERING, power, false);
+        double low = -1.5 / 16.0;   // its nozzles sit a little below the middle of the block, towards the hull
+        p.c.add(facing.m_122429_() * low, facing.m_122430_() * low, facing.m_122431_() * low);
+    }
+
+    private static Plume fire(ClientLevel level, long key, BlockPos pos, Direction exhaust, ThrusterKind kind, float power, boolean overdrive) {
         if (level != world.get()) {
             clear();
             world = new WeakReference<>(level);
         }
-        long key = pos.m_121878_();
         Plume p = PLUMES.get(key);
         if (p == null) {
-            p = new Plume(key);
+            p = new Plume(key, pos.m_121878_());
             PLUMES.put(key, p);
             fired++;
             peak = Math.max(peak, PLUMES.size());
         }
         p.kind = kind;
+        p.style = Style.of(kind);
         p.target = Math.min(1F, Math.max(0F, power));
         p.lastFired = now;
+        p.overdrive = overdrive;
         if (kind.size() > 1) {
             p.c.set(ThrusterShape.centre(pos, level.m_8055_(pos)));
         } else {
@@ -226,10 +318,33 @@ public final class EnginePlumes {
         }
         p.e.set(exhaust.m_122429_(), exhaust.m_122430_(), exhaust.m_122431_());
         p.ship = VSGameUtilsKt.getLoadedShipManagingPos(level, pos);
+        return p;
+    }
+
+    /** 2.15.0 (ND4): one client tick of a hot nozzle (from its block entity's client tick). */
+    static void hot(ClientLevel level, BlockPos pos, Direction exhaust, ThrusterKind kind, float heat) {
+        if (level != world.get()) {
+            clear();
+            world = new WeakReference<>(level);
+        }
+        Hot h = HOT.get(pos.m_121878_());
+        if (h == null) {
+            h = new Hot();
+            HOT.put(pos.m_121878_(), h);
+            h.heat = heat;
+        }
+        h.heatO = h.heat;
+        h.heat = heat;
+        h.kind = kind;
+        h.exhaust = exhaust;
+        h.seen = now;
+        h.c.set(pos.m_123341_() + 0.5, pos.m_123342_() + 0.5, pos.m_123343_() + 0.5);   // the core is the middle of a big engine too
+        h.ship = VSGameUtilsKt.getLoadedShipManagingPos(level, pos);
     }
 
     private static void clear() {
         PLUMES.clear();
+        HOT.clear();
         ORDER.clear();
         SPARKS.clear();
         PlumeLight.clear();
@@ -279,10 +394,13 @@ public final class EnginePlumes {
             told = new WeakReference<>(level);
         }
         if (level != world.get()) {
-            if (!PLUMES.isEmpty() || !SPARKS.isEmpty() || !PlumeLight.isEmpty()) {
+            if (!PLUMES.isEmpty() || !SPARKS.isEmpty() || !HOT.isEmpty() || !PlumeLight.isEmpty()) {
                 clear();
             }
             return;
+        }
+        if (!HOT.isEmpty()) {
+            HOT.values().removeIf(h -> now - h.seen > 2);
         }
         if (PLUMES.isEmpty() && SPARKS.isEmpty() && PlumeLight.isEmpty()) {
             return;   // the light fades out after the last flame
@@ -317,13 +435,14 @@ public final class EnginePlumes {
             p.powerO = p.power;
             p.power += (target - p.power) * (target > p.power ? 0.45F : 0.32F);
             p.ignite = Math.max(0F, p.ignite - 0.14F);
+            p.gold += ((p.overdrive && firing ? 1F : 0F) - p.gold) * 0.18F;
             if (!firing && p.power < 0.02F) {
                 it.remove();
                 continue;
             }
             if (!firing && p.ship != null) {
                 long was = p.ship.getId();
-                p.ship = VSGameUtilsKt.getLoadedShipManagingPos(level, BlockPos.m_122022_(p.key));
+                p.ship = VSGameUtilsKt.getLoadedShipManagingPos(level, BlockPos.m_122022_(p.pos));
                 if (p.ship == null) {
                     PlumeLight.gone(was);
                     it.remove();   // its ship is gone (a jump, unloaded): no flame left standing in the shipyard
@@ -422,11 +541,12 @@ public final class EnginePlumes {
         double vy = sv == null ? 0.0 : sv.y() / 20.0;
         double vz = sv == null ? 0.0 : sv.z() / 20.0;
         boolean steam = p.kind.nuclear();
+        boolean thick = p.kind == ThrusterKind.SOLID;   // its smoke stays behind it for a while
         float free = Math.min(p.free, length);
         // behind the flame: steam of the nuclear engines, thin exhaust of the others, thick smoke in the giants' gas
-        if (p.kind != ThrusterKind.AIR && p.pressure > 0.02F && !p.drowned) {
+        if (!p.style.cold && p.pressure > 0.02F && !p.drowned) {
             boolean dense = p.pressure > 1.8F;
-            float rate = (steam ? 0.9F : dense ? 0.75F : 0.42F) * (size > 1 ? 2.6F : 1F) * w * share * Math.min(1F, 0.25F + p.pressure);
+            float rate = (steam ? 0.9F : dense ? Math.max(0.75F, p.style.smoke) : p.style.smoke) * (size > 1 ? 2.6F : 1F) * w * share * Math.min(1F, 0.25F + p.pressure);
             int n = (int) rate + (random.m_188501_() < rate - (int) rate ? 1 : 0);
             for (int i = 0; i < n; i++) {
                 double t = free * (0.55 + 0.40 * random.m_188500_());
@@ -435,16 +555,16 @@ public final class EnginePlumes {
                 double jy = (random.m_188500_() - 0.5) * o;
                 double jz = (random.m_188500_() - 0.5) * o;
                 double s = (0.42 + 0.25 * random.m_188500_()) * (0.4 + 0.6 * w) * (dense ? 0.55 : 1.0);
-                float grey = steam ? 0.95F : dense ? 0.34F : 0.80F;
-                float a = (steam ? 0.36F : dense ? 0.42F : 0.15F) * Math.min(1F, 0.4F + p.pressure);
+                float grey = steam ? 0.95F : dense ? 0.34F : p.style.grey;
+                float a = (steam ? 0.36F : dense ? 0.42F : p.style.alpha) * Math.min(1F, 0.4F + p.pressure);
                 ExhaustPuffs.jet(level, c.x + e.x * t + jx, c.y + e.y * t + jy, c.z + e.z * t + jz, e.x * s + jx * 0.12 + vx,
                         e.y * s + jy * 0.12 + vy, e.z * s + jz * 0.12 + vz, (0.35F + 0.25F * random.m_188501_()) * (size > 1 ? 2.4F : 1F),
-                        steam ? 3.2F : 2.4F, steam ? 34 : dense ? 40 : 24, grey, grey * (dense ? 0.95F : 1F), grey * (dense ? 0.90F : 1.03F), a);
+                        steam || thick ? 3.2F : 2.4F, steam ? 34 : dense ? 40 : thick ? 55 : 24, grey, grey * (dense ? 0.95F : 1F), grey * (dense ? 0.90F : 1.03F), a);
                 used++;
             }
         }
         // steam freezes in vacuum: glitter that keeps flying
-        if (steam && p.pressure <= 0.02F && SPARKS.size() < MAX_SPARKS) {
+        if (p.style.frost && p.pressure <= 0.02F && SPARKS.size() < MAX_SPARKS) {
             float rate = (size > 1 ? 5F : 1.4F) * w * share;
             int n = (int) rate + (random.m_188501_() < rate - (int) rate ? 1 : 0);
             for (int i = 0; i < n; i++) {
@@ -467,7 +587,7 @@ public final class EnginePlumes {
             }
         }
         // on the ground (or a deck, or water): what the jet throws up runs outwards
-        if (p.hits && p.free < length * 1.25F && p.kind != ThrusterKind.AIR) {
+        if (p.hits && p.free < length * 1.25F && !p.style.cold) {
             float push = w * (1F - 0.6F * p.free / (length * 1.25F));
             float rate = (size > 1 ? 4.2F : 1.3F) * push * share;
             int n = (int) rate + (random.m_188501_() < rate - (int) rate ? 1 : 0);
@@ -528,7 +648,7 @@ public final class EnginePlumes {
     static final Matrix4f VIEW = new Matrix4f();
 
     static void draw(RenderLevelStageEvent event) {
-        if (PLUMES.isEmpty() && SPARKS.isEmpty() && PlumeLight.isEmpty()) {
+        if (PLUMES.isEmpty() && SPARKS.isEmpty() && HOT.isEmpty() && PlumeLight.isEmpty()) {
             return;
         }
         if (event.getStage() == RenderLevelStageEvent.Stage.AFTER_PARTICLES) {
@@ -577,6 +697,9 @@ public final class EnginePlumes {
         // under a shader pack the eyes program raises colours to the power 1.5 and adds bloom: the faint parts need more there
         boolean pack = AirEffects.shaderPackInUse();
         PlumeLight.draw(cam, pt, time, pack);
+        if (!HOT.isEmpty()) {
+            nozzles(cam, pt, pack);
+        }
         if (ORDER.isEmpty() && SPARKS.isEmpty()) {
             return;
         }
@@ -588,8 +711,8 @@ public final class EnginePlumes {
             if (p.distance > 220F || i >= 160) {
                 break;
             }
-            float[] col = sheath(p.kind);
-            float gain = whisper(w) * (0.45F + 0.55F * w) * (1F - 0.72F * p.expansion) * (1F + 0.8F * p.ignite) * (p.kind == ThrusterKind.AIR ? p.lit : 1F)
+            float[] col = sheath(p);
+            float gain = whisper(w) * (0.45F + 0.55F * w) * (1F - 0.72F * p.expansion) * (1F + 0.8F * p.ignite) * (p.style.cold ? p.lit : 1F)
                     * (p.drowned ? 0.6F : 1F) * (pack ? 1.20F : 0.85F);
             strip(p, w, time * 1.15F, gain, col, 1F, 1F, i < 24);
         }
@@ -600,11 +723,11 @@ public final class EnginePlumes {
             if (p.distance > 160F || i >= 96) {
                 break;
             }
-            if (p.kind == ThrusterKind.AIR || p.drowned) {
+            if (p.style.cold || p.drowned) {
                 continue;
             }
             float w = p.shown(pt);
-            float[] col = core(p.kind);
+            float[] col = core(p);
             float gain = whisper(w) * (0.30F + 0.70F * w) * Math.max(0F, 1F - 1.35F * p.expansion) * (p.pressure > 1.8F ? 0.55F : 1F) * (pack ? 1.0F : 0.95F);
             if (gain > 0.02F) {
                 // the cells stretch as the air thins and as the engine opens up
@@ -624,8 +747,8 @@ public final class EnginePlumes {
                 bells = true;
             }
             float w = p.shown(pt);
-            float[] col = bell(p.kind);
-            float gain = whisper(w) * open * (0.35F + 0.65F * w) * (1F + p.ignite) * (p.kind == ThrusterKind.AIR ? 0.5F * p.lit : 1F) * (pack ? 1.25F : 0.80F);
+            float[] col = bell(p);
+            float gain = whisper(w) * open * (0.35F + 0.65F * w) * (1F + p.ignite) * (p.style.cold ? 0.5F * p.lit : 1F) * (pack ? 1.25F : 0.80F);
             boolean fine = i < 14 && p.distance < 90F;
             bellShell(p, w, time, 1.0F, 0.42F * gain, col, fine, pack);
             if (fine) {
@@ -650,7 +773,7 @@ public final class EnginePlumes {
             Plume p = ORDER.get(i);
             float w = p.shown(pt);
             float length = p.length(w);
-            if (!p.hits || p.free > length || p.kind == ThrusterKind.AIR || p.distance > 160F) {
+            if (!p.hits || p.free > length || p.style.cold || p.distance > 160F) {
                 continue;
             }
             if (!splash) {
@@ -665,31 +788,125 @@ public final class EnginePlumes {
         stars(n, pt, time, cam, pack);
     }
 
-    /** The jet's colour, its hot core's, and its bell's. */
-    private static float[] sheath(ThrusterKind kind) {
-        return switch (kind) {
-            case POWERFUL -> SHEATH_BLUE;
-            case CREATIVE -> SHEATH_ROSE;
-            case NUCLEAR, HEAVY_NUCLEAR -> SHEATH_CYAN;
-            case AIR -> SHEATH_COLD;
-        };
+    /**
+     * 2.15.0 (ND4): the insides of the bells, as tools/thruster_art.py builds them, from the mouth to the throat: half the
+     * opening and the depth where each step ends, pixels.
+     */
+    private static final float[][] BELL_1 = {{4F, 3F}, {2.5F, 5F}, {2F, 8.5F}};
+    private static final float[][] BELL_3 = {{21F, 4F}, {16F, 9F}, {12F, 15F}, {8F, 19F}, {6F, 26F}};
+    private static final double HOT_SEEN = 96.0;
+
+    /** Each hot nozzle: light on its walls and steps, dull red near the mouth and up to white-hot at the throat. */
+    private static void nozzles(Vec3 cam, float pt, boolean pack) {
+        Vector3d c = new Vector3d();
+        Vector3d e = new Vector3d();
+        Vector3d a = new Vector3d();
+        Vector3d b = new Vector3d();
+        boolean open = false;
+        int drawn = 0;
+        for (Hot h : HOT.values()) {
+            float heat = h.heatO + (h.heat - h.heatO) * pt;
+            Direction x = h.exhaust;
+            boolean big = h.kind.size() > 1;
+            c.set(h.c).add(x.m_122429_() * 0.5 * h.kind.size(), x.m_122430_() * 0.5 * h.kind.size(), x.m_122431_() * 0.5 * h.kind.size());
+            e.set(x.m_122429_(), x.m_122430_(), x.m_122431_());
+            a.set(Math.abs(e.x) > 0.5 ? 0.0 : 1.0, Math.abs(e.x) > 0.5 ? 1.0 : 0.0, 0.0);
+            e.cross(a, b);
+            if (h.ship != null) {
+                Matrix4dc m = h.ship.getRenderTransform().getShipToWorld();
+                m.transformPosition(c);
+                m.transformDirection(e);   // with the ship's scale, so that the light stays on the walls
+                m.transformDirection(a);
+                m.transformDirection(b);
+            }
+            c.sub(cam.f_82479_, cam.f_82480_, cam.f_82481_);
+            // from behind nothing of it can be seen
+            if (heat < 0.02F || c.dot(e) > 0.0 || c.length() > (big ? HOT_SEEN : 0.5 * HOT_SEEN) || ++drawn > 64) {
+                continue;
+            }
+            if (!open) {
+                Glow.begin(VIEW, Glow.SOFT, false);
+                open = true;
+            }
+            float[][] steps = big ? BELL_3 : BELL_1;
+            float deep = steps[steps.length - 1][1];
+            float gain = pack ? 1.0F : 0.85F;
+            float from = 0F;
+            for (int i = 0; i < steps.length; i++) {
+                float half = steps[i][0] - 0.12F;
+                float to = steps[i][1];
+                float[] near = ember(heat * (0.30F + 0.70F * from / deep), gain);
+                float[] far = ember(heat * (0.30F + 0.70F * to / deep), gain);
+                for (int s = 0; s < 4; s++) {
+                    // a wall: its corners run along the opening's edge s, from the mouth's side to the throat's
+                    float u0 = s == 0 || s == 3 ? -half : half;
+                    float v0 = s < 2 ? -half : half;
+                    float u1 = s < 2 ? half : -half;
+                    float v1 = s == 0 || s == 3 ? -half : half;
+                    at(c, a, b, e, u0, v0, from, near);
+                    at(c, a, b, e, u1, v1, from, near);
+                    at(c, a, b, e, u1, v1, to - 0.12F, far);
+                    at(c, a, b, e, u0, v0, to - 0.12F, far);
+                    Glow.quads++;
+                }
+                float in = i + 1 < steps.length ? steps[i + 1][0] : 0F;
+                float d = to - 0.12F;
+                if (in > 0F) {   // the step to the next, narrower ring
+                    sheet(c, a, b, e, -half, -half, half, -in, d, far);
+                    sheet(c, a, b, e, -half, in, half, half, d, far);
+                    sheet(c, a, b, e, -half, -in, -in, in, d, far);
+                    sheet(c, a, b, e, in, -in, half, in, d, far);
+                } else {
+                    sheet(c, a, b, e, -half, -half, half, half, d, ember(heat, gain));
+                }
+                from = to;
+            }
+        }
+        if (open) {
+            Glow.end();
+        }
     }
 
-    private static float[] core(ThrusterKind kind) {
-        return switch (kind) {
-            case CREATIVE -> CORE_ROSE;
-            case NUCLEAR, HEAVY_NUCLEAR -> CORE_CYAN;
-            default -> CORE_WARM;
-        };
+    private static void sheet(Vector3d c, Vector3d a, Vector3d b, Vector3d e, float u0, float v0, float u1, float v1, float depth, float[] col) {
+        at(c, a, b, e, u0, v0, depth, col);
+        at(c, a, b, e, u1, v0, depth, col);
+        at(c, a, b, e, u1, v1, depth, col);
+        at(c, a, b, e, u0, v1, depth, col);
+        Glow.quads++;
     }
 
-    private static float[] bell(ThrusterKind kind) {
-        return switch (kind) {
-            case CREATIVE -> BELL_ROSE;
-            case NUCLEAR, HEAVY_NUCLEAR -> BELL_CYAN;
-            case AIR -> SHEATH_COLD;
-            default -> BELL_VIOLET;
-        };
+    /** A corner {@code depth} pixels behind the mouth; the texture's bright middle everywhere, the light is in the colour. */
+    private static void at(Vector3d c, Vector3d a, Vector3d b, Vector3d e, float u, float v, float depth, float[] col) {
+        float k = 1F / 16F;
+        Glow.v((float) (c.x + (a.x * u + b.x * v - e.x * depth) * k), (float) (c.y + (a.y * u + b.y * v - e.y * depth) * k),
+                (float) (c.z + (a.z * u + b.z * v - e.z * depth) * k), 0.5F, 0.5F, col[0], col[1], col[2]);
+    }
+
+    /** The light of metal at this heat (0..1): dark, dull red, orange, yellow, nearly white. */
+    private static float[] ember(float heat, float gain) {
+        float t = Math.max(0F, Math.min(1F, heat));
+        float r = smooth(0.02F, 0.55F, t);
+        float g = smooth(0.22F, 0.95F, t) * 0.86F;
+        float b = smooth(0.55F, 1.10F, t) * 0.70F;
+        return new float[] {r * gain, g * gain, b * gain};
+    }
+
+    /** 2.15.0 (ND7): in Overdrive every part of the flame turns to white-gold. */
+    private static float[] tinted(Plume p, float[] own, float[] gold) {
+        float k = p.gold;
+        return k < 0.01F ? own : new float[] {own[0] + (gold[0] - own[0]) * k, own[1] + (gold[1] - own[1]) * k, own[2] + (gold[2] - own[2]) * k};
+    }
+
+    private static float[] sheath(Plume p) {
+        return tinted(p, p.style.sheath, SHEATH_GOLD);
+    }
+
+    private static float[] core(Plume p) {
+        return tinted(p, p.style.core, CORE_GOLD);
+    }
+
+    private static float[] bell(Plume p) {
+        return tinted(p, p.style.bell, BELL_GOLD);
     }
 
     private static final float[] SHEATH_BLUE = {0.27F, 0.42F, 1.00F};
@@ -702,6 +919,15 @@ public final class EnginePlumes {
     private static final float[] BELL_VIOLET = {0.47F, 0.36F, 0.98F};
     private static final float[] BELL_ROSE = {0.92F, 0.30F, 0.70F};
     private static final float[] BELL_CYAN = {0.30F, 0.60F, 0.95F};
+    // 2.17.0: kerosene, solid propellant, the jet engine's afterburner
+    private static final float[] SHEATH_ORANGE = {1.00F, 0.50F, 0.16F};
+    private static final float[] SHEATH_DUSK = {0.52F, 0.46F, 0.86F};
+    private static final float[] CORE_YELLOW = {1.00F, 0.86F, 0.52F};
+    private static final float[] CORE_WHITE = {1.00F, 0.95F, 0.84F};
+    private static final float[] BELL_AMBER = {0.92F, 0.52F, 0.34F};
+    static final float[] SHEATH_GOLD = {1.00F, 0.72F, 0.34F};
+    private static final float[] CORE_GOLD = {1.00F, 0.97F, 0.88F};
+    private static final float[] BELL_GOLD = {1.00F, 0.62F, 0.30F};
 
     /** Below the weakest redstone signal's power a flame grows faint: the helm holds a ship with a few percent of its side engines. */
     static float whisper(float w) {
@@ -800,9 +1026,9 @@ public final class EnginePlumes {
         int segs = fine ? BELL_SEGMENTS : BELL_SEGMENTS / 2;
         int step = BELL_SEGMENTS / segs;
         int rings = fine ? BELL_RINGS : 4;
-        float size = p.size() > 1 ? 2.7F : p.kind == ThrusterKind.AIR ? 0.45F : 1F;
+        float size = p.style.bellSize;
         float length = 9.0F * size * (0.45F + 0.55F * w) * (scale < 0.8F ? 1.15F : 1F);
-        float r0 = (p.size() > 1 ? 1.05F : 0.26F) * (scale < 0.8F ? 0.6F : 1F);
+        float r0 = (p.size() > 1 ? 1.05F : Math.min(0.26F, 0.5F * p.style.mouth)) * (scale < 0.8F ? 0.6F : 1F);
         float r1 = 4.3F * size * scale * (0.6F + 0.4F * w) * (0.35F + 0.65F * p.expansion);
         // two directions across the exhaust
         float hx = Math.abs(p.ey) < 0.9F ? 0F : 1F;
@@ -885,14 +1111,13 @@ public final class EnginePlumes {
     }
 
     private static void glows(Plume p, float w, boolean pack) {
-        float[] s = sheath(p.kind);
-        float[] k = core(p.kind);
-        int size = p.size();
-        float lit = p.kind == ThrusterKind.AIR ? 0.35F * p.lit : 1F;
+        float[] s = sheath(p);
+        float[] k = core(p);
+        float lit = p.style.cold ? 0.35F * p.lit : 1F;
         float open = p.expansion;
         // the mouth: white-hot, its halo in the flame's colour
         float mouth = whisper(w) * (0.35F + 0.65F * w) * lit * (1F + 0.9F * p.ignite) * (p.drowned ? 0.5F : 1F) * (pack ? 0.95F : 0.8F);
-        float h = 0.55F * size * (1F + 0.35F * open);
+        float h = p.style.mouth * (1F + 0.35F * open);
         Glow.facing(p.x, p.y, p.z, h, k[0] * mouth * 0.75F, k[1] * mouth * 0.75F, k[2] * mouth * 0.75F);
         Glow.facing(p.x, p.y, p.z, h * 2.6F, s[0] * mouth * 0.30F, s[1] * mouth * 0.30F, s[2] * mouth * 0.30F);
         // looking along the flame: discs of light down its length, as strong as the strip is thin
@@ -945,8 +1170,8 @@ public final class EnginePlumes {
         float c = (float) Math.cos(turn) * half;
         float s = (float) Math.sin(turn) * half;
         float gain = whisper(w) * (0.30F + 0.70F * w) * smooth(0F, 0.25F, strength) * (pack ? 0.95F : 0.75F);
-        float[] col = sheath(p.kind);
-        float[] hot = core(p.kind);
+        float[] col = sheath(p);
+        float[] hot = core(p);
         float r = (col[0] * 0.7F + hot[0] * 0.3F) * gain;
         float g = (col[1] * 0.7F + hot[1] * 0.3F) * gain;
         float b = (col[2] * 0.7F + hot[2] * 0.3F) * gain;
@@ -959,7 +1184,7 @@ public final class EnginePlumes {
         for (int i = 0; i < n && i < 400; i++) {
             Plume p = ORDER.get(i);
             float far = smooth(34F, 90F, p.distance);
-            if (far <= 0F || p.kind == ThrusterKind.AIR) {
+            if (far <= 0F || p.style.cold) {
                 continue;
             }
             if (!open) {
@@ -973,7 +1198,7 @@ public final class EnginePlumes {
             float h = Math.max(0.8F * p.size(), p.distance * (0.050F + 0.016F * (p.size() - 1))) * (0.55F + 0.45F * w) * (0.75F + 0.25F * seen);
             float twinkle = 0.94F + 0.06F * (float) Math.sin(time * 2.3F + (p.key & 63));
             float a = whisper(w) * far * seen * (0.4F + 0.6F * w) * twinkle * (pack ? 1.0F : 0.9F);
-            float[] s = sheath(p.kind);
+            float[] s = sheath(p);
             float x = p.x + p.ex * 0.6F * p.size();
             float y = p.y + p.ey * 0.6F * p.size();
             float z = p.z + p.ez * 0.6F * p.size();

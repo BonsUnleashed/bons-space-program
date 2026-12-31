@@ -1,0 +1,32 @@
+{
+ "name": "Eisschmelzer",
+ "icon": "bons_space_program:ice_melter",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Eine heiße Sonde fährt ins Eis hinab und holt Wasser herauf, bis zu 10 mB pro Tick für 60 FE.$(br2)Er braucht Eis, Schnee oder Permafrost bis 4 Blöcke darunter. Er arbeitet durch einen Boden oder unter einem Schiff, das gelandet ist und waagerecht steht."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Er prüft die 36 Blöcke direkt darunter: Je mehr davon Eis sind, desto schneller läuft er. Das Eis bleibt, wo es ist.$(br2)Das Wasser kommt am blauen Anschluss hinten heraus. Stelle einen $(item)Elektrolyseur$() Rücken an Rücken daneben, und eine gefrorene Welt füllt die Wasserstofftanks."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/ice_melter",
+   "text": "Mit Teilen aus Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/ice_melter",
+   "text": "Mit Teilen aus Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/ice_melter",
+   "text": "Mit Teilen aus Create.",
+   "flag": "mod:create"
+  }
+ ]
+}

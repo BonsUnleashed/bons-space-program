@@ -23,16 +23,30 @@
     "AdAstraJetSuitMixin",
     "VsPacketThreadMixin",
     "VsDragListMixin",
+    "VsOpenSpaceMixin",
     "CrewReachMixin",
     "CrewDigMixin",
-    "CrewMenuMixin"
+    "CrewMenuMixin",
+    "ClockworkPropellerMixin",
+    "ClockworkGasThrusterMixin",
+    "TrackworkWheelMixin",
+    "TrackworkTrackMixin",
+    "TrackworkWheelSpringsMixin",
+    "TrackworkTrackSpringsMixin",
+    "TrackworkFloorMixin",
+    "TrackworkOwnDeckMixin"
   ],
   "client": [
     "client.CosmicRaySwitchMixin",
     "client.CosmicRenderSwitchMixin",
     "client.KeyLookupMixin",
     "client.KeyHeldMixin",
-    "client.CrewAimMixin"
+    "client.CrewAimMixin",
+    "client.DrawnShipAimMixin",
+    "client.TrackworkWheelLookMixin",
+    "client.TrackworkTrackLookMixin",
+    "client.TrackworkAngleMixin",
+    "client.TrackworkScrollMixin"
   ],
   "injectors": {
     "defaultRequire": 0

@@ -32,6 +32,8 @@ public final class ShipForces implements ShipPhysicsListener {
     private final org.joml.Vector3d heldWorld = new org.joml.Vector3d();
     /** 2.10.0: the ship's named channels (cockpit blocks, the helm's own demands) and the helm that flies it. */
     public final bons.spaceprogram.ships.helm.ShipBus bus = new bons.spaceprogram.ships.helm.ShipBus();
+    /** 2.15.0 (ND2): the ship's fission reactors, as its Steam Regulators report them. */
+    public final bons.spaceprogram.ships.reactor.ReactorWatch reactors = new bons.spaceprogram.ships.reactor.ReactorWatch();
     /** Counts every source put or removed: the helm looks for engines again when it changes. */
     private final java.util.concurrent.atomic.AtomicInteger changes = new java.util.concurrent.atomic.AtomicInteger();
 
@@ -102,6 +104,8 @@ public final class ShipForces implements ShipPhysicsListener {
         for (ForceSource source : sources.values()) {
             if (source instanceof ThrusterSource t) {
                 t.addTo(thrust, ship);
+            } else if (source instanceof JetSource j) {
+                j.addTo(thrust, ship);
             } else if (source instanceof DragSource d) {
                 d.addTo(drag);
             } else if (source instanceof GyroSource g) {

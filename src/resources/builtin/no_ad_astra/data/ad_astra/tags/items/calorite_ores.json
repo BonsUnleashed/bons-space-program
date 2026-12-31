@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "bons_space_program:venus_calorite_ore",
+    {
+      "id": "#c:calorite_ores",
+      "required": false
+    },
+    {
+      "id": "#forge:ores/calorite",
+      "required": false
+    },
+    "cosmos:raw_nickel_stone"
+  ]
+}

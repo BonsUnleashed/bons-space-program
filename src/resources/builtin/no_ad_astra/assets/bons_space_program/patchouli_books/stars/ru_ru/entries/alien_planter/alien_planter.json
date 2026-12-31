@@ -1,0 +1,32 @@
+{
+  "name": "Инопланетная теплица",
+  "icon": "bons_space_program:alien_planter",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Она выращивает под стеклом растения из других миров, в любом мире. Нажмите ПКМ с растением в руке, затем дайте ей воду: ведром или по трубе. Каждые две минуты вырастает один черенок, новое растение того же вида, за 250 мБ воды."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Костная мука или аммиак, поданный по трубе из газозаборника, ускоряют её втрое. Пустая рука берёт черенки, а если красться с пустыми обеими руками, заберёте и растение. Воронки приносят костную муку и уносят черенки; компаратор показывает, насколько она заполнена.$(br2)Каждый черенок также даёт 200 мБ кислорода баку или машине рядом."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/alien_planter",
+      "text": "С деталями Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/alien_planter",
+      "text": "С деталями Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/alien_planter",
+      "text": "С деталями Create.",
+      "flag": "mod:create"
+    }
+  ]
+}

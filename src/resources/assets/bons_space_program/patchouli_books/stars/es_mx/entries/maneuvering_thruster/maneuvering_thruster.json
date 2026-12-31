@@ -1,0 +1,32 @@
+{
+ "name": "Propulsor de maniobra",
+ "icon": "bons_space_program:maneuvering_thruster",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Cuatro chorros pequeños en un bloque. Pulsa el casco con él y se queda ahí, con la parte de atrás hacia la nave. Cada chorro sopla hacia un lado y empuja la nave hacia el otro con 20 kN, por 64 FE y 8 mB de agua por tick."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "El $(l:helm/helm)timón$(/l) los usa para girar y moverse de lado, y así acoplarse es mucho más fácil. Ponlos lejos del centro de la nave: cerca de la proa y de la popa es donde mejor la giran.$(br2)Sin timón, una señal de redstone en uno de sus lados enciende el chorro de ese lado. La energía y el agua entran por detrás."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/maneuvering_thruster",
+   "text": "Con piezas de Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/maneuvering_thruster",
+   "text": "Con piezas de Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:maneuvering_thruster",
+   "flag": "mod:create",
+   "text": "Con piezas de Create."
+  }
+ ]
+}

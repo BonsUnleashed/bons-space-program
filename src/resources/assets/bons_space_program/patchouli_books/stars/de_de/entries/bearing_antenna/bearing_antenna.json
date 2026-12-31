@@ -1,0 +1,28 @@
+{
+ "name": "Peilantenne",
+ "icon": "bons_space_program:bearing_antenna",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Eine drehende Antenne, die Signale für den $(item)Peilschirm$() auffängt. Setze sie mit vier freien Blöcken davor auf den Rumpf oder höchstens 48 Blöcke von einem Schirm an einer Basis entfernt.$(br2)Rechtsklicke sie mit leerer Hand, um zu sehen, ob sie frei ist."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/bearing_antenna",
+   "text": "Mit Teilen aus Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/bearing_antenna",
+   "text": "Mit Teilen aus Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/bearing_antenna",
+   "text": "Mit Teilen aus Create.",
+   "flag": "mod:create"
+  }
+ ]
+}

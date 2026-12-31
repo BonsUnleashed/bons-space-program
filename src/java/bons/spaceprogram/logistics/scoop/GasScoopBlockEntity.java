@@ -3,6 +3,7 @@ package bons.spaceprogram.logistics.scoop;
 import bons.spaceprogram.logistics.Logistics;
 import bons.spaceprogram.logistics.SpaceConfig;
 import bons.spaceprogram.logistics.advancement.SpaceTriggers;
+import bons.spaceprogram.standin.CosmicPower;
 import java.util.Map;
 import java.util.UUID;
 import net.minecraft.ChatFormatting;
@@ -12,6 +13,7 @@ import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.DirectionalBlock;
@@ -117,6 +119,9 @@ public class GasScoopBlockEntity extends BlockEntity {
         Level level = this.f_58857_;
         if (level == null) {
             return;
+        }
+        if (level instanceof ServerLevel server) {
+            CosmicPower.draw(server, this, energy);
         }
         Direction intake = state.m_61143_(DirectionalBlock.f_52588_);
         if (++timer % CYCLE == 0) {

@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "bons_space_program:wonder_bee_garden",
+      "weight": 1
+    },
+    {
+      "structure": "bons_space_program:wonder_cool_court",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 90,
+    "separation": 40,
+    "salt": 1230050004
+  }
+}

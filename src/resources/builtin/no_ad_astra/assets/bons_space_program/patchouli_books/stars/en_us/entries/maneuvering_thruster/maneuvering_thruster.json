@@ -1,0 +1,32 @@
+{
+  "name": "Maneuvering Thruster",
+  "icon": "bons_space_program:maneuvering_thruster",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Four small jets on one block. Click the hull with it and it sits there with its back to the ship. Each jet blows to one side and pushes the ship the other way with 20 kN, for 64 FE and 8 mB of water per tick."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The $(l:helm/helm)Helm$(/l) uses them to turn and to move sideways, which makes docking much easier. Put them far from the middle of the ship: near the bow and near the stern they turn it best.$(br2)Without a helm, a redstone signal at one of its sides fires the jet on that side. Energy and water go in through the back."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/maneuvering_thruster",
+      "text": "With Cosmic Horizons parts."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/maneuvering_thruster",
+      "text": "With Mekanism parts.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:maneuvering_thruster",
+      "flag": "mod:create",
+      "text": "With Create parts."
+    }
+  ]
+}

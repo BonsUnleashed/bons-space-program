@@ -41,6 +41,7 @@ import net.minecraft.world.level.levelgen.structure.StructurePiece;
 import net.minecraft.world.level.levelgen.structure.StructureStart;
 import net.minecraft.world.level.levelgen.structure.StructureType;
 import net.minecraft.world.level.levelgen.structure.pieces.StructurePieceType;
+import net.minecraft.world.phys.AABB;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.AddReloadListenerEvent;
 import net.minecraftforge.event.TickEvent;
@@ -69,6 +70,8 @@ public final class Wonders {
             PIECES.register("wonder", () -> (StructurePieceType.ContextlessType) WonderPiece::new);
 
     private static final String SEEN = "bons_space_program_wonders";
+    /** 2.16.0: the name of a derelict ship with a passenger ends so. It is announced like the empty one: nothing gives it away. */
+    private static final String ABOARD = "_b";
     /** A wonder already seen says its name again after this long (ticks). */
     private static final long AGAIN = 24000L;
 
@@ -264,6 +267,17 @@ public final class Wonders {
         return false;
     }
 
+    /** 2.16.0: the whole box of the loaded wonder that holds this point, or null (Stowaway: how far its ship reaches). */
+    public static AABB around(Level level, BlockPos pos) {
+        for (Active a : active.getOrDefault(level.m_46472_(), NONE)) {
+            Box b = a.box();
+            if (b.holds(pos.m_123341_(), pos.m_123342_(), pos.m_123343_())) {
+                return new AABB(b.x0(), b.y0(), b.z0(), b.x1() + 1, b.y1() + 1, b.z1() + 1);
+            }
+        }
+        return null;
+    }
+
     /** Whether any wonder of this level sets a gravity of its own. */
     public static boolean gravityIn(Level level) {
         return !active.isEmpty() && active.containsKey(level.m_46472_());
@@ -325,7 +339,7 @@ public final class Wonders {
         CompoundTag data = player.getPersistentData();
         CompoundTag kept = data.m_128469_("PlayerPersisted");             // survives death, as other mods' notes do
         CompoundTag seen = kept.m_128469_(SEEN);
-        String id = a.wonder().wonder;
+        String id = a.wonder().wonder.endsWith(ABOARD) ? a.wonder().wonder.substring(0, a.wonder().wonder.length() - ABOARD.length()) : a.wonder().wonder;
         boolean first = !seen.m_128441_(id);
         long last = first ? 0L : seen.m_128454_(id);
         if (!first && now >= last && now - last < 200L) {

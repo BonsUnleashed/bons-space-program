@@ -21,6 +21,7 @@ public final class CompatConfig {
     private static ForgeConfigSpec.ConfigValue<java.util.List<? extends String>> DH_NO_GENERATION;
     private static ForgeConfigSpec.BooleanValue SKIP_ENTITY_SAVE;
     private static ForgeConfigSpec.BooleanValue ROCKET_ROUTES;
+    private static ForgeConfigSpec.BooleanValue CREW_ROUTES;
     private static ForgeConfigSpec.BooleanValue DRY_LANDING;
     private static ForgeConfigSpec.IntValue DRY_RADIUS;
     private static ForgeConfigSpec.ConfigValue<java.util.List<? extends String>> DH_NO_RENDERING;
@@ -165,8 +166,9 @@ public final class CompatConfig {
                         "the next save; emptying the list or removing this mod brings them back, with what was built there). Their",
                         "Ad Astra planet records go with them, so its rocket menu never looks up a missing dimension; Ad Astra's",
                         "machines and items stay. [\"ad_astra\"] = Ad Astra's own 5 planets and 6 orbits are gone and space travel",
-                        "uses Cosmic Horizons only (players who logged out there join in the overworld). Default: empty, every",
-                        "dimension stays. Takes effect at world load.")
+                        "uses Cosmic Horizons only. Players who logged out there come back at their bed or where the world begins, and",
+                        "a ship that stands there waits until its world is back. Default: empty, every dimension stays. Takes",
+                        "effect at world load.")
                 .defineList("removed_dimension_namespaces", java.util.List.of(), o -> o instanceof String s && !s.isBlank());
         ACID_VENUS_ONLY = b.comment("Cosmic Horizons' sulphuric acid deletes neighbouring blocks only on Venus (cosmos:venuslands); acid carried",
                         "elsewhere in a bucket no longer eats blocks.")
@@ -195,6 +197,11 @@ public final class CompatConfig {
                         "a planet stays (Sol space for Earth), so space stations still work. Takes effect at the next data reload",
                         "(/reload or restart).")
                 .define("ad_astra_rockets_to_cosmic_planets", true);
+        CREW_ROUTES = b.comment("False = an Ad Astra rocket with a player aboard flies only between the world it left, that world's own space stations",
+                        "and its neighbour: a planet's moon, a moon's planet. To Cosmic Horizons' other planets people travel by ship or nodule, through space. Unmanned cargo",
+                        "rockets still reach every planet of their tier. True = the planet menu takes crews to every planet of the",
+                        "rocket's tier, as up to 2.14.0.")
+                .define("ad_astra_crews_to_other_planets", false);
         DRY_LANDING = b.comment("An Ad Astra landing on a Cosmic Horizons planet, away from the player's own launch spot there, comes down on",
                         "the nearest dry ground (Cosmic Horizons' planets have acid, lava, water and powder-snow seas; Ad Astra's had none).")
                 .define("ad_astra_dry_landing", true);
@@ -606,6 +613,10 @@ public final class CompatConfig {
 
     public static boolean rocketRoutes() {
         return get(ROCKET_ROUTES, true);
+    }
+
+    public static boolean crewsToOtherPlanets() {
+        return get(CREW_ROUTES, false);
     }
 
     public static boolean dryLanding() {

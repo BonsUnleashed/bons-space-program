@@ -28,9 +28,14 @@ public final class SpaceProgramConfig {
                 "gravity, star-system fauna, Lunarian trades.").push("compat");
         bons.spaceprogram.compat.CompatConfig.define(common);
         common.pop();
-        common.comment("Ad Astra's oxygen and temperature rules in Cosmic Horizons' worlds, suits, ship oxygen, Mars' warm depths.")
+        common.comment(bons.spaceprogram.lifesupport.Air.AD_ASTRA
+                        ? "Ad Astra's oxygen and temperature rules in Cosmic Horizons' worlds, suits, ship oxygen, Mars' warm depths."
+                        : "Air and temperature in Cosmic Horizons' worlds, suits, ships' cabins, Mars' warm depths.")
                 .push("life_support");
         bons.spaceprogram.lifesupport.LifeConfig.define(common);
+        if (!bons.spaceprogram.lifesupport.Air.AD_ASTRA) {   // 2.21.0: our own Oxygen Distributor and gauge
+            bons.spaceprogram.lifesupport.LifeConfig.defineRooms(common);
+        }
         common.pop();
         common.comment("Round planets: entering a planet follows its round shape (set the same on the server and every client).")
                 .push("planets");
@@ -41,6 +46,7 @@ public final class SpaceProgramConfig {
         common.pop();
         bons.spaceprogram.logistics.SpaceConfig.define(common);   // [stations], [cargo], [scoop], [advancements]
         bons.spaceprogram.outpost.OutpostConfig.define(common);   // 2.12.0: [greenhouse], [gases]
+        bons.spaceprogram.frontier.FrontierConfig.define(common);   // 2.19.0: [refuel], [garden_deck], [airlocks], [bearings], [rovers]
         common.comment("Europa's ocean life.").push("europa");
         bons.spaceprogram.europa.EuropaConfig.define(common);
         common.pop();

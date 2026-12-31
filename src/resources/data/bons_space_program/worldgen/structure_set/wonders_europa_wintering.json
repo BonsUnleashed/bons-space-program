@@ -3,12 +3,16 @@
     {
       "structure": "bons_space_program:wonder_the_wintering",
       "weight": 1
+    },
+    {
+      "structure": "bons_space_program:wonder_lake_room",
+      "weight": 1
     }
   ],
   "placement": {
     "type": "minecraft:random_spread",
-    "spacing": 108,
-    "separation": 50,
+    "spacing": 84,
+    "separation": 38,
     "salt": 2143679438,
     "exclusion_zone": {
       "other_set": "bons_space_program:wonders_europa",

@@ -33,6 +33,13 @@ public final class LifeConfig {
     private static ForgeConfigSpec.ConfigValue<List<? extends String>> LIQUID_OCEANS;
     private static ForgeConfigSpec.BooleanValue SUIT_HUD;
     private static ForgeConfigSpec.BooleanValue CABIN_HUD;
+    private static ForgeConfigSpec.IntValue ROOM_BLOCKS;
+    private static ForgeConfigSpec.IntValue ROOM_ROUND;
+    private static ForgeConfigSpec.IntValue ROOM_PER_OXYGEN;
+    private static ForgeConfigSpec.IntValue ROOM_PER_POWER;
+    private static ForgeConfigSpec.IntValue GAUGE_X;
+    private static ForgeConfigSpec.IntValue GAUGE_Y;
+    private static ForgeConfigSpec.DoubleValue GAUGE_SCALE;
     private static volatile java.util.Set<ResourceKey<Level>> liquidOceans = java.util.Set.of(
             ResourceKey.m_135785_(net.minecraft.core.registries.Registries.f_256858_, new ResourceLocation("cosmos", "europa_lands")));
     private static volatile java.util.Set<ResourceKey<Level>> warmDims = java.util.Set.of();
@@ -56,14 +63,24 @@ public final class LifeConfig {
 
     private static volatile Map<ResourceLocation, Atmosphere> table = Map.of();
 
+    /** 2.21.0: what the settings file says about a setting: without Ad Astra, and as always with it. */
+    private static String[] says(String[] without, String... with) {
+        return Air.AD_ASTRA ? with : without;
+    }
+
     public static void define(ForgeConfigSpec.Builder b) {
         b.push("atmosphere");
-        ATMOSPHERES_ON = b.comment("Ad Astra's oxygen and temperature rules apply in the dimensions below (it treats every dimension without an",
+        ATMOSPHERES_ON = b.comment(says(new String[] {
+                        "The worlds in the list below have no air, or are too cold or too hot. Every world that is not in it has air, at 15 C.",
+                        "Living things take 2 damage a second without air unless they wear a space suit with oxygen or stand in a room that",
+                        "an Oxygen Distributor keeps full of air; below -50 C they freeze and above 70 C they burn without suits made for it.",
+                        "Blocks stay as they are: torches burn, plants live, water neither freezes nor boils off (Ad Astra, when it is",
+                        "installed, has rules for blocks in airless worlds as well)."}, "Ad Astra's oxygen and temperature rules apply in the dimensions below (it treats every dimension without an",
                         "Ad Astra planet as breathable at 15 C). Living things take 2 damage a second without air unless they wear a",
                         "space suit with oxygen or stand in an oxygen distributor's bubble; below -50 C they freeze and above 70 C they",
                         "burn without suits made for it. Blocks in airless dimensions react as on Ad Astra's planets: water freezes",
                         "below -20 C and boils off above 70 C (waterlogged blocks dry out); between the two, plants, leaves, torches,",
-                        "lanterns and fire are destroyed, campfires and candles go out and grass turns to dirt.")
+                        "lanterns and fire are destroyed, campfires and candles go out and grass turns to dirt."))
                 .define("enabled", true);
         ATMOSPHERES = b.comment("dimension=air,temperature: air is 'none' or 'breathable', temperature in degrees Celsius.")
                 .defineList("atmospheres", DEFAULT_ATMOSPHERES, o -> o instanceof String s && parse(s) != null);
@@ -77,9 +94,12 @@ public final class LifeConfig {
                 .defineList("liquid_ocean_dimensions", List.of("cosmos:europa_lands"), o -> o instanceof String s && ResourceLocation.m_135820_(s) != null);
         b.pop();
         b.push("suits");
-        SUIT_TANKS = b.comment("Cosmic Horizons' suit chestplates hold oxygen like Ad Astra's suits (fill them in Ad Astra's Oxygen Loader);",
+        SUIT_TANKS = b.comment(says(new String[] {
+                        "Cosmic Horizons' suit chestplates hold oxygen. Right-click an Oxygen Distributor, or another machine of this mod that",
+                        "holds oxygen, to fill the one you wear. A full suit protects from the cold; the nickel suit also resists heat.",
+                        "A suit uses 1 mB of oxygen every 12 ticks outside breathable air: 1,000 mB last 10 minutes."}, "Cosmic Horizons' suit chestplates hold oxygen like Ad Astra's suits (fill them in Ad Astra's Oxygen Loader);",
                         "a full Cosmic Horizons suit counts as an Ad Astra space suit (cold protection; the nickel suit also resists heat).",
-                        "A suit uses 1 mB of oxygen every 12 ticks outside breathable air: 1,000 mB last 10 minutes.")
+                        "A suit uses 1 mB of oxygen every 12 ticks outside breathable air: 1,000 mB last 10 minutes."))
                 .define("cosmic_suits_hold_oxygen", true);
         STEEL_TANK = b.comment("Oxygen tank of the steel suit chestplate, mB (Ad Astra's space suit: 1000).")
                 .defineInRange("steel_suit_tank_mb", 1000, 1, 1000000);
@@ -89,8 +109,10 @@ public final class LifeConfig {
                 .defineInRange("nickel_suit_tank_mb", 4000, 1, 1000000);
         AD_SUITS_FLY = b.comment("Ad Astra's space suits give Cosmic Horizons' zero-gravity suit thrust in its space worlds, like its own suits.")
                 .define("ad_astra_suits_fly_in_space", true);
-        SUIT_HUD = b.comment("Client: under the suit's oxygen gauge, show whether the wearer stands in vacuum, in a bubble or in air, and",
-                        "the temperature there (what Ad Astra last sent this client).")
+        SUIT_HUD = b.comment(says(new String[] {
+                        "Client: under the suit's oxygen gauge, show whether the wearer stands in vacuum, in a bubble or in air, and",
+                        "the temperature there."}, "Client: under the suit's oxygen gauge, show whether the wearer stands in vacuum, in a bubble or in air, and",
+                        "the temperature there (what Ad Astra last sent this client)."))
                 .define("suit_hud_air_and_temperature", true);
         // ---- 2.6.0 (space sweep 4 C5)
         CABIN_HUD = b.comment("Client: without a full suit, the same two lines (vacuum, bubble or air, and the temperature) where the gauge",
@@ -99,8 +121,10 @@ public final class LifeConfig {
                 .define("cabin_hud_air_and_temperature", true);
         b.pop();
         b.push("ships");
-        SHIP_BUBBLES = b.comment("An Ad Astra oxygen distributor on a Valkyrien Skies ship keeps the people on that ship alive: its bubble",
-                        "lies in the ship's own coordinates, so positions on the ship are also looked up there.")
+        SHIP_BUBBLES = b.comment(says(new String[] {
+                        "An Oxygen Distributor on a Valkyrien Skies ship keeps the people on that ship alive: its room lies in the ship's",
+                        "own coordinates, so positions on the ship are also looked up there."}, "An Ad Astra oxygen distributor on a Valkyrien Skies ship keeps the people on that ship alive: its bubble",
+                        "lies in the ship's own coordinates, so positions on the ship are also looked up there."))
                 .define("oxygen_bubbles_on_ships", true);
         CARRY_AIR = b.comment("A ship's cabin air (and the gravity of its gravity normalizers) goes with it when it jumps to another world:",
                         "the new world has it in the same tick, and the machines keep their bubble lists. Ad Astra rebuilt it only at",
@@ -145,6 +169,44 @@ public final class LifeConfig {
         b.pop();
     }
 
+    /** 2.21.0: the Oxygen Distributor this mod brings when Ad Astra is not there, and the place of the gauge, else a setting of Ad Astra's. */
+    public static void defineRooms(ForgeConfigSpec.Builder b) {
+        b.comment("Rooms with air: the Oxygen Distributor (this section is only there without Ad Astra).").push("rooms");
+        ROOM_BLOCKS = b.comment("Most blocks one distributor keeps in air. A room with a hole in it loses its air into the open: the machine then fills",
+                        "the blocks nearest to it, this many.").defineInRange("room_blocks", 6000, 64, 60000);
+        ROOM_ROUND = b.comment("Ticks between two looks at the room (walls built or broken, doors).").defineInRange("room_round_ticks", 100, 10, 1200);
+        ROOM_PER_OXYGEN = b.comment("It uses 1 mB of oxygen a tick for every so many blocks of its room, and never less than 1.")
+                .defineInRange("blocks_per_oxygen", 1500, 1, 1000000);
+        ROOM_PER_POWER = b.comment("It uses 1 FE a tick for every so many blocks of its room, and never less than 1.").defineInRange("blocks_per_power", 50, 1, 1000000);
+        b.pop();
+        b.comment("Client: the place and size of the suit's oxygen gauge (this section is only there without Ad Astra).").push("gauge");
+        GAUGE_X = b.comment("From the left edge of the screen; the gauge is 62 wide and, with its three lines, 85 high.").defineInRange("gauge_x", 5, 0, 10000);
+        GAUGE_Y = b.comment("From the top edge.").defineInRange("gauge_y", 25, 0, 10000);
+        GAUGE_SCALE = b.comment("Its size. The two numbers above are multiplied by it.").defineInRange("gauge_scale", 1.0, 0.1, 10.0);
+        b.pop();
+    }
+
+    /** x, y, scale. */
+    static float[] gauge() {
+        return new float[] {get(GAUGE_X, 5), get(GAUGE_Y, 25), get(GAUGE_SCALE, 1.0).floatValue()};
+    }
+
+    public static int roomBlocks() {
+        return get(ROOM_BLOCKS, 6000);
+    }
+
+    public static int roomRound() {
+        return get(ROOM_ROUND, 100);
+    }
+
+    public static int roomBlocksPerOxygen() {
+        return get(ROOM_PER_OXYGEN, 1500);
+    }
+
+    public static int roomBlocksPerPower() {
+        return get(ROOM_PER_POWER, 50);
+    }
+
     private LifeConfig() {
     }
 
@@ -179,7 +241,7 @@ public final class LifeConfig {
                 }
             }
             table = Map.copyOf(parsed);
-            BonsLifeSupport.LOG.info("Bons Space Program [life support]: Ad Astra atmospheres for {} dimensions{}", parsed.size(),
+            BonsLifeSupport.LOG.info("Bons Space Program [life support]: {}atmospheres for {} dimensions{}", Air.AD_ASTRA ? "Ad Astra " : "", parsed.size(),
                     ATMOSPHERES_ON.get() ? "" : " (switched off)");
             java.util.Set<ResourceKey<Level>> dims = new java.util.HashSet<>();
             for (String s : WARM_DIMS.get()) {

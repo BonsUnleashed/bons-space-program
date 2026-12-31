@@ -1,5 +1,6 @@
 package bons.spaceprogram.logistics.cargo;
 
+import bons.spaceprogram.lifesupport.Air;
 import bons.spaceprogram.logistics.StarSystems;
 import bons.spaceprogram.logistics.compat.VsBridge;
 import java.util.List;
@@ -144,10 +145,10 @@ public class FlightCardItem extends Item {
         tag.m_128473_(SHIP_NAME);
         Component named = padName(tag);
         if (named != null) {
-            return Component.m_237110_(CargoRockets.docksStraightIn(level, pos) ? "text.bons_space_program.card.bound_named_docks"
+            return Component.m_237110_(Air.AD_ASTRA && CargoRockets.docksStraightIn(level, pos) ? "text.bons_space_program.card.bound_named_docks"
                     : "text.bons_space_program.card.bound_named", named, StarSystems.planetName(level.m_46472_())).m_130940_(ChatFormatting.AQUA);
         }
-        String key = CargoRockets.docksStraightIn(level, pos) ? "text.bons_space_program.card.bound_docks" : "text.bons_space_program.card.bound";
+        String key = Air.AD_ASTRA && CargoRockets.docksStraightIn(level, pos) ? "text.bons_space_program.card.bound_docks" : "text.bons_space_program.card.bound";
         return Component.m_237110_(key, StarSystems.planetName(level.m_46472_()), pos.m_123341_(), pos.m_123342_(), pos.m_123343_())
                 .m_130940_(ChatFormatting.AQUA);
     }

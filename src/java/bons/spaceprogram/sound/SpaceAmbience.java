@@ -46,14 +46,14 @@ final class SpaceAmbience {
         }
     }
 
-    /** There is air where the player is, by Ad Astra's own last word to this client (a sealed cabin or station counts). */
+    /** There is air where the player is, by the server's last word to this client (a sealed cabin or station counts). */
     private static boolean air() {
         if (!adAstra) {
             return false;
         }
         try {
-            var here = earth.terrarium.adastra.client.utils.ClientData.getLocalData();
-            return here != null && here != bons.spaceprogram.compat.AdAstraFastPaths.JOIN_SEED && here.oxygen();
+            var here = bons.spaceprogram.lifesupport.ClientAir.it().here();
+            return here != null && here.said() && here.oxygen();
         } catch (LinkageError e) {
             adAstra = false;
             return false;

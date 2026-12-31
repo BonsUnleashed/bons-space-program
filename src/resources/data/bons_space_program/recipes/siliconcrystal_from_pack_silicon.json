@@ -1,4 +1,11 @@
 {
+  "conditions": [
+    {
+      "type": "bons_space_program:other_in_tag",
+      "tag": "forge:silicon",
+      "than": "cosmos:siliconcrystal"
+    }
+  ],
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
     {

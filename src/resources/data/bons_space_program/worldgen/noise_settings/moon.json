@@ -25,10 +25,10 @@
     "vegetation": "bons_space_program:moon/vegetation",
     "continents": "bons_space_program:moon/continents",
     "erosion": "bons_space_program:moon/erosion",
-    "depth": 0.0,
-    "ridges": "bons_space_program:moon/ridges",
+    "depth": "bons_space_program:moon/halls/inside",
+    "ridges": "bons_space_program:moon/halls/kind",
     "initial_density_without_jaggedness": "bons_space_program:moon/initial",
-    "final_density": "bons_space_program:moon/final",
+    "final_density": "bons_space_program:moon/halls/final",
     "vein_toggle": 0.0,
     "vein_ridged": 0.0,
     "vein_gap": 0.0
@@ -55,6 +55,10 @@
             "Name": "cosmos:highly_compressed_ice"
           }
         }
+      },
+      {
+        "type": "bons_space_program:moon_halls",
+        "halls": "bons_space_program:moon/halls/void"
       },
       {
         "type": "minecraft:condition",

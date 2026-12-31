@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "cosmos:titanium_block",
+    {
+      "id": "#c:desh_blocks",
+      "required": false
+    },
+    {
+      "id": "#forge:storage_blocks/desh",
+      "required": false
+    }
+  ]
+}

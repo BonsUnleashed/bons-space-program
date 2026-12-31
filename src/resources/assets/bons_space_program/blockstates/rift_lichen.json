@@ -1,0 +1,152 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "north": "true"
+   },
+   "apply": {
+    "model": "bons_space_program:block/moon_halls/rift_lichen",
+    "uvlock": true
+   }
+  },
+  {
+   "when": {
+    "east": "true"
+   },
+   "apply": {
+    "model": "bons_space_program:block/moon_halls/rift_lichen",
+    "uvlock": true,
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "south": "true"
+   },
+   "apply": {
+    "model": "bons_space_program:block/moon_halls/rift_lichen",
+    "uvlock": true,
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "west": "true"
+   },
+   "apply": {
+    "model": "bons_space_program:block/moon_halls/rift_lichen",
+    "uvlock": true,
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "up": "true"
+   },
+   "apply": {
+    "model": "bons_space_program:block/moon_halls/rift_lichen",
+    "uvlock": true,
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "down": "true"
+   },
+   "apply": {
+    "model": "bons_space_program:block/moon_halls/rift_lichen",
+    "uvlock": true,
+    "x": 90
+   }
+  },
+  {
+   "when": {
+    "north": "false",
+    "east": "false",
+    "south": "false",
+    "west": "false",
+    "up": "false",
+    "down": "false"
+   },
+   "apply": {
+    "model": "bons_space_program:block/moon_halls/rift_lichen",
+    "uvlock": true
+   }
+  },
+  {
+   "when": {
+    "north": "false",
+    "east": "false",
+    "south": "false",
+    "west": "false",
+    "up": "false",
+    "down": "false"
+   },
+   "apply": {
+    "model": "bons_space_program:block/moon_halls/rift_lichen",
+    "uvlock": true,
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "north": "false",
+    "east": "false",
+    "south": "false",
+    "west": "false",
+    "up": "false",
+    "down": "false"
+   },
+   "apply": {
+    "model": "bons_space_program:block/moon_halls/rift_lichen",
+    "uvlock": true,
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "north": "false",
+    "east": "false",
+    "south": "false",
+    "west": "false",
+    "up": "false",
+    "down": "false"
+   },
+   "apply": {
+    "model": "bons_space_program:block/moon_halls/rift_lichen",
+    "uvlock": true,
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "north": "false",
+    "east": "false",
+    "south": "false",
+    "west": "false",
+    "up": "false",
+    "down": "false"
+   },
+   "apply": {
+    "model": "bons_space_program:block/moon_halls/rift_lichen",
+    "uvlock": true,
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "north": "false",
+    "east": "false",
+    "south": "false",
+    "west": "false",
+    "up": "false",
+    "down": "false"
+   },
+   "apply": {
+    "model": "bons_space_program:block/moon_halls/rift_lichen",
+    "uvlock": true,
+    "x": 90
+   }
+  }
+ ]
+}

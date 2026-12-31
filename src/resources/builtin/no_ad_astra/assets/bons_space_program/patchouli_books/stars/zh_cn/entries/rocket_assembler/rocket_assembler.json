@@ -1,0 +1,32 @@
+{
+  "name": "火箭组装器",
+  "icon": "bons_space_program:rocket_assembler",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "在组装器绿色的正面上建造飞船，然后从其他任意面给组装器一个红石脉冲。与正面方块相连的一切都会变成一艘 Valkyrien Skies 飞船，包括机器及其内容物。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "侧面指示灯显示结果。绿色：完成。黄色：再试一次（区块未加载、能量不足、另一个组装器正在工作）。红色：修正建造（正面没有东西、飞船接触组装器、过大，或含有不可组装的方块）。安装 Jade 时，看向它即可阅读原因。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/rocket_assembler",
+      "text": "使用 Cosmic Horizons 零件时。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/rocket_assembler",
+      "text": "使用 Mekanism 零件时。",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:rocket_assembler",
+      "flag": "mod:create",
+      "text": "使用 Create 零件时。"
+    }
+  ]
+}

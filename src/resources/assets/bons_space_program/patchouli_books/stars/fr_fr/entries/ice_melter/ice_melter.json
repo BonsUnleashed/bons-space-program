@@ -1,0 +1,32 @@
+{
+ "name": "Fondeur de glace",
+ "icon": "bons_space_program:ice_melter",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Une sonde chaude descend dans la glace et remonte de l'eau, jusqu'à 10 mB par tick pour 60 FE.$(br2)Il lui faut de la glace, de la neige ou du pergélisol à 4 blocs en dessous au plus. Il agit à travers un plancher, ou sous un vaisseau posé et à plat."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Il examine les 36 blocs juste en dessous : plus il y a de glace, plus il va vite. La glace reste en place.$(br2)L'eau sort par la prise bleue à l'arrière. Placez un $(item)Électrolyseur$() dos à dos avec lui, et un monde gelé remplit les réservoirs d'hydrogène."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/ice_melter",
+   "text": "Avec des pièces d'Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/ice_melter",
+   "text": "Avec des pièces de Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/ice_melter",
+   "text": "Avec des pièces de Create.",
+   "flag": "mod:create"
+  }
+ ]
+}

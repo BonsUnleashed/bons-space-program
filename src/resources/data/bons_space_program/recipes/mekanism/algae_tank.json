@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "pattern": [
+    "SLS",
+    "GKG",
+    "STS"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:ingots/steel"
+    },
+    "L": {
+      "item": "minecraft:glowstone"
+    },
+    "G": {
+      "tag": "forge:glass"
+    },
+    "K": {
+      "item": "minecraft:kelp"
+    },
+    "T": {
+      "item": "mekanism:basic_fluid_tank"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:algae_tank"
+  }
+}

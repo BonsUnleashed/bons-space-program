@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PVP",
+    "TNT",
+    "PCP"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/steel"
+    },
+    "V": {
+      "item": "bons_space_program:vent"
+    },
+    "T": {
+      "item": "minecraft:bucket"
+    },
+    "N": {
+      "tag": "forge:plates/nickel"
+    },
+    "C": {
+      "item": "cosmos:siliconchip"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:sabatier_unit"
+  }
+}

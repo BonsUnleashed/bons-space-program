@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PKP",
+    "POP",
+    "PKP"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/steel"
+    },
+    "K": {
+      "item": "minecraft:dried_kelp"
+    },
+    "O": {
+      "item": "minecraft:piston"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:pressure_door",
+    "count": 4
+  }
+}

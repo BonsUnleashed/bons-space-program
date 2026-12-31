@@ -1,0 +1,32 @@
+{
+  "name": "Электролизёр",
+  "icon": "bons_space_program:electrolyser",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Он расщепляет воду на жидкий водород и жидкий кислород в отношении два к одному, как раз так их сжигают водородные двигатели.$(br2)Каждый такт он делает 4 мБ водорода и 2 мБ кислорода из 4 мБ воды и 340 FE."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если смотреть спереди, кислород выходит из зелёного порта слева, водород из оранжевого порта справа. Вода подаётся в синий порт сзади.$(br2)Когда один из двух баков полон, излишек этого газа выпускается. Поэтому в кабине его можно ставить ради одного кислорода."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/electrolyser",
+      "text": "С деталями Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/electrolyser",
+      "text": "С деталями Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/electrolyser",
+      "text": "С деталями Create.",
+      "flag": "mod:create"
+    }
+  ]
+}

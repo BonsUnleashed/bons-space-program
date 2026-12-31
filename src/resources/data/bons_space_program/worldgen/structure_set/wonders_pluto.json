@@ -3,12 +3,16 @@
     {
       "structure": "bons_space_program:wonder_needle_cave",
       "weight": 1
+    },
+    {
+      "structure": "bons_space_program:wonder_glasshouse",
+      "weight": 1
     }
   ],
   "placement": {
     "type": "minecraft:random_spread",
-    "spacing": 109,
-    "separation": 49,
+    "spacing": 94,
+    "separation": 42,
     "salt": 644909409
   }
 }

@@ -5,14 +5,27 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "Ein 3×3×3-Antrieb mit Dampf: 30.000 kN bei vollem Signal mit 20.000 mB Dampf pro Tick, so viel wie eine Spaltbrennstoffanordnung bei voller Verbrennung liefert. Gib ihm einen eigenen Reaktorkreislauf. Im Modus POSITION schiebt er in seiner Mitte; der Modus GLOBAL ist schonender für große Schiffe."
+   "text": "Ein 3×3×3-Antrieb, der mit Mekanism-Dampf statt Energie läuft: 30.000 kN bei vollem Signal mit 20.000 mB Dampf pro Tick, so viel wie eine Spaltbrennstoffanordnung bei voller Verbrennung liefert. Gib ihm einen eigenen Reaktorkreislauf mit einem $(l:steam_regulator/steam_regulator)Dampfregler$(/l). Im Modus POSITION schiebt er in seiner Mitte; der Modus GLOBAL ist schonender für große Schiffe."
   },
   {
    "type": "patchouli:text",
-   "text": "Platziere ihn an einem Rumpf: Seine Schubseite sitzt auf dem angeklickten Block. Dampf geht in jeden seiner 27 Blöcke; Wasser kommt aus jeder Seite außer der Düse wieder heraus. Jeder Block nimmt das Redstone-Signal und einen Computer an. Wird irgendein Block davon abgebaut, ist der ganze Antrieb zerstört."
+   "text": "Platziere ihn an einem Rumpf: Seine Schubseite sitzt auf dem angeklickten Block, und auf ihr liegen die Anschlüsse.$(br2)$(l)Weiß$(), in der Mitte: Frischdampf hinein.$(br)$(l)Blau$(), an den Ecken: Abdampf wieder heraus.$(br)$(l)Grün$(), an den Kanten: flüssiger Sauerstoff hinein."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Ein Druckschlauch von einem blauen Anschluss zu einer blauen Seite eines $(l:steam_regulator/steam_regulator)Dampfreglers$(/l) schließt den Kreislauf. Ein Wasserrohr an einem blauen Anschluss bekommt dasselbe als Wasser. Was nichts aufnimmt, wird abgelassen. Die anderen Seiten haben keine Anschlüsse. Lass einen Block Abstand zwischen den Schläuchen für Frischdampf und Abdampf: Nebeneinander verbinden sie sich zu einer Leitung."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Nachbrenner$(): Leite flüssigen Sauerstoff in einen grünen Anschluss, und bei voller Leistung schiebt das Triebwerk um die Hälfte stärker, mit 200 mB Sauerstoff pro Tick. Seine Flamme wird weißgolden. Halte am $(l:helm/helm)Steuerstand$(/l) im Raketenmodus die Schubtaste bei vollem Schub gedrückt. Ohne Sauerstoff ändert sich nichts."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Achte auf den Reaktor: Schweigt das Triebwerk, weiß sein Dampf nicht wohin. Ein Dampfregler nimmt die Verbrennung von selbst zurück; ohne ihn lass eine Turbine an derselben Leitung. Jeder Block des Triebwerks nimmt das Redstone-Signal und einen Computer an, und ein Komparator liest, wie viel Dampf es hält. Wird irgendein Block davon abgebaut, ist das ganze Triebwerk zerstört."
   },
   {
    "type": "patchouli:crafting",
+   "flag": "mod:mekanismgenerators",
    "recipe": "bons_space_program:heavy_nuclear_thruster"
   }
  ]

@@ -57,6 +57,8 @@ public final class ComputerPeripherals {
             IPeripheral p = null;
             if (be instanceof ThrusterBlockEntity t) {
                 p = new Thruster(t);
+            } else if (be instanceof bons.spaceprogram.ships.engine.ManeuveringThrusterBlockEntity m) {
+                p = new Maneuvering(m);   // 2.17.0
             } else if (be instanceof GyroBlockEntity g) {
                 p = new Gyro(g);
             } else if (be instanceof DragInducerBlockEntity d) {
@@ -310,6 +312,88 @@ public final class ComputerPeripherals {
             }
             IFluidHandler to = be.groupFluids();
             return to == null ? 0 : move(from, to, actual, only);
+        }
+    }
+
+    /** maneuvering_thruster (2.17.0): directions are the shipyard's (north, up, ...), the way the ship is pushed. */
+    public static final class Maneuvering implements IPeripheral {
+        private final bons.spaceprogram.ships.engine.ManeuveringThrusterBlockEntity be;
+
+        Maneuvering(bons.spaceprogram.ships.engine.ManeuveringThrusterBlockEntity be) {
+            this.be = be;
+        }
+
+        @Override
+        public String getType() {
+            return "maneuvering_thruster";
+        }
+
+        @Override
+        public Object getTarget() {
+            return be;
+        }
+
+        @Override
+        public boolean equals(IPeripheral other) {
+            return other instanceof Maneuvering m && m.be == be;
+        }
+
+        private net.minecraft.core.Direction way(String name) throws LuaException {
+            net.minecraft.core.Direction d = net.minecraft.core.Direction.m_122402_(name);
+            if (d == null || d.m_122434_() == be.facing().m_122434_()) {
+                throw new LuaException("No jet pushes to '" + name + "'");
+            }
+            return d;
+        }
+
+        /** The four ways it can push. */
+        @LuaFunction
+        public final List<String> getDirections() {
+            List<String> out = new java.util.ArrayList<>(4);
+            for (net.minecraft.core.Direction d : net.minecraft.core.Direction.values()) {
+                if (d.m_122434_() != be.facing().m_122434_()) {
+                    out.add(d.m_122433_());
+                }
+            }
+            return out;
+        }
+
+        @LuaFunction
+        public final boolean getPeripheralMode() {
+            return be.peripheralMode();
+        }
+
+        @LuaFunction
+        public final void setPeripheralMode(boolean on) {
+            be.setPeripheralMode(on);
+        }
+
+        @LuaFunction
+        public final double getPower(String direction) throws LuaException {
+            return be.power(way(direction));
+        }
+
+        @LuaFunction
+        public final void setPower(String direction, double power) throws LuaException {
+            if (!be.peripheralMode()) {
+                throw redstoneOnly();
+            }
+            be.setPower(way(direction), power);
+        }
+
+        @LuaFunction
+        public final double getEachMaxThrottle() {
+            return be.fullNewtons();
+        }
+
+        @LuaFunction(mainThread = true)
+        public final int getEnergy() {
+            return be.energyStored();
+        }
+
+        @LuaFunction(mainThread = true)
+        public final int getWater() {
+            return be.waterStored();
         }
     }
 

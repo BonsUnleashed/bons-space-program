@@ -1,0 +1,105 @@
+{
+  "parent": "bons_space_program:coming_home",
+  "display": {
+    "icon": {
+      "item": "bons_space_program:glacio_stone"
+    },
+    "title": {
+      "translate": "advancements.bons_space_program.no_ad_astra.globetrotter.title"
+    },
+    "description": {
+      "translate": "advancements.bons_space_program.no_ad_astra.globetrotter.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "moon_globe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "bons_space_program:moon_stone",
+              "bons_space_program:moon_cobblestone"
+            ]
+          }
+        ]
+      }
+    },
+    "mars_globe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "bons_space_program:mars_stone",
+              "bons_space_program:mars_cobblestone"
+            ]
+          }
+        ]
+      }
+    },
+    "venus_globe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "bons_space_program:venus_stone",
+              "bons_space_program:venus_cobblestone"
+            ]
+          }
+        ]
+      }
+    },
+    "mercury_globe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "bons_space_program:mercury_stone",
+              "bons_space_program:mercury_cobblestone"
+            ]
+          }
+        ]
+      }
+    },
+    "glacio_globe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "bons_space_program:glacio_stone",
+              "bons_space_program:glacio_cobblestone"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "moon_globe"
+    ],
+    [
+      "mars_globe"
+    ],
+    [
+      "venus_globe"
+    ],
+    [
+      "mercury_globe"
+    ],
+    [
+      "glacio_globe"
+    ]
+  ],
+  "rewards": {
+    "experience": 250
+  }
+}

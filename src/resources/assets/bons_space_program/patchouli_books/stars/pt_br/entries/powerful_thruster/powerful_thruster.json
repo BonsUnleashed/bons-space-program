@@ -5,7 +5,7 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "La crème de la crème: o propulsor de um bloco mais forte. Só o Propulsor nuclear pesado, um motor 3×3×3 a vapor, empurra mais."
+   "text": "La crème de la crème: o propulsor de um bloco mais forte que dá para desligar. Um $(l:solid_booster/solid_booster)Booster sólido$(/l) e os motores 3×3×3 empurram mais."
   },
   {
    "type": "patchouli:text",

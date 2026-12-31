@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "bons_space_program:moon_stone_bricks",
+    "bons_space_program:cracked_moon_stone_bricks",
+    "bons_space_program:chiseled_moon_stone_bricks",
+    "bons_space_program:mars_stone_bricks",
+    "bons_space_program:cracked_mars_stone_bricks",
+    "bons_space_program:chiseled_mars_stone_bricks",
+    "bons_space_program:venus_stone_bricks",
+    "bons_space_program:cracked_venus_stone_bricks",
+    "bons_space_program:chiseled_venus_stone_bricks",
+    "bons_space_program:mercury_stone_bricks",
+    "bons_space_program:cracked_mercury_stone_bricks",
+    "bons_space_program:chiseled_mercury_stone_bricks",
+    "bons_space_program:glacio_stone_bricks",
+    "bons_space_program:cracked_glacio_stone_bricks",
+    "bons_space_program:chiseled_glacio_stone_bricks",
+    "bons_space_program:permafrost_bricks",
+    "bons_space_program:permafrost_tiles"
+  ]
+}

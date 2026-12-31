@@ -1,0 +1,23 @@
+{
+  "name": "Sauerstoffverteiler",
+  "icon": "bons_space_program:oxygen_distributor",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Er hält einen geschlossenen Raum warm und voller Luft, bis zu 6.000 Blöcke. Die Luft kommt vorn heraus, oder oben, wenn vorn etwas davorsteht.$(br2)Er arbeitet auch an Bord eines Schiffs, und das Schiff nimmt seine Luft mit, wenn es in eine andere Welt reist."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Er verbraucht flüssigen Sauerstoff und etwas Strom, in einem größeren Raum von beidem mehr. Leite den Sauerstoff von einer beliebigen Seite hinein, etwa aus einem $(l:electrolyser/electrolyser)Elektrolyseur$(/l).$(br2)Ohne Rohre: Lege Sauerstoffeimer in eine Truhe oder ein Fass daneben oder darauf. Die leeren Eimer kommen in einen Behälter darunter."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Er füllt auch Raumanzüge: Rechtsklick mit leerer Hand füllt den, den du trägst, oder nimm das Bruststück in die Hand. Das kann jede Maschine dieser Mod, die Sauerstoff enthält."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:no_ad_astra/oxygen_distributor"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "O oceano de Europa",
+  "icon": "bons_space_program:glimmerfin_bucket",
+  "category": "bons_space_program:items",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Sob o gelo sulcado de Europa há um oceano, com quilhas no teto e bolsões de ar abobadados. Peixes-cintilantes nadam em cardumes: asse-os ou capture um com um balde de água. Eles deixam escamas cintilantes; três escamas, uma pepita de ferro e uma vidraça formam uma Lanterna cintilante."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Errantes-de-geada são águas-vivas à deriva com filamentos urticantes. A geleia de geada vira uma bola de slime.$(br2)Asas-maré planam em águas abertas. A membrana deles conserta élitros como a membrana de phantom."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Rasteja-fontes vivem no fundo do mar e nas fontes. Deixam quitina das fontes (nove formam um bloco), crosta de enxofre (duas com carvão viram pólvora) e, raramente, o molde de adorno de armadura de quitina das fontes."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "O Tocaieiro-oco é um raro emboscador das águas profundas. Suas presas formam a Adaga de presa de tocaieiro, e seu órgão luminoso com oito vidros vira quatro Lâmpadas luminosas."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:glimmer_lantern"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cristas em pares ladeiam canais abertos; o território caótico tem balsas de gelo inclinadas. Raras cortinas de borrifo de gelo sobem acima dos canais. No fundo do mar, as fontes seguem cristas elevadas: cerca de 23%% de um levantamento de 16 km ao redor da origem. As plumas não levantam nada."
+    }
+  ]
+}

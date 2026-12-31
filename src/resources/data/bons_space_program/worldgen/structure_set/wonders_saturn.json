@@ -3,12 +3,16 @@
     {
       "structure": "bons_space_program:wonder_high_meadow",
       "weight": 1
+    },
+    {
+      "structure": "bons_space_program:wonder_tree_houses",
+      "weight": 1
     }
   ],
   "placement": {
     "type": "minecraft:random_spread",
-    "spacing": 136,
-    "separation": 62,
+    "spacing": 100,
+    "separation": 46,
     "salt": 2056082884
   }
 }

@@ -1,0 +1,32 @@
+{
+ "name": "Electrolizador",
+ "icon": "bons_space_program:electrolyser",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Separa el agua en hidrógeno líquido y oxígeno líquido, dos a uno, justo como los queman los motores de hidrógeno.$(br2)Cada tick produce 4 mB de hidrógeno y 2 mB de oxígeno con 4 mB de agua y 340 FE."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Visto de frente, el oxígeno sale por el puerto verde de la izquierda y el hidrógeno por el puerto naranja de la derecha. El agua entra por el puerto azul de atrás.$(br2)Cuando uno de los dos tanques se llena, el resto de ese gas se suelta. Así una cabina puede usarlo solo para el oxígeno."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/electrolyser",
+   "text": "Con piezas de Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/electrolyser",
+   "text": "Con piezas de Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/electrolyser",
+   "text": "Con piezas de Create.",
+   "flag": "mod:create"
+  }
+ ]
+}

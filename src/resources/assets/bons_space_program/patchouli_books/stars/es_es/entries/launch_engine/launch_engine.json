@@ -1,0 +1,32 @@
+{
+ "name": "Motor de lanzamiento",
+ "icon": "bons_space_program:launch_engine",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "El motor de los primeros lanzamientos: 300 kN a señal máxima, en el aire y en el espacio. Quema combustible líquido y oxígeno líquido de sus propios tanques y no necesita energía. No lleva titanio, así que puedes construirlo antes de haber ido a la Luna."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "A señal máxima gasta 12 mB de oxígeno y 8 mB de diésel por tick. También quema queroseno, biodiésel, gasolina, GLP y los combustibles de Ad Astra. Los combustibles más ricos duran más. El metano y el etanol también sirven, pero de ellos gasta 14 y 20 mB. Lleva el combustible y el oxígeno por tubería a cualquier lado."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/launch_engine",
+   "text": "Con piezas de Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/launch_engine",
+   "text": "Con piezas de Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:launch_engine",
+   "flag": "mod:create",
+   "text": "Con piezas de Create."
+  }
+ ]
+}

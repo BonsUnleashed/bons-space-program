@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "forge:plates/titanium"
+    },
+    "O": {
+      "tag": "forge:ingots/titanium"
+    }
+  },
+  "pattern": [
+    "###",
+    "#O#",
+    "###"
+  ],
+  "result": {
+    "count": 64,
+    "item": "bons_space_program:ostrum_factory_block"
+  },
+  "show_notification": true
+}

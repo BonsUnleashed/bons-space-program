@@ -6,7 +6,7 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "Schiffe und Nodule von Cosmic Horizons verlassen die Oberwelt bei y 1.000 und kommen im Weltraum von Sol an. Ad-Astra-Raketen verlassen sie bei y 600 und öffnen ihr Planetenmenü."
+   "text": "Schiffe und Nodule von Cosmic Horizons verlassen die Oberwelt bei y 1.000 und kommen im Weltraum von Sol an. Ad-Astra-Raketen steigen bis y 600: mit Besatzung zu den Raumstationen der Welt, die sie verlassen, und von einem Planeten zu seinem Mond oder zurück, aber nicht zu den anderen Planeten von Cosmic Horizons; unbemannt mit Fracht zu jedem Planeten."
   },
   {
    "type": "patchouli:text",

@@ -1,0 +1,32 @@
+{
+ "name": "Moteur de lancement",
+ "icon": "bons_space_program:launch_engine",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Le moteur des premiers lancements : 300 kN à plein signal, dans l'air et dans l'espace. Il brûle le carburant liquide et l'oxygène liquide de ses propres réservoirs et n'a pas besoin d'énergie. Il ne contient pas de titane : vous pouvez donc le construire avant d'être allé sur la Lune."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "À plein signal, il prend 12 mB d'oxygène et 8 mB de diesel par tick. Il brûle aussi le kérosène, le biodiesel, l'essence, le GPL et les carburants d'Ad Astra. Les carburants plus riches durent plus longtemps. Le méthane et l'éthanol conviennent aussi, mais il en faut 14 et 20 mB. Amenez le carburant et l'oxygène par tuyau, de n'importe quel côté."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/launch_engine",
+   "text": "Avec les pièces d'Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/launch_engine",
+   "text": "Avec les pièces de Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:launch_engine",
+   "flag": "mod:create",
+   "text": "Avec les pièces de Create."
+  }
+ ]
+}

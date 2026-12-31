@@ -1,0 +1,36 @@
+{
+  "name": "Bearing Scope",
+  "icon": "bons_space_program:bearing_scope",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "It shows what the $(item)Bearing Antenna$() of the ship hears: for each signal the way it comes from, and never what it is or how far. A wide beam is a rough direction.$(br)$(li)Echo: something adrift in deep space$(li)Pad: a landing beacon or a cargo pad$(li)Ship: another ship, a lost one too"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Press $(item)Take$() to draw a line on the board. Fly on, best to the side, and take the same signal again. The lines cross where it is.$(br2)The lines also show on the $(item)Star Map Table$() and the $(item)Bridge Console$(), and the pilot at the $(item)Helm$() sees each crossing with its distance."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It hears about 4,000 blocks far. What is far away sounds faint and its direction is rough, so go closer and listen again.$(br2)From space, every signal on a planet seems to come from the planet itself. Land there and take a bearing on the ground to find it."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/bearing_scope",
+      "text": "With Ad Astra parts."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/bearing_scope",
+      "text": "With Mekanism parts.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/bearing_scope",
+      "text": "With Create parts.",
+      "flag": "mod:create"
+    }
+  ]
+}

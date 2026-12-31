@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "cosmos:nickle_ingot",
+    {
+      "id": "#c:raw_calorite",
+      "required": false
+    },
+    {
+      "id": "#forge:raw_materials/calorite",
+      "required": false
+    }
+  ]
+}

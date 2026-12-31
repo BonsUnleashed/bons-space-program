@@ -3,12 +3,20 @@
     {
       "structure": "bons_space_program:wonder_orchard_below",
       "weight": 1
+    },
+    {
+      "structure": "bons_space_program:wonder_moon_gate",
+      "weight": 1
+    },
+    {
+      "structure": "bons_space_program:wonder_base_one",
+      "weight": 1
     }
   ],
   "placement": {
     "type": "minecraft:random_spread",
-    "spacing": 124,
-    "separation": 56,
+    "spacing": 90,
+    "separation": 40,
     "salt": 2008322087,
     "exclusion_zone": {
       "other_set": "bons_space_program:wonders_moon",

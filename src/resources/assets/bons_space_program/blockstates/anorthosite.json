@@ -1,0 +1,21 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "bons_space_program:block/moon_halls/anorthosite"
+   },
+   {
+    "model": "bons_space_program:block/moon_halls/anorthosite",
+    "y": 90
+   },
+   {
+    "model": "bons_space_program:block/moon_halls/anorthosite",
+    "y": 180
+   },
+   {
+    "model": "bons_space_program:block/moon_halls/anorthosite",
+    "y": 270
+   }
+  ]
+ }
+}

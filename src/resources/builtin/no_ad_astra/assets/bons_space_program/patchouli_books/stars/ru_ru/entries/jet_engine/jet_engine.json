@@ -1,0 +1,28 @@
+{
+  "name": "Реактивный двигатель",
+  "icon": "bons_space_program:jet_engine",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "150 кН при полном сигнале почти даром: 3 мБ дизеля за тик и никакого кислорода, ведь его он берёт из воздуха. Он работает на Земле, на Тёмной Земле и в Незере. В космосе и на других планетах он остаётся холодным. Топливо то же, что у $(l:launch_engine/launch_engine)стартового двигателя$(/l).$(br2)Хорош для кораблей, которые остаются в небе, или чтобы сберечь кислород при подъёме."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/jet_engine",
+      "text": "С деталями Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/jet_engine",
+      "text": "С деталями Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:jet_engine",
+      "flag": "mod:create",
+      "text": "С деталями Create."
+    }
+  ]
+}

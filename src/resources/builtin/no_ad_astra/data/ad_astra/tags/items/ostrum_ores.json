@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "bons_space_program:mars_ostrum_ore",
+    {
+      "id": "#c:ostrum_ores",
+      "required": false
+    },
+    {
+      "id": "#forge:ores/ostrum",
+      "required": false
+    },
+    "cosmos:frozen_titaniumore"
+  ]
+}

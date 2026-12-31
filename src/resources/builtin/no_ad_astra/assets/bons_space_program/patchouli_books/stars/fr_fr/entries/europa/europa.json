@@ -1,0 +1,31 @@
+{
+  "name": "L'océan d'Europe",
+  "icon": "bons_space_program:glimmerfin_bucket",
+  "category": "bons_space_program:items",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Sous la glace striée d'Europe s'étend un océan, avec des quilles de glace au plafond et des poches d'air en dôme. Les luminageoires nagent en bancs : faites-les cuire, ou attrapez-en une avec un seau d'eau. Elles laissent des écailles scintillantes ; trois écailles, une pépite de fer et une vitre font une lanterne scintillante."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Les dériveurs de givre sont des méduses dérivantes aux tentacules urticants. La gelée de givre donne une boule de slime.$(br2)Les ailemarées planent en eau libre. Leur membrane répare les élytres comme une membrane de phantom."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Les grimpe-évents vivent au fond de la mer et près des évents. Ils laissent de la chitine d'évent (neuf font un bloc), de la croûte de soufre (deux avec du charbon font de la poudre à canon) et, rarement, le modèle d'ornement d'armure en chitine d'évent."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Le guetteur des creux est un rare chasseur à l'affût des eaux profondes. Ses crocs font la dague en croc de guetteur, et son organe lumineux avec huit verres fait quatre lampes lumineuses."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:glimmer_lantern"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Des crêtes jumelles bordent les chenaux ouverts ; les zones de chaos portent des radeaux de glace inclinés. De rares rideaux de glace pulvérisée s'élèvent au-dessus des chenaux. Au fond, les évents suivent des crêtes surélevées : environ 23 %% d'un relevé de 16 km autour de l'origine. Les panaches ne soulèvent rien."
+    }
+  ]
+}

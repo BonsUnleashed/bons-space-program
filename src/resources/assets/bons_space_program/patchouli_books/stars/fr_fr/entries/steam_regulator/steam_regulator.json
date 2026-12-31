@@ -1,0 +1,34 @@
+{
+ "name": "Régulateur de vapeur",
+ "icon": "bons_space_program:steam_regulator",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ferme la boucle entre un réacteur à fission et un $(l:heavy_nuclear_thruster/heavy_nuclear_thruster)propulseur nucléaire lourd$(/l). Accroupissez-vous et cliquez sur un port de réacteur à fission avec lui : le côté rouge se place sur le port. Le port lui-même peut rester en entrée.$(br2)$(l)Blanc$() : la vapeur pour le port blanc du propulseur, toujours en premier.$(br)$(l)Jaune$() : la vapeur qui reste, pour une turbine.$(br)$(l)Bleu$() : le chemin de retour vers le réacteur."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Tirez un tube pressurisé d'un port bleu du propulseur à un côté bleu. La vapeur détendue revient au réacteur et redevient liquide de refroidissement : rien ne se perd. Laissez un bloc entre lui et le tube qui amène la vapeur : des tubes côte à côte se rejoignent en une seule ligne. Un tuyau d'eau, venant par exemple des condenseurs de la turbine, peut aller sur tout côté sauf le rouge. Une clé échange le jaune et le bleu."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Le régulateur veille aussi au taux de combustion. Il suit la vapeur que consomme le vaisseau et ne dépasse jamais le taux fixé dans le réacteur : un vaisseau au repos brûle donc à peine. Au-dessus de 1 000 K il brûle moins, et plus rien dès 1 100 K. La première fois, démarrez le réacteur vous-même."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Un $(l:helm/helm)poste de pilotage$(/l) et une rangée de quatre $(l:bridge_console/bridge_console)consoles de passerelle$(/l) affichent la chaleur du cœur, le taux de combustion, l'eau, les déchets et la durée restante du combustible. Une alarme retentit à bord quand quelque chose ne va pas, et l'écran du navigateur a un bouton qui arrête le réacteur. Un comparateur lit la vapeur en réserve."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Fusion",
+   "flag": "mod:mekanismgenerators",
+   "text": "Il marche aussi sur un port de réacteur à fusion. Remplissez le réacteur d'eau une fois et allumez-le avec son laser comme d'habitude. Le régulateur fixe ensuite le taux d'injection, par pas de 2 et jamais sous 2, sinon le plasma s'éteindrait. Cela seul donne de la vapeur pour de nombreux propulseurs nucléaires lourds.$(br2)Un réacteur à fusion ne peut pas être démarré ni arrêté depuis la passerelle."
+  },
+  {
+   "type": "patchouli:crafting",
+   "flag": "mod:mekanismgenerators",
+   "recipe": "bons_space_program:steam_regulator"
+  }
+ ]
+}

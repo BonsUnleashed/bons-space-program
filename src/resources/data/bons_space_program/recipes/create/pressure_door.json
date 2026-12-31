@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "pattern": [
+    "IKI",
+    "OEO",
+    "IKI"
+  ],
+  "key": {
+    "I": {
+      "tag": "forge:plates/iron"
+    },
+    "K": {
+      "item": "minecraft:dried_kelp"
+    },
+    "O": {
+      "item": "minecraft:piston"
+    },
+    "E": {
+      "item": "create:electron_tube"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:pressure_door",
+    "count": 4
+  }
+}

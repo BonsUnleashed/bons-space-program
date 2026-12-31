@@ -1,0 +1,19 @@
+{
+ "name": "重型火箭引擎",
+ "icon": "bons_space_program:heavy_rocket_engine",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "介于$(l:powerful_thruster/powerful_thruster)强力推进器$(/l)与$(l:heavy_nuclear_thruster/heavy_nuclear_thruster)重型核动力推进器$(/l)之间的 3×3×3 引擎：满信号时 10,000 kN，不需要反应堆。每刻燃烧 200 mB 液氧和 400 mB 液氢。甲烷和氟也可使用，用量各减半。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "贴着船体放置：其推力面位于你点击的方块上，接口就在这一面。$(br2)$(l)橙色$()，中央：输入氢或甲烷。$(br)$(l)绿色$()，四角：输入氧或氟。$(br2)其他各面没有接口。储罐可供全功率运行 40 秒。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:heavy_rocket_engine"
+  }
+ ]
+}

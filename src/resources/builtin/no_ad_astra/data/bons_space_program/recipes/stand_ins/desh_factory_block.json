@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:cut_copper"
+    },
+    "D": {
+      "tag": "forge:ingots/copper"
+    }
+  },
+  "pattern": [
+    "###",
+    "#D#",
+    "###"
+  ],
+  "result": {
+    "count": 64,
+    "item": "bons_space_program:desh_factory_block"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PTP",
+    "WCW",
+    "PLP"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/steel"
+    },
+    "T": {
+      "item": "minecraft:bucket"
+    },
+    "W": {
+      "tag": "forge:ingots/copper"
+    },
+    "C": {
+      "item": "cosmos:siliconchip"
+    },
+    "L": {
+      "item": "minecraft:lightning_rod"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:ice_melter"
+  }
+}

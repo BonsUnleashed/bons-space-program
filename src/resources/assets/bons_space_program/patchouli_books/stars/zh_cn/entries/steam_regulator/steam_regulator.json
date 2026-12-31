@@ -1,0 +1,34 @@
+{
+ "name": "蒸汽调节器",
+ "icon": "bons_space_program:steam_regulator",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "在裂变反应堆与$(l:heavy_nuclear_thruster/heavy_nuclear_thruster)重型核动力推进器$(/l)之间构成闭环。潜行并手持它点击裂变反应堆端口：红色面会贴在端口上。端口本身可保持输入模式。$(br2)$(l)白色$()：供给推进器白色接口的蒸汽，始终优先。$(br)$(l)黄色$()：剩余的蒸汽，供给涡轮。$(br)$(l)蓝色$()：返回反应堆的通路。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "从推进器的蓝色接口铺一条加压管道到蓝色面。乏汽流回反应堆，重新成为冷却剂，因此毫无损失。请在它与送汽管道之间留出一格：并排的管道会连成同一条管线。输水管道（例如来自涡轮冷凝器的）可接到除红色面以外的任意一面。扳手可对调黄色与蓝色。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "调节器还会照看燃烧速率。它跟随飞船消耗的蒸汽，绝不超过你在反应堆中设定的速率，因此停着的飞船几乎不耗燃料。超过 1,000 K 时燃烧减少，达到 1,100 K 时完全停止。第一次请自行启动反应堆。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l:helm/helm)操舵席$(/l)和一排四个$(l:bridge_console/bridge_console)舰桥控制台$(/l)会显示堆芯温度、燃烧速率、水、废料以及燃料还能用多久。出现异常时船上会响起警报，导航屏幕上有一个停止反应堆的按钮。比较器可读取储备的蒸汽。"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "聚变",
+   "flag": "mod:mekanismgenerators",
+   "text": "它也能装在聚变反应堆端口上。先给反应堆注一次水，再像往常一样用激光点燃。之后调节器会设定注入速率，每次调整 2，且绝不低于 2，否则等离子体会熄灭。仅此产生的蒸汽就足以供给许多重型核动力推进器。$(br2)聚变反应堆无法在舰桥上启动或停止。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "flag": "mod:mekanismgenerators",
+   "recipe": "bons_space_program:steam_regulator"
+  }
+ ]
+}

@@ -1,9 +1,5 @@
 package bons.spaceprogram.lifesupport;
 
-import earth.terrarium.adastra.api.systems.OxygenApi;
-import earth.terrarium.adastra.api.systems.TemperatureApi;
-import earth.terrarium.adastra.common.handlers.PlanetHandler;
-import earth.terrarium.adastra.common.items.armor.SpaceSuitItem;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
@@ -35,28 +31,29 @@ public final class AirReport {
             out.add("air: " + e.m_7755_().getString() + " is not in a server world");
             return out;
         }
-        boolean worldAir = OxygenApi.API.hasOxygen(level);
-        short worldTemp = TemperatureApi.API.getTemperature(level);
+        Air keeper = Air.it();
+        boolean worldAir = keeper.world(level);
+        short worldTemp = keeper.worldTemperature(level);
         LifeConfig.Atmosphere table = LifeConfig.atmosphere(level.m_46472_());
         out.add(String.format(Locale.ROOT, "air for %s %s at %.2f %.2f %.2f in %s: the world has %s, %d C (%s)",
                 EntityType.m_20613_(e.m_6095_()), e.m_7755_().getString(), e.m_20185_(), e.m_20186_(), e.m_20189_(),
                 level.m_46472_().m_135782_(), worldAir ? "air" : "no air", worldTemp,
-                table != null ? "atmosphere table" : "Ad Astra's planet record or default"));
+                table != null ? "atmosphere table" : Air.AD_ASTRA ? "Ad Astra's planet record or default" : "not in the atmosphere table"));
 
         // the air check: Ad Astra's hasOxygen(entity) asks the block holding the eyes
         BlockPos eyeCell = BlockPos.m_274561_(e.m_20185_(), e.m_20188_(), e.m_20189_());
-        boolean eyeWorld = PlanetHandler.hasOxygen(level, eyeCell);
+        boolean eyeWorld = keeper.at(level, eyeCell);
         List<BlockPos> eyeShips = shipCells(level, e, eyeCell);
         StringBuilder shipAir = new StringBuilder();
         BlockPos airFrom = null;
         for (BlockPos p : eyeShips) {
-            boolean air = PlanetHandler.hasOxygen(level, p);
+            boolean air = keeper.at(level, p);
             shipAir.append(shipAir.length() == 0 ? "" : ", ").append(cell(level, p)).append(air ? " air" : " no air");
             if (air && airFrom == null) {
                 airFrom = p;
             }
         }
-        boolean air = OxygenApi.API.hasOxygen(e);
+        boolean air = keeper.around(e);
         String airSource = !air ? "no bubble, gear or breathable air here" : worldAir ? "the world's air"
                 : eyeWorld ? (Underground.breathable(level, eyeCell) ? "breathable biome" : "bubble in the world")
                 : airFrom != null ? "ship bubble at " + cell(level, airFrom) : "a mod's gear or event";
@@ -65,12 +62,12 @@ public final class AirReport {
 
         // the temperature tick: Ad Astra's isHot/isCold ask blockPosition() (the feet) with the entity checked
         BlockPos feetCell = e.m_20183_();
-        short feetWorld = PlanetHandler.getTemperature(level, feetCell);
+        short feetWorld = keeper.temperature(level, feetCell);
         List<BlockPos> feetShips = shipCells(level, e, feetCell);
         StringBuilder shipTemp = new StringBuilder();
         BlockPos warmFrom = null;
         for (BlockPos p : feetShips) {
-            short t = PlanetHandler.getTemperature(level, p);
+            short t = keeper.temperature(level, p);
             shipTemp.append(shipTemp.length() == 0 ? "" : ", ").append(cell(level, p)).append(' ').append(t).append(" C");
             if (warmFrom == null && t >= -50 && t <= 70) {
                 warmFrom = p;
@@ -79,7 +76,7 @@ public final class AirReport {
         short tick;
         ShipSpace.enter(e);
         try {
-            tick = PlanetHandler.getTemperature(level, feetCell);
+            tick = keeper.temperature(level, feetCell);
         } finally {
             ShipSpace.exit();
         }
@@ -92,8 +89,8 @@ public final class AirReport {
                 tempSource));
 
         boolean bubble = air && !worldAir && !"breathable biome".equals(airSource) && !"a mod's gear or event".equals(airSource);
-        String suit = e instanceof LivingEntity living && SpaceSuitItem.hasFullSet(living)
-                ? "full suit, " + SpaceSuitItem.getOxygenAmount(living) + " mB oxygen" : "no full suit";
+        String suit = e instanceof LivingEntity living && keeper.fullSuit(living)
+                ? "full suit, " + keeper.suitOxygen(living) + " mB oxygen" : "no full suit";
         String grace = e instanceof ServerPlayer p && Grace.ticksLeft(p) > 0 ? ", respawn grace " + (Grace.ticksLeft(p) + 19) / 20 + " s" : "";
         out.add(String.format(Locale.ROOT, "bubble: %s; temperature %d C from %s; %s%s", bubble ? "yes" : "no", tick, tempSource, suit, grace));
         return out;

@@ -1,0 +1,38 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "bons_space_program:block/moon_halls/hover_pebbles_0",
+    "y": 0
+   },
+   {
+    "model": "bons_space_program:block/moon_halls/hover_pebbles_0",
+    "y": 90
+   },
+   {
+    "model": "bons_space_program:block/moon_halls/hover_pebbles_1",
+    "y": 0
+   },
+   {
+    "model": "bons_space_program:block/moon_halls/hover_pebbles_1",
+    "y": 90
+   },
+   {
+    "model": "bons_space_program:block/moon_halls/hover_pebbles_2",
+    "y": 0
+   },
+   {
+    "model": "bons_space_program:block/moon_halls/hover_pebbles_2",
+    "y": 90
+   },
+   {
+    "model": "bons_space_program:block/moon_halls/hover_pebbles_3",
+    "y": 0
+   },
+   {
+    "model": "bons_space_program:block/moon_halls/hover_pebbles_3",
+    "y": 90
+   }
+  ]
+ }
+}

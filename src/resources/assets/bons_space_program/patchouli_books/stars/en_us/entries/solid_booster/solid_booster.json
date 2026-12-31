@@ -1,0 +1,28 @@
+{
+  "name": "Solid Booster",
+  "icon": "bons_space_program:solid_booster",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The cheap way off the ground: 900 kN from one nozzle. Stand up to eight $(item)Solid Booster Casings$() in a straight line behind it, on the side it pushes to, and fill each with four $(item)Solid Propellant$(). A full casing burns for ten seconds."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A redstone signal, a computer or a channel lights it. From then on $(l)nothing stops it$() until the last casing is empty. The $(l:helm/helm)Helm$(/l) does not light boosters by itself, but it steers with the other engines while one burns.$(br2)Nozzles side by side light together and share their propellant."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Right-click a casing with Solid Propellant to fill it. Sneak and right-click with an empty hand to take one out. The lamps on its side and a comparator show how much is left.$(br2)Switch the signal off before you fill it again: it lights at the first propellant."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:solid_booster",
+      "recipe2": "bons_space_program:solid_booster_segment"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:solid_propellant"
+    }
+  ]
+}

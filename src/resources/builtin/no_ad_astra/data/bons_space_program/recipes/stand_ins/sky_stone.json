@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "bons_space_program:moon_stone"
+    },
+    "M": {
+      "item": "bons_space_program:mars_stone"
+    }
+  },
+  "pattern": [
+    "#M#",
+    "M#M",
+    "#M#"
+  ],
+  "result": {
+    "count": 9,
+    "item": "bons_space_program:sky_stone"
+  },
+  "show_notification": true
+}

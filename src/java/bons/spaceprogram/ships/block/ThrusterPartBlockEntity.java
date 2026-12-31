@@ -80,7 +80,12 @@ public class ThrusterPartBlockEntity extends BlockEntity implements Wrenchable {
     public <T> LazyOptional<T> getCapability(Capability<T> cap, Direction side) {
         ThrusterBlockEntity c = core();
         if (c != null) {
-            LazyOptional<T> o = c.getCapability(cap, side);
+            // 2.15.0: what a tube or a pipe finds depends on the port it is at
+            LazyOptional<T> o = !c.kind().nuclear()
+                    ? cap == net.minecraftforge.common.capabilities.ForgeCapabilities.FLUID_HANDLER ? c.propellantAt(f_58858_, side).cast()
+                            : c.getCapability(cap, side)
+                    : cap == net.minecraftforge.common.capabilities.ForgeCapabilities.FLUID_HANDLER ? c.fluidsAt(f_58858_, side).cast()
+                    : SteamPort.isGas(cap) ? c.gasAt(f_58858_, side).cast() : c.getCapability(cap, side);
             if (o.isPresent()) {
                 return o;
             }

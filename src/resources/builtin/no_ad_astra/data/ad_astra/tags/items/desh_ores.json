@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "bons_space_program:moon_desh_ore",
+    {
+      "id": "#c:desh_ores",
+      "required": false
+    },
+    {
+      "id": "#forge:ores/desh",
+      "required": false
+    },
+    "cosmos:frozen_titaniumore"
+  ]
+}

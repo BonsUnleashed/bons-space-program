@@ -1,6 +1,6 @@
 package bons.spaceprogram.logistics;
 
-import earth.terrarium.adastra.common.planets.AdAstraData;
+import bons.spaceprogram.lifesupport.Air;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.resources.ResourceKey;
@@ -14,10 +14,11 @@ public final class StarSystems {
 
     /**
      * A Cosmic Horizons dimension that has an Ad Astra record without an orbit (this jar's orbit records for Sol, Alpha
-     * and B-1400). Reads Ad Astra's record map directly (static, not the API) so the API hooks never recurse.
+     * and B-1400). Reads Ad Astra's record map directly (static, not the API) so the API hooks never recurse. Without Ad
+     * an assistant (2.21.0) there are no records and no orbits.
      */
     public static boolean isCosmicOrbit(ResourceKey<Level> key) {
-        return key != null && "cosmos".equals(key.m_135782_().m_135827_()) && AdAstraData.isSpace(key);
+        return Air.AD_ASTRA && key != null && "cosmos".equals(key.m_135782_().m_135827_()) && CosmicOrbits.isOrbit(key);
     }
 
     /** "Moon", "Earth", ...: Ad Astra's own planet name key, with a title-cased fallback like its planet menu. */

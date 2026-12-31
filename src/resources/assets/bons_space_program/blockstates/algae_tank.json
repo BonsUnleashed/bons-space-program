@@ -1,0 +1,124 @@
+{
+  "variants": {
+    "bloom=0,facing=north,lit=false": {
+      "model": "bons_space_program:block/algae_tank_0"
+    },
+    "bloom=1,facing=north,lit=false": {
+      "model": "bons_space_program:block/algae_tank_1"
+    },
+    "bloom=2,facing=north,lit=false": {
+      "model": "bons_space_program:block/algae_tank_2"
+    },
+    "bloom=3,facing=north,lit=false": {
+      "model": "bons_space_program:block/algae_tank_3"
+    },
+    "bloom=0,facing=north,lit=true": {
+      "model": "bons_space_program:block/algae_tank_0_on"
+    },
+    "bloom=1,facing=north,lit=true": {
+      "model": "bons_space_program:block/algae_tank_1_on"
+    },
+    "bloom=2,facing=north,lit=true": {
+      "model": "bons_space_program:block/algae_tank_2_on"
+    },
+    "bloom=3,facing=north,lit=true": {
+      "model": "bons_space_program:block/algae_tank_3_on"
+    },
+    "bloom=0,facing=east,lit=false": {
+      "model": "bons_space_program:block/algae_tank_0",
+      "y": 90
+    },
+    "bloom=1,facing=east,lit=false": {
+      "model": "bons_space_program:block/algae_tank_1",
+      "y": 90
+    },
+    "bloom=2,facing=east,lit=false": {
+      "model": "bons_space_program:block/algae_tank_2",
+      "y": 90
+    },
+    "bloom=3,facing=east,lit=false": {
+      "model": "bons_space_program:block/algae_tank_3",
+      "y": 90
+    },
+    "bloom=0,facing=east,lit=true": {
+      "model": "bons_space_program:block/algae_tank_0_on",
+      "y": 90
+    },
+    "bloom=1,facing=east,lit=true": {
+      "model": "bons_space_program:block/algae_tank_1_on",
+      "y": 90
+    },
+    "bloom=2,facing=east,lit=true": {
+      "model": "bons_space_program:block/algae_tank_2_on",
+      "y": 90
+    },
+    "bloom=3,facing=east,lit=true": {
+      "model": "bons_space_program:block/algae_tank_3_on",
+      "y": 90
+    },
+    "bloom=0,facing=south,lit=false": {
+      "model": "bons_space_program:block/algae_tank_0",
+      "y": 180
+    },
+    "bloom=1,facing=south,lit=false": {
+      "model": "bons_space_program:block/algae_tank_1",
+      "y": 180
+    },
+    "bloom=2,facing=south,lit=false": {
+      "model": "bons_space_program:block/algae_tank_2",
+      "y": 180
+    },
+    "bloom=3,facing=south,lit=false": {
+      "model": "bons_space_program:block/algae_tank_3",
+      "y": 180
+    },
+    "bloom=0,facing=south,lit=true": {
+      "model": "bons_space_program:block/algae_tank_0_on",
+      "y": 180
+    },
+    "bloom=1,facing=south,lit=true": {
+      "model": "bons_space_program:block/algae_tank_1_on",
+      "y": 180
+    },
+    "bloom=2,facing=south,lit=true": {
+      "model": "bons_space_program:block/algae_tank_2_on",
+      "y": 180
+    },
+    "bloom=3,facing=south,lit=true": {
+      "model": "bons_space_program:block/algae_tank_3_on",
+      "y": 180
+    },
+    "bloom=0,facing=west,lit=false": {
+      "model": "bons_space_program:block/algae_tank_0",
+      "y": 270
+    },
+    "bloom=1,facing=west,lit=false": {
+      "model": "bons_space_program:block/algae_tank_1",
+      "y": 270
+    },
+    "bloom=2,facing=west,lit=false": {
+      "model": "bons_space_program:block/algae_tank_2",
+      "y": 270
+    },
+    "bloom=3,facing=west,lit=false": {
+      "model": "bons_space_program:block/algae_tank_3",
+      "y": 270
+    },
+    "bloom=0,facing=west,lit=true": {
+      "model": "bons_space_program:block/algae_tank_0_on",
+      "y": 270
+    },
+    "bloom=1,facing=west,lit=true": {
+      "model": "bons_space_program:block/algae_tank_1_on",
+      "y": 270
+    },
+    "bloom=2,facing=west,lit=true": {
+      "model": "bons_space_program:block/algae_tank_2_on",
+      "y": 270
+    },
+    "bloom=3,facing=west,lit=true": {
+      "model": "bons_space_program:block/algae_tank_3_on",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+ "name": "Regulador de vapor",
+ "icon": "bons_space_program:steam_regulator",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Cierra el circuito entre un reactor de fisión y un $(l:heavy_nuclear_thruster/heavy_nuclear_thruster)propulsor nuclear pesado$(/l). Agáchate y pulsa con él un puerto del reactor de fisión: el lado rojo se apoya en el puerto. El puerto puede quedarse en entrada.$(br2)$(l)Blanco$(): vapor para el puerto blanco del propulsor, siempre primero.$(br)$(l)Amarillo$(): el vapor que sobra, para una turbina.$(br)$(l)Azul$(): el camino de vuelta al reactor."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Lleva un tubo presurizado desde un puerto azul del propulsor hasta un lado azul. El vapor usado vuelve al reactor y es refrigerante otra vez, así que no se pierde nada. Deja un bloque entre él y el tubo que trae el vapor: los tubos contiguos se unen en una sola línea. Una tubería con agua, por ejemplo de los condensadores de la turbina, puede ir a cualquier lado menos el rojo. Una llave inglesa intercambia amarillo y azul."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "El regulador también cuida la tasa de quemado. Sigue el vapor que consume la nave y nunca pasa de la tasa que fijes en el reactor, así que una nave en reposo apenas quema combustible. Por encima de 1000 K quema menos, y nada a partir de 1100 K. La primera vez arranca el reactor tú mismo."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Un $(l:helm/helm)timón$(/l) y una fila de cuatro $(l:bridge_console/bridge_console)consolas de puente$(/l) muestran el calor del núcleo, la tasa de quemado, el agua, los residuos y cuánto dura el combustible. A bordo suena una alarma cuando algo va mal, y la pantalla del navegador tiene un botón que detiene el reactor. Un comparador lee el vapor en reserva."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Fusión",
+   "flag": "mod:mekanismgenerators",
+   "text": "También funciona sobre un puerto del reactor de fusión. Llena el reactor de agua una vez y enciéndelo con su láser como siempre. Después el regulador fija la tasa de inyección, en pasos de 2 y nunca por debajo de 2, o el plasma se apagaría. Solo eso ya es vapor para muchos propulsores nucleares pesados.$(br2)Un reactor de fusión no se puede arrancar ni parar desde el puente."
+  },
+  {
+   "type": "patchouli:crafting",
+   "flag": "mod:mekanismgenerators",
+   "recipe": "bons_space_program:steam_regulator"
+  }
+ ]
+}

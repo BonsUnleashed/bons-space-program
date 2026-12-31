@@ -5,14 +5,27 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "Um motor 3×3×3 a vapor: 30.000 kN com sinal máximo com 20.000 mB de vapor por tick, o que um conjunto de combustível de fissão produz em queima total. Dê a ele um circuito de reator próprio. No modo POSIÇÃO ele empurra pelo meio; o modo GLOBAL é mais gentil com naves grandes."
+   "text": "Um motor 3×3×3 que funciona com vapor do Mekanism em vez de energia: 30.000 kN com sinal máximo com 20.000 mB de vapor por tick, o que um conjunto de combustível de fissão produz em queima total. Dê a ele um circuito de reator próprio com um $(l:steam_regulator/steam_regulator)Regulador de vapor$(/l). No modo POSIÇÃO ele empurra pelo meio; o modo GLOBAL é mais gentil com naves grandes."
   },
   {
    "type": "patchouli:text",
-   "text": "Coloque-o contra um casco: a face que empurra fica no bloco que você clicar. O vapor entra por qualquer um dos 27 blocos; a água sai por todos os lados, menos pelo escapamento. Qualquer bloco recebe o sinal de redstone e um computador. Quebrar qualquer bloco quebra o motor inteiro."
+   "text": "Coloque-o contra um casco: a face que empurra fica no bloco que você clicar, e é nela que ficam as portas.$(br2)$(l)Branca$(), no meio: entra vapor vivo.$(br)$(l)Azul$(), nos cantos: sai o vapor usado.$(br)$(l)Verde$(), nas bordas: entra oxigênio líquido."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Um tubo pressurizado de uma porta azul até um lado azul de um $(l:steam_regulator/steam_regulator)Regulador de vapor$(/l) fecha o ciclo. Um cano de água numa porta azul recebe o mesmo como água. O que nada recebe é descartado. Os outros lados não têm portas. Deixe um bloco entre os tubos de vapor vivo e de vapor usado: lado a lado eles se juntam numa linha só."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(l)Sobrempuxo$(): encane oxigênio líquido numa porta verde e, em potência máxima, o motor empurra metade a mais, com 200 mB de oxigênio por tick. A chama fica branco-dourada. No $(l:helm/helm)Timão$(/l), no modo Foguete, segure a tecla de aceleração com a potência no máximo. Sem oxigênio nada muda."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Cuide do reator: com o motor parado, o vapor não tem para onde ir. Um Regulador de vapor reduz a queima sozinho; sem ele, mantenha uma turbina na mesma linha. Qualquer bloco do motor recebe o sinal de redstone e um computador, e um comparador lê quanto vapor ele guarda. Quebrar qualquer bloco quebra o motor inteiro."
   },
   {
    "type": "patchouli:crafting",
+   "flag": "mod:mekanismgenerators",
    "recipe": "bons_space_program:heavy_nuclear_thruster"
   }
  ]

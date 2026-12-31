@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "bons_space_program:block/stand_ins/mercury_iron_ore"
+  }
+}

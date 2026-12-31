@@ -1,0 +1,37 @@
+{
+  "name": "藻类培养缸",
+  "icon": "bons_space_program:algae_tank",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "灯下的藻类将水变成等量的氧气。它们需要三分钟长满。长满后一个培养缸每秒产出25 mB。一台$(item)氧气分配器$()为最多3,000格的舱室供气时，每秒消耗20 mB。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每一面都能从管道或桶接收水，并把氧气输给所有与它相接的储罐和机器。它的灯每刻需要10 FE。$(br2)空手右键点击成熟的培养缸可取出$(item)藻类$()。藻类可以食用，三个可制成骨粉。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "花园甲板",
+      "text": "舱室内的每株作物、花、树苗和其他植物，每五秒为其$(item)氧气分配器$()提供半mB氧气。200株植物就能维持一间小舱室的空气。$(br2)再加一台$(item)水回收器$()，循环就闭合了：乘员呼吸，回收器收回水分，藻类再把它变成氧气。没有花园的飞船照常运作。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/algae_tank",
+      "text": "使用Cosmic Horizons部件。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/algae_tank",
+      "text": "使用Mekanism部件。",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/algae_tank",
+      "text": "使用Create部件。",
+      "flag": "mod:create"
+    }
+  ]
+}

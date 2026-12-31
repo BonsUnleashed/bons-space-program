@@ -1,0 +1,37 @@
+{
+  "name": "Pressure Door",
+  "icon": "bons_space_program:pressure_door",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A sliding door that keeps the air in. Set its blocks side by side and on top of each other: they join into one door, up to 11 blocks wide and high, that opens in the middle. Look up or down while you place it and it is a hatch."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Right-click it to open it. It shuts by itself after five seconds. Sneak and right-click to hold it open. A redstone signal opens it and keeps it open.$(br2)With a vacuum on one side only its lamps are red: it stays shut and buzzes. Sneak and right-click to open it anyway."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "A leak",
+      "text": "Leave a door open between two rooms. When one of them gets a hole to space, the door shuts by itself and sounds the alarm, and the other room keeps its air.$(br2)Rooms without a Pressure Door between them leak as they always did."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/pressure_door",
+      "text": "With Cosmic Horizons parts."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/pressure_door",
+      "text": "With Mekanism parts.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/pressure_door",
+      "text": "With Create parts.",
+      "flag": "mod:create"
+    }
+  ]
+}

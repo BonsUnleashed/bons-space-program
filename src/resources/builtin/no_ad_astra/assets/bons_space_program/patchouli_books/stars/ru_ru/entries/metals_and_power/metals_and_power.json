@@ -1,0 +1,36 @@
+{
+  "name": "Металлы и энергия",
+  "icon": "cosmos:steel_battery",
+  "category": "bons_space_program:blocks",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Сталь получается в плавильной печи: положите туда железные слитки. Кварц становится там кристаллами кремния.$(br2)Камнерез нарезает пластины из слитков железа, стали, титана и никеля.$(br2)Титановая руда лежит в породе Луны и Марса, никелевая — в породе Венеры."
+    },
+    {
+      "type": "patchouli:blasting",
+      "recipe": "bons_space_program:no_ad_astra/steel_ingot",
+      "recipe2": "bons_space_program:no_ad_astra/silicon_crystal"
+    },
+    {
+      "type": "patchouli:stonecutting",
+      "recipe": "bons_space_program:no_ad_astra/iron_plate",
+      "recipe2": "bons_space_program:no_ad_astra/steel_plate"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Солнечная энергия",
+      "text": "Солнечные панели и батареи Cosmic Horizons питают и машины, гироскопы и двигатели этого мода. Поставьте панель или батарею вплотную к блоку или подведите к нему кабель."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:no_ad_astra/steel_battery",
+      "recipe2": "bons_space_program:no_ad_astra/cable"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Солнечная панель заряжает батарею, на которой или рядом с которой стоит. Кабели подают энергию в батарею с четырёх боковых сторон, а забирают её только сверху и снизу.$(br2)Кабель разряжает батарею, даже когда энергия никому не нужна, поэтому лучше всего она работает прямо рядом с машиной."
+    }
+  ]
+}

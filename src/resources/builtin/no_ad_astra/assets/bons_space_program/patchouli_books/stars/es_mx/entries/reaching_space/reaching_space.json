@@ -1,0 +1,24 @@
+{
+  "name": "Llegar al espacio",
+  "icon": "cosmos:steel_suit_helmet",
+  "category": "bons_space_program:blocks",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Las naves y los nódulos de Cosmic Horizons salen de la superficie a y 1000 y llegan al espacio de Sol."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "En el espacio, vuela cerca de un planeta para aterrizar en él. Una nave baja donde despegó por última vez en ese planeta; la primera vez, a unos 2000 bloques del centro de ese mundo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l:terrain_glacio/terrain_glacio)Glacio$(/l) y la $(l:dark_earth/dark_earth)Tierra Oscura$(/l) tienen aire. Marte no tiene aire fuera de bolsas locales en las $(l:terrain_hollows/terrain_hollows)Oquedades$(/l), como la Catedral de Aeronos. Usa $(l)/spaceprogram air$() para revisar dónde estás. En el espacio no hay aire. Lleva un traje completo con oxígeno o un distribuidor de oxígeno en una cabina sellada."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La temperatura es independiente del oxígeno. Glacio es frío, la Tierra Oscura es templada. En Venus y Mercurio lleva un traje resistente al calor. Un techo protege de la lluvia ácida de Venus.$(br2)Un manual de repuesto requiere un libro y un lingote de cobre."
+    }
+  ]
+}

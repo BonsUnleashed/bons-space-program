@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PWP",
+    "CLC",
+    "PWP"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/steel"
+    },
+    "W": {
+      "tag": "forge:ingots/copper"
+    },
+    "C": {
+      "item": "cosmos:siliconchip"
+    },
+    "L": {
+      "item": "minecraft:minecart"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:rover_drive"
+  }
+}

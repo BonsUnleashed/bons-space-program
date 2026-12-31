@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "cosmos:titanium_suit_helmet",
+    "cosmos:titanium_suit_chestplate",
+    "cosmos:titanium_suit_leggings",
+    "cosmos:titanium_suit_boots"
+  ]
+}

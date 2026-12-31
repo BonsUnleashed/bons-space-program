@@ -1,0 +1,51 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:basalt",
+    "minecraft:smooth_basalt",
+    "minecraft:tuff",
+    "minecraft:packed_ice",
+    "minecraft:blue_ice",
+    "minecraft:gravel",
+    {
+      "id": "cosmos:moon_claydust",
+      "required": false
+    },
+    {
+      "id": "cosmos:siliconedmoonclay",
+      "required": false
+    },
+    {
+      "id": "cosmos:compressed_frozen_moon_claydust",
+      "required": false
+    },
+    {
+      "id": "cosmos:highly_compressed_ice",
+      "required": false
+    },
+    {
+      "id": "ad_astra:moon_sand",
+      "required": false
+    },
+    {
+      "id": "ad_astra:moon_stone",
+      "required": false
+    },
+    {
+      "id": "ad_astra:moon_deepslate",
+      "required": false
+    },
+    {
+      "id": "ad_astra:permafrost",
+      "required": false
+    },
+    "bons_space_program:scarp_breccia",
+    "bons_space_program:nightfelt",
+    "bons_space_program:charged_dust",
+    "bons_space_program:anorthosite",
+    "bons_space_program:moonstone",
+    "bons_space_program:orange_glass_beads",
+    "bons_space_program:black_glass_beads",
+    "bons_space_program:hoar_rock"
+  ]
+}

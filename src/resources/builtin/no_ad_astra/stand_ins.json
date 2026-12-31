@@ -1,0 +1,2202 @@
+{
+  "blocks": [
+    {
+      "name": "moon_stone",
+      "form": "cube",
+      "like": "minecraft:stone",
+      "map": 45
+    },
+    {
+      "name": "moon_stone_stairs",
+      "form": "stairs",
+      "like": "minecraft:stone",
+      "of": "moon_stone",
+      "map": 45
+    },
+    {
+      "name": "moon_stone_slab",
+      "form": "slab",
+      "like": "minecraft:stone",
+      "map": 45
+    },
+    {
+      "name": "moon_cobblestone",
+      "form": "cube",
+      "like": "minecraft:cobblestone",
+      "hard": 1.5,
+      "blast": 6.0,
+      "map": 21
+    },
+    {
+      "name": "moon_cobblestone_stairs",
+      "form": "stairs",
+      "like": "minecraft:cobblestone",
+      "of": "moon_cobblestone",
+      "hard": 1.5,
+      "blast": 6.0,
+      "map": 21
+    },
+    {
+      "name": "moon_cobblestone_slab",
+      "form": "slab",
+      "like": "minecraft:cobblestone",
+      "hard": 1.5,
+      "blast": 6.0,
+      "map": 21
+    },
+    {
+      "name": "moon_stone_bricks",
+      "form": "cube",
+      "like": "minecraft:stone_bricks",
+      "map": 45
+    },
+    {
+      "name": "moon_stone_brick_stairs",
+      "form": "stairs",
+      "like": "minecraft:stone_bricks",
+      "of": "moon_stone_bricks",
+      "map": 45
+    },
+    {
+      "name": "moon_stone_brick_slab",
+      "form": "slab",
+      "like": "minecraft:stone_bricks",
+      "map": 45
+    },
+    {
+      "name": "moon_stone_brick_wall",
+      "form": "wall",
+      "like": "minecraft:stone_brick_wall",
+      "map": 45
+    },
+    {
+      "name": "cracked_moon_stone_bricks",
+      "form": "cube",
+      "like": "minecraft:stone_bricks",
+      "map": 21
+    },
+    {
+      "name": "chiseled_moon_stone_bricks",
+      "form": "cube",
+      "like": "minecraft:stone_bricks",
+      "map": 21
+    },
+    {
+      "name": "chiseled_moon_stone_stairs",
+      "form": "stairs",
+      "like": "minecraft:stone_bricks",
+      "of": "chiseled_moon_stone_bricks",
+      "map": 21
+    },
+    {
+      "name": "chiseled_moon_stone_slab",
+      "form": "slab",
+      "like": "minecraft:stone_bricks",
+      "map": 21
+    },
+    {
+      "name": "polished_moon_stone",
+      "form": "cube",
+      "like": "minecraft:stone",
+      "map": 45
+    },
+    {
+      "name": "polished_moon_stone_stairs",
+      "form": "stairs",
+      "like": "minecraft:stone",
+      "of": "polished_moon_stone",
+      "map": 45
+    },
+    {
+      "name": "polished_moon_stone_slab",
+      "form": "slab",
+      "like": "minecraft:stone",
+      "map": 45
+    },
+    {
+      "name": "moon_pillar",
+      "form": "pillar",
+      "like": "minecraft:stone",
+      "map": 45
+    },
+    {
+      "name": "mars_stone",
+      "form": "cube",
+      "like": "minecraft:stone",
+      "map": 15
+    },
+    {
+      "name": "mars_stone_stairs",
+      "form": "stairs",
+      "like": "minecraft:stone",
+      "of": "mars_stone",
+      "map": 15
+    },
+    {
+      "name": "mars_stone_slab",
+      "form": "slab",
+      "like": "minecraft:stone",
+      "map": 15
+    },
+    {
+      "name": "mars_cobblestone",
+      "form": "cube",
+      "like": "minecraft:cobblestone",
+      "hard": 1.5,
+      "blast": 6.0,
+      "map": 10
+    },
+    {
+      "name": "mars_cobblestone_stairs",
+      "form": "stairs",
+      "like": "minecraft:cobblestone",
+      "of": "mars_cobblestone",
+      "hard": 1.5,
+      "blast": 6.0,
+      "map": 10
+    },
+    {
+      "name": "mars_cobblestone_slab",
+      "form": "slab",
+      "like": "minecraft:cobblestone",
+      "hard": 1.5,
+      "blast": 6.0,
+      "map": 10
+    },
+    {
+      "name": "mars_stone_bricks",
+      "form": "cube",
+      "like": "minecraft:stone_bricks",
+      "map": 15
+    },
+    {
+      "name": "mars_stone_brick_stairs",
+      "form": "stairs",
+      "like": "minecraft:stone_bricks",
+      "of": "mars_stone_bricks",
+      "map": 15
+    },
+    {
+      "name": "mars_stone_brick_slab",
+      "form": "slab",
+      "like": "minecraft:stone_bricks",
+      "map": 15
+    },
+    {
+      "name": "mars_stone_brick_wall",
+      "form": "wall",
+      "like": "minecraft:stone_brick_wall",
+      "map": 15
+    },
+    {
+      "name": "cracked_mars_stone_bricks",
+      "form": "cube",
+      "like": "minecraft:stone_bricks",
+      "map": 15
+    },
+    {
+      "name": "chiseled_mars_stone_bricks",
+      "form": "cube",
+      "like": "minecraft:stone_bricks",
+      "map": 15
+    },
+    {
+      "name": "chiseled_mars_stone_stairs",
+      "form": "stairs",
+      "like": "minecraft:stone_bricks",
+      "of": "chiseled_mars_stone_bricks",
+      "map": 15
+    },
+    {
+      "name": "chiseled_mars_stone_slab",
+      "form": "slab",
+      "like": "minecraft:stone_bricks",
+      "map": 15
+    },
+    {
+      "name": "polished_mars_stone",
+      "form": "cube",
+      "like": "minecraft:stone",
+      "map": 15
+    },
+    {
+      "name": "polished_mars_stone_stairs",
+      "form": "stairs",
+      "like": "minecraft:stone",
+      "of": "polished_mars_stone",
+      "map": 15
+    },
+    {
+      "name": "polished_mars_stone_slab",
+      "form": "slab",
+      "like": "minecraft:stone",
+      "map": 15
+    },
+    {
+      "name": "mars_pillar",
+      "form": "pillar",
+      "like": "minecraft:stone",
+      "map": 15
+    },
+    {
+      "name": "venus_stone",
+      "form": "cube",
+      "like": "minecraft:stone",
+      "map": 40
+    },
+    {
+      "name": "venus_stone_stairs",
+      "form": "stairs",
+      "like": "minecraft:stone",
+      "of": "venus_stone",
+      "map": 40
+    },
+    {
+      "name": "venus_stone_slab",
+      "form": "slab",
+      "like": "minecraft:stone",
+      "map": 40
+    },
+    {
+      "name": "venus_cobblestone",
+      "form": "cube",
+      "like": "minecraft:cobblestone",
+      "hard": 1.5,
+      "blast": 6.0,
+      "map": 40
+    },
+    {
+      "name": "venus_cobblestone_stairs",
+      "form": "stairs",
+      "like": "minecraft:cobblestone",
+      "of": "venus_cobblestone",
+      "hard": 1.5,
+      "blast": 6.0,
+      "map": 40
+    },
+    {
+      "name": "venus_cobblestone_slab",
+      "form": "slab",
+      "like": "minecraft:cobblestone",
+      "hard": 1.5,
+      "blast": 6.0,
+      "map": 40
+    },
+    {
+      "name": "venus_stone_bricks",
+      "form": "cube",
+      "like": "minecraft:stone_bricks",
+      "map": 40
+    },
+    {
+      "name": "venus_stone_brick_stairs",
+      "form": "stairs",
+      "like": "minecraft:stone_bricks",
+      "of": "venus_stone_bricks",
+      "map": 40
+    },
+    {
+      "name": "venus_stone_brick_slab",
+      "form": "slab",
+      "like": "minecraft:stone_bricks",
+      "map": 40
+    },
+    {
+      "name": "venus_stone_brick_wall",
+      "form": "wall",
+      "like": "minecraft:stone_brick_wall",
+      "map": 40
+    },
+    {
+      "name": "cracked_venus_stone_bricks",
+      "form": "cube",
+      "like": "minecraft:stone_bricks",
+      "map": 40
+    },
+    {
+      "name": "chiseled_venus_stone_bricks",
+      "form": "cube",
+      "like": "minecraft:stone_bricks",
+      "map": 40
+    },
+    {
+      "name": "chiseled_venus_stone_stairs",
+      "form": "stairs",
+      "like": "minecraft:stone_bricks",
+      "of": "chiseled_venus_stone_bricks",
+      "map": 40
+    },
+    {
+      "name": "chiseled_venus_stone_slab",
+      "form": "slab",
+      "like": "minecraft:stone_bricks",
+      "map": 40
+    },
+    {
+      "name": "polished_venus_stone",
+      "form": "cube",
+      "like": "minecraft:stone",
+      "map": 15
+    },
+    {
+      "name": "polished_venus_stone_stairs",
+      "form": "stairs",
+      "like": "minecraft:stone",
+      "of": "polished_venus_stone",
+      "map": 15
+    },
+    {
+      "name": "polished_venus_stone_slab",
+      "form": "slab",
+      "like": "minecraft:stone",
+      "map": 15
+    },
+    {
+      "name": "venus_pillar",
+      "form": "pillar",
+      "like": "minecraft:stone",
+      "map": 15
+    },
+    {
+      "name": "mercury_stone",
+      "form": "cube",
+      "like": "minecraft:stone",
+      "map": 57
+    },
+    {
+      "name": "mercury_stone_stairs",
+      "form": "stairs",
+      "like": "minecraft:stone",
+      "of": "mercury_stone",
+      "map": 57
+    },
+    {
+      "name": "mercury_stone_slab",
+      "form": "slab",
+      "like": "minecraft:stone",
+      "map": 57
+    },
+    {
+      "name": "mercury_cobblestone",
+      "form": "cube",
+      "like": "minecraft:cobblestone",
+      "hard": 1.5,
+      "blast": 6.0,
+      "map": 57
+    },
+    {
+      "name": "mercury_cobblestone_stairs",
+      "form": "stairs",
+      "like": "minecraft:cobblestone",
+      "of": "mercury_cobblestone",
+      "hard": 1.5,
+      "blast": 6.0,
+      "map": 57
+    },
+    {
+      "name": "mercury_cobblestone_slab",
+      "form": "slab",
+      "like": "minecraft:cobblestone",
+      "hard": 1.5,
+      "blast": 6.0,
+      "map": 57
+    },
+    {
+      "name": "mercury_stone_bricks",
+      "form": "cube",
+      "like": "minecraft:stone_bricks",
+      "map": 57
+    },
+    {
+      "name": "mercury_stone_brick_stairs",
+      "form": "stairs",
+      "like": "minecraft:stone_bricks",
+      "of": "mercury_stone_bricks",
+      "map": 57
+    },
+    {
+      "name": "mercury_stone_brick_slab",
+      "form": "slab",
+      "like": "minecraft:stone_bricks",
+      "map": 57
+    },
+    {
+      "name": "mercury_stone_brick_wall",
+      "form": "wall",
+      "like": "minecraft:stone_brick_wall",
+      "map": 57
+    },
+    {
+      "name": "cracked_mercury_stone_bricks",
+      "form": "cube",
+      "like": "minecraft:stone_bricks",
+      "map": 57
+    },
+    {
+      "name": "chiseled_mercury_stone_bricks",
+      "form": "cube",
+      "like": "minecraft:stone_bricks",
+      "map": 57
+    },
+    {
+      "name": "chiseled_mercury_stone_stairs",
+      "form": "stairs",
+      "like": "minecraft:stone_bricks",
+      "of": "chiseled_mercury_stone_bricks",
+      "map": 57
+    },
+    {
+      "name": "chiseled_mercury_stone_slab",
+      "form": "slab",
+      "like": "minecraft:stone_bricks",
+      "map": 57
+    },
+    {
+      "name": "polished_mercury_stone",
+      "form": "cube",
+      "like": "minecraft:stone",
+      "map": 57
+    },
+    {
+      "name": "polished_mercury_stone_stairs",
+      "form": "stairs",
+      "like": "minecraft:stone",
+      "of": "polished_mercury_stone",
+      "map": 57
+    },
+    {
+      "name": "polished_mercury_stone_slab",
+      "form": "slab",
+      "like": "minecraft:stone",
+      "map": 57
+    },
+    {
+      "name": "mercury_pillar",
+      "form": "pillar",
+      "like": "minecraft:stone",
+      "map": 57
+    },
+    {
+      "name": "glacio_stone",
+      "form": "cube",
+      "like": "minecraft:stone",
+      "map": 22
+    },
+    {
+      "name": "glacio_stone_stairs",
+      "form": "stairs",
+      "like": "minecraft:stone",
+      "of": "glacio_stone",
+      "map": 22
+    },
+    {
+      "name": "glacio_stone_slab",
+      "form": "slab",
+      "like": "minecraft:stone",
+      "map": 22
+    },
+    {
+      "name": "glacio_cobblestone",
+      "form": "cube",
+      "like": "minecraft:cobblestone",
+      "hard": 1.5,
+      "blast": 6.0,
+      "map": 22
+    },
+    {
+      "name": "glacio_cobblestone_stairs",
+      "form": "stairs",
+      "like": "minecraft:cobblestone",
+      "of": "glacio_cobblestone",
+      "hard": 1.5,
+      "blast": 6.0,
+      "map": 22
+    },
+    {
+      "name": "glacio_cobblestone_slab",
+      "form": "slab",
+      "like": "minecraft:cobblestone",
+      "hard": 1.5,
+      "blast": 6.0,
+      "map": 22
+    },
+    {
+      "name": "glacio_stone_bricks",
+      "form": "cube",
+      "like": "minecraft:stone_bricks",
+      "map": 22
+    },
+    {
+      "name": "glacio_stone_brick_stairs",
+      "form": "stairs",
+      "like": "minecraft:stone_bricks",
+      "of": "glacio_stone_bricks",
+      "map": 22
+    },
+    {
+      "name": "glacio_stone_brick_slab",
+      "form": "slab",
+      "like": "minecraft:stone_bricks",
+      "map": 22
+    },
+    {
+      "name": "glacio_stone_brick_wall",
+      "form": "wall",
+      "like": "minecraft:stone_brick_wall",
+      "map": 22
+    },
+    {
+      "name": "cracked_glacio_stone_bricks",
+      "form": "cube",
+      "like": "minecraft:stone_bricks",
+      "map": 22
+    },
+    {
+      "name": "chiseled_glacio_stone_bricks",
+      "form": "cube",
+      "like": "minecraft:stone_bricks",
+      "map": 22
+    },
+    {
+      "name": "chiseled_glacio_stone_stairs",
+      "form": "stairs",
+      "like": "minecraft:stone_bricks",
+      "of": "chiseled_glacio_stone_bricks",
+      "map": 22
+    },
+    {
+      "name": "chiseled_glacio_stone_slab",
+      "form": "slab",
+      "like": "minecraft:stone_bricks",
+      "map": 22
+    },
+    {
+      "name": "polished_glacio_stone",
+      "form": "cube",
+      "like": "minecraft:stone",
+      "map": 9
+    },
+    {
+      "name": "polished_glacio_stone_stairs",
+      "form": "stairs",
+      "like": "minecraft:stone",
+      "of": "polished_glacio_stone",
+      "map": 9
+    },
+    {
+      "name": "polished_glacio_stone_slab",
+      "form": "slab",
+      "like": "minecraft:stone",
+      "map": 9
+    },
+    {
+      "name": "glacio_pillar",
+      "form": "pillar",
+      "like": "minecraft:stone",
+      "map": 22
+    },
+    {
+      "name": "permafrost",
+      "form": "cube",
+      "like": "minecraft:stone",
+      "map": 3
+    },
+    {
+      "name": "permafrost_bricks",
+      "form": "cube",
+      "like": "minecraft:stone_bricks",
+      "map": 3
+    },
+    {
+      "name": "permafrost_brick_stairs",
+      "form": "stairs",
+      "like": "minecraft:stone_bricks",
+      "of": "permafrost_bricks",
+      "map": 3
+    },
+    {
+      "name": "permafrost_brick_slab",
+      "form": "slab",
+      "like": "minecraft:stone_bricks",
+      "map": 3
+    },
+    {
+      "name": "permafrost_brick_wall",
+      "form": "wall",
+      "like": "minecraft:stone_brick_wall",
+      "map": 3
+    },
+    {
+      "name": "cracked_permafrost_bricks",
+      "form": "cube",
+      "like": "minecraft:stone_bricks",
+      "map": 3
+    },
+    {
+      "name": "chiseled_permafrost_bricks",
+      "form": "cube",
+      "like": "minecraft:stone_bricks",
+      "map": 3
+    },
+    {
+      "name": "chiseled_permafrost_brick_stairs",
+      "form": "stairs",
+      "like": "minecraft:stone_bricks",
+      "of": "chiseled_permafrost_bricks",
+      "map": 3
+    },
+    {
+      "name": "chiseled_permafrost_brick_slab",
+      "form": "slab",
+      "like": "minecraft:stone_bricks",
+      "map": 3
+    },
+    {
+      "name": "polished_permafrost",
+      "form": "cube",
+      "like": "minecraft:stone",
+      "map": 3
+    },
+    {
+      "name": "polished_permafrost_stairs",
+      "form": "stairs",
+      "like": "minecraft:stone",
+      "of": "polished_permafrost",
+      "map": 3
+    },
+    {
+      "name": "polished_permafrost_slab",
+      "form": "slab",
+      "like": "minecraft:stone",
+      "map": 3
+    },
+    {
+      "name": "permafrost_pillar",
+      "form": "pillar",
+      "like": "minecraft:stone",
+      "map": 3
+    },
+    {
+      "name": "permafrost_tiles",
+      "form": "cube",
+      "like": "minecraft:stone_bricks",
+      "map": 3
+    },
+    {
+      "name": "moon_sand",
+      "form": "sand",
+      "like": "minecraft:sand",
+      "extra": 11841710,
+      "map": 45
+    },
+    {
+      "name": "mars_sand",
+      "form": "sand",
+      "like": "minecraft:sand",
+      "extra": 12085308,
+      "map": 15
+    },
+    {
+      "name": "venus_sand",
+      "form": "sand",
+      "like": "minecraft:sand",
+      "extra": 13208126,
+      "map": 60
+    },
+    {
+      "name": "venus_sandstone",
+      "form": "cube",
+      "like": "minecraft:sandstone",
+      "hard": 1.5,
+      "blast": 6.0,
+      "map": 15
+    },
+    {
+      "name": "venus_sandstone_bricks",
+      "form": "cube",
+      "like": "minecraft:sandstone",
+      "hard": 2.0,
+      "blast": 6.0,
+      "map": 15
+    },
+    {
+      "name": "venus_sandstone_brick_stairs",
+      "form": "stairs",
+      "like": "minecraft:sandstone",
+      "of": "venus_sandstone_bricks",
+      "hard": 2.0,
+      "blast": 6.0,
+      "map": 15
+    },
+    {
+      "name": "venus_sandstone_brick_slab",
+      "form": "slab",
+      "like": "minecraft:sandstone",
+      "hard": 2.0,
+      "blast": 6.0,
+      "map": 15
+    },
+    {
+      "name": "cracked_venus_sandstone_bricks",
+      "form": "cube",
+      "like": "minecraft:sandstone",
+      "hard": 1.5,
+      "blast": 6.0,
+      "map": 15
+    },
+    {
+      "name": "conglomerate",
+      "form": "cube",
+      "like": "minecraft:stone",
+      "map": 44
+    },
+    {
+      "name": "polished_conglomerate",
+      "form": "cube",
+      "like": "minecraft:stone",
+      "map": 44
+    },
+    {
+      "name": "moon_deepslate",
+      "form": "cube",
+      "like": "minecraft:deepslate",
+      "map": 21
+    },
+    {
+      "name": "sky_stone",
+      "form": "cube",
+      "like": "minecraft:stone",
+      "map": 57
+    },
+    {
+      "name": "infernal_spire_block",
+      "form": "cube",
+      "like": "minecraft:basalt",
+      "map": 50
+    },
+    {
+      "name": "iron_plating",
+      "form": "cube",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 6.0,
+      "sound": "copper",
+      "map": 45
+    },
+    {
+      "name": "iron_plating_stairs",
+      "form": "stairs",
+      "like": "minecraft:iron_block",
+      "of": "iron_plating",
+      "hard": 5.0,
+      "blast": 6.0,
+      "sound": "copper",
+      "map": 45
+    },
+    {
+      "name": "iron_plating_slab",
+      "form": "slab",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 6.0,
+      "sound": "copper",
+      "map": 45
+    },
+    {
+      "name": "iron_plating_button",
+      "form": "button",
+      "like": "minecraft:stone_button",
+      "sound": "metal",
+      "map": 45
+    },
+    {
+      "name": "iron_plating_pressure_plate",
+      "form": "plate",
+      "like": "minecraft:stone_pressure_plate",
+      "sound": "metal",
+      "map": 45
+    },
+    {
+      "name": "iron_plateblock",
+      "form": "cube",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 6.0,
+      "sound": "copper",
+      "map": 45
+    },
+    {
+      "name": "iron_panel",
+      "form": "cube",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 6.0,
+      "sound": "copper",
+      "map": 45
+    },
+    {
+      "name": "iron_factory_block",
+      "form": "cube",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 6.0,
+      "sound": "copper",
+      "map": 59
+    },
+    {
+      "name": "encased_iron_block",
+      "form": "cube",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 6.0,
+      "sound": "copper",
+      "map": 21
+    },
+    {
+      "name": "iron_pillar",
+      "form": "pillar",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 6.0,
+      "sound": "copper",
+      "map": 45
+    },
+    {
+      "name": "glowing_iron_pillar",
+      "form": "pillar",
+      "like": "minecraft:iron_block",
+      "light": 15,
+      "hard": 5.0,
+      "blast": 6.0,
+      "sound": "copper",
+      "map": 59
+    },
+    {
+      "name": "steel_plating",
+      "form": "cube",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "sound": "copper",
+      "map": 43
+    },
+    {
+      "name": "steel_plating_stairs",
+      "form": "stairs",
+      "like": "minecraft:iron_block",
+      "of": "steel_plating",
+      "hard": 5.0,
+      "blast": 12.0,
+      "sound": "copper",
+      "map": 43
+    },
+    {
+      "name": "steel_plating_slab",
+      "form": "slab",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "sound": "copper",
+      "map": 43
+    },
+    {
+      "name": "steel_plating_button",
+      "form": "button",
+      "like": "minecraft:stone_button",
+      "sound": "metal",
+      "map": 43
+    },
+    {
+      "name": "steel_plating_pressure_plate",
+      "form": "plate",
+      "like": "minecraft:stone_pressure_plate",
+      "sound": "metal",
+      "map": 43
+    },
+    {
+      "name": "steel_plateblock",
+      "form": "cube",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "sound": "copper",
+      "map": 43
+    },
+    {
+      "name": "steel_panel",
+      "form": "cube",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "sound": "copper",
+      "map": 43
+    },
+    {
+      "name": "steel_factory_block",
+      "form": "cube",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "sound": "copper",
+      "map": 21
+    },
+    {
+      "name": "encased_steel_block",
+      "form": "cube",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "sound": "copper",
+      "map": 43
+    },
+    {
+      "name": "steel_pillar",
+      "form": "pillar",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "sound": "copper",
+      "map": 47
+    },
+    {
+      "name": "glowing_steel_pillar",
+      "form": "pillar",
+      "like": "minecraft:iron_block",
+      "light": 15,
+      "hard": 5.0,
+      "blast": 12.0,
+      "sound": "copper",
+      "map": 47
+    },
+    {
+      "name": "desh_plating",
+      "form": "cube",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 9.0,
+      "sound": "copper",
+      "map": 37
+    },
+    {
+      "name": "desh_plating_stairs",
+      "form": "stairs",
+      "like": "minecraft:iron_block",
+      "of": "desh_plating",
+      "hard": 5.0,
+      "blast": 9.0,
+      "sound": "copper",
+      "map": 37
+    },
+    {
+      "name": "desh_plating_slab",
+      "form": "slab",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 9.0,
+      "sound": "copper",
+      "map": 37
+    },
+    {
+      "name": "desh_plating_button",
+      "form": "button",
+      "like": "minecraft:stone_button",
+      "sound": "metal",
+      "map": 37
+    },
+    {
+      "name": "desh_plating_pressure_plate",
+      "form": "plate",
+      "like": "minecraft:stone_pressure_plate",
+      "sound": "metal",
+      "map": 37
+    },
+    {
+      "name": "desh_plateblock",
+      "form": "cube",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 9.0,
+      "sound": "copper",
+      "map": 37
+    },
+    {
+      "name": "desh_panel",
+      "form": "cube",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 9.0,
+      "sound": "copper",
+      "map": 37
+    },
+    {
+      "name": "desh_factory_block",
+      "form": "cube",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 9.0,
+      "sound": "copper",
+      "map": 10
+    },
+    {
+      "name": "encased_desh_block",
+      "form": "cube",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 9.0,
+      "sound": "copper",
+      "map": 21
+    },
+    {
+      "name": "desh_pillar",
+      "form": "pillar",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 9.0,
+      "sound": "copper",
+      "map": 10
+    },
+    {
+      "name": "glowing_desh_pillar",
+      "form": "pillar",
+      "like": "minecraft:iron_block",
+      "light": 15,
+      "hard": 5.0,
+      "blast": 9.0,
+      "sound": "copper",
+      "map": 42
+    },
+    {
+      "name": "ostrum_plating",
+      "form": "cube",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 16.0,
+      "sound": "copper",
+      "map": 38
+    },
+    {
+      "name": "ostrum_plating_stairs",
+      "form": "stairs",
+      "like": "minecraft:iron_block",
+      "of": "ostrum_plating",
+      "hard": 5.0,
+      "blast": 16.0,
+      "sound": "copper",
+      "map": 38
+    },
+    {
+      "name": "ostrum_plating_slab",
+      "form": "slab",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 16.0,
+      "sound": "copper",
+      "map": 38
+    },
+    {
+      "name": "ostrum_plating_button",
+      "form": "button",
+      "like": "minecraft:stone_button",
+      "sound": "metal",
+      "map": 38
+    },
+    {
+      "name": "ostrum_plating_pressure_plate",
+      "form": "plate",
+      "like": "minecraft:stone_pressure_plate",
+      "sound": "metal",
+      "map": 38
+    },
+    {
+      "name": "ostrum_plateblock",
+      "form": "cube",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 16.0,
+      "sound": "copper",
+      "map": 46
+    },
+    {
+      "name": "ostrum_panel",
+      "form": "cube",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 16.0,
+      "sound": "copper",
+      "map": 46
+    },
+    {
+      "name": "ostrum_factory_block",
+      "form": "cube",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 16.0,
+      "sound": "copper",
+      "map": 44
+    },
+    {
+      "name": "encased_ostrum_block",
+      "form": "cube",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 16.0,
+      "sound": "copper",
+      "map": 47
+    },
+    {
+      "name": "ostrum_pillar",
+      "form": "pillar",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 16.0,
+      "sound": "copper",
+      "map": 38
+    },
+    {
+      "name": "glowing_ostrum_pillar",
+      "form": "pillar",
+      "like": "minecraft:iron_block",
+      "light": 15,
+      "hard": 5.0,
+      "blast": 16.0,
+      "sound": "copper",
+      "map": 11
+    },
+    {
+      "name": "calorite_plating",
+      "form": "cube",
+      "like": "minecraft:iron_block",
+      "hard": 7.0,
+      "blast": 22.0,
+      "sound": "netherite",
+      "map": 28
+    },
+    {
+      "name": "calorite_plating_stairs",
+      "form": "stairs",
+      "like": "minecraft:iron_block",
+      "of": "calorite_plating",
+      "hard": 7.0,
+      "blast": 22.0,
+      "sound": "netherite",
+      "map": 28
+    },
+    {
+      "name": "calorite_plating_slab",
+      "form": "slab",
+      "like": "minecraft:iron_block",
+      "hard": 7.0,
+      "blast": 22.0,
+      "sound": "netherite",
+      "map": 28
+    },
+    {
+      "name": "calorite_plating_button",
+      "form": "button",
+      "like": "minecraft:stone_button",
+      "sound": "metal",
+      "map": 28
+    },
+    {
+      "name": "calorite_plating_pressure_plate",
+      "form": "plate",
+      "like": "minecraft:stone_pressure_plate",
+      "sound": "metal",
+      "map": 28
+    },
+    {
+      "name": "calorite_plateblock",
+      "form": "cube",
+      "like": "minecraft:iron_block",
+      "hard": 7.0,
+      "blast": 22.0,
+      "sound": "netherite",
+      "map": 28
+    },
+    {
+      "name": "calorite_panel",
+      "form": "cube",
+      "like": "minecraft:iron_block",
+      "hard": 7.0,
+      "blast": 22.0,
+      "sound": "netherite",
+      "map": 28
+    },
+    {
+      "name": "calorite_factory_block",
+      "form": "cube",
+      "like": "minecraft:iron_block",
+      "hard": 7.0,
+      "blast": 22.0,
+      "sound": "netherite",
+      "map": 53
+    },
+    {
+      "name": "encased_calorite_block",
+      "form": "cube",
+      "like": "minecraft:iron_block",
+      "hard": 7.0,
+      "blast": 22.0,
+      "sound": "netherite",
+      "map": 57
+    },
+    {
+      "name": "calorite_pillar",
+      "form": "pillar",
+      "like": "minecraft:iron_block",
+      "hard": 7.0,
+      "blast": 22.0,
+      "sound": "netherite",
+      "map": 28
+    },
+    {
+      "name": "glowing_calorite_pillar",
+      "form": "pillar",
+      "like": "minecraft:iron_block",
+      "light": 15,
+      "hard": 7.0,
+      "blast": 22.0,
+      "sound": "netherite",
+      "map": 42
+    },
+    {
+      "name": "marked_iron_pillar",
+      "form": "pillar",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 6.0,
+      "sound": "copper",
+      "map": 34
+    },
+    {
+      "name": "steel_door",
+      "form": "door",
+      "like": "minecraft:iron_door",
+      "hard": 5.0,
+      "blast": 5.0,
+      "sound": "metal",
+      "seethrough": true,
+      "map": 45
+    },
+    {
+      "name": "steel_trapdoor",
+      "form": "trapdoor",
+      "like": "minecraft:iron_trapdoor",
+      "hard": 5.0,
+      "blast": 5.0,
+      "sound": "metal",
+      "seethrough": true,
+      "map": 45
+    },
+    {
+      "name": "vent",
+      "form": "glass",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 6.0,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 59
+    },
+    {
+      "name": "cable_duct",
+      "form": "cube",
+      "like": "minecraft:honeycomb_block",
+      "hard": 0.5,
+      "blast": 12.0,
+      "sound": "netherite",
+      "map": 45
+    },
+    {
+      "name": "fluid_pipe_duct",
+      "form": "cube",
+      "like": "minecraft:honeycomb_block",
+      "hard": 0.5,
+      "blast": 9.0,
+      "sound": "netherite",
+      "map": 10
+    },
+    {
+      "name": "glacian_log",
+      "form": "log",
+      "like": "minecraft:spruce_log",
+      "of": "stripped_glacian_log",
+      "map": 22
+    },
+    {
+      "name": "stripped_glacian_log",
+      "form": "pillar",
+      "like": "minecraft:stripped_spruce_log",
+      "map": 22
+    },
+    {
+      "name": "glacian_leaves",
+      "form": "leaves",
+      "like": "minecraft:spruce_leaves",
+      "seethrough": true,
+      "map": 3
+    },
+    {
+      "name": "glacian_fur",
+      "form": "cube",
+      "like": "minecraft:white_wool",
+      "map": 14
+    },
+    {
+      "name": "glacian_planks",
+      "form": "cube",
+      "like": "minecraft:spruce_planks",
+      "map": 22
+    },
+    {
+      "name": "glacian_stairs",
+      "form": "stairs",
+      "like": "minecraft:spruce_planks",
+      "of": "glacian_planks",
+      "map": 22
+    },
+    {
+      "name": "glacian_slab",
+      "form": "slab",
+      "like": "minecraft:spruce_planks",
+      "map": 22
+    },
+    {
+      "name": "glacian_fence",
+      "form": "fence",
+      "like": "minecraft:spruce_fence",
+      "map": 22
+    },
+    {
+      "name": "glacian_fence_gate",
+      "form": "fence_gate",
+      "like": "minecraft:spruce_fence_gate",
+      "map": 22
+    },
+    {
+      "name": "glacian_door",
+      "form": "door",
+      "like": "minecraft:spruce_door",
+      "seethrough": true,
+      "map": 22
+    },
+    {
+      "name": "glacian_trapdoor",
+      "form": "trapdoor",
+      "like": "minecraft:spruce_trapdoor",
+      "seethrough": true,
+      "map": 22
+    },
+    {
+      "name": "glacian_button",
+      "form": "button",
+      "like": "minecraft:spruce_button",
+      "map": 22
+    },
+    {
+      "name": "glacian_pressure_plate",
+      "form": "plate",
+      "like": "minecraft:spruce_pressure_plate",
+      "map": 22
+    },
+    {
+      "name": "aeronos_cap",
+      "form": "mushroom_block",
+      "like": "minecraft:red_mushroom_block",
+      "light": 6,
+      "sound": "fungus",
+      "map": 23
+    },
+    {
+      "name": "aeronos_stem",
+      "form": "mushroom_block",
+      "like": "minecraft:mushroom_stem",
+      "light": 6,
+      "sound": "fungus",
+      "map": 45
+    },
+    {
+      "name": "aeronos_planks",
+      "form": "cube",
+      "like": "minecraft:crimson_planks",
+      "sound": "fungus",
+      "light": 6,
+      "map": 45
+    },
+    {
+      "name": "aeronos_stairs",
+      "form": "stairs",
+      "like": "minecraft:crimson_planks",
+      "of": "aeronos_planks",
+      "sound": "fungus",
+      "light": 6,
+      "map": 45
+    },
+    {
+      "name": "aeronos_slab",
+      "form": "slab",
+      "like": "minecraft:crimson_planks",
+      "sound": "fungus",
+      "light": 6,
+      "map": 45
+    },
+    {
+      "name": "aeronos_fence",
+      "form": "fence",
+      "like": "minecraft:crimson_fence",
+      "sound": "fungus",
+      "light": 6,
+      "map": 45
+    },
+    {
+      "name": "aeronos_fence_gate",
+      "form": "fence_gate",
+      "like": "minecraft:crimson_fence_gate",
+      "sound": "fungus",
+      "light": 6,
+      "map": 45
+    },
+    {
+      "name": "aeronos_door",
+      "form": "door",
+      "like": "minecraft:crimson_door",
+      "sound": "fungus",
+      "light": 6,
+      "seethrough": true,
+      "map": 45
+    },
+    {
+      "name": "aeronos_trapdoor",
+      "form": "trapdoor",
+      "like": "minecraft:crimson_trapdoor",
+      "sound": "fungus",
+      "light": 6,
+      "seethrough": true,
+      "map": 45
+    },
+    {
+      "name": "aeronos_ladder",
+      "form": "ladder",
+      "like": "minecraft:ladder",
+      "light": 6,
+      "sound": "fungus",
+      "seethrough": true,
+      "map": 45
+    },
+    {
+      "name": "aeronos_mushroom",
+      "form": "mushroom",
+      "like": "minecraft:red_mushroom",
+      "light": 6,
+      "map": 23
+    },
+    {
+      "name": "strophar_cap",
+      "form": "mushroom_block",
+      "like": "minecraft:red_mushroom_block",
+      "light": 6,
+      "sound": "fungus",
+      "map": 42
+    },
+    {
+      "name": "strophar_stem",
+      "form": "mushroom_block",
+      "like": "minecraft:mushroom_stem",
+      "light": 6,
+      "sound": "fungus",
+      "map": 36
+    },
+    {
+      "name": "strophar_planks",
+      "form": "cube",
+      "like": "minecraft:crimson_planks",
+      "sound": "fungus",
+      "light": 6,
+      "map": 22
+    },
+    {
+      "name": "strophar_stairs",
+      "form": "stairs",
+      "like": "minecraft:crimson_planks",
+      "of": "strophar_planks",
+      "sound": "fungus",
+      "light": 6,
+      "map": 22
+    },
+    {
+      "name": "strophar_slab",
+      "form": "slab",
+      "like": "minecraft:crimson_planks",
+      "sound": "fungus",
+      "light": 6,
+      "map": 22
+    },
+    {
+      "name": "strophar_fence",
+      "form": "fence",
+      "like": "minecraft:crimson_fence",
+      "sound": "fungus",
+      "light": 6,
+      "map": 22
+    },
+    {
+      "name": "strophar_fence_gate",
+      "form": "fence_gate",
+      "like": "minecraft:crimson_fence_gate",
+      "sound": "fungus",
+      "light": 6,
+      "map": 22
+    },
+    {
+      "name": "strophar_door",
+      "form": "door",
+      "like": "minecraft:crimson_door",
+      "sound": "fungus",
+      "light": 6,
+      "seethrough": true,
+      "map": 22
+    },
+    {
+      "name": "strophar_trapdoor",
+      "form": "trapdoor",
+      "like": "minecraft:crimson_trapdoor",
+      "sound": "fungus",
+      "light": 6,
+      "seethrough": true,
+      "map": 22
+    },
+    {
+      "name": "strophar_ladder",
+      "form": "ladder",
+      "like": "minecraft:ladder",
+      "light": 6,
+      "sound": "fungus",
+      "seethrough": true,
+      "map": 22
+    },
+    {
+      "name": "strophar_mushroom",
+      "form": "mushroom",
+      "like": "minecraft:red_mushroom",
+      "light": 6,
+      "map": 10
+    },
+    {
+      "name": "white_industrial_lamp",
+      "form": "lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 12,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 22
+    },
+    {
+      "name": "light_gray_industrial_lamp",
+      "form": "lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 12,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 11
+    },
+    {
+      "name": "gray_industrial_lamp",
+      "form": "lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 12,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 45
+    },
+    {
+      "name": "black_industrial_lamp",
+      "form": "lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 12,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 21
+    },
+    {
+      "name": "brown_industrial_lamp",
+      "form": "lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 12,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 45
+    },
+    {
+      "name": "red_industrial_lamp",
+      "form": "lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 12,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 46
+    },
+    {
+      "name": "orange_industrial_lamp",
+      "form": "lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 12,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 10
+    },
+    {
+      "name": "yellow_industrial_lamp",
+      "form": "lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 12,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 13
+    },
+    {
+      "name": "lime_industrial_lamp",
+      "form": "lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 12,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 27
+    },
+    {
+      "name": "green_industrial_lamp",
+      "form": "lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 12,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 45
+    },
+    {
+      "name": "cyan_industrial_lamp",
+      "form": "lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 12,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 23
+    },
+    {
+      "name": "light_blue_industrial_lamp",
+      "form": "lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 12,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 23
+    },
+    {
+      "name": "blue_industrial_lamp",
+      "form": "lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 12,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 45
+    },
+    {
+      "name": "purple_industrial_lamp",
+      "form": "lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 12,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 39
+    },
+    {
+      "name": "magenta_industrial_lamp",
+      "form": "lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 12,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 38
+    },
+    {
+      "name": "pink_industrial_lamp",
+      "form": "lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 12,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 44
+    },
+    {
+      "name": "small_white_industrial_lamp",
+      "form": "small_lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 8,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 22
+    },
+    {
+      "name": "small_light_gray_industrial_lamp",
+      "form": "small_lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 8,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 11
+    },
+    {
+      "name": "small_gray_industrial_lamp",
+      "form": "small_lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 8,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 45
+    },
+    {
+      "name": "small_black_industrial_lamp",
+      "form": "small_lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 8,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 21
+    },
+    {
+      "name": "small_brown_industrial_lamp",
+      "form": "small_lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 8,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 45
+    },
+    {
+      "name": "small_red_industrial_lamp",
+      "form": "small_lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 8,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 46
+    },
+    {
+      "name": "small_orange_industrial_lamp",
+      "form": "small_lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 8,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 10
+    },
+    {
+      "name": "small_yellow_industrial_lamp",
+      "form": "small_lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 8,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 13
+    },
+    {
+      "name": "small_lime_industrial_lamp",
+      "form": "small_lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 8,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 27
+    },
+    {
+      "name": "small_green_industrial_lamp",
+      "form": "small_lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 8,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 45
+    },
+    {
+      "name": "small_cyan_industrial_lamp",
+      "form": "small_lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 8,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 23
+    },
+    {
+      "name": "small_light_blue_industrial_lamp",
+      "form": "small_lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 8,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 23
+    },
+    {
+      "name": "small_blue_industrial_lamp",
+      "form": "small_lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 8,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 45
+    },
+    {
+      "name": "small_purple_industrial_lamp",
+      "form": "small_lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 8,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 39
+    },
+    {
+      "name": "small_magenta_industrial_lamp",
+      "form": "small_lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 8,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 38
+    },
+    {
+      "name": "small_pink_industrial_lamp",
+      "form": "small_lamp",
+      "like": "minecraft:iron_block",
+      "hard": 5.0,
+      "blast": 12.0,
+      "light": 8,
+      "sound": "copper",
+      "seethrough": true,
+      "map": 44
+    },
+    {
+      "name": "moon_iron_ore",
+      "form": "ore",
+      "like": "minecraft:iron_ore",
+      "extra": 0,
+      "map": 59
+    },
+    {
+      "name": "moon_ice_shard_ore",
+      "form": "ore",
+      "like": "minecraft:iron_ore",
+      "extra": 0,
+      "map": 59
+    },
+    {
+      "name": "moon_desh_ore",
+      "form": "ore",
+      "like": "minecraft:iron_ore",
+      "extra": 0,
+      "map": 11
+    },
+    {
+      "name": "mars_iron_ore",
+      "form": "ore",
+      "like": "minecraft:iron_ore",
+      "extra": 0,
+      "map": 15
+    },
+    {
+      "name": "mars_diamond_ore",
+      "form": "ore",
+      "like": "minecraft:iron_ore",
+      "extra": 7,
+      "map": 22
+    },
+    {
+      "name": "mars_ice_shard_ore",
+      "form": "ore",
+      "like": "minecraft:iron_ore",
+      "extra": 0,
+      "map": 22
+    },
+    {
+      "name": "mars_ostrum_ore",
+      "form": "ore",
+      "like": "minecraft:iron_ore",
+      "extra": 0,
+      "map": 22
+    },
+    {
+      "name": "venus_coal_ore",
+      "form": "ore",
+      "like": "minecraft:iron_ore",
+      "extra": 2,
+      "map": 10
+    },
+    {
+      "name": "venus_gold_ore",
+      "form": "ore",
+      "like": "minecraft:iron_ore",
+      "extra": 0,
+      "map": 40
+    },
+    {
+      "name": "venus_diamond_ore",
+      "form": "ore",
+      "like": "minecraft:iron_ore",
+      "extra": 7,
+      "map": 13
+    },
+    {
+      "name": "venus_calorite_ore",
+      "form": "ore",
+      "like": "minecraft:iron_ore",
+      "extra": 0,
+      "map": 13
+    },
+    {
+      "name": "mercury_iron_ore",
+      "form": "ore",
+      "like": "minecraft:iron_ore",
+      "extra": 0,
+      "map": 46
+    },
+    {
+      "name": "glacio_coal_ore",
+      "form": "ore",
+      "like": "minecraft:iron_ore",
+      "extra": 2,
+      "map": 39
+    },
+    {
+      "name": "glacio_copper_ore",
+      "form": "ore",
+      "like": "minecraft:iron_ore",
+      "extra": 0,
+      "map": 22
+    },
+    {
+      "name": "glacio_iron_ore",
+      "form": "ore",
+      "like": "minecraft:iron_ore",
+      "extra": 0,
+      "map": 22
+    },
+    {
+      "name": "glacio_lapis_ore",
+      "form": "ore",
+      "like": "minecraft:iron_ore",
+      "extra": 5,
+      "map": 39
+    },
+    {
+      "name": "glacio_ice_shard_ore",
+      "form": "ore",
+      "like": "minecraft:iron_ore",
+      "extra": 0,
+      "map": 9
+    }
+  ],
+  "others": {
+    "steel_block": "cosmos:steel_block",
+    "desh_block": "cosmos:titanium_block",
+    "ostrum_block": "cosmos:titanium_block",
+    "calorite_block": "cosmos:nickle_block",
+    "etrium_block": "minecraft:gold_block",
+    "raw_desh_block": "cosmos:titanium_block",
+    "raw_ostrum_block": "cosmos:titanium_block",
+    "raw_calorite_block": "cosmos:nickle_block",
+    "deepslate_desh_ore": "cosmos:frozen_titaniumore",
+    "deepslate_ostrum_ore": "cosmos:frozen_titaniumore",
+    "deepslate_calorite_ore": "cosmos:raw_nickel_stone",
+    "deepslate_ice_shard_ore": "minecraft:packed_ice",
+    "moon_cheese_ore": "bons_space_program:moon_stone",
+    "cheese_block": "minecraft:honeycomb_block",
+    "encased_etrium_block": "bons_space_program:encased_steel_block",
+    "etrium_factory_block": "bons_space_program:steel_factory_block",
+    "etrium_panel": "bons_space_program:steel_panel",
+    "etrium_plateblock": "bons_space_program:steel_plateblock",
+    "coal_generator": "minecraft:blast_furnace",
+    "etrionic_blast_furnace": "minecraft:blast_furnace",
+    "compressor": "minecraft:stonecutter",
+    "cryo_freezer": "bons_space_program:ice_melter",
+    "fuel_refinery": "bons_space_program:sabatier_unit",
+    "nasa_workbench": "minecraft:crafting_table",
+    "oxygen_loader": "bons_space_program:oxygen_distributor",
+    "oxygen_distributor": "bons_space_program:oxygen_distributor",
+    "water_pump": "bons_space_program:water_recycler",
+    "oxygen_sensor": "minecraft:redstone_lamp",
+    "gravity_normalizer": "bons_space_program:gravity_inducer_block",
+    "energizer": "cosmos:steel_battery",
+    "solar_panel": "cosmos:smallsolarpanel",
+    "radio": "cosmos:steel_restone_reciever_off",
+    "launch_pad": "cosmos:steel_landing_pad_off",
+    "steel_cable": "minecraft:chain",
+    "desh_cable": "minecraft:chain",
+    "desh_fluid_pipe": "bons_space_program:fluid_pipe_duct",
+    "ostrum_fluid_pipe": "bons_space_program:fluid_pipe_duct",
+    "iron_sliding_door": "bons_space_program:pressure_door",
+    "steel_sliding_door": "bons_space_program:pressure_door",
+    "desh_sliding_door": "bons_space_program:pressure_door",
+    "ostrum_sliding_door": "bons_space_program:pressure_door",
+    "calorite_sliding_door": "bons_space_program:pressure_door",
+    "reinforced_door": "bons_space_program:pressure_door",
+    "airlock": "bons_space_program:pressure_door",
+    "white_flag": "minecraft:white_banner",
+    "light_gray_flag": "minecraft:light_gray_banner",
+    "gray_flag": "minecraft:gray_banner",
+    "black_flag": "minecraft:black_banner",
+    "brown_flag": "minecraft:brown_banner",
+    "red_flag": "minecraft:red_banner",
+    "orange_flag": "minecraft:orange_banner",
+    "yellow_flag": "minecraft:yellow_banner",
+    "lime_flag": "minecraft:lime_banner",
+    "green_flag": "minecraft:green_banner",
+    "cyan_flag": "minecraft:cyan_banner",
+    "light_blue_flag": "minecraft:light_blue_banner",
+    "blue_flag": "minecraft:blue_banner",
+    "purple_flag": "minecraft:purple_banner",
+    "magenta_flag": "minecraft:magenta_banner",
+    "pink_flag": "minecraft:pink_banner",
+    "earth_globe": "minecraft:lantern",
+    "moon_globe": "minecraft:lantern",
+    "mars_globe": "minecraft:lantern",
+    "venus_globe": "minecraft:lantern",
+    "mercury_globe": "minecraft:lantern",
+    "glacio_globe": "minecraft:lantern",
+    "iron_plate": "cosmos:iron_plate",
+    "iron_rod": "minecraft:iron_ingot",
+    "steel_ingot": "cosmos:steel_ingot",
+    "steel_nugget": "cosmos:steel_nugget",
+    "steel_plate": "cosmos:steel_plate",
+    "steel_rod": "cosmos:steel_ingot",
+    "steel_engine": "cosmos:steelengine",
+    "steel_tank": "cosmos:steel_fueltank",
+    "desh_ingot": "cosmos:titanium_ingot",
+    "desh_nugget": "cosmos:steel_nugget",
+    "desh_plate": "cosmos:titanium_plate",
+    "raw_desh": "cosmos:raw_titanium",
+    "desh_engine": "cosmos:steelengine",
+    "desh_tank": "cosmos:steel_fueltank",
+    "ostrum_ingot": "cosmos:titanium_ingot",
+    "ostrum_nugget": "cosmos:steel_nugget",
+    "ostrum_plate": "cosmos:titanium_plate",
+    "raw_ostrum": "cosmos:raw_titanium",
+    "ostrum_engine": "cosmos:steelengine",
+    "ostrum_tank": "cosmos:steel_fueltank",
+    "calorite_ingot": "cosmos:nickle_ingot",
+    "calorite_nugget": "cosmos:steel_nugget",
+    "calorite_plate": "cosmos:nickle_plate",
+    "raw_calorite": "cosmos:nickle_ingot",
+    "calorite_engine": "cosmos:steelengine",
+    "calorite_tank": "cosmos:steel_fueltank",
+    "etrium_ingot": "minecraft:gold_ingot",
+    "etrium_nugget": "minecraft:gold_nugget",
+    "etrium_plate": "minecraft:gold_ingot",
+    "etrium_rod": "minecraft:gold_ingot",
+    "etrionic_capacitor": "cosmos:siliconchip",
+    "etrionic_capacitor_off": "cosmos:siliconchip",
+    "etrionic_core": "cosmos:siliconchip",
+    "photovoltaic_etrium_cell": "cosmos:siliconcrystal",
+    "photovoltaic_vesnium_cell": "cosmos:siliconcrystal",
+    "engine_frame": "minecraft:iron_block",
+    "fan": "minecraft:piston",
+    "wheel": "minecraft:minecart",
+    "rocket_fin": "minecraft:iron_trapdoor",
+    "rocket_nose_cone": "minecraft:hopper",
+    "astrodux": "minecraft:book",
+    "space_painting": "minecraft:painting",
+    "ti_69": "cosmos:energy_meter",
+    "zip_gun": "bons_space_program:safety_line",
+    "wrench": "bons_space_program:wrench",
+    "cheese": "minecraft:bread",
+    "ice_shard": "minecraft:ice",
+    "oxygen_gear": "cosmos:siliconchip",
+    "gas_tank": "bons_space_program:oxygen_bucket",
+    "large_gas_tank": "bons_space_program:oxygen_bucket",
+    "oxygen_bucket": "bons_space_program:oxygen_bucket",
+    "hydrogen_bucket": "bons_space_program:hydrogen_bucket",
+    "fuel_bucket": "bons_space_program:methane_bucket",
+    "cryo_fuel_bucket": "bons_space_program:nitrogen_bucket",
+    "oil_bucket": "cosmos:crude_oil_bucket",
+    "space_helmet": "cosmos:steel_suit_helmet",
+    "space_suit": "cosmos:steel_suit_chestplate",
+    "space_pants": "cosmos:steel_suit_leggings",
+    "space_boots": "cosmos:steel_suit_boots",
+    "netherite_space_helmet": "cosmos:titanium_suit_helmet",
+    "netherite_space_suit": "cosmos:titanium_suit_chestplate",
+    "netherite_space_pants": "cosmos:titanium_suit_leggings",
+    "netherite_space_boots": "cosmos:titanium_suit_boots",
+    "jet_suit_helmet": "cosmos:nickel_suit_helmet",
+    "jet_suit_pants": "cosmos:nickel_suit_leggings",
+    "jet_suit_boots": "cosmos:nickel_suit_boots",
+    "jet_suit": "cosmos:nickel_suit_chestplate",
+    "tier_1_rover": "cosmos:steel_rover_spawn_egg",
+    "oxygen": "bons_space_program:oxygen",
+    "hydrogen": "bons_space_program:hydrogen",
+    "fuel": "bons_space_program:methane",
+    "cryo_fuel": "bons_space_program:nitrogen",
+    "oil": "cosmos:crude_oil",
+    "flowing_oxygen": "bons_space_program:flowing_oxygen",
+    "flowing_hydrogen": "bons_space_program:flowing_hydrogen",
+    "flowing_fuel": "bons_space_program:flowing_methane",
+    "flowing_cryo_fuel": "bons_space_program:flowing_nitrogen",
+    "flowing_oil": "cosmos:flowing_crude_oil"
+  }
+}

@@ -1,0 +1,19 @@
+{
+ "name": "Moteur-fusée lourd",
+ "icon": "bons_space_program:heavy_rocket_engine",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Un moteur 3×3×3 entre le $(l:powerful_thruster/powerful_thruster)propulseur puissant$(/l) et le $(l:heavy_nuclear_thruster/heavy_nuclear_thruster)propulseur nucléaire lourd$(/l) : 10 000 kN à plein signal, sans réacteur. Il brûle 200 mB d'oxygène liquide et 400 mB d'hydrogène liquide par tick. Le méthane et le fluor conviennent aussi, moitié moins de chaque."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Posez-le contre une coque : sa face de poussée se place sur le bloc cliqué, et c'est elle qui porte les ports.$(br2)$(l)Orange$(), au milieu : entrée d'hydrogène ou de méthane.$(br)$(l)Vert$(), aux coins : entrée d'oxygène ou de fluor.$(br2)Les autres côtés n'ont pas de ports. Ses réservoirs tiennent 40 secondes à pleine puissance."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:heavy_rocket_engine"
+  }
+ ]
+}

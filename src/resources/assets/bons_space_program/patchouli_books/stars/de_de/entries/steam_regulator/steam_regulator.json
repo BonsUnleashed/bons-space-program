@@ -1,0 +1,34 @@
+{
+ "name": "Dampfregler",
+ "icon": "bons_space_program:steam_regulator",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Schließt den Kreislauf zwischen einem Spaltreaktor und einem $(l:heavy_nuclear_thruster/heavy_nuclear_thruster)Schweren Atomtriebwerk$(/l). Schleiche und klicke damit auf eine Kernreaktor-Schnittstelle: Die rote Seite sitzt auf der Schnittstelle. Sie selbst kann auf Eingabe bleiben.$(br2)$(l)Weiß$(): Dampf für den weißen Anschluss des Triebwerks, immer zuerst.$(br)$(l)Gelb$(): Dampf, der übrig ist, für eine Turbine.$(br)$(l)Blau$(): der Weg zurück in den Reaktor."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Lege einen Druckschlauch von einem blauen Anschluss des Triebwerks zu einer blauen Seite. Der Abdampf fließt zurück in den Reaktor und ist wieder Kühlmittel, so geht nichts verloren. Lass einen Block Abstand zum Schlauch, der den Dampf bringt: Schläuche nebeneinander verbinden sich zu einer Leitung. Ein Rohr mit Wasser, etwa von den Kondensatoren der Turbine, darf an jede Seite außer der roten. Ein Schraubenschlüssel vertauscht Gelb und Blau."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Der Regler achtet auch auf die Verbrennungsrate. Sie folgt dem Dampf, den das Schiff verbraucht, und geht nie über die Rate, die du im Reaktor einstellst; ein ruhendes Schiff verbrennt also kaum Brennstoff. Über 1.000 K verbrennt er weniger und ab 1.100 K nichts mehr. Beim ersten Mal startest du den Reaktor selbst."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Ein $(l:helm/helm)Steuerstand$(/l) und eine Reihe von vier $(l:bridge_console/bridge_console)Brückenkonsolen$(/l) zeigen die Hitze des Kerns, die Verbrennungsrate, Wasser, Abfall und wie lange der Brennstoff reicht. Stimmt etwas nicht, ertönt an Bord ein Alarm, und der Navigatorbildschirm hat einen Knopf, der den Reaktor stoppt. Ein Komparator liest den Dampf in Reserve."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Fusion",
+   "flag": "mod:mekanismgenerators",
+   "text": "Er arbeitet auch an einer Fusionsreaktor-Schnittstelle. Fülle den Reaktor einmal mit Wasser und zünde ihn wie immer mit seinem Laser. Dann stellt der Regler die Einspritzrate ein, in Schritten von 2 und nie unter 2, sonst ginge das Plasma aus. Das allein ist Dampf für viele Schwere Atomtriebwerke.$(br2)Ein Fusionsreaktor lässt sich von der Brücke aus nicht starten oder stoppen."
+  },
+  {
+   "type": "patchouli:crafting",
+   "flag": "mod:mekanismgenerators",
+   "recipe": "bons_space_program:steam_regulator"
+  }
+ ]
+}

@@ -30,6 +30,8 @@ public final class ConsoleBlockEntity extends BlockEntity {
     /** From this width on the row has a status cell. */
     public static final int STATUS_FROM = 4;
     private static final int EVERY = 60;
+    /** 2.15.0 (ND2): a reactor aboard is looked at more often. */
+    private static final int REACTOR_EVERY = 20;
     private static final double NEAR = 24.0;
     private CompoundTag status = new CompoundTag();
     private boolean placedBefore;
@@ -93,13 +95,14 @@ public final class ConsoleBlockEntity extends BlockEntity {
             findFront(level);
             return;
         }
-        if (Math.floorMod(level.m_46467_() + f_58858_.m_121878_(), EVERY) != 0) {
+        long turn = Math.floorMod(level.m_46467_() + f_58858_.m_121878_(), EVERY);
+        if (turn != 0 && (turn % REACTOR_EVERY != 0 || !status.m_128441_("reactor"))) {
             return;
         }
         if (width(level, f_58858_, m_58900_()) < STATUS_FROM || !somebodyNear(level)) {
             return;
         }
-        CompoundTag now = Bridge.instruments(level, f_58858_);
+        CompoundTag now = turn == 0 ? Bridge.instruments(level, f_58858_) : Bridge.withReactor(status.m_6426_(), level, f_58858_);
         if (!now.equals(status)) {
             status = now;
             level.m_7260_(f_58858_, m_58900_(), m_58900_(), 2);

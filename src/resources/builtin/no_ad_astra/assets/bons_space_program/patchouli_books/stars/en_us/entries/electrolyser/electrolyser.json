@@ -1,0 +1,32 @@
+{
+  "name": "Electrolyser",
+  "icon": "bons_space_program:electrolyser",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "It splits water into liquid hydrogen and liquid oxygen, two to one, just as the hydrogen engines burn them.$(br2)Each tick it makes 4 mB of hydrogen and 2 mB of oxygen out of 4 mB of water and 340 FE."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Seen from the front, oxygen comes out at the green port on the left, hydrogen at the orange port on the right. Water goes in at the blue port at the back.$(br2)When one of the two tanks is full, the rest of that gas is let go. So a cabin can use it for the oxygen alone."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/electrolyser",
+      "text": "With Cosmic Horizons parts."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/electrolyser",
+      "text": "With Mekanism parts.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/electrolyser",
+      "text": "With Create parts.",
+      "flag": "mod:create"
+    }
+  ]
+}

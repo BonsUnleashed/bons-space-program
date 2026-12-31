@@ -40,6 +40,7 @@ public final class ShipGravity {
             return false;
         }
         APPLIED.put(level, now);
+        OpenSpace.set(level, info.isSpace() && gravity == 0.0);   // 2.21.0
         if (before == null ? info.gravity() != 1.0 || atmosphere != null : true) {
             LOG.info("Bons Space Program [ships]: ship gravity in {} = {} (air {})", dim, gravity,
                     atmosphere == null ? "normal" : atmosphere < 0 ? "none" : "up to y " + Math.round(atmosphere));
@@ -49,6 +50,7 @@ public final class ShipGravity {
 
     public static void forget(ServerLevel level) {
         APPLIED.remove(level);
+        OpenSpace.forget(level);
     }
 
     /** Starlance's mapping from Cosmic Horizons' friction to Valkyrien Skies' atmosphere height. */

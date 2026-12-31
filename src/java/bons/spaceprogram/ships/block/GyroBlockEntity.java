@@ -4,6 +4,7 @@ import bons.spaceprogram.ships.ModContent;
 import bons.spaceprogram.ships.ShipsConfig;
 import bons.spaceprogram.ships.ship.ForceSource;
 import bons.spaceprogram.ships.ship.GyroSource;
+import bons.spaceprogram.standin.CosmicPower;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.nbt.CompoundTag;
@@ -73,6 +74,7 @@ public class GyroBlockEntity extends ShipBlockEntity implements Wrenchable {
     }
 
     void serverTick(ServerLevel level) {
+        CosmicPower.draw(level, this, energy);
         if (takeComputerChange()) {
             m_6596_();
             sendSync();

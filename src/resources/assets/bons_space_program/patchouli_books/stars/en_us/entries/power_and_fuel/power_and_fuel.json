@@ -10,7 +10,12 @@
         },
         {
             "type": "patchouli:text",
-            "text": "The Air Thruster needs 32 FE per tick and air. In thin air and in space it takes water instead, up to 4 mB per tick.$(br2)The Powerful Thruster needs no energy: it burns oxygen, 10 mB per tick at full signal, and twice as much hydrogen. Pipe both in. Methane and fluorine from a gas scoop work too, at half the amount.$(br2)The Nuclear Thrusters run on steam from a fission reactor and give it back as water."
+            "text": "The Air Thruster needs 32 FE per tick and air. In thin air and in space it takes water instead, up to 4 mB per tick.$(br2)The Powerful Thruster needs no energy: it burns oxygen, 10 mB per tick at full signal, and twice as much hydrogen. Pipe both in. Methane and fluorine from a gas scoop work too, at half the amount.$(br2)The Heavy Nuclear Thruster runs on steam from a fission reactor and gives it back through a $(l:steam_regulator/steam_regulator)Steam Regulator$(/l)."
+        },
+        {
+            "type": "patchouli:text",
+            "title": "More engines",
+            "text": "$(li)$(l:launch_engine/launch_engine)Launch Engine$(/l): liquid fuel and oxygen, no titanium$(li)$(l:jet_engine/jet_engine)Jet Engine$(/l): liquid fuel, only in air$(li)$(l:solid_booster/solid_booster)Solid Booster$(/l): Solid Propellant, burns to the end$(li)$(l:heavy_rocket_engine/heavy_rocket_engine)Heavy Rocket Engine$(/l): hydrogen and oxygen, 3×3×3$(li)$(l:maneuvering_thruster/maneuvering_thruster)Maneuvering Thruster$(/l): energy and water, for turning and docking"
         },
         {
             "type": "patchouli:text",

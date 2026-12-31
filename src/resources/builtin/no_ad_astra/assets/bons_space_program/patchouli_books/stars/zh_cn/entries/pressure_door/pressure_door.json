@@ -1,0 +1,37 @@
+{
+  "name": "气密门",
+  "icon": "bons_space_program:pressure_door",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "一扇保持气密的滑动门。将门方块左右并排、上下叠放：它们会合成一扇从中间打开的门，宽和高最多11格。放置时向上或向下看，它就成了舱口盖。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "右键点击打开。五秒后自动关闭。潜行并右键点击可保持开启。红石信号会打开它并使其保持开启。$(br2)只有一侧是真空时，它的灯变红，保持关闭并发出蜂鸣。潜行并右键点击可强行打开。"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "泄漏",
+      "text": "让两个房间之间的门开着。当其中一个房间出现通向太空的破口时，门会自动关闭并拉响警报，另一个房间保住空气。$(br2)中间没有气密门的房间照旧漏气。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/pressure_door",
+      "text": "使用Cosmic Horizons部件。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/pressure_door",
+      "text": "使用Mekanism部件。",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/pressure_door",
+      "text": "使用Create部件。",
+      "flag": "mod:create"
+    }
+  ]
+}

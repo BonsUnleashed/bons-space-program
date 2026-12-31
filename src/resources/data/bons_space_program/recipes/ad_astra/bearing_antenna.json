@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RRR",
+    "RCR",
+    " P "
+  ],
+  "key": {
+    "R": {
+      "item": "ad_astra:iron_rod"
+    },
+    "C": {
+      "item": "ad_astra:radio"
+    },
+    "P": {
+      "tag": "forge:plates/steel"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:bearing_antenna"
+  }
+}

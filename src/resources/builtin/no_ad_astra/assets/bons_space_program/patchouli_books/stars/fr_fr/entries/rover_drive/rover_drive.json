@@ -1,0 +1,57 @@
+{
+  "name": "Entraînement de rover",
+  "icon": "bons_space_program:rover_drive",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Le pilotage sur roues",
+      "flag": "mod:trackwork",
+      "text": "Le $(item)Poste de pilotage$() conduit aussi un vaisseau posé sur les roues ou les chenilles de Trackwork. Ajoutez un Entraînement de rover pour l'énergie, asseyez-vous, et le poste démarre en mode conduite si aucun moteur ne peut soulever le vaisseau. G active ou désactive ce mode.$(br2)Fermez sa cabine et il garde l'air comme tout vaisseau."
+    },
+    {
+      "type": "patchouli:text",
+      "flag": "mod:trackwork",
+      "text": "$(li)W et S : avancer et reculer$(li)A et D : diriger$(li)Espace ou X : freiner$(li)Molette : vitesse$(li)C : continuer, mains libres$(li)L : phares$(br2)Lâchez tout : il ralentit et freine. Il reste garé quand vous vous levez."
+    },
+    {
+      "type": "patchouli:text",
+      "flag": "mod:trackwork",
+      "text": "L'entraînement prend ses FE d'un câble, ou faites un clic droit dessus avec une batterie chargée. Une lourde charge et une forte pente en consomment plus. Là où Create fait tourner les arbres des roues, aucun Entraînement de rover n'est nécessaire.$(br2)Plusieurs entraînements d'un rover se partagent le travail."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Autre gravité",
+      "flag": "mod:trackwork",
+      "text": "Sur la Lune, un rover pèse six fois moins : le poste de pilotage y braque, accélère et freine plus doucement pour qu'il ne se renverse pas, et ses ressorts sont plus souples. Freinez tôt.$(br2)Pour emporter un rover, amarrez-le dans la soute avec deux $(item)Ports d'amarrage$(). Il voyage verrouillé. Désamarrez et roulez."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Sans poste de pilotage",
+      "flag": "mod:trackwork",
+      "text": "Un $(item)Manche de vol$() conduit aussi. Accroupi, faites un clic droit dessus avec le $(item)Syntoniseur de canaux$(), puis un clic droit sur l'Entraînement de rover : les deux partagent alors un canal.$(br2)Prenez le manche et poussez-le là où vous voulez aller. Lâchez-le et le rover freine.$(br2)Une $(item)Manette des gaz$() sur ce canal règle la vitesse maximale, un $(item)Indicateur de cockpit$() sur stick.charge montre l'énergie restante."
+    },
+    {
+      "type": "patchouli:text",
+      "flag": "!mod:trackwork",
+      "text": "Il alimente un rover : un vaisseau sur les roues ou les chenilles du mod Trackwork, conduit depuis le poste de pilotage. Trackwork n'est pas installé ici, il n'y a donc aucune roue à faire tourner."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/rover_drive",
+      "text": "Avec des pièces de Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/rover_drive",
+      "text": "Avec des pièces de Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/rover_drive",
+      "text": "Avec des pièces de Create.",
+      "flag": "mod:create"
+    }
+  ]
+}

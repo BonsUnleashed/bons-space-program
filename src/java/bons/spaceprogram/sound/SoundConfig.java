@@ -21,7 +21,7 @@ public final class SoundConfig {
         ENGINES = b.comment("Thrusters are heard: ignition, a roar that follows their power, shutdown. Where there is no air only the",
                 "people aboard hear them, through the hull. (Blocks volume.)").define("engine_sounds", true);
         ENGINE_VOLUME = b.comment("How loud the engines are (1 = as made).").defineInRange("engine_volume", 1.0, 0.0, 2.0);
-        ALARM = b.comment("A short alarm aboard when a burning engine is running out of propellant or steam.").define("low_fuel_alarm", true);
+        ALARM = b.comment("A short alarm aboard when a burning engine is running out of propellant or steam, and when a reactor aboard is in trouble.").define("low_fuel_alarm", true);
         HUMS = b.comment("Working gyroscopes and gravity inducers hum when you stand near them.").define("machine_hums", true);
         MUSIC = b.comment("Music in Cosmic Horizons' star systems and on the worlds without air (Music volume).").define("space_music", true);
         MUSIC_GAP = b.comment("About how long the silence between two pieces is, in seconds (half to twice this).")

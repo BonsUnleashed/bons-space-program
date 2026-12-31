@@ -1,0 +1,28 @@
+{
+  "name": "Schwerkraftinduktor",
+  "icon": "bons_space_program:gravity_inducer_block",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Auf einem Schiff zieht er lose Gegenstände, Kreaturen und andere Wesen an Bord auf das Deck, damit sie nicht in der Schwerelosigkeit davontreiben. Spieler zieht er nicht: Trage dafür $(l:magnetic_boots/magnetic_boots)Magnetstiefel$(/l)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/gravity_inducer",
+      "text": "Mit Cosmic-Horizons-Teilen."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/gravity_inducer",
+      "text": "Mit Mekanism-Teilen.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:gravity_inducer_block",
+      "flag": "mod:create",
+      "text": "Mit Create-Teilen."
+    }
+  ]
+}

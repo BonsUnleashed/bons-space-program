@@ -1,0 +1,32 @@
+{
+ "name": "Horno de regolito",
+ "icon": "bons_space_program:regolith_furnace",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Casi la mitad del polvo de la Luna y de Mercurio es oxígeno unido a metales. Este horno funde el polvo y libera el oxígeno.$(br2)Haz clic derecho en él con suelo de cualquiera de los dos mundos o aliméntalo con una tolva, y dale 60 FE por tick. Un bloque tarda 8 segundos y da 500 mB de oxígeno y una $(item)Escoria metálica$()."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "El puerto verde de su izquierda, visto de frente, da el oxígeno a una tubería, un tanque o un motor que esté al lado. Agáchate y haz clic derecho con la mano vacía para sacar la escoria, o pon una tolva debajo.$(br2)La $(item)Escoria metálica$() se funde en pepitas de hierro. Nueve escorias forman un titanio en bruto."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/regolith_furnace",
+   "text": "Con piezas de Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/regolith_furnace",
+   "text": "Con piezas de Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/regolith_furnace",
+   "text": "Con piezas de Create.",
+   "flag": "mod:create"
+  }
+ ]
+}

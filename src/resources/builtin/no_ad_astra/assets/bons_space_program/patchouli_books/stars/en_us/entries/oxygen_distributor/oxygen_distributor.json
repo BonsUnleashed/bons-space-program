@@ -1,0 +1,23 @@
+{
+  "name": "Oxygen Distributor",
+  "icon": "bons_space_program:oxygen_distributor",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "It keeps a closed room warm and full of air, up to 6,000 blocks. The air comes out at its front, or on top when something stands before it.$(br2)It works aboard a ship too, and the ship takes its air along when it travels to another world."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It uses liquid oxygen and a little power, more of both in a bigger room. Pipe the oxygen in from any side, for example out of an $(l:electrolyser/electrolyser)Electrolyser$(/l).$(br2)Without pipes, put oxygen buckets into a chest or barrel beside it or on it. The empty buckets go into a container under it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It also fills space suits: right-click it with an empty hand to fill the one you wear, or hold the chest piece in your hand. Every machine of this mod that holds oxygen does that."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:no_ad_astra/oxygen_distributor"
+    }
+  ]
+}

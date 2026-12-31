@@ -1,0 +1,32 @@
+{
+ "name": "Starttriebwerk",
+ "icon": "bons_space_program:launch_engine",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Das Triebwerk für die ersten Starts: 300 kN bei vollem Signal, in Luft und im Weltraum. Es verbrennt flüssigen Treibstoff und flüssigen Sauerstoff aus seinen eigenen Tanks und braucht keine Energie. Es steckt kein Titan darin, du kannst es also bauen, bevor du auf dem Mond warst."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Bei vollem Signal braucht es 12 mB Sauerstoff und 8 mB Diesel pro Tick. Es verbrennt auch Kerosin, Biodiesel, Benzin, Flüssiggas und die Treibstoffe von Ad Astra. Reichere Treibstoffe halten länger. Methan und Ethanol gehen auch, davon braucht es aber 14 und 20 mB. Leite Treibstoff und Sauerstoff von einer beliebigen Seite hinein."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/launch_engine",
+   "text": "Mit Ad-Astra-Teilen."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/launch_engine",
+   "text": "Mit Mekanism-Teilen.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:launch_engine",
+   "flag": "mod:create",
+   "text": "Mit Create-Teilen."
+  }
+ ]
+}

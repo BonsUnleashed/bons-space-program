@@ -39,6 +39,13 @@
       "y_spread": 1
     },
     {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_block_tag",
+        "tag": "bons_space_program:living/grows_through"
+      }
+    },
+    {
       "type": "minecraft:biome"
     }
   ]

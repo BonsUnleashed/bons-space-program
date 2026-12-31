@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cross",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "cross": "bons_space_program:block/moon_halls/frost_feather_3_0"
+ }
+}

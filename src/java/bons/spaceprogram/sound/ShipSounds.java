@@ -4,9 +4,14 @@ package bons.spaceprogram.sound;
 import bons.spaceprogram.ships.block.GravityInducerBlockEntity;
 import bons.spaceprogram.ships.block.GyroBlockEntity;
 import bons.spaceprogram.ships.block.ThrusterBlockEntity;
+import bons.spaceprogram.ships.engine.ManeuveringThrusterBlockEntity;
+import bons.spaceprogram.ships.reactor.ReactorReading;
+import bons.spaceprogram.ships.reactor.SteamRegulatorBlockEntity;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.Iterator;
 import java.util.Map;
+import java.util.Set;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.player.LocalPlayer;
@@ -23,13 +28,16 @@ import org.valkyrienskies.mod.common.VSGameUtilsKt;
  * of one kind on one ship sound as one voice at the nearest of them, louder and deeper with more thrust, higher with more
  * power. Sound needs air: outside, the air's density sets the volume (none in space); aboard, the same engines come through
  * the hull, muffled. Gyroscopes and gravity inducers hum close by. Client only; called from the block entities' client ticks
- * the way ClientHooks is.
+ * the way ClientHooks is. 2.15.0 (ND2): a reactor in trouble sounds its own alarm for everybody aboard its ship.
  */
 public final class ShipSounds {
     enum Family {
         ROCKET("ship.engine_rocket", "ship.ignite", "ship.shutdown", 1.0F),
         FAN("ship.engine_fan", null, null, 0.55F),
-        NUCLEAR("ship.engine_nuclear", "ship.ignite", "ship.shutdown", 1.0F);
+        NUCLEAR("ship.engine_nuclear", "ship.ignite", "ship.shutdown", 1.0F),
+        // 2.17.0: a jet engine whines higher than a rocket; the maneuvering thrusters hiss
+        JET("ship.engine_rocket", "ship.ignite", "ship.shutdown", 0.75F),
+        PUFF("ship.engine_fan", null, null, 0.35F);
 
         final String loop;
         final String start;
@@ -97,10 +105,18 @@ public final class ShipSounds {
     private static int beeps;
     private static int beepIn;
     private static int calm;
+    /** Ships with a reactor in trouble this tick, and whether one stands on the ground close by. */
+    private static final Set<Long> REACTORS = new HashSet<>();
+    private static boolean reactorNear;
+    private static final double REACTOR_NEAR_SQR = 24.0 * 24.0;
+    private static int reactorBeeps;
+    private static int reactorBeepIn;
+    private static int reactorCalm;
     /** For the rig and /spaceprogram: what has been started so far. */
     static long loops;
     static long shots;
     static long alarms;
+    static long reactorAlarms;
 
     private ShipSounds() {
     }
@@ -111,36 +127,64 @@ public final class ShipSounds {
         float power = be.clientPower;
         float was = be.heardPower;
         be.heardPower = power;
-        if (power <= 0.0F && !be.clientLow || !(be.m_58904_() instanceof ClientLevel level)) {
+        Family family = switch (be.kind()) {
+            case AIR, CREATIVE -> Family.FAN;
+            case POWERFUL, LAUNCH, SOLID, HEAVY_ROCKET -> Family.ROCKET;
+            case HEAVY_NUCLEAR -> Family.NUCLEAR;
+            case JET -> Family.JET;
+            case MANEUVERING -> Family.PUFF;
+        };
+        int size = be.kind().size();
+        heard(be.m_58904_(), be.m_58899_(), family, power, was, size * size, be.clientLow);
+    }
+
+    /** 2.17.0 (EN2): every client tick of a maneuvering thruster, with the power of its strongest jet. */
+    public static void jets(ManeuveringThrusterBlockEntity be, float power) {
+        heard(be.m_58904_(), be.m_58899_(), Family.PUFF, power, -1.0F, 0.25F, false);
+    }
+
+    private static void heard(Level at, BlockPos pos, Family family, float power, float was, float weight, boolean low) {
+        if (power <= 0.0F && !low || !(at instanceof ClientLevel level)) {
             return;
         }
         Minecraft mc = Minecraft.m_91087_();
         if (level != mc.f_91073_ || !SoundConfig.engines() && !SoundConfig.alarm()) {
             return;
         }
-        BlockPos pos = be.m_58899_();
         long ship = toWorld(level, pos);
         double d = mc.f_91063_.m_109153_().m_90583_().m_82531_(C.x, C.y, C.z);
         if (d > RANGE_SQR) {
             return;
         }
-        Family family = switch (be.kind()) {
-            case AIR, CREATIVE -> Family.FAN;
-            case POWERFUL -> Family.ROCKET;
-            case NUCLEAR, HEAVY_NUCLEAR -> Family.NUCLEAR;
-        };
         long cell = ship != Aboard.NONE ? 0L : BlockPos.m_121882_(pos.m_123341_() >> 4, pos.m_123342_() >> 4, pos.m_123343_() >> 4);
         Voice v = VOICES.computeIfAbsent(new Key(ship, cell, family), k -> new Voice());
-        int size = be.kind().size();
-        v.sum += power * size * size;
+        v.sum += power * weight;
         v.most = Math.max(v.most, power);
-        v.low |= be.clientLow;
+        v.low |= low;
         v.started |= was >= 0.0F && was < LOUD && power >= LOUD;
         if (d < v.nearest) {
             v.nearest = d;
             v.nx = C.x;
             v.ny = C.y;
             v.nz = C.z;
+        }
+    }
+
+    /** Every client tick of a Steam Regulator. */
+    public static void reactor(SteamRegulatorBlockEntity be) {
+        ReactorReading v = be.clientReading;
+        if (v == null || !v.has(ReactorReading.ALARM) || !(be.m_58904_() instanceof ClientLevel level)) {
+            return;
+        }
+        Minecraft mc = Minecraft.m_91087_();
+        if (level != mc.f_91073_ || !SoundConfig.alarm()) {
+            return;
+        }
+        long ship = toWorld(level, be.m_58899_());
+        if (ship != Aboard.NONE) {
+            REACTORS.add(ship);
+        } else if (mc.f_91063_.m_109153_().m_90583_().m_82531_(C.x, C.y, C.z) < REACTOR_NEAR_SQR) {
+            reactorNear = true;
         }
     }
 
@@ -191,7 +235,11 @@ public final class ShipSounds {
             world = new java.lang.ref.WeakReference<>(level);
             VOICES.clear();   // the old world's loops fade by themselves
             beeps = beepIn = calm = 0;
+            reactorBeeps = reactorBeepIn = reactorCalm = 0;
         }
+        reactorAlarm((!REACTORS.isEmpty() && REACTORS.contains(Aboard.ship(level, player))) || reactorNear);
+        REACTORS.clear();
+        reactorNear = false;
         if (VOICES.isEmpty() && GYRO.loop == null && GRAVITY.loop == null && GYRO.level == 0.0F && GRAVITY.level == 0.0F) {
             return;
         }
@@ -249,6 +297,8 @@ public final class ShipSounds {
             case FAN -> 0.7F + 0.5F * v.most;
             case ROCKET -> 0.92F + 0.18F * v.most - 0.14F * size;
             case NUCLEAR -> 0.92F + 0.14F * v.most - 0.14F * size;
+            case JET -> 1.25F + 0.25F * v.most - 0.10F * size;
+            case PUFF -> 1.45F + 0.25F * v.most;
         };
         v.volume = volume;
         v.burning++;
@@ -301,6 +351,23 @@ public final class ShipSounds {
             beeps++;
             alarms++;
             LoopSound.flat("ship.low_fuel", SoundSource.BLOCKS, 0.7F, 1.0F);
+        }
+    }
+
+    /** Twelve quick beeps, then one every ten seconds for as long as it lasts; ready again after five calm seconds. */
+    private static void reactorAlarm(boolean on) {
+        if (!on) {
+            if (reactorBeeps > 0 && ++reactorCalm > 100) {
+                reactorBeeps = 0;
+                reactorBeepIn = 0;
+            }
+            return;
+        }
+        reactorCalm = 0;
+        if (--reactorBeepIn <= 0) {
+            reactorBeepIn = ++reactorBeeps < 12 ? 25 : 200;
+            reactorAlarms++;
+            LoopSound.flat("ship.reactor_alarm", SoundSource.BLOCKS, 0.8F, 1.0F);
         }
     }
 

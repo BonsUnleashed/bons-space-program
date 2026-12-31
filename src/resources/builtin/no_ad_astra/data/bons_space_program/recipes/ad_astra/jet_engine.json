@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SFS",
+    "INI",
+    "SGS"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:plates/steel"
+    },
+    "F": {
+      "item": "minecraft:piston"
+    },
+    "I": {
+      "tag": "forge:plates/iron"
+    },
+    "N": {
+      "item": "minecraft:blast_furnace"
+    },
+    "G": {
+      "item": "minecraft:bucket"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:jet_engine"
+  }
+}

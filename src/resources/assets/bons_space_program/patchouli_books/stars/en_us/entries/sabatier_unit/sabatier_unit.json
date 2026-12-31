@@ -1,0 +1,36 @@
+{
+  "name": "Sabatier Unit",
+  "icon": "bons_space_program:sabatier_unit",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Fuel for the way home from Mars or Venus: it makes methane and oxygen out of water and the carbon dioxide in the air there.$(br2)For every mB of methane it takes 2 mB of water and 1,200 FE and also gives 2 mB of oxygen, up to 20 mB of methane a second. With less power it works slower."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It breathes in through its front. That side has to stand free in the open air, not in a cabin and not against a block.$(br2)Seen from the front, oxygen comes out at the green port on the left, methane at the orange port on the right. Water goes in at the blue port at the back."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A $(item)Launch Engine$() burns the methane with the oxygen just as it is. The $(item)Fuel Refinery$() makes rocket fuel of it.$(br2)When one of the two tanks is full, the rest of that gas is let go and the other one keeps filling."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/sabatier_unit",
+      "text": "With Ad Astra parts."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/sabatier_unit",
+      "text": "With Mekanism parts.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/sabatier_unit",
+      "text": "With Create parts.",
+      "flag": "mod:create"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Metals and Power",
+  "icon": "cosmos:steel_battery",
+  "category": "bons_space_program:blocks",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Steel comes out of a blast furnace: put iron ingots in. Quartz becomes silicon crystals there.$(br2)A stonecutter cuts plates out of the ingots of iron, steel, titanium and nickel.$(br2)Titanium ore lies in the rock of the Moon and of Mars, nickel ore in the rock of Venus."
+    },
+    {
+      "type": "patchouli:blasting",
+      "recipe": "bons_space_program:no_ad_astra/steel_ingot",
+      "recipe2": "bons_space_program:no_ad_astra/silicon_crystal"
+    },
+    {
+      "type": "patchouli:stonecutting",
+      "recipe": "bons_space_program:no_ad_astra/iron_plate",
+      "recipe2": "bons_space_program:no_ad_astra/steel_plate"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Solar power",
+      "text": "The solar panels and batteries of Cosmic Horizons also run the machines, gyros and thrusters of this mod. Set a panel or a battery directly against the block, or lead a cable to it."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:no_ad_astra/steel_battery",
+      "recipe2": "bons_space_program:no_ad_astra/cable"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A solar panel charges the battery it stands on or beside. Cables bring power into a battery at its four sides, and take it out only at its top and its bottom.$(br2)A cable empties a battery even when nothing uses the power, so a battery serves best right beside the machine."
+    }
+  ]
+}

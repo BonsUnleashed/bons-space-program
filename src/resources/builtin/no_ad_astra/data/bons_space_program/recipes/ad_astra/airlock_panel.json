@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PLP",
+    "RCR",
+    "PFP"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/steel"
+    },
+    "L": {
+      "item": "minecraft:redstone_lamp"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "C": {
+      "item": "cosmos:siliconchip"
+    },
+    "F": {
+      "item": "minecraft:piston"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:airlock_panel"
+  }
+}

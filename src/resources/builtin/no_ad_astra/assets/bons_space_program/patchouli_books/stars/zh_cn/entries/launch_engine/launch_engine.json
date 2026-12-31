@@ -1,0 +1,32 @@
+{
+  "name": "发射引擎",
+  "icon": "bons_space_program:launch_engine",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "用于最初几次发射的引擎：满信号时 300 kN，在空气中和太空中都能工作。它燃烧自身储罐中的液体燃料和液氧，不需要能量。它不含钛，因此在去过月球之前就能建造。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "满信号时每刻消耗 12 mB 氧气和 8 mB 柴油。它也能燃烧煤油、生物柴油、汽油和液化石油气。能量越高的燃料越耐用。甲烷和乙醇也可以，但分别需要 14 mB 和 20 mB。燃料和氧气可从任意一侧用管道输入。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/launch_engine",
+      "text": "使用 Cosmic Horizons 零件时。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/launch_engine",
+      "text": "使用 Mekanism 零件时。",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:launch_engine",
+      "flag": "mod:create",
+      "text": "使用 Create 零件时。"
+    }
+  ]
+}

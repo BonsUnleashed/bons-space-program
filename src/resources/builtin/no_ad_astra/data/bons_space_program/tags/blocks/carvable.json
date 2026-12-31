@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "bons_space_program:moon_stone",
+    "bons_space_program:mars_stone",
+    "bons_space_program:venus_stone",
+    "bons_space_program:mercury_stone",
+    "bons_space_program:glacio_stone",
+    "bons_space_program:permafrost",
+    "bons_space_program:mars_sand",
+    "bons_space_program:venus_sand",
+    "bons_space_program:moon_sand",
+    "bons_space_program:venus_sandstone",
+    "bons_space_program:conglomerate"
+  ]
+}

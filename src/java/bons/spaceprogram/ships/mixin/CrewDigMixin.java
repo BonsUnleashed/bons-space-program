@@ -14,7 +14,9 @@ import org.spongepowered.asm.mixin.injection.At;
 public abstract class CrewDigMixin {
     @WrapOperation(method = "m_214168_(Lnet/minecraft/core/BlockPos;Lnet/minecraft/network/protocol/game/ServerboundPlayerActionPacket$Action;Lnet/minecraft/core/Direction;II)V",
             remap = false,
-            at = @At(value = "INVOKE", remap = false, target = "Lnet/minecraft/server/level/ServerPlayer;canReach(Lnet/minecraft/core/BlockPos;D)Z"))
+            at = {@At(value = "INVOKE", remap = false, target = "Lnet/minecraft/server/level/ServerPlayer;canReach(Lnet/minecraft/core/BlockPos;D)Z"),
+                    // 2.21.0: what counts where Forge 47.4 has a yes to the first question from both of its answers; an older Forge does not ask it
+                    @At(value = "INVOKE", remap = false, target = "Lnet/minecraft/server/level/ServerPlayer;canReachRaw(Lnet/minecraft/core/BlockPos;D)Z")})
     private boolean bsp_ships$dig(ServerPlayer player, BlockPos pos, double pad, Operation<Boolean> original) {
         return original.call(player, pos, pad) || Aboard.reaches(player, pos, pad);
     }

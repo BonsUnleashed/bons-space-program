@@ -70,6 +70,27 @@ vec3 screenToView(vec3 Position) {
 // the screen is a rectangle: where a bent ray's direction leaves it, it folds back (Cosmic Horizons' background)
 float cubeDist(vec2 p) { return max(abs(p.x), abs(p.y)); }
 
+// 2.21.0: a ship in front of the hole is in the picture already in which the light behind the hole is looked up, and its lamps came out as bright scratches
+// across the disc. Where a bent ray lands on something near, another piece of open sky stands in for what that hides; black where there is none.
+bool openSky(vec2 p) {
+    return length(screenToView(vec3(p, textureLod(depth, p, 0.0).r))) >= RenderDistance * 16.0;
+}
+
+vec2 skyBeside(vec2 uv) {
+    vec2 m = uv - 0.5;
+    // the same column first, then nearer to the middle, then mirrored: like that neighbours find their sky side by side
+    vec2 q[10] = vec2[10](uv + vec2(0.0, 0.22), uv - vec2(0.0, 0.22), uv + vec2(0.0, 0.35), uv - vec2(0.0, 0.35), 0.5 + m * 0.75, 0.5 + m * 0.5, 0.5 + m * 0.3,
+            vec2(uv.x, 1.0 - uv.y), 1.0 - uv, vec2(1.0 - uv.x, uv.y));
+    for (int i = 0; i < 10; i++) {
+        if (cubeDist(q[i] - 0.5) < 0.498 && openSky(q[i])) return q[i];
+    }
+    for (int i = 0; i < 20; i++) {
+        vec2 p = vec2(0.1 + 0.2 * float(i % 5), 0.125 + 0.25 * float(i / 5));
+        if (openSky(p)) return p;
+    }
+    return vec2(-1.0);
+}
+
 vec4 background(vec3 ray) {
     vec3 calcRay = mat3(FullMatN) * ray;
     calcRay = calcRay * mat3(RotationMatrix);
@@ -82,7 +103,11 @@ vec4 background(vec3 ray) {
         uv = uv / (uvcubedist * uvcubedist * uvcubedist);
     }
     uv = fract(uv * 0.5 + vec2(0.5));
-    return texture(DiffuseSampler, uv);
+    if (!openSky(uv)) {
+        uv = skyBeside(uv);
+        if (uv.x < 0.0) return vec4(0.0, 0.0, 0.0, 1.0);
+    }
+    return textureLod(DiffuseSampler, uv, 0.0);
 }
 
 float hash12(vec2 p) {

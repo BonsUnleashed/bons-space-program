@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "cosmos:titanium_ingot",
+    {
+      "id": "#c:ostrum_ingots",
+      "required": false
+    },
+    {
+      "id": "#forge:ingots/ostrum",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "pattern": [
+    "STS",
+    "CBC",
+    "SAS"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:ingots/steel"
+    },
+    "T": {
+      "item": "mekanism:basic_fluid_tank"
+    },
+    "C": {
+      "tag": "forge:circuits/basic"
+    },
+    "B": {
+      "item": "minecraft:blast_furnace"
+    },
+    "A": {
+      "tag": "mekanism:alloys/infused"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:regolith_furnace"
+  }
+}

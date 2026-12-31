@@ -1,0 +1,36 @@
+{
+  "name": "Airlock Panel",
+  "icon": "bons_space_program:airlock_panel",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "It makes an airlock of a small room with two doors. Put the panel on a wall inside, shut the doors, and from then on use the doors as always: the two never stand open together."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ask for the outer door, and the pump first takes the air out for three seconds. On the way back it lets the air in before the inner door opens.$(br2)Green lamp: air. Red: vacuum. Amber: the pump runs. Right-click the panel to pump without a door."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The helmet on the panel lights up while somebody is inside: green when all of them wear a closed space suit, red when somebody does not. Then it will not pump, unless you sneak and use the panel or the door.$(br2)It works with $(item)Pressure Doors$() and with the doors of Ad Astra. The room may hold up to 400 blocks of air and no $(item)Oxygen Distributor$(). A comparator reads 15 for air and 0 for vacuum."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/airlock_panel",
+      "text": "With Ad Astra parts."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/airlock_panel",
+      "text": "With Mekanism parts.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/airlock_panel",
+      "text": "With Create parts.",
+      "flag": "mod:create"
+    }
+  ]
+}

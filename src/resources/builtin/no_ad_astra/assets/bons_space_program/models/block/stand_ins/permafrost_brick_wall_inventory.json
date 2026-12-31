@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "bons_space_program:block/stand_ins/permafrost_bricks"
+  }
+}

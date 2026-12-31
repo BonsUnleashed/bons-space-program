@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GTG",
+    "RCR",
+    "PWP"
+  ],
+  "key": {
+    "G": {
+      "tag": "forge:glass"
+    },
+    "T": {
+      "item": "minecraft:bucket"
+    },
+    "R": {
+      "tag": "forge:ingots/steel"
+    },
+    "C": {
+      "item": "cosmos:siliconchip"
+    },
+    "P": {
+      "tag": "forge:plates/steel"
+    },
+    "W": {
+      "tag": "forge:ingots/copper"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:electrolyser"
+  }
+}

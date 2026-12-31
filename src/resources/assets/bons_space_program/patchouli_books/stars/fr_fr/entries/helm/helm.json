@@ -21,6 +21,12 @@
   },
   {
    "type": "patchouli:text",
+   "title": "Moteurs de Clockwork",
+   "flag": "mod:vs_clockwork",
+   "text": "Le poste de pilotage pilote aussi les hélices et les propulseurs à gaz de Clockwork. L'hélice doit tourner et le gaz doit circuler, comme sans poste de pilotage ; c'est ensuite lui qui règle la poussée de chacun. Après l'atterrissage, il les empêche de pousser jusqu'à leur arrêt.$(br2)Cliquez sur l'un d'eux avec un $(item)syntoniseur de canaux$() et le poste de pilotage n'y touche plus. Cliquez encore et il le reprend."
+  },
+  {
+   "type": "patchouli:text",
    "title": "Avertissements",
    "text": "$(li)Trop lourd : les moteurs qui poussent vers le haut ne peuvent pas porter le vaisseau ici et le garder à l'horizontale. Ajoutez-en, répartissez-les régulièrement autour du centre ou allégez.$(li)Rien ne pousse vers la gauche (ou ailleurs) : aucun moteur libre ne pointe de ce côté. Dans l'espace, le vaisseau ne peut pas arrêter une dérive de ce côté-là.$(li)Plus de carburant ou d'énergie : certains moteurs reçoivent moins qu'ils ne demandent."
   },

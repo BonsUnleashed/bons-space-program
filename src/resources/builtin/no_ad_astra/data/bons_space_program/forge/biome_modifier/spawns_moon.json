@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#bons_space_program:planet/moon",
+  "spawners": [
+    {
+      "type": "bons_space_program:mare_scythe",
+      "maxCount": 3,
+      "minCount": 1,
+      "weight": 35
+    }
+  ]
+}

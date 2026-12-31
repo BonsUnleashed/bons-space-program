@@ -3,12 +3,16 @@
     {
       "structure": "bons_space_program:wonder_the_cleft",
       "weight": 1
+    },
+    {
+      "structure": "bons_space_program:wonder_broken_plates",
+      "weight": 1
     }
   ],
   "placement": {
     "type": "minecraft:random_spread",
-    "spacing": 71,
-    "separation": 32,
+    "spacing": 82,
+    "separation": 38,
     "salt": 1566417420
   }
 }

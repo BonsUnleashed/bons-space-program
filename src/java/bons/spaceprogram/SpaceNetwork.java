@@ -11,7 +11,7 @@ import net.minecraftforge.network.simple.SimpleChannel;
  */
 public final class SpaceNetwork {
     // 2.10.0: "3" (the helm's messages; "2" is the unreleased re-entry branch's)
-    private static final String PROTOCOL = "3";
+    private static final String PROTOCOL = "6";   // 2.21.0
     public static final SimpleChannel CHANNEL = NetworkRegistry.newSimpleChannel(new ResourceLocation(BonsSpaceProgram.MOD_ID, "main"),
             () -> PROTOCOL, PROTOCOL::equals, PROTOCOL::equals);
     private static int next;
@@ -29,5 +29,7 @@ public final class SpaceNetwork {
         bons.spaceprogram.compat.CompatNetwork.register();
         bons.spaceprogram.thirdkind.MountNet.register();
         bons.spaceprogram.ships.helm.HelmNet.register();   // 2.10.0; always last, so the older messages keep their numbers
+        bons.spaceprogram.frontier.FrontierNet.register();   // 2.19.0
+        bons.spaceprogram.lifesupport.OwnAirNet.register();   // 2.21.0: the air where a player is, without Ad Astra
     }
 }

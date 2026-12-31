@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "bons_space_program:moonstone"
+  },
+  "result": "bons_space_program:polished_moonstone",
+  "count": 1
+}

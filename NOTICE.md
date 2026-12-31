@@ -13,7 +13,13 @@ and the translations. The thruster particle textures are our own (Starlance's we
 Ad Astra (Terrarium Earth, "Terrarium License": files under data/ are MIT, everything else All Rights Reserved): this jar
 modifies some of its data files (planet biomes, advancements, loot tables, recipes, tags, the Moon dungeon and Venus
 structure templates incl. a correctly named copy of dungeon/moon/libary.nbt); MIT notice: Copyright (c) Terrarium Earth,
-permission granted under the MIT License, provided "as is", without warranty of any kind.
+permission granted under the MIT License, provided "as is", without warranty of any kind. builtin/no_ad_astra, read only when
+Ad Astra is not installed, is written from the same data files (biomes, features, loot tables, recipes, tags), with this mod's
+blocks in place of Ad Astra's. The code, block models, textures and names that go with it are our own; none of Ad Astra's are in this jar.
+
+FastNoiseLite (https://github.com/Auburn/FastNoiseLite, MIT License): the crater fields of a game without Ad Astra
+(bons/spaceprogram/standin/Craters) compute the same noise. Copyright (c) 2020 Jordan Peck (jordan.me2@gmail.com), Copyright (c)
+2020 Contributors, under the MIT text at the end of this file.
 
 Cosmic Horizons and Ad Astra: More Structures are All Rights Reserved. This jar contains none of their code, models,
 textures, sounds or structure templates. To change their worlds it replaces some of their data files with its own

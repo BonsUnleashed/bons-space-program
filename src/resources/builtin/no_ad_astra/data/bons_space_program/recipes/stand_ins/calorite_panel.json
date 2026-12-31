@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "forge:plates/nickel"
+    },
+    "I": {
+      "tag": "forge:ingots/nickel"
+    }
+  },
+  "pattern": [
+    "#I#",
+    "III",
+    "#I#"
+  ],
+  "result": {
+    "count": 64,
+    "item": "bons_space_program:calorite_panel"
+  },
+  "show_notification": true
+}

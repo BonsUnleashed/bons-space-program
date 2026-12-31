@@ -49,14 +49,16 @@ public final class BonsSpaceCompat {
         MinecraftForge.EVENT_BUS.addListener(SpawnRules::placementCheck);
         if (ModList.get().isLoaded("ad_astra")) {
             AdAstraHooks.register(mod);
-            if (ModList.get().isLoaded("mekanism")) {
-                try {
-                    MekanismOxygen.register();
-                } catch (LinkageError | RuntimeException e) {
-                    // 2.1.0 (COMPAT-03): a changed Mekanism API switches the gas input off instead of stopping the game
-                    org.apache.logging.log4j.LogManager.getLogger("Bons Space Program").warn(
-                            "Bons Space Program [compat]: Mekanism's gas API not usable ({}); no Mekanism oxygen gas into Ad Astra", e.toString());
-                }
+        } else {
+            OwnHooks.register();   // 2.21.0: Ad Astra is optional
+        }
+        if (ModList.get().isLoaded("mekanism")) {
+            try {
+                MekanismOxygen.register();
+            } catch (LinkageError | RuntimeException e) {
+                // 2.1.0 (COMPAT-03): a changed Mekanism API switches the gas input off instead of stopping the game
+                org.apache.logging.log4j.LogManager.getLogger("Bons Space Program").warn(
+                        "Bons Space Program [compat]: Mekanism's gas API not usable ({}); no Mekanism oxygen gas into the oxygen machines", e.toString());
             }
         }
         MinecraftForge.EVENT_BUS.addListener(BonsSpaceCompat::serverTick);

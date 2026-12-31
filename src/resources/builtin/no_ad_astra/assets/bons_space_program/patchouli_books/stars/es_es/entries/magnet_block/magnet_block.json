@@ -1,0 +1,32 @@
+{
+  "name": "Bloque imán",
+  "icon": "bons_space_program:magnet_block",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Un imán de acoplamiento: su polo norte es la cara hacia la que apunta, su polo sur la trasera. Dos imanes a 6 bloques o menos, en dos naves o en una nave y el suelo, se empujan o se atraen: los polos iguales se repelen y los opuestos se atraen."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La redstone fija su fuerza: 15 es máxima, 8 es apagado, y sin señal es fuerza máxima invertida. Usa un par para atraer una nave pequeña a un muelle y sujetarla."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/magnet_block",
+      "text": "Con piezas de Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/magnet_block",
+      "text": "Con piezas de Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:magnet_block",
+      "flag": "mod:create",
+      "text": "Con piezas de Create."
+    }
+  ]
+}

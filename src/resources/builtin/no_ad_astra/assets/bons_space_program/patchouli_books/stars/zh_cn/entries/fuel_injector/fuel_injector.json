@@ -1,0 +1,32 @@
+{
+  "name": "推进器燃料喷射器",
+  "icon": "bons_space_program:fuel_injector",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "用管道向其输入液体燃料（4,000 mB 储罐）。它每刻最多燃烧 20 mB，存入 32,000 FE 的储能，并每刻向接触到的每个方块输出最多 8,192 FE：空气推进器和陀螺仪优先，然后是其他机器。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "每 mB 能量：甲烷 240，原油 205，氢气 80，以及其他模组的燃料。满信号的空气推进器每刻约消耗 0.13 mB 甲烷，陀螺仪约 1.1。$(br2)安装 Clockwork 时，接入它的气体管道还能将热气体（高于 370 K）转为能量。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/fuel_injector",
+      "text": "使用 Cosmic Horizons 零件时。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/fuel_injector",
+      "text": "使用 Mekanism 零件时。",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:fuel_injector",
+      "flag": "mod:create",
+      "text": "使用 Create 零件时（安装了 Clockwork 时用 Clockwork 管道代替泵）。"
+    }
+  ]
+}

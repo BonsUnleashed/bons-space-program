@@ -1,0 +1,34 @@
+{
+  "structures": [
+    {
+      "structure": "bons_space_program:wonder_long_pour",
+      "weight": 3
+    },
+    {
+      "structure": "bons_space_program:wonder_long_pour_b",
+      "weight": 1
+    },
+    {
+      "structure": "bons_space_program:wonder_no_list",
+      "weight": 3
+    },
+    {
+      "structure": "bons_space_program:wonder_no_list_b",
+      "weight": 1
+    },
+    {
+      "structure": "bons_space_program:wonder_station_nine",
+      "weight": 3
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 448,
+    "separation": 192,
+    "salt": 1844907157,
+    "exclusion_zone": {
+      "other_set": "bons_space_program:wonders_space",
+      "chunk_count": 16
+    }
+  }
+}

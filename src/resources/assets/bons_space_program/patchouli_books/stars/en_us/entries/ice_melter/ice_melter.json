@@ -1,0 +1,32 @@
+{
+  "name": "Ice Melter",
+  "icon": "bons_space_program:ice_melter",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A hot probe goes down into the ice and brings up water, up to 10 mB per tick for 60 FE.$(br2)It needs ice, snow or permafrost within 4 blocks below it. It works through a floor, or from under a ship that has landed and stands level."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It looks at the 36 blocks right below: the more of them are ice, the faster it runs. The ice stays where it is.$(br2)The water comes out at the blue port at its back. Set an $(item)Electrolyser$() back to back with it, and a frozen world fills the hydrogen tanks."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/ice_melter",
+      "text": "With Ad Astra parts."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/ice_melter",
+      "text": "With Mekanism parts.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/ice_melter",
+      "text": "With Create parts.",
+      "flag": "mod:create"
+    }
+  ]
+}

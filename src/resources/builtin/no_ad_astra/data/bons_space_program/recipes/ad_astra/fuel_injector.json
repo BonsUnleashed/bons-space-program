@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ILI",
+    "GXG",
+    "IFI"
+  ],
+  "key": {
+    "I": {
+      "tag": "forge:plates/iron"
+    },
+    "L": {
+      "tag": "forge:ingots/copper"
+    },
+    "G": {
+      "item": "minecraft:bucket"
+    },
+    "X": {
+      "item": "minecraft:blast_furnace"
+    },
+    "F": {
+      "item": "minecraft:piston"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:fuel_injector"
+  }
+}

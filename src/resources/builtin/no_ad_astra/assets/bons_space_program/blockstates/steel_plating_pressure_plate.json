@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "bons_space_program:block/stand_ins/steel_plating_pressure_plate"
+    },
+    "powered=true": {
+      "model": "bons_space_program:block/stand_ins/steel_plating_pressure_plate_down"
+    }
+  }
+}

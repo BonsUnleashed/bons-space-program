@@ -1,0 +1,32 @@
+{
+  "name": "机动推进器",
+  "icon": "bons_space_program:maneuvering_thruster",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "一个方块上的四个小喷口。手持它点击船体，它就会背面朝船贴在那里。每个喷口向一侧喷气，以 20 kN 把飞船推向另一侧，每刻消耗 64 FE 和 8 mB 水。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l:helm/helm)操舵席$(/l)用它们转向和侧移，让对接容易得多。请把它们装在远离船身中部的位置：靠近船头和船尾时转向效果最好。$(br2)没有操舵席时，某一侧的红石信号会启动该侧的喷口。能量和水从背面输入。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/maneuvering_thruster",
+      "text": "使用 Cosmic Horizons 零件时。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/maneuvering_thruster",
+      "text": "使用 Mekanism 零件时。",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:maneuvering_thruster",
+      "flag": "mod:create",
+      "text": "使用 Create 零件时。"
+    }
+  ]
+}

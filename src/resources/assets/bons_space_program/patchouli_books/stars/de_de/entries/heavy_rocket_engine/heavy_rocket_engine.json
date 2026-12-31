@@ -1,0 +1,19 @@
+{
+ "name": "Schweres Raketentriebwerk",
+ "icon": "bons_space_program:heavy_rocket_engine",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ein 3×3×3-Triebwerk zwischen dem $(l:powerful_thruster/powerful_thruster)Starken Triebwerk$(/l) und dem $(l:heavy_nuclear_thruster/heavy_nuclear_thruster)Schweren Atomtriebwerk$(/l): 10.000 kN bei vollem Signal, ohne Reaktor. Es verbrennt 200 mB flüssigen Sauerstoff und 400 mB flüssigen Wasserstoff pro Tick. Methan und Fluor gehen auch, jeweils halb so viel."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Platziere es an einem Rumpf: Seine Schubseite sitzt auf dem angeklickten Block, und auf ihr liegen die Anschlüsse.$(br2)$(l)Orange$(), in der Mitte: Wasserstoff oder Methan hinein.$(br)$(l)Grün$(), an den Ecken: Sauerstoff oder Fluor hinein.$(br2)Die anderen Seiten haben keine Anschlüsse. Seine Tanks reichen 40 Sekunden bei voller Leistung."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:heavy_rocket_engine"
+  }
+ ]
+}

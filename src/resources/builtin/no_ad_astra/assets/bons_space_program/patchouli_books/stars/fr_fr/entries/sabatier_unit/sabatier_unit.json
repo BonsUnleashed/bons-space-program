@@ -1,0 +1,36 @@
+{
+  "name": "Unité Sabatier",
+  "icon": "bons_space_program:sabatier_unit",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Du carburant pour rentrer de Mars ou de Vénus : elle produit méthane et oxygène à partir d'eau et du dioxyde de carbone de l'air local.$(br2)Pour chaque mB de méthane, elle prend 2 mB d'eau et 1 200 FE et donne aussi 2 mB d'oxygène, jusqu'à 20 mB de méthane par seconde. Avec moins d'énergie, elle ralentit."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Elle aspire l'air par sa face avant. Ce côté doit être à l'air libre, ni dans une cabine ni contre un bloc.$(br2)Vu de face, l'oxygène sort par la prise verte à gauche, le méthane par la prise orange à droite. L'eau entre par la prise bleue à l'arrière."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Un $(item)Moteur de lancement$() brûle le méthane avec l'oxygène tels quels.$(br2)Quand l'un des deux réservoirs est plein, le surplus de ce gaz est relâché et l'autre continue de se remplir."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/sabatier_unit",
+      "text": "Avec des pièces de Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/sabatier_unit",
+      "text": "Avec des pièces de Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/sabatier_unit",
+      "text": "Avec des pièces de Create.",
+      "flag": "mod:create"
+    }
+  ]
+}

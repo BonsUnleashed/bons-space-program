@@ -1,0 +1,362 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "bons_space_program:block/pressure_door_panel",
+    "seam": "bons_space_program:block/pressure_door_seam",
+    "panel": "bons_space_program:block/pressure_door_panel",
+    "rim": "bons_space_program:block/pressure_door_rim",
+    "lamp": "bons_space_program:block/pressure_door_green"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        2,
+        6
+      ],
+      "to": [
+        8,
+        14,
+        10
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            16,
+            2,
+            10,
+            14
+          ],
+          "texture": "#seam"
+        },
+        "south": {
+          "uv": [
+            10,
+            2,
+            16,
+            14
+          ],
+          "texture": "#seam"
+        }
+      }
+    },
+    {
+      "from": [
+        8,
+        2,
+        6
+      ],
+      "to": [
+        14,
+        14,
+        10
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            10,
+            2,
+            16,
+            14
+          ],
+          "texture": "#seam"
+        },
+        "south": {
+          "uv": [
+            16,
+            2,
+            10,
+            14
+          ],
+          "texture": "#seam"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        5
+      ],
+      "to": [
+        2,
+        16,
+        11
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            2,
+            16
+          ],
+          "texture": "#rim"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            2,
+            16
+          ],
+          "texture": "#rim"
+        },
+        "east": {
+          "uv": [
+            5,
+            0,
+            11,
+            16
+          ],
+          "texture": "#rim"
+        },
+        "west": {
+          "uv": [
+            11,
+            0,
+            16,
+            16
+          ],
+          "texture": "#rim"
+        },
+        "up": {
+          "uv": [
+            11,
+            0,
+            13,
+            6
+          ],
+          "texture": "#rim"
+        },
+        "down": {
+          "uv": [
+            11,
+            0,
+            13,
+            6
+          ],
+          "texture": "#rim"
+        }
+      }
+    },
+    {
+      "from": [
+        14,
+        0,
+        5
+      ],
+      "to": [
+        16,
+        16,
+        11
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            2,
+            16
+          ],
+          "texture": "#rim"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            2,
+            16
+          ],
+          "texture": "#rim"
+        },
+        "east": {
+          "uv": [
+            11,
+            0,
+            16,
+            16
+          ],
+          "texture": "#rim"
+        },
+        "west": {
+          "uv": [
+            5,
+            0,
+            11,
+            16
+          ],
+          "texture": "#rim"
+        },
+        "up": {
+          "uv": [
+            11,
+            0,
+            13,
+            6
+          ],
+          "texture": "#rim"
+        },
+        "down": {
+          "uv": [
+            11,
+            0,
+            13,
+            6
+          ],
+          "texture": "#rim"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        0,
+        5
+      ],
+      "to": [
+        14,
+        2,
+        11
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            2,
+            2,
+            14
+          ],
+          "texture": "#rim",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            0,
+            2,
+            2,
+            14
+          ],
+          "texture": "#rim",
+          "rotation": 90
+        },
+        "up": {
+          "uv": [
+            5,
+            0,
+            11,
+            12
+          ],
+          "texture": "#rim",
+          "rotation": 90
+        },
+        "down": {
+          "uv": [
+            11,
+            0,
+            16,
+            12
+          ],
+          "texture": "#rim",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        14,
+        5
+      ],
+      "to": [
+        14,
+        16,
+        11
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            2,
+            2,
+            14
+          ],
+          "texture": "#rim",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            0,
+            2,
+            2,
+            14
+          ],
+          "texture": "#rim",
+          "rotation": 90
+        },
+        "up": {
+          "uv": [
+            11,
+            0,
+            16,
+            12
+          ],
+          "texture": "#rim",
+          "rotation": 90
+        },
+        "down": {
+          "uv": [
+            5,
+            0,
+            11,
+            12
+          ],
+          "texture": "#rim",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        14.5,
+        4.95
+      ],
+      "to": [
+        12,
+        15.5,
+        11.05
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            7,
+            12,
+            9
+          ],
+          "texture": "#lamp",
+          "forge_data": {
+            "block_light": 15,
+            "sky_light": 15
+          }
+        },
+        "south": {
+          "uv": [
+            4,
+            7,
+            12,
+            9
+          ],
+          "texture": "#lamp",
+          "forge_data": {
+            "block_light": 15,
+            "sky_light": 15
+          }
+        }
+      }
+    }
+  ]
+}

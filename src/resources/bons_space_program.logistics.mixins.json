@@ -19,10 +19,15 @@
     "EntitySectionsInvoker",
     "DataFileInvoker",
     "SurfaceBiomesMixin",
-    "WonderGroundMixin"
+    "WonderGroundMixin",
+    "CrewLandingMixin",
+    "CrewDockingMixin",
+    "CrewMenuListMixin",
+    "CrewMenuTierMixin"
   ],
   "client": [
-    "client.PlanetsScreenStationButtonMixin"
+    "client.PlanetsScreenStationButtonMixin",
+    "client.PlanetsScreenCrewMixin"
   ],
   "injectors": {
     "defaultRequire": 0

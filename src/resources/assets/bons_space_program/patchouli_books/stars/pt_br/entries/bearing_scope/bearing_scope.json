@@ -1,0 +1,36 @@
+{
+ "name": "Visor de marcação",
+ "icon": "bons_space_program:bearing_scope",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ele mostra o que a $(item)Antena de marcação$() da nave ouve: de cada sinal, a direção de onde vem, e nunca o que é nem a distância. Um feixe largo é uma direção aproximada.$(br)$(li)Eco: algo à deriva no espaço profundo$(li)Plat.: um sinalizador de pouso ou uma plataforma de carga$(li)Nave: outra nave, inclusive uma perdida"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Aperte $(item)Marcar$() para traçar uma linha no painel. Voe adiante, de preferência para o lado, e marque o mesmo sinal de novo. As linhas se cruzam onde ele está.$(br2)As linhas também aparecem na $(item)Mesa do mapa estelar$() e na $(item)Console da ponte$(), e o piloto no $(item)Timão$() vê cada cruzamento com a distância."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Ele ouve até uns 4.000 blocos. O que está longe soa fraco e tem direção imprecisa, então chegue mais perto e escute de novo.$(br2)Do espaço, todo sinal de um planeta parece vir do próprio planeta. Pouse lá e faça uma marcação no chão para achar."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/bearing_scope",
+   "text": "Com peças do Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/bearing_scope",
+   "text": "Com peças do Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/bearing_scope",
+   "text": "Com peças do Create.",
+   "flag": "mod:create"
+  }
+ ]
+}

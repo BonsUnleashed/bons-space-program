@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button_inventory",
+  "textures": {
+    "texture": "bons_space_program:block/stand_ins/steel_plating"
+  }
+}

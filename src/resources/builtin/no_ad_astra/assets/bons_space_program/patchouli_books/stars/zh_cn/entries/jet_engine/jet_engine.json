@@ -1,0 +1,28 @@
+{
+  "name": "喷气引擎",
+  "icon": "bons_space_program:jet_engine",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "满信号时 150 kN，消耗极少：每刻 3 mB 柴油，不需要氧气，因为它直接取自空气。它能在地球、暗地球和下界工作，在太空和其他行星上则无法点火。燃料与$(l:launch_engine/launch_engine)发射引擎$(/l)相同。$(br2)适合一直在天空中飞行的飞船，也可在上升途中节省氧气。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/jet_engine",
+      "text": "使用 Cosmic Horizons 零件时。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/jet_engine",
+      "text": "使用 Mekanism 零件时。",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:jet_engine",
+      "flag": "mod:create",
+      "text": "使用 Create 零件时。"
+    }
+  ]
+}

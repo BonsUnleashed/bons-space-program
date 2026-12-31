@@ -21,6 +21,12 @@
   },
   {
    "type": "patchouli:text",
+   "title": "Motores do Clockwork",
+   "flag": "mod:vs_clockwork",
+   "text": "O timão também pilota as hélices e os propulsores a gás do Clockwork. A hélice precisa girar e o gás precisa fluir, como sem timão; o timão então decide com que força cada um empurra. Depois do pouso ele não os deixa empurrar até pararem.$(br2)Clique em um com um $(item)Sintonizador de canal$() e o timão o deixa em paz. Clique de novo e ele volta a pilotá-lo."
+  },
+  {
+   "type": "patchouli:text",
    "title": "Avisos",
    "text": "$(li)Pesada demais: os motores que empurram para cima não conseguem sustentar a nave aqui e mantê-la nivelada. Adicione alguns, distribua-os por igual em volta do centro ou tire peso.$(li)Nada empurra para a esquerda (ou outra direção): nenhum motor livre aponta para esse lado. No espaço, a nave não consegue parar uma deriva desse lado.$(li)Sem combustível ou energia: alguns motores recebem menos do que pedem."
   },

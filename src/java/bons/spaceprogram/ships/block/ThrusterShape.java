@@ -24,15 +24,36 @@ public final class ThrusterShape {
     public record Face(BlockPos offset, Direction side) {
     }
 
+    /**
+     * 2.15.0: what a marked face of the heavy nuclear thruster is for. They are all on the face that sits on the hull (the push
+     * face) and nowhere else ("only keep them on the back", the owner 2026-12-27), so an engine in the middle of a cluster can be
+     * reached, too: live steam comes in at the middle (white), spent steam leaves at the corners (blue), liquid oxygen comes in at
+     * the middles of the edges (green). The same from all four sides, as the engine is; tools/thruster_art.py draws them there.
+     * Tubes at the middle and at a corner do not touch, so they do not grow together.
+     *
+     * <p>2.17.0: the heavy rocket engine has five, on the same face: fuel at the middle (orange), liquid oxygen at the corners
+     * (green); pipes for the two never touch.
+     */
+    public enum Port { STEAM, RETURN, OXYGEN, FUEL }
+
+    private static final List<java.util.Map<Face, Port>> PORTS_3 = new ArrayList<>();
+    private static final List<java.util.Map<Face, Port>> PORTS_ROCKET = new ArrayList<>();
     private static final List<List<BlockPos>> PARTS_3 = new ArrayList<>();
-    private static final List<List<Face>> SURFACE_1 = new ArrayList<>();
-    private static final List<List<Face>> SURFACE_3 = new ArrayList<>();
+    private static final List<List<Face>> OUTLETS_3 = new ArrayList<>();
 
     static {
         for (Direction f : Direction.values()) {
             PARTS_3.add(List.copyOf(build(f)));
-            SURFACE_1.add(List.copyOf(surface(f, List.of())));
-            SURFACE_3.add(List.copyOf(surface(f, PARTS_3.get(f.ordinal()))));
+            java.util.Map<Face, Port> ports = ports(f);
+            PORTS_3.add(java.util.Map.copyOf(ports));
+            java.util.Map<Face, Port> rocket = new java.util.LinkedHashMap<>();
+            ports.forEach((face, port) -> {
+                if (port != Port.OXYGEN) {
+                    rocket.put(face, port == Port.STEAM ? Port.FUEL : Port.OXYGEN);
+                }
+            });
+            PORTS_ROCKET.add(java.util.Map.copyOf(rocket));
+            OUTLETS_3.add(ports.entrySet().stream().filter(e -> e.getValue() == Port.RETURN).map(java.util.Map.Entry::getKey).toList());
         }
     }
 
@@ -71,21 +92,22 @@ public final class ThrusterShape {
         return out;
     }
 
-    /** Every outward face except the exhaust side, for a thruster made of the core and {@code parts}. */
-    private static List<Face> surface(Direction facing, List<BlockPos> parts) {
-        List<BlockPos> all = new ArrayList<>(parts.size() + 1);
-        all.add(BlockPos.f_121853_);
-        all.addAll(parts);
-        Direction exhaust = facing.m_122424_();
-        List<Face> out = new ArrayList<>();
-        for (BlockPos p : all) {
-            for (Direction d : Direction.values()) {
-                if (d != exhaust && !all.contains(p.m_121945_(d))) {
-                    out.add(new Face(p, d));
-                }
+    private static java.util.Map<Face, Port> ports(Direction facing) {
+        java.util.Map<Face, Port> out = new java.util.LinkedHashMap<>();
+        for (int x = -1; x <= 1; x++) {
+            for (int z = -1; z <= 1; z++) {
+                out.put(new Face(turn(facing, x, 1, z), facing), x == 0 && z == 0 ? Port.STEAM : x != 0 && z != 0 ? Port.RETURN : Port.OXYGEN);
             }
         }
         return out;
+    }
+
+    /** What the face {@code side} of the thruster's block at {@code offset} from the core is marked for; null: nothing. */
+    public static Port port(BlockState core, BlockPos offset, Direction side) {
+        if (side == null || !(core.m_60734_() instanceof ThrusterBlock t) || t.kind().size() != 3) {
+            return null;
+        }
+        return (t.kind().nuclear() ? PORTS_3 : PORTS_ROCKET).get(facing(core).ordinal()).get(new Face(offset, side));
     }
 
     private static int size(BlockState state) {
@@ -101,9 +123,9 @@ public final class ThrusterShape {
         return size(core) == 3 ? PARTS_3.get(facing(core).ordinal()) : List.of();
     }
 
-    /** The thruster's outward faces except its exhaust side (where water leaves a nuclear thruster). */
-    public static List<Face> surface(BlockState core) {
-        return size(core) == 3 ? SURFACE_3.get(facing(core).ordinal()) : SURFACE_1.get(facing(core).ordinal());
+    /** The faces a nuclear thruster's water and spent steam leave through: its return ports. */
+    public static List<Face> outlets(BlockState core) {
+        return size(core) == 3 ? OUTLETS_3.get(facing(core).ordinal()) : List.of();
     }
 
     /** Whether {@code pos} is one of the blocks of the thruster whose core block {@code state} sits at {@code core}. */

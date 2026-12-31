@@ -1,0 +1,31 @@
+{
+  "name": "Europas Ozean",
+  "icon": "bons_space_program:glimmerfin_bucket",
+  "category": "bons_space_program:items",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Unter Europas zerfurchtem Eis liegt ein Ozean mit Eiskielen über dir und gewölbten Lufttaschen. Glimmerflossen ziehen in Schwärmen: Brate sie oder fange eine mit einem Wassereimer. Sie lassen Glimmerschuppen fallen; drei Schuppen, ein Eisenklumpen und eine Glasscheibe ergeben eine Glimmerlaterne."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Reiftreiber sind treibende Quallen mit stechenden Tentakeln. Reifgelee ergibt einen Schleimball.$(br2)Gezeitenschwingen gleiten im offenen Wasser. Ihre Membran repariert Elytren wie Phantomhaut."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Schlotkriecher leben am Meeresboden und an den Schloten. Sie lassen Schlotchitin fallen (neun ergeben einen Block), Schwefelkruste (zwei mit Kohle ergeben Schwarzpulver) und selten die Rüstungsbesatz-Vorlage aus Schlotchitin."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Der Hohllauerer ist ein seltener Hinterhaltjäger des tiefen Wassers. Aus seinen Zähnen wird der Lauererzahn-Dolch, und sein Leuchtorgan mit acht Glas ergibt vier Leuchtlampen."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:glimmer_lantern"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Paarweise Grate säumen offene Rinnen; im Chaosgelände liegen schräge Eisschollen. Seltene Vorhänge aus Eisfontänen steigen über den Rinnen auf. Am Meeresboden folgen Schlote erhöhten Graten: etwa 23 %% einer 16-km-Vermessung um den Ursprung. Die Fahnen heben nichts an."
+    }
+  ]
+}

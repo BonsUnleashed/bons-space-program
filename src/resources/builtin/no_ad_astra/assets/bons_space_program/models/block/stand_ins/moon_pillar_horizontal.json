@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "bons_space_program:block/stand_ins/moon_pillar_top",
+    "side": "bons_space_program:block/stand_ins/moon_pillar"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "陀螺仪",
+  "icon": "bons_space_program:gyro",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "转动它所在的飞船。每一对相对的面控制一个轴向：东对西、上对下、南对北。一侧的红石信号使飞船朝一个方向转，对侧信号则朝另一方向。CC:Tweaked 电脑也能操控它。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "扳手以十分之一为单位设置其强度。仅在飞船上消耗能量，每刻最多 256 FE。没有操舵席时，陀螺仪能转动飞船，但不能使其静止：用反向信号或阻力发生器停止自旋。$(br2)潜行使用扳手可切换为水平模式：无信号时它保持飞船直立（左右仍可自由转动），能耗为三分之一。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/gyro",
+      "text": "使用 Cosmic Horizons 零件时。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/gyro",
+      "text": "使用 Mekanism 零件时。",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:gyro",
+      "flag": "mod:create",
+      "text": "使用 Create 零件时。"
+    }
+  ]
+}

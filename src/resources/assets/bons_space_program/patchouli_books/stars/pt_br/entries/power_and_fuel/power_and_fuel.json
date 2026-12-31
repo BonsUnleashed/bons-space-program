@@ -10,7 +10,12 @@
   },
   {
    "type": "patchouli:text",
-   "text": "O Propulsor de ar precisa de 32 FE por tick e ar. No ar rarefeito e no espaço, ele usa água, até 4 mB por tick.$(br2)O Propulsor potente não precisa de energia: queima oxigênio, 10 mB por tick com sinal máximo, e o dobro de hidrogênio. Encane os dois. Metano e flúor de um coletor de gás também servem, com metade da quantidade.$(br2)Os Propulsores nucleares usam vapor de um reator de fissão e o devolvem como água."
+   "text": "O Propulsor de ar precisa de 32 FE por tick e ar. No ar rarefeito e no espaço, ele usa água, até 4 mB por tick.$(br2)O Propulsor potente não precisa de energia: queima oxigênio, 10 mB por tick com sinal máximo, e o dobro de hidrogênio. Encane os dois. Metano e flúor de um coletor de gás também servem, com metade da quantidade.$(br2)O Propulsor nuclear pesado usa vapor de um reator de fissão e o devolve por um $(l:steam_regulator/steam_regulator)Regulador de vapor$(/l)."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Mais motores",
+   "text": "$(li)$(l:launch_engine/launch_engine)Motor de lançamento$(/l): combustível líquido e oxigênio, sem titânio$(li)$(l:jet_engine/jet_engine)Motor a jato$(/l): combustível líquido, só no ar$(li)$(l:solid_booster/solid_booster)Booster sólido$(/l): Propelente sólido, queima até o fim$(li)$(l:heavy_rocket_engine/heavy_rocket_engine)Motor de foguete pesado$(/l): hidrogênio e oxigênio, 3×3×3$(li)$(l:maneuvering_thruster/maneuvering_thruster)Propulsor de manobra$(/l): energia e água, para girar e acoplar"
   },
   {
    "type": "patchouli:text",

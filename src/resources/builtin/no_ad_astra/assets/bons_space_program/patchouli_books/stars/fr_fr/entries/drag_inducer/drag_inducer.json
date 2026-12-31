@@ -1,0 +1,28 @@
+{
+  "name": "Inducteur de traînée",
+  "icon": "bons_space_program:drag_inducer_block",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Applique une traînée artificielle à votre vaisseau quand il est alimenté par la redstone. Utile pour s'arrêter complètement dans l'espace."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/drag_inducer",
+      "text": "Avec les pièces de Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/drag_inducer",
+      "text": "Avec les pièces de Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:drag_inducer",
+      "flag": "mod:create",
+      "text": "Avec les pièces de Create."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PLP",
+    "GKG",
+    "PTP"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/steel"
+    },
+    "L": {
+      "item": "ad_astra:white_industrial_lamp"
+    },
+    "G": {
+      "tag": "forge:glass"
+    },
+    "K": {
+      "item": "minecraft:kelp"
+    },
+    "T": {
+      "item": "ad_astra:gas_tank"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:algae_tank"
+  }
+}

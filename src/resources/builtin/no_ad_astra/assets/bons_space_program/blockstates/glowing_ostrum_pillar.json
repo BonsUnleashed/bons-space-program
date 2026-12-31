@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "bons_space_program:block/stand_ins/glowing_ostrum_pillar_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "bons_space_program:block/stand_ins/glowing_ostrum_pillar"
+    },
+    "axis=z": {
+      "model": "bons_space_program:block/stand_ins/glowing_ostrum_pillar_horizontal",
+      "x": 90
+    }
+  }
+}

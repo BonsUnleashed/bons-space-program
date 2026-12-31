@@ -11,7 +11,8 @@ import net.minecraftforge.registries.MissingMappingsEvent;
 
 /**
  * 2.6.2 (the owner 2026-10-28, "Only remove the thrusters from Bons space program that only run on electricity"): the
- * thruster (Starlance's first block, 512 FE/t) and C8's large and heavy thrusters are gone. A world saved with them lists
+ * thruster (Starlance's first block, 512 FE/t) and C8's large and heavy thrusters are gone. 2.15.0 (the owner 2026-12-27, "remove
+ * the small nuclear engine as it does not have space for that"): so is the one-block nuclear thruster. A world saved with them lists
  * their ids in its registry snapshot (level.dat; 2.6.1 was installed on both instances 2026-10-28 03:36). Unhandled,
  * Forge 47.4.16 logs "unidentified mappings", loads the blocks as air and drops the items anyway, and every chunk section
  * that holds one logs a "Recoverable errors" line. These exact ids are remapped to air instead (KNOWLEDGE 2026-10-08:
@@ -22,9 +23,10 @@ import net.minecraftforge.registries.MissingMappingsEvent;
  */
 public final class RemovedThrusters {
     static final Set<String> BLOCKS = Set.of("thruster_block", "large_thruster_block", "large_thruster_part",
-            "heavy_thruster_block", "heavy_thruster_part");
+            "heavy_thruster_block", "heavy_thruster_part", "nuclear_thruster_block");
     /** The item ids (the part blocks had none). */
-    static final Set<String> ITEMS = Set.of("thruster_block", "large_thruster_block", "heavy_thruster_block");
+    static final Set<String> ITEMS = Set.of("thruster_block", "large_thruster_block", "heavy_thruster_block",
+            "nuclear_thruster_block");
 
     private RemovedThrusters() {
     }
@@ -48,7 +50,7 @@ public final class RemovedThrusters {
             }
         }
         if (n > 0) {
-            BonsSpaceShips.LOG.info("Bons Space Program [ships]: {} registry entries of the removed thrusters (thruster, large, heavy; 2.6.2) now load as air", n);
+            BonsSpaceShips.LOG.info("Bons Space Program [ships]: {} registry entries of the removed thrusters (thruster, large, heavy, one-block nuclear) now load as air", n);
         }
     }
 }

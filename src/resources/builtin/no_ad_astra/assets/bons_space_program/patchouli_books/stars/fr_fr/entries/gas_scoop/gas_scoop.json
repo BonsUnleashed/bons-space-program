@@ -1,0 +1,35 @@
+{
+  "name": "Collecteur de gaz",
+  "icon": "bons_space_program:gas_scoop",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Posez-le en regardant vers le gaz : l'admission est tournée dans la direction de votre regard. Sur un monde gazeux, il change en liquide le gaz jusqu'à 3 blocs devant lui, à un débit de base de 10 mB par tick pour 32 FE par tick. Le rendement varie selon le gaz. Il fonctionne aussi sur un vaisseau traversant les nuages."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Extrayez le liquide par tuyau de n'importe quel autre côté ; envoyez l'énergie par n'importe quel côté. Un clic droit à main vide ou Jade montre son état et le gaz devant.$(br2)Jupiter : hydrogène, hélium, ammoniac. Saturne : hydrogène, fluor, bore. Uranus : méthane, azote, vapeur glacée (eau). Neptune : méthane, ammoniac, vapeur glacée. J-1407b : argon, fluor, bore."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)L'acier des nuages$()$(br2)Collectez du bore sur Saturne ou J-1407b. Aux réglages standard, il donne 13 mB tous les cinq ticks. Un seau de bore et quatre blocs de fer donnent quatre blocs d'acier sur un établi. Avec Create, 25 mB et un lingot de fer dans un bassin chauffé donnent un lingot d'acier. Vidangez l'ancien fluide avant de changer de gaz."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "À quoi servent les gaz :$(br2)Méthane : carburant de propulseur, ou énergie dans un injecteur de carburant.$(br)Fluor : brûle dans un propulseur puissant à la place de l'oxygène ; avec Mekanism, la calcite en fait de la fluorite.$(br)Ammoniac : plus de poudre d'os, et une pousse rapide dans une $(l:alien_planter/alien_planter)jardinière extraterrestre$(/l)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Azote : un seau et quatre seaux d'eau donnent quatre glaces bleues. Versé, il gèle l'eau, change la lave en pierre et éteint les créatures en feu.$(br)Argon : un seau et quatre redstones donnent huit poudres de pierre lumineuse.$(br2)JEI montre chaque recette."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Avec Create, dans un bassin (JEI montre chaque recette) : l'azote et l'eau donnent de la glace bleue ; l'argon et la redstone donnent de la pierre lumineuse ; l'ammoniac pressé dans la poudre d'os en donne davantage, ou de l'engrais avec Immersive Engineering."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:gas_scoop"
+    }
+  ]
+}

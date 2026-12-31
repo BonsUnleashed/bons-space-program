@@ -1,0 +1,32 @@
+{
+  "name": "Regolithofen",
+  "icon": "bons_space_program:regolith_furnace",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Fast die Hälfte des Staubs auf Mond und Merkur ist Sauerstoff, an Metall gebunden. Dieser Ofen schmilzt den Staub und setzt den Sauerstoff frei.$(br2)Rechtsklicke ihn mit Boden von einer der beiden Welten oder beschicke ihn mit einem Trichter, und gib ihm 60 FE pro Tick. Ein Block dauert 8 Sekunden und ergibt 500 mB Sauerstoff und eine $(item)Metallschlacke$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Der grüne Anschluss an seiner linken Seite, von vorn gesehen, gibt den Sauerstoff an ein Rohr, einen Tank oder ein Triebwerk daneben. Schleiche und rechtsklicke mit leerer Hand, um die Schlacke zu entnehmen, oder setze einen Trichter darunter.$(br2)$(item)Metallschlacke$() lässt sich zu Eisenklumpen schmelzen. Neun Schlacken ergeben ein Rohtitan."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/regolith_furnace",
+      "text": "Mit Teilen aus Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/regolith_furnace",
+      "text": "Mit Teilen aus Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/regolith_furnace",
+      "text": "Mit Teilen aus Create.",
+      "flag": "mod:create"
+    }
+  ]
+}

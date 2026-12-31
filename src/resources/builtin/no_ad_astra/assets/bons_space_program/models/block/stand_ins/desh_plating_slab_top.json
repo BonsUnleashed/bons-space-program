@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "bons_space_program:block/stand_ins/desh_plating",
+    "side": "bons_space_program:block/stand_ins/desh_plating",
+    "top": "bons_space_program:block/stand_ins/desh_plating"
+  }
+}

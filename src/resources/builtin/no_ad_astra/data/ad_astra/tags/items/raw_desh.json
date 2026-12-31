@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "cosmos:raw_titanium",
+    {
+      "id": "#c:raw_desh",
+      "required": false
+    },
+    {
+      "id": "#forge:raw_materials/desh",
+      "required": false
+    }
+  ]
+}

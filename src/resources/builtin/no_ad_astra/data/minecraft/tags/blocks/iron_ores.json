@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "bons_space_program:moon_iron_ore",
+    "bons_space_program:mars_iron_ore",
+    "bons_space_program:mercury_iron_ore",
+    "bons_space_program:glacio_iron_ore"
+  ]
+}

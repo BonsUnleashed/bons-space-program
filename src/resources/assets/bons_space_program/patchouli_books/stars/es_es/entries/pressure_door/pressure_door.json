@@ -1,0 +1,37 @@
+{
+ "name": "Puerta de presión",
+ "icon": "bons_space_program:pressure_door",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Una puerta corredera que retiene el aire. Coloca sus bloques uno al lado de otro y uno encima de otro: se unen en una sola puerta, de hasta 11 bloques de ancho y alto, que se abre por el centro. Mira hacia arriba o abajo al colocarla y será una escotilla."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Haz clic derecho para abrirla. Se cierra sola a los cinco segundos. Agáchate y haz clic derecho para dejarla abierta. Una señal de redstone la abre y la mantiene abierta.$(br2)Con vacío en un solo lado, sus luces están en rojo: se queda cerrada y zumba. Agáchate y haz clic derecho para abrirla igualmente."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Una fuga",
+   "text": "Deja abierta una puerta entre dos salas. Cuando en una se abre un agujero al espacio, la puerta se cierra sola y hace sonar la alarma, y la otra sala conserva su aire.$(br2)Las salas sin una puerta de presión entre ellas pierden aire como siempre."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/pressure_door",
+   "text": "Con piezas de Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/pressure_door",
+   "text": "Con piezas de Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/pressure_door",
+   "text": "Con piezas de Create.",
+   "flag": "mod:create"
+  }
+ ]
+}

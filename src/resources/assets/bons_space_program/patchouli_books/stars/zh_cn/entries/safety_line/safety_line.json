@@ -1,0 +1,19 @@
+{
+ "name": "安全绳",
+ "icon": "bons_space_program:safety_line",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "舱外作业用的绳索。手持它右键点击飞船的方块扣上，然后出舱。它长24格，到头时会轻轻拉住你。$(br2)在空中按住右键可收绳回来。潜行并右键点击解下。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "飞船飞行时它也拉得住，飞船前往其他世界时也会带上你。你可以把它收起来腾出双手干活：只要带在身上，它就一直扣着。别破坏它系着的方块。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:base/safety_line"
+  }
+ ]
+}

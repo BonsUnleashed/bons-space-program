@@ -75,6 +75,9 @@ public class CargoPadBlockEntity extends BlockEntity implements Nameable {
 
     void serverTick() {
         Level level = this.f_58857_;
+        if (level != null && timer % 200 == 0) {
+            bons.spaceprogram.frontier.bearing.Radio.padIsHere(level, this.f_58858_);   // 2.19.0 (DS6)
+        }
         if (level == null || ++timer % 10 != 0 || !SpaceConfig.cargoPadPush() || items.m_7983_()) {
             return;
         }

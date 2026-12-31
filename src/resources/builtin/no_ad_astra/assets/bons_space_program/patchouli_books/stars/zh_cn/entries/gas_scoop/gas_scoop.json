@@ -1,0 +1,35 @@
+{
+  "name": "气体收集器",
+  "icon": "bons_space_program:gas_scoop",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "放置时看向气体：进气口朝向你的视线方向。在气态星球上，它将前方最多 3 格的气体液化，基础速率为每刻 10 mB，每刻消耗 32 FE。产量因气体而异。装在穿行云层的飞船上也能工作。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "从其他任意面用管道抽出液体；向任意面输入能量。空手右键或 Jade 可显示其状态和前方气体。$(br2)木星：氢、氦、氨。土星：氢、氟、硼。天王星：甲烷、氮、冰态蒸气（水）。海王星：甲烷、氨、冰态蒸气。J-1407b：氩、氟、硼。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)云中炼钢$()$(br2)在土星或 J-1407b 收集硼。标准设置下每五刻产出 13 mB。一桶硼加四个铁块可在工作台上制成四个钢块。使用 Create 时，25 mB 硼加一个铁锭在加热的工作盆中制成一个钢锭。更换气体前请先排空旧液体。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "各种气体的用途：$(br2)甲烷：作推进器燃料，或在燃料喷射器中转为能量。$(br)氟：在强力推进器中代替氧气燃烧；使用 Mekanism 时，方解石可将它制成萤石。$(br)氨：制出更多骨粉，并让$(l:alien_planter/alien_planter)外星种植箱$(/l)快速生长。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "氮：一桶氮加四桶水制成四块蓝冰。倒出后会把水冻成冰，把熔岩变成石头，并扑灭着火的生物。$(br)氩：一桶氩加四个红石粉制成八个荧石粉。$(br2)JEI 显示每个配方。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "使用 Create 时，在工作盆中（JEI 显示每个配方）：氮和水制蓝冰；氩和红石制荧石；氨压入骨粉可制出更多骨粉，装有 Immersive Engineering 时还可制成肥料。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:gas_scoop"
+    }
+  ]
+}

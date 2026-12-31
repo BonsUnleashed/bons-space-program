@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_wall_side_tall",
+  "textures": {
+    "wall": "bons_space_program:block/stand_ins/mercury_stone_bricks"
+  }
+}

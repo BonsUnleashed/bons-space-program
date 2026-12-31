@@ -1,0 +1,32 @@
+{
+  "name": "水回收器",
+  "icon": "bons_space_program:water_recycler",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "它从舱室空气中收回呼吸带出的水分。房间里的$(item)氧气分配器$()每用掉1 mB氧气，它就返还1 mB水。每刻需要10 FE。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "把它放在房间内，旁边放一个$(item)藻类培养缸$()，分配器放在培养缸的另一侧：水直接进入培养缸，氧气直接进入分配器。这样除了电力什么也不会损失。$(br2)同一房间的多台回收器分摊水量。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/water_recycler",
+      "text": "使用Cosmic Horizons部件。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/water_recycler",
+      "text": "使用Mekanism部件。",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/water_recycler",
+      "text": "使用Create部件。",
+      "flag": "mod:create"
+    }
+  ]
+}

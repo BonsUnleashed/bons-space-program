@@ -1,0 +1,29 @@
+{
+  "name": "Plateforme cargo",
+  "icon": "bons_space_program:cargo_pad",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Une aire d'atterrissage pour le fret. Un atterrisseur envoyé vers cette plateforme s'y pose et se vide dans ses 27 emplacements ; la plateforme pousse les marchandises dans les inventaires à côté et en dessous. Clic droit pour l'ouvrir comme un coffre."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sous un toit, l'atterrisseur part juste en dessous du toit. Avec moins de 4 blocs libres au-dessus de la plateforme, ou sur un vaisseau, la cargaison va directement dans la plateforme. Un atterrisseur qui tombe dans l'eau coule et décharge au fond, ou sur une plateforme sous l'eau."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pour envoyer du fret ici, faites un clic droit sur la plateforme avec une $(l:flight_card/flight_card)carte de vol$(/l) et placez la carte dans une fusée Ad Astra sans pilote avec les marchandises."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Noms et itinéraires",
+      "text": "Donnez un nom à une plateforme : renommez l'objet à l'enclume avant de le poser, ou regardez la plateforme et tapez $(4)/spaceprogram cargo name Station du forage$(). Les cartes, les avis et la liste des expéditions affichent alors « Europe · Station du forage » au lieu de coordonnées.$(br2)$(4)/spaceprogram cargo$() liste vos expéditions, celles qui ont besoin de vous en premier ; cliquez sur un identifiant pour voir où elle est et que faire."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:cargo_pad"
+    }
+  ],
+  "flag": "mod:ad_astra"
+}

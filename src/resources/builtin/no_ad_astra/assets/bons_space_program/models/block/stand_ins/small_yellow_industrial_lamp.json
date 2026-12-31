@@ -1,0 +1,101 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "bons_space_program:block/stand_ins/yellow_lamp",
+    "lamp": "bons_space_program:block/stand_ins/yellow_lamp"
+  },
+  "elements": [
+    {
+      "from": [
+        5,
+        0,
+        5
+      ],
+      "to": [
+        11,
+        2,
+        11
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            10,
+            0,
+            16,
+            6
+          ],
+          "texture": "#lamp",
+          "forge_data": {
+            "block_light": 15,
+            "sky_light": 15
+          }
+        },
+        "down": {
+          "uv": [
+            10,
+            0,
+            16,
+            6
+          ],
+          "texture": "#lamp",
+          "cullface": "down"
+        },
+        "north": {
+          "uv": [
+            10,
+            12,
+            16,
+            14
+          ],
+          "texture": "#lamp"
+        },
+        "south": {
+          "uv": [
+            10,
+            12,
+            16,
+            14
+          ],
+          "texture": "#lamp"
+        },
+        "east": {
+          "uv": [
+            10,
+            12,
+            16,
+            14
+          ],
+          "texture": "#lamp"
+        },
+        "west": {
+          "uv": [
+            10,
+            12,
+            16,
+            14
+          ],
+          "texture": "#lamp"
+        }
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        0.75
+      ]
+    }
+  }
+}

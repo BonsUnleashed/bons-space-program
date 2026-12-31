@@ -1,0 +1,28 @@
+{
+  "name": "Strahltriebwerk",
+  "icon": "bons_space_program:jet_engine",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "150 kN bei vollem Signal für sehr wenig: 3 mB Diesel pro Tick und kein Sauerstoff, denn den holt es aus der Luft. Es läuft auf der Erde, auf der Dunklen Erde und im Nether. Im Weltraum und auf den anderen Planeten bleibt es kalt. Es verbrennt dieselben Treibstoffe wie das $(l:launch_engine/launch_engine)Starttriebwerk$(/l).$(br2)Gut für Schiffe, die am Himmel bleiben, oder um beim Aufstieg Sauerstoff zu sparen."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/jet_engine",
+      "text": "Mit Cosmic-Horizons-Teilen."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/jet_engine",
+      "text": "Mit Mekanism-Teilen.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:jet_engine",
+      "flag": "mod:create",
+      "text": "Mit Create-Teilen."
+    }
+  ]
+}

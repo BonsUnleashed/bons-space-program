@@ -30,6 +30,9 @@ final class ShipTrack {
     final ArrayDeque<Vector3d> trail = new ArrayDeque<>();
     boolean onShip;
     WorldInfo info;
+    /** 2.19.0 (DS6): the bearings this ship's crew (or this base's) has taken, null = none, and the world they count in. */
+    bons.spaceprogram.frontier.bearing.Plot plot;
+    String space;
     /** Game time with the part of the tick, in ticks. */
     double time;
     private final Vector3d sampled = new Vector3d();
@@ -47,6 +50,8 @@ final class ShipTrack {
             rot.identity();
         }
         info = SpaceWorlds.of(level);
+        space = level.m_46472_().m_135782_().toString();
+        plot = info.hasPlanets() ? bons.spaceprogram.frontier.bearing.Plots.of(level, ship == null ? -1L : ship.getId(), at) : null;
         time = level.m_46467_() + partial;
         if (!level.m_46472_().equals(world)) {
             world = level.m_46472_();

@@ -1,0 +1,19 @@
+{
+  "name": "Heavy Rocket Engine",
+  "icon": "bons_space_program:heavy_rocket_engine",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A 3×3×3 engine between the $(l:powerful_thruster/powerful_thruster)Powerful Thruster$(/l) and the $(l:heavy_nuclear_thruster/heavy_nuclear_thruster)Heavy Nuclear Thruster$(/l): 10,000 kN at full signal, without a reactor. It burns 200 mB of liquid oxygen and 400 mB of liquid hydrogen per tick. Methane and fluorine work too, half as much of each."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Place it against a hull: its push face sits on the block you click, and that face has the ports.$(br2)$(l)Orange$(), in the middle: hydrogen or methane in.$(br)$(l)Green$(), at the corners: oxygen or fluorine in.$(br2)The other sides have no ports. Its tanks last 40 seconds at full power."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:heavy_rocket_engine"
+    }
+  ]
+}

@@ -4,6 +4,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
+import net.minecraftforge.fml.loading.LoadingModList;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.objectweb.asm.tree.AbstractInsnNode;
@@ -52,6 +53,11 @@ public final class Plugin implements IMixinConfigPlugin {
 
     @Override
     public boolean shouldApplyMixin(String targetClassName, String mixinClassName) {
+        // 2.21.0: Ad Astra may be missing, and its machine with it (the havens then get ours, filled from the start)
+        LoadingModList mods = LoadingModList.get();
+        if (targetClassName.startsWith("earth.terrarium.") && (mods == null || mods.getModFileById("ad_astra") == null)) {
+            return false;
+        }
         // only into the Ad Astra versions these hooks were checked against (vanilla targets always)
         return bons.spaceprogram.compat.Upstream.allow("havens", simple(mixinClassName), targetClassName);
     }

@@ -1,0 +1,19 @@
+{
+ "name": "Cordon de sécurité",
+ "icon": "bons_space_program:safety_line",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Un cordon pour travailler dehors. Faites un clic droit avec lui sur un bloc du vaisseau pour vous attacher, puis sortez. Long de 24 blocs, il vous arrête en douceur en bout de course.$(br2)Maintenez le clic droit en l'air et il vous rembobine. Accroupi, faites un clic droit pour le détacher."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Il tient sur un vaisseau en vol, et vous emmène quand le vaisseau change de monde. Vous pouvez le ranger et travailler à deux mains : il reste attaché tant que vous le portez. Ne cassez pas le bloc où il est accroché."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:base/safety_line"
+  }
+ ]
+}

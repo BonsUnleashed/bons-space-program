@@ -3,7 +3,9 @@ package bons.spaceprogram.compat.client;
 import bons.spaceprogram.compat.CompatConfig;
 import bons.spaceprogram.compat.GravityBubbles;
 import bons.spaceprogram.compat.PlanetWeather;
+import bons.spaceprogram.lifesupport.Air;
 import bons.spaceprogram.ships.ModContent;
+import bons.spaceprogram.standin.StandIns;
 import com.mojang.blaze3d.systems.RenderSystem;
 import com.mojang.blaze3d.vertex.BufferBuilder;
 import com.mojang.blaze3d.vertex.BufferUploader;
@@ -20,6 +22,7 @@ import net.minecraft.client.renderer.LevelRenderer;
 import net.minecraft.client.renderer.LightTexture;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.core.Holder;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.tags.TagKey;
 import net.minecraft.core.particles.ParticleOptions;
@@ -65,7 +68,7 @@ import org.apache.logging.log4j.Logger;
  * that pass at its head (Pretty Rain does on this pack's client: renderVanillaWeather = false), which also silences
  * Cosmic Horizons' predicates inside it. Its sounds follow vanilla's rain cadence with weather_data's two sounds, plus
  * vanilla's splashes for rain, from the client tick; in Ad Astra's acid-rain biomes Ad Astra's own tickRain hook makes
- * the splashes and sounds, as on its own Venus.
+ * the splashes and sounds, as on its own Venus (2.21.0: without Ad Astra ours do).
  *
  * <p><b>Cosmic Horizons' own weather</b> (DisableWeatherProcedure, CosmicWeatherRenderMixin): where a world's cosmic data
  * has "weather": false it drew nothing, otherwise vanilla rain/snow with one draw call per column; drawn here by the same
@@ -433,7 +436,7 @@ public final class PlanetWeatherRenderer {
             return;
         }
         Entity camera = mc.f_91063_.m_109153_().m_90592_();
-        if (camera != null && level.m_204166_(camera.m_20183_()).m_203656_(HAS_ACID_RAIN)) {
+        if (Air.AD_ASTRA && camera != null && level.m_204166_(camera.m_20183_()).m_203656_(HAS_ACID_RAIN)) {
             return;
         }
         effectTicks++;
@@ -450,8 +453,8 @@ public final class PlanetWeatherRenderer {
             if (top.m_123342_() <= level.m_141937_() || top.m_123342_() > camPos.m_123342_() + 10 || top.m_123342_() < camPos.m_123342_() - 10) {
                 continue;
             }
-            Biome biome = level.m_204166_(top).m_203334_();
-            if (biome.m_264600_(top) != w.condition()) {
+            Holder<Biome> biome = level.m_204166_(top);
+            if (biome.m_203334_().m_264600_(top) != w.condition()) {
                 continue;
             }
             BlockPos ground = top.m_7495_();
@@ -468,7 +471,7 @@ public final class PlanetWeatherRenderer {
             FluidState fluid = level.m_6425_(ground);
             double h = Math.max(state.m_60812_(level, ground).m_83290_(Direction.Axis.Y, rx, rz), fluid.m_76155_(level, ground));
             ParticleOptions particle = !fluid.m_205070_(FluidTags.f_13132_) && !state.m_60713_(Blocks.f_50450_) && !CampfireBlock.m_51319_(state)
-                    ? ParticleTypes.f_123761_ : ParticleTypes.f_123762_;
+                    ? splash(biome) : ParticleTypes.f_123762_;
             level.m_7106_(particle, ground.m_123341_() + rx, ground.m_123342_() + h, ground.m_123343_() + rz, 0.0, 0.0, 0.0);
         }
         if (soundAt != null && random.m_188503_(3) < rainSoundTime++) {
@@ -480,6 +483,11 @@ public final class PlanetWeatherRenderer {
                 level.m_245747_(soundAt, sound, SoundSource.WEATHER, above ? 0.1F : 0.2F, above ? 0.5F : 1.0F, false);
             }
         }
+    }
+
+    /** 2.21.0: without Ad Astra acid rain splashes into drops of its own colour, not into blue water. */
+    private static ParticleOptions splash(Holder<Biome> biome) {
+        return StandIns.ACID_SPLASH != null && biome.m_203656_(HAS_ACID_RAIN) ? StandIns.ACID_SPLASH.get() : ParticleTypes.f_123761_;
     }
 
     // ------------------------------------------------------------------ client tick: storm effects, dust storms

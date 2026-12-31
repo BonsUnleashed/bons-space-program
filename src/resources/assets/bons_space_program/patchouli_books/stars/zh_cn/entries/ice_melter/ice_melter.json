@@ -1,0 +1,32 @@
+{
+ "name": "融冰机",
+ "icon": "bons_space_program:ice_melter",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "一根热探针深入冰层抽取水，每刻最多10 mB，消耗60 FE。$(br2)下方4格内需要冰、雪或冻土。隔着地板，或在已着陆且保持水平的飞船下方也能工作。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "它检查正下方的36个方块：其中冰越多，运转越快。冰会留在原处。$(br2)水从后面的蓝色接口输出。把一台$(item)电解器$()与它背靠背放置，冰冻星球就能为你灌满氢气储罐。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/ice_melter",
+   "text": "使用Ad Astra部件。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/ice_melter",
+   "text": "使用Mekanism部件。",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/ice_melter",
+   "text": "使用Create部件。",
+   "flag": "mod:create"
+  }
+ ]
+}

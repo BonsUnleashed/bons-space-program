@@ -1,0 +1,44 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "mekanismaaa"
+    }
+  ],
+  "type": "mekanism:ore",
+  "config": {
+    "oreVeinType": {
+      "type": "tin",
+      "index": 1
+    },
+    "targets": [
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "bons_space_program:moon_stone"
+        },
+        "state": {
+          "Name": "mekanismaaa:moon_tin_ore"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "bons_space_program:mars_stone"
+        },
+        "state": {
+          "Name": "mekanismaaa:mars_tin_ore"
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "bons_space_program:glacio_stone"
+        },
+        "state": {
+          "Name": "mekanismaaa:glacio_tin_ore"
+        }
+      }
+    ]
+  }
+}

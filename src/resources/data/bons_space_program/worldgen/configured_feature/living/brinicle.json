@@ -3,8 +3,13 @@
   "config": {
     "direction": "down",
     "allowed_placement": {
-      "type": "minecraft:matching_fluids",
-      "fluids": "minecraft:water"
+      "type": "minecraft:matching_blocks",
+      "blocks": [
+        "minecraft:water",
+        "minecraft:kelp",
+        "minecraft:kelp_plant",
+        "minecraft:seagrass"
+      ]
     },
     "prioritize_tip": true,
     "layers": [

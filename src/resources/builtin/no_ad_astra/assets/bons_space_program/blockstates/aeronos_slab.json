@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "bons_space_program:block/stand_ins/aeronos_slab"
+    },
+    "type=double": {
+      "model": "bons_space_program:block/stand_ins/aeronos_planks"
+    },
+    "type=top": {
+      "model": "bons_space_program:block/stand_ins/aeronos_slab_top"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "氧气分配器",
+  "icon": "bons_space_program:oxygen_distributor",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "它让封闭的房间保持温暖并充满空气，最多 6,000 格。空气从正面送出；正面被挡住时从顶部送出。$(br2)它在飞船上同样有效，飞船前往其他世界时会带上舱内的空气。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "它消耗液氧和少量电力，房间越大消耗越多。液氧可从任意一侧用管道输入，例如来自$(l:electrolyser/electrolyser)电解机$(/l)。$(br2)没有管道时，把氧气桶放进它旁边或上面的箱子或木桶里。空桶会进入它下方的容器。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "它还能给宇航服充氧：空手右键点击可为身上的宇航服充氧，也可以把胸甲拿在手里。本模组中所有存有氧气的机器都能这样做。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:no_ad_astra/oxygen_distributor"
+    }
+  ]
+}

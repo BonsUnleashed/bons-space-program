@@ -1,0 +1,28 @@
+{
+  "name": "Widerstandsinduktor",
+  "icon": "bons_space_program:drag_inducer_block",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Übt künstlichen Widerstand auf dein Schiff aus, wenn er mit Redstone versorgt wird. Nützlich, um im Weltraum vollständig zum Stillstand zu kommen."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/drag_inducer",
+      "text": "Mit Cosmic-Horizons-Teilen."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/drag_inducer",
+      "text": "Mit Mekanism-Teilen.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:drag_inducer",
+      "flag": "mod:create",
+      "text": "Mit Create-Teilen."
+    }
+  ]
+}

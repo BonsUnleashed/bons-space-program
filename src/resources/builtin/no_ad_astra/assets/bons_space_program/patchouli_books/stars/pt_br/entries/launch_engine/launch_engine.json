@@ -1,0 +1,32 @@
+{
+  "name": "Motor de lançamento",
+  "icon": "bons_space_program:launch_engine",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "O motor dos primeiros lançamentos: 300 kN com sinal máximo, no ar e no espaço. Queima combustível líquido e oxigênio líquido dos próprios tanques e não precisa de energia. Não leva titânio, então você pode construí-lo antes de ter ido à Lua."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Com sinal máximo ele gasta 12 mB de oxigênio e 8 mB de diesel por tick. Também queima querosene, biodiesel, gasolina e GLP. Combustíveis mais ricos duram mais. Metano e etanol também servem, mas deles ele gasta 14 e 20 mB. Encane o combustível e o oxigênio por qualquer lado."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/launch_engine",
+      "text": "Com peças do Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/launch_engine",
+      "text": "Com peças do Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:launch_engine",
+      "flag": "mod:create",
+      "text": "Com peças do Create."
+    }
+  ]
+}

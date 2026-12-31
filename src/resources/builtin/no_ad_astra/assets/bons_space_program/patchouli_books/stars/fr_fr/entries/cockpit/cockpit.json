@@ -1,0 +1,57 @@
+{
+  "name": "Commandes de cockpit",
+  "icon": "bons_space_program:flight_stick",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Construisez votre propre cockpit. Les manches, les manettes et les interrupteurs émettent sur un canal nommé, et chaque propulseur ou gyroscope réglé sur ce canal le suit exactement, sans redstone. Tout cela fonctionne au sein d'un même vaisseau. Rien de tout cela n'est nécessaire pour voler avec le poste de pilotage."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Commandes",
+      "text": "$(li)Manche de vol : clic droit pour le prendre, puis pilotez avec les touches de déplacement. Nouveau clic droit pour le lâcher.$(li)Manette des gaz : cliquez le long de la fente pour la régler.$(li)Interrupteur de cockpit : marche ou arrêt.$(li)Indicateur de cockpit : affiche un canal, ou la vitesse ou la hauteur du vaisseau."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Syntoniseur de canaux",
+      "text": "$(li)Clic droit en l'air : saisissez le nom d'un canal.$(li)Clic droit sur un bloc : le mettre sur ce canal.$(li)Accroupi, clic droit sur un bloc : reprendre son canal.$(br2)Pour un gyroscope, la face sur laquelle vous cliquez choisit l'axe."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Adaptateur de canal",
+      "text": "Transforme un canal en un signal de redstone de 0 à 15, pour les machines qui ignorent les canaux. Servez-vous-en pour les machines de Create et de Clockwork, les portes ou les lampes.$(br2)Le poste de pilotage émet aussi sur des canaux : un adaptateur lui permet donc de diriger les moteurs d'autres mods."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:flight_stick",
+      "recipe2": "bons_space_program:throttle_lever"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:cockpit_switch",
+      "recipe2": "bons_space_program:cockpit_gauge"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:channel_adapter"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/channel_tuner",
+      "text": "Le syntoniseur, avec les pièces de Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/channel_tuner",
+      "text": "Le syntoniseur, avec les pièces de Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:channel_tuner",
+      "flag": "mod:create",
+      "text": "Le syntoniseur, avec les pièces de Create."
+    }
+  ]
+}

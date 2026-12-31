@@ -1,0 +1,32 @@
+{
+  "name": "Propulsor de manobra",
+  "icon": "bons_space_program:maneuvering_thruster",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Quatro jatos pequenos em um bloco. Clique no casco com ele e ele fica ali, com as costas para a nave. Cada jato sopra para um lado e empurra a nave para o outro com 20 kN, por 64 FE e 8 mB de água por tick."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "O $(l:helm/helm)Timão$(/l) os usa para girar e andar de lado, o que facilita muito o acoplamento. Coloque-os longe do meio da nave: perto da proa e da popa é onde a giram melhor.$(br2)Sem timão, um sinal de redstone em um dos lados acende o jato daquele lado. A energia e a água entram por trás."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/maneuvering_thruster",
+      "text": "Com peças do Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/maneuvering_thruster",
+      "text": "Com peças do Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:maneuvering_thruster",
+      "flag": "mod:create",
+      "text": "Com peças do Create."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Магнитный блок",
+  "icon": "bons_space_program:magnet_block",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Стыковочный магнит: его северный полюс — грань, на которую он смотрит, южный — задняя. Два магнита в пределах 6 блоков, на двух кораблях или на корабле и земле, толкают или тянут друг друга: одноимённые полюса отталкиваются, разноимённые притягиваются."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Редстоун задаёт силу: 15 — полная, 8 — выключено, а без сигнала полная сила в обратную сторону. Парой магнитов можно притянуть малый корабль к доку и удерживать его там."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/magnet_block",
+      "text": "С деталями Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/magnet_block",
+      "text": "С деталями Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:magnet_block",
+      "flag": "mod:create",
+      "text": "С деталями Create."
+    }
+  ]
+}

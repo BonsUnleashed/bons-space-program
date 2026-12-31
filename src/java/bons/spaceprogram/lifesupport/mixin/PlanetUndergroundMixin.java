@@ -19,7 +19,8 @@ public abstract class PlanetUndergroundMixin {
     @Inject(method = "getTemperature(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;)S", at = @At("RETURN"),
             cancellable = true, remap = false)
     private static void bsp_life$depthWarmth(ServerLevel level, BlockPos pos, CallbackInfoReturnable<Short> cir) {
-        if (!LifeConfig.atmospheresEnabled() || !Underground.warmLevel(level) || Underground.onShip(level, pos)) {
+        if (!LifeConfig.atmospheresEnabled() || !Underground.warmLevel(level) || Underground.onShip(level, pos)
+                || bons.spaceprogram.wonders.Wonders.air(level, pos)) {                    // 2.16.0: its rooms are warm by themselves (below)
             return;
         }
         LifeConfig.Atmosphere a = LifeConfig.atmosphere(level.m_46472_());

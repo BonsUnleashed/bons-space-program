@@ -1,0 +1,36 @@
+{
+  "name": "测向仪",
+  "icon": "bons_space_program:bearing_scope",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "它显示飞船的$(item)测向天线$()听到的内容：每个信号的来向，但绝不显示是什么、有多远。波束宽表示方向只是大概。$(br)$(li)回波：在深空漂流的东西$(li)着陆场：着陆信标或货运平台$(li)飞船：另一艘飞船，包括失踪的"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "按$(item)测向$()在图板上画一条线。继续飞，最好往侧面飞，再对同一信号测一次。两线交点就是信号所在处。$(br2)这些线也会显示在$(item)星图台$()和$(item)舰桥控制台$()上，$(item)操舵席$()上的驾驶员能看到每个交点及其距离。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "它的接收距离约4,000格。远处的信号听起来微弱，方向也不精确，所以靠近些再听。$(br2)在太空中，行星上的一切信号听起来都来自行星本身。降落后在地面测向就能找到它。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/bearing_scope",
+      "text": "使用Cosmic Horizons部件。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/bearing_scope",
+      "text": "使用Mekanism部件。",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/bearing_scope",
+      "text": "使用Create部件。",
+      "flag": "mod:create"
+    }
+  ]
+}

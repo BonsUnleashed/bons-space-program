@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 2,
+  "ingredient": {
+    "item": "bons_space_program:mars_cobblestone"
+  },
+  "result": "bons_space_program:mars_cobblestone_slab"
+}

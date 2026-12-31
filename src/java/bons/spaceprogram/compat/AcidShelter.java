@@ -36,8 +36,8 @@ public final class AcidShelter {
     private AcidShelter() {
     }
 
-    /** Ad Astra's AcidRainTickEvent (server thread): true = Ad Astra deals the acid damage. */
-    static boolean tick(ServerLevel level, LivingEntity entity) {
+    /** Ad Astra's AcidRainTickEvent (server thread): true = Ad Astra deals the acid damage; 2.21.0: without it OwnAir asks. */
+    public static boolean tick(ServerLevel level, LivingEntity entity) {
         return !CompatConfig.acidRainShipShelter() || !sheltered(level, entity);
     }
 

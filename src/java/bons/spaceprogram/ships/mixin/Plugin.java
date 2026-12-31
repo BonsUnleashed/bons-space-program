@@ -69,14 +69,40 @@ public final class Plugin implements IMixinConfigPlugin {
         hook("CrewDigMixin", List.of(), List.of("dig"), "whoever walks on a fast ship can mine its blocks: the reach is measured aboard");
         hook("CrewMenuMixin", List.of(), List.of("menu"), "an open chest or machine stays open for whoever walks on a fast ship");
         hook("client.CrewAimMixin", List.of(), List.of("aim"), "whoever walks on a ship clicks on what the crosshair showed, also at full speed");
+        // 2.21.0
+        hook("client.DrawnShipAimMixin", List.of(), List.of("drawnShips", "drawnBox"),
+                "the crosshair finds a ship where the picture shows it, also the last blocks of a fast one");
         hook("client.KeyLookupMixin", List.of(), List.of("helmKeys"), "at a helm a key the helm uses reaches no other mod");
         hook("client.KeyHeldMixin", List.of(), List.of("heldKeys"), "at a helm a key the helm uses reaches no other mod when a screen closes");
+        // 2.17.0 (EN8)
+        hook("ClockworkPropellerMixin", List.of("vs_clockwork"), List.of("brass", "blades"),
+                "a helm flies Clockwork's propellers: they push with the share it lets through (helm_flies_clockwork)");
+        hook("ClockworkGasThrusterMixin", List.of("vs_clockwork"), List.of("gas"),
+                "a helm flies Clockwork's gas thrusters: they push with the share it lets through (helm_flies_clockwork)");
+        // 2.19.0 (DS7)
+        hook("TrackworkWheelMixin", List.of("trackwork"), List.of("drive"), "a helm drives and steers Trackwork's wheels");
+        hook("TrackworkTrackMixin", List.of("trackwork"), List.of("drive"), "a helm drives Trackwork's tracks");
+        hook("TrackworkWheelSpringsMixin", List.of("trackwork"), List.of("springs"),
+                "the springs of Trackwork's wheels are as soft as the world's gravity asks, on ships with a helm (soft_springs)");
+        hook("TrackworkTrackSpringsMixin", List.of("trackwork"), List.of("springs"),
+                "the springs of Trackwork's tracks are as soft as the world's gravity asks, on ships with a helm (soft_springs)");
+        hook("TrackworkFloorMixin", List.of("trackwork"), List.of("floor", "nearest"),
+                "Trackwork's wheels and tracks know how fast the deck moves they stand on: on a flying ship they are not dragged along (helm_drives_wheels)");
+        hook("TrackworkOwnDeckMixin", List.of("trackwork"), List.of("ownDeck"),
+                "Trackwork's wheels and tracks do not push the ship in whose hold they are docked (helm_drives_wheels)");
+        hook("client.TrackworkWheelLookMixin", List.of("trackwork"), List.of("rolls"), "Trackwork's wheels are seen rolling as fast as the ship drives");
+        hook("client.TrackworkTrackLookMixin", List.of("trackwork"), List.of("rolls"), "Trackwork's tracks run as fast as the ship drives");
+        hook("client.TrackworkAngleMixin", List.of("trackwork"), List.of("angle"), "Trackwork's track wheels keep their place when the speed changes");
+        hook("client.TrackworkScrollMixin", List.of("trackwork"), List.of("scroll"), "Trackwork's belts keep their place when the speed changes");
         // 2.14.0 (bug sweep T19)
         hook("VsPacketThreadMixin", List.of(), List.of("serverThread", "clientThread"),
                 "what Valkyrien Skies' packets do to whoever is aboard a ship happens on the game's own thread, not on the network's");
         // 2.14.0 (bug sweep T28)
         hook("VsDragListMixin", List.of(), List.of("dragList"),
                 "Valkyrien Skies carries along whoever is aboard its ships from a copy of the world's entity list: a chunk that loads meanwhile cannot make it go round for ever");
+        // 2.21.0
+        hook("VsOpenSpaceMixin", List.of("cosmos"), List.of("openSpace"),
+                "in space ships are not held back where nothing is loaded: the ground of the star systems counts as loaded everywhere");
         hook("ArrivalPacketMixin", List.of(), List.of("clientTicking"),
                 "a ship held after a jump waits for each crew member's client to move again in the new world (2.4.0); an arriving player's shield ends then (2.6.4)");
         hook("CosmicLandingMixin", List.of("cosmos"), List.of("menuOpening", "holdLanding", "stepDone", "landingHeight"),

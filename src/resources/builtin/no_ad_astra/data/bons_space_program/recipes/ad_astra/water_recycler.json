@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PVP",
+    "FCF",
+    "PTP"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/steel"
+    },
+    "V": {
+      "item": "bons_space_program:vent"
+    },
+    "F": {
+      "item": "minecraft:piston"
+    },
+    "C": {
+      "item": "cosmos:siliconchip"
+    },
+    "T": {
+      "item": "minecraft:bucket"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:water_recycler"
+  }
+}

@@ -487,7 +487,8 @@ final class ShipTeleporter {
             addRider(e, group, origin, target, turn, shift);
         }
         for (ServerPlayer p : from.m_6907_()) {   // 2.14.0 (T14): the game's index of who is where can miss one (Aboard.around)
-            if (around.m_82390_(p.m_20182_())) {
+            if (around.m_82390_(p.m_20182_())
+                    || bons.spaceprogram.frontier.air.SafetyLines.holds(p, ship.getId())) {   // 2.19.0 (DS5): on its safety line
                 addRider(p, group, origin, target, turn, shift);
             }
         }

@@ -5,6 +5,8 @@ import bons.spaceprogram.SpaceNetwork;
 import bons.spaceprogram.ships.helm.FlightComputer;
 import bons.spaceprogram.ships.helm.HelmNet;
 import bons.spaceprogram.ships.helm.Navigator;
+import bons.spaceprogram.ships.reactor.ReactorReading;
+import bons.spaceprogram.ships.reactor.SteamRegulatorBlockEntity;
 import java.util.List;
 import java.util.Locale;
 import net.minecraft.client.gui.GuiGraphics;
@@ -68,10 +70,18 @@ final class HelmScreen extends Screen {
             send(HelmNet.CANCEL, 0, "", 0L);
             m_7379_();
         });
-        button(x, y, "engines_off", true, b -> {
+        y = button(x, y, "engines_off", true, b -> {
             send(HelmNet.OFF, 0, "", 0L);
             m_7379_();
         });
+        ReactorReading r = board.reactor();
+        if (r != null && !r.has(ReactorReading.UNFORMED) && !r.has(ReactorReading.FUSION)) {   // 2.15.0 (ND2); a fusion reactor has no switch
+            boolean run = r.has(ReactorReading.RUNNING);
+            button(x, y, run ? "reactor_stop" : "reactor_start", true, b -> {
+                send(HelmNet.REACTOR, run ? 0 : 1, "", 0L);
+                age = 14;   // ask for the new board in a moment
+            });
+        }
 
         List<HelmNet.Place> places = board.places();
         first = Math.max(0, Math.min(first, places.size() - rows));
@@ -94,7 +104,8 @@ final class HelmScreen extends Screen {
         int sx = left + 300;
         int sy = top + 118;
         FlightComputer.Mode mode = FlightComputer.Mode.values()[board.mode()];
-        FlightComputer.Mode next = FlightComputer.Mode.values()[(board.mode() + 1) % 3];
+        int after = board.mode() + 1;   // 2.19.0: on wheels only with wheels
+        FlightComputer.Mode next = FlightComputer.Mode.values()[after < (board.wheels() ? 4 : 3) ? after : 0];
         sy = toggle(sx, sy, Component.m_237110_(KEY + "mode", Component.m_237115_("bons_space_program.hud.mode." + mode.name().toLowerCase(Locale.ROOT))),
                 "tip.mode", HelmNet.MODE, next.ordinal());
         sy = toggle(sx, sy, onOff("limits", board.limits()), "tip.limits", HelmNet.LIMITS, board.limits() ? 0 : 1);
@@ -202,6 +213,13 @@ final class HelmScreen extends Screen {
             g.m_280430_(f_96547_, Component.m_237110_(KEY + "taken", board.taken()), x, y, 0xFF9FB4C4);
         } else {
             g.m_280430_(f_96547_, Component.m_237110_(KEY + "mass", Math.round(board.mass() / 1000.0F)), x, y, 0xFF9FB4C4);
+        }
+        ReactorReading r = board.reactor();
+        if (r != null) {   // under the panel, one line across
+            Component line = Component.m_237110_(KEY + "reactor", SteamRegulatorBlockEntity.line(r));
+            int ry = Math.min(f_96544_ - 14, top + 28 + rows * ROW);
+            g.m_280509_(left - 6, ry - 4, left + 412, ry + 11, 0xD0081018);
+            g.m_280430_(f_96547_, line, left, ry, 0xFF7FD4FF);
         }
         super.m_88315_(g, mouseX, mouseY, partial);
     }

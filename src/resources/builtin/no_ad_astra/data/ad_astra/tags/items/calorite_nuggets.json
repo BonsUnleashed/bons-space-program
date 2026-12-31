@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "cosmos:steel_nugget",
+    {
+      "id": "#c:calorite_nuggets",
+      "required": false
+    },
+    {
+      "id": "#forge:nuggets/calorite",
+      "required": false
+    }
+  ]
+}

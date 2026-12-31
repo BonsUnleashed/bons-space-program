@@ -1,0 +1,32 @@
+{
+  "name": "Regolith Furnace",
+  "icon": "bons_space_program:regolith_furnace",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Nearly half of the dust of the Moon and of Mercury is oxygen, bound to metal. This furnace melts the dust and lets the oxygen out.$(br2)Right-click it with ground from either world or feed it with a hopper, and give it 60 FE per tick. One block takes 8 seconds and gives 500 mB of oxygen and one $(item)Metal Slag$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The green port on its left, seen from the front, gives the oxygen to a pipe, a tank or an engine beside it. Sneak and right-click with an empty hand to take the slag out, or put a hopper under it.$(br2)$(item)Metal Slag$() smelts into iron nuggets. Nine slag make one raw titanium."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/regolith_furnace",
+      "text": "With Ad Astra parts."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/regolith_furnace",
+      "text": "With Mekanism parts.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/regolith_furnace",
+      "text": "With Create parts.",
+      "flag": "mod:create"
+    }
+  ]
+}

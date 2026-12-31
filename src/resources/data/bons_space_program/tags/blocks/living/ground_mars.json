@@ -9,8 +9,17 @@
     "minecraft:magma_block",
     "minecraft:blackstone",
     "minecraft:gravel",
-    "ad_astra:mars_sand",
-    "ad_astra:mars_stone",
-    "ad_astra:conglomerate"
+    {
+      "id": "ad_astra:mars_sand",
+      "required": false
+    },
+    {
+      "id": "ad_astra:mars_stone",
+      "required": false
+    },
+    {
+      "id": "ad_astra:conglomerate",
+      "required": false
+    }
   ]
 }

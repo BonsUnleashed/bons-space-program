@@ -1,0 +1,19 @@
+{
+  "name": "Safety Line",
+  "icon": "bons_space_program:safety_line",
+  "category": "bons_space_program:items",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A rope for work outside. Right-click a block of the ship with it to clip on, then go out. It is 24 blocks long and stops you gently at its end.$(br2)Hold right-click in the air and it reels you in. Sneak and right-click to take it off."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It holds on a ship that flies, and it takes you along when the ship goes to another world. You can put it away and work with both hands: it stays clipped on as long as you carry it. Do not break the block it hangs on."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:base/safety_line"
+    }
+  ]
+}

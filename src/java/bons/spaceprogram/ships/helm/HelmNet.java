@@ -2,6 +2,8 @@
 package bons.spaceprogram.ships.helm;
 
 import bons.spaceprogram.SpaceNetwork;
+import bons.spaceprogram.frontier.rover.Wheels;
+import bons.spaceprogram.ships.reactor.ReactorReading;
 import bons.spaceprogram.ships.ship.ShipForces;
 import bons.spaceprogram.ships.space.Planet;
 import java.util.ArrayList;
@@ -94,6 +96,10 @@ public final class HelmNet {
     // ---- orders ---------------------------------------------------------------------------------------------------------------------------
 
     public static final int MODE = 0, HOLD = 1, CRUISE = 2, LIMITS = 3, LEVEL = 4, ORDER = 5, CANCEL = 6, MARK = 7, BOARD = 8, OFF = 9, UNDOCK = 10;
+    /** 2.15.0 (ND2): stop (0) or start (1) the ship's reactors. */
+    public static final int REACTOR = 11;
+    /** 2.19.0 (DS7): the ship's headlights off, or on when all are off. */
+    public static final int LIGHTS = 12;
 
     /** {@code helm}: its place, or null (sent as such) for the helm the player sits at. */
     public record Action(BlockPos helm, int what, int value, String where, long at) {
@@ -134,7 +140,7 @@ public final class HelmNet {
                 flies = helm;
             }
             ServerPlayer there = flies.pilot();
-            if (there != null && there != player && m.what != BOARD) {
+            if (there != null && there != player && m.what != BOARD && m.what != REACTOR && m.what != LIGHTS) {   // anybody at a helm may stop a reactor
                 player.m_5661_(Component.m_237110_("bons_space_program.helm.taken", there.m_5446_()), true);
                 return;
             }
@@ -151,6 +157,20 @@ public final class HelmNet {
                 case CANCEL -> c.navigator.cancel("pilot");
                 case MARK -> c.navigator.mark(Navigator.key(m.where));
                 case OFF -> c.off();
+                case REACTOR -> {
+                    long now = level.m_46467_();
+                    var reactors = ShipForces.of(helm.ship()).reactors;
+                    int done = reactors.order(m.value != 0, now);
+                    player.m_5661_(Component.m_237115_("bons_space_program.helm.reactor."
+                            + (done == 0 ? "refused" : m.value != 0 ? "started" : "stopped")), true);
+                    return;   // the screen asks for its new board by itself
+                }
+                case LIGHTS -> {
+                    int lamps = Wheels.lights(helm.ship().getId());
+                    player.m_5661_(lamps == 0 ? Component.m_237115_("bons_space_program.helm.lights_none")
+                            : Component.m_237110_(lamps > 0 ? "bons_space_program.helm.lights_on" : "bons_space_program.helm.lights_off", Math.abs(lamps)), true);
+                    return;
+                }
                 case UNDOCK -> {
                     DockingPortBlockEntity.release(level, helm.ship());
                     show = true;
@@ -193,11 +213,11 @@ public final class HelmNet {
 
     // ---- what the pilot sees ------------------------------------------------------------------------------------------------------------------
 
-    public static final int CRUISING = 1, LIMITED = 2, LEVELLED = 4, ON_GROUND_WORLD = 8, OTHER_PILOT = 16, HAS_TARGET = 32;
+    public static final int CRUISING = 1, LIMITED = 2, LEVELLED = 4, ON_GROUND_WORLD = 8, OTHER_PILOT = 16, HAS_TARGET = 32, HAS_REACTOR = 64;
 
     public record State(byte nose, byte main, byte state, byte mode, byte hold, byte order, byte stage, int notes, byte lacking, byte flags, float speed,
                         float throttle, float vx, float vy, float vz, float clearance, float lift, float fuel, float eta, float tx, float ty, float tz,
-                        float distance, Component target) {
+                        float distance, Component target, ReactorReading reactor) {
         static State of(HelmBlockEntity helm, boolean other) {
             FlightComputer c = helm.computer;
             Navigator n = c.navigator;
@@ -219,11 +239,13 @@ public final class HelmNet {
             }
             int flags = (c.cruise ? CRUISING : 0) | (c.limits ? LIMITED : 0) | (c.level ? LEVELLED : 0) | (c.ground ? ON_GROUND_WORLD : 0)
                     | (other ? OTHER_PILOT : 0) | (t != null ? HAS_TARGET : 0);
+            ReactorReading reactor = helm.reactors();
+            flags |= reactor == null ? 0 : HAS_REACTOR;
             return new State((byte) dir(c.nose), (byte) dir(c.main), (byte) c.state.ordinal(), (byte) c.mode.ordinal(), (byte) c.hold.ordinal(),
                     (byte) n.order().ordinal(), (byte) n.stage().ordinal(), c.notes, (byte) c.lacking, (byte) flags, (float) c.setSpeed,
                     (float) c.throttle, (float) c.law.vel.x, (float) c.law.vel.y, (float) c.law.vel.z, (float) Math.min(c.clearance, 1.0E6),
-                    (float) c.liftRatio(), (float) c.engines.fuel(), (float) n.eta(), t == null ? 0.0F : (float) t.x, t == null ? 0.0F : (float) t.y,
-                    t == null ? 0.0F : (float) t.z, (float) far, name);
+                    (float) c.liftRatio(), (float) (c.mode == FlightComputer.Mode.DRIVE ? c.driver.charge() : c.engines.fuel()), (float) n.eta(), t == null ? 0.0F : (float) t.x, t == null ? 0.0F : (float) t.y,
+                    t == null ? 0.0F : (float) t.z, (float) far, name, reactor);
         }
 
         private static int dir(Vector3d v) {
@@ -244,6 +266,9 @@ public final class HelmNet {
                 buf.writeFloat(m.tz);
             }
             buf.m_130083_(m.target);
+            if ((m.flags & HAS_REACTOR) != 0) {
+                m.reactor.write(buf);
+            }
         }
 
         static State decode(FriendlyByteBuf buf) {
@@ -259,7 +284,7 @@ public final class HelmNet {
             float y = t ? buf.readFloat() : 0.0F;
             float z = t ? buf.readFloat() : 0.0F;
             return new State(b[0], b[1], b[2], b[3], b[4], b[5], b[6], notes, b[7], b[8], f[0], f[1], f[2], f[3], f[4], f[5], f[6], f[7], f[8], x, y, z,
-                    f[9], buf.m_130238_());
+                    f[9], buf.m_130238_(), (b[8] & HAS_REACTOR) != 0 ? ReactorReading.read(buf) : null);
         }
     }
 
@@ -272,11 +297,11 @@ public final class HelmNet {
     /** {@code again}: the open screen asked for fresh numbers; one that was closed meanwhile stays closed. */
     public record Board(BlockPos helm, Component here, boolean ground, boolean sky, boolean port, boolean docked, int mode, boolean limits, boolean level,
                         int order, List<Place> places, float[] powers, int engines, int gyros, int taken, float mass, double fuel,
-                        boolean again) {
+                        boolean again, ReactorReading reactor, boolean wheels) {
         static void encode(Board m, FriendlyByteBuf buf) {
             buf.m_130064_(m.helm);
             buf.m_130083_(m.here);
-            for (boolean b : new boolean[] {m.ground, m.sky, m.port, m.docked, m.limits, m.level}) {
+            for (boolean b : new boolean[] {m.ground, m.sky, m.port, m.docked, m.limits, m.level, m.wheels}) {
                 buf.writeBoolean(b);
             }
             buf.writeByte(m.mode);
@@ -299,12 +324,16 @@ public final class HelmNet {
             buf.writeFloat(m.mass);
             buf.writeDouble(m.fuel);
             buf.writeBoolean(m.again);
+            buf.writeBoolean(m.reactor != null);
+            if (m.reactor != null) {
+                m.reactor.write(buf);
+            }
         }
 
         static Board decode(FriendlyByteBuf buf) {
             BlockPos helm = buf.m_130135_();
             Component here = buf.m_130238_();
-            boolean[] b = new boolean[6];
+            boolean[] b = new boolean[7];
             for (int i = 0; i < b.length; i++) {
                 b[i] = buf.readBoolean();
             }
@@ -321,7 +350,7 @@ public final class HelmNet {
                 f[i] = buf.readFloat();
             }
             return new Board(helm, here, b[0], b[1], b[2], b[3], mode, b[4], b[5], order, places, f, buf.m_130242_(), buf.m_130242_(), buf.m_130242_(),
-                    buf.readFloat(), buf.readDouble(), buf.readBoolean());
+                    buf.readFloat(), buf.readDouble(), buf.readBoolean(), buf.readBoolean() ? ReactorReading.read(buf) : null, b[6]);
         }
     }
 

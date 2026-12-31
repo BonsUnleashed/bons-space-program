@@ -43,6 +43,7 @@
       "id": "#bons_space_program:planet/j_1900",
       "required": false
     },
+    "#bons_space_program:planet/moon_caves",
     "#bons_space_program:planet/dark_earth"
   ]
 }

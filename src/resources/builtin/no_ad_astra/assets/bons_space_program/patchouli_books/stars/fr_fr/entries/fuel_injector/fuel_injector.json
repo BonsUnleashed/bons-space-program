@@ -1,0 +1,32 @@
+{
+  "name": "Injecteur de carburant de propulseur",
+  "icon": "bons_space_program:fuel_injector",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Amenez-y du carburant liquide par tuyau (réservoir de 4 000 mB). Il brûle jusqu'à 20 mB par tick dans une réserve de 32 000 FE et pousse jusqu'à 8 192 FE par tick dans tous les blocs qu'il touche : d'abord les propulseurs à air et les gyroscopes, puis les autres machines."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Énergie par mB : méthane 240, pétrole brut 205, hydrogène 80, ainsi que les carburants d'autres mods. Un propulseur à air à plein signal brûle environ 0,13 mB de méthane par tick, un gyroscope environ 1,1.$(br2)Avec Clockwork, un conduit à gaz raccordé transforme aussi le gaz chaud (plus de 370 K) en énergie."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/fuel_injector",
+      "text": "Avec les pièces de Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/fuel_injector",
+      "text": "Avec les pièces de Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:fuel_injector",
+      "flag": "mod:create",
+      "text": "Avec les pièces de Create (un conduit Clockwork au lieu de la pompe quand Clockwork est installé)."
+    }
+  ]
+}

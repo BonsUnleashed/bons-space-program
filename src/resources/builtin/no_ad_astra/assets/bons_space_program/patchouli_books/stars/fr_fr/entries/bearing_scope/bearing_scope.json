@@ -1,0 +1,36 @@
+{
+  "name": "Radiogoniomètre",
+  "icon": "bons_space_program:bearing_scope",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Il montre ce qu'entend l'$(item)Antenne de relèvement$() du vaisseau : pour chaque signal, sa direction d'origine, jamais sa nature ni sa distance. Un large faisceau donne une direction approximative.$(br)$(li)Écho : un objet à la dérive dans l'espace lointain$(li)Aire : une balise d'atterrissage ou une plateforme cargo$(li)Vaisseau : un autre vaisseau, même perdu"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Appuyez sur $(item)Relever$() pour tracer une ligne sur la grille. Avancez, de préférence de côté, et relevez de nouveau le même signal. Les lignes se croisent là où il est.$(br2)Les lignes apparaissent aussi sur la $(item)Table de carte stellaire$() et la $(item)Console de passerelle$(), et le pilote au $(item)Poste de pilotage$() voit chaque croisement avec sa distance."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Elle porte à environ 4 000 blocs. Ce qui est loin s'entend faiblement et sa direction est approximative : approchez-vous et écoutez de nouveau.$(br2)Depuis l'espace, tout signal émis sur une planète semble venir de la planète elle-même. Posez-vous et faites un relèvement au sol pour le trouver."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/bearing_scope",
+      "text": "Avec des pièces de Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/bearing_scope",
+      "text": "Avec des pièces de Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/bearing_scope",
+      "text": "Avec des pièces de Create.",
+      "flag": "mod:create"
+    }
+  ]
+}

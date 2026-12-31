@@ -61,13 +61,20 @@ public final class Plugin implements IMixinConfigPlugin {
             Map.entry("CosmicWeatherEffectsMixin", List.of("cosmos")),
             Map.entry("PiglinSuitGoldMixin", List.of()),
             Map.entry("AdAstraLaunchPadTraderMixin", List.of("ad_astra")),
+            Map.entry("AdAstraLaunchPadTurnMixin", List.of("ad_astra")),
             Map.entry("OculusPatchCacheMixin", List.of("oculus")),
             Map.entry("OculusSpaceSizeMixin", List.of("cosmos", "oculus")),
             Map.entry("DhGasHideMixin", List.of("cosmos", "distanthorizons")),
             Map.entry("DhLateLandMixin", List.of("distanthorizons")),
             Map.entry("DustFogMixin", List.of("cosmos")),
             Map.entry("SpaceMusicMixin", List.of("cosmos")),
+            Map.entry("GoneDimensionsMixin", List.of()),
+            Map.entry("OldChunkMixin", List.of()),
+            Map.entry("SavedStateMixin", List.of()),
+            Map.entry("PackOrderMixin", List.of("ad_astra")),
             Map.entry("VioletBoltMixin", List.of("cosmos")));
+    /** 2.21.0: hooks that are only there while this mod is not. */
+    private static final Map<String, String> ONLY_WITHOUT = Map.of("GoneDimensionsMixin", "ad_astra");
     private static final Map<String, List<String>> HANDLERS = Map.ofEntries(
             Map.entry("CosmicDebugLogMixin", List.of("quiet")),
             Map.entry("DepthFarScopeMixin", List.of("far")),
@@ -107,12 +114,17 @@ public final class Plugin implements IMixinConfigPlugin {
             Map.entry("CosmicWeatherEffectsMixin", List.of("effects")),
             Map.entry("PiglinSuitGoldMixin", List.of("suitIsGold")),
             Map.entry("AdAstraLaunchPadTraderMixin", List.of("player", "padRoll", "padAnchor")),
+            Map.entry("AdAstraLaunchPadTurnMixin", List.of("turned")),
             Map.entry("OculusPatchCacheMixin", List.of("storeKey", "foundKey")),
             Map.entry("OculusSpaceSizeMixin", List.of("spaceSize")),
             Map.entry("DhGasHideMixin", List.of("hide")),
             Map.entry("DhLateLandMixin", List.of("passOn", "lookUp")),
             Map.entry("DustFogMixin", List.of("dustFog")),
             Map.entry("SpaceMusicMixin", List.of("spaceMusic")),
+            Map.entry("GoneDimensionsMixin", List.of("gone")),
+            Map.entry("OldChunkMixin", List.of("old")),
+            Map.entry("SavedStateMixin", List.of("known")),
+            Map.entry("PackOrderMixin", List.of("under")),
             Map.entry("VioletBoltMixin", List.of("violetRed", "violetGreen", "violetBlue")));
     /** Accessor mixins: no call sites to count, so their generated methods (name suffixes) are checked instead. */
     private static final Map<String, List<String>> ACCESSORS = Map.of(
@@ -159,12 +171,17 @@ public final class Plugin implements IMixinConfigPlugin {
             Map.entry("CosmicWeatherEffectsMixin", "Cosmic Horizons' weather-effects scan, which could never play in worlds with weather_data, is skipped there (their sounds play from Bons Space Compat)"),
             Map.entry("PiglinSuitGoldMixin", "armor in #bons_space_program:piglin_neutral_armor (the netherite space suit) counts as gold for piglins and pygros"),
             Map.entry("AdAstraLaunchPadTraderMixin", "Ad Astra's Lunarian wandering trader comes to a launch pad within 48 blocks of the chosen player (no extra 1-in-10 roll there)"),
+            Map.entry("AdAstraLaunchPadTurnMixin", "Ad Astra's launch pads turn with the building they stand in (breaking a turned one left unseen parts of it behind)"),
             Map.entry("OculusPatchCacheMixin", "Oculus' shader patch cache finds the programs it patched before (its entries were stored under a key the patch had just changed, so every world change patched the whole shader pack again)"),
             Map.entry("OculusSpaceSizeMixin", "shader packs can ask how far apart this world's planets stand (uniform float bonsSpaceSize)"),
             Map.entry("DhGasHideMixin", "Distant Horizons leaves dh_lod_hidden_blocks (the gas giants' gas, cloud and core blocks) out of its far terrain instead of drawing them as walls and towers"),
             Map.entry("DhLateLandMixin", "Distant Horizons asks for all the far land around the player (it looked for missing land once per whole circle and left square holes)"),
             Map.entry("DustFogMixin", "a Mars dust storm's fog is put back after Distant Horizons' fog hook (with its vanilla fog off it moved the storm's fog away)"),
             Map.entry("SpaceMusicMixin", "music in space and on the worlds without air (client config space_music)"),
+            Map.entry("GoneDimensionsMixin", "a world made with Ad Astra opens without it (Ad Astra's own worlds are left out of it)"),
+            Map.entry("OldChunkMixin", "doors, pads, flags and machines keep their place in a world that Ad Astra is taken out of or added to"),
+            Map.entry("SavedStateMixin", "blocks aboard contraptions, in templates and in the hands of endermen do not turn to air when Ad Astra is taken out or added"),
+            Map.entry("PackOrderMixin", "Ad Astra's data goes in under this mod's when it comes to a world that was played without it, as in a new world"),
             Map.entry("VioletBoltMixin", "lightning bolts on Venus are drawn violet (venus_violet_lightning); elsewhere in Minecraft's colour"));
 
     @Override
@@ -185,6 +202,10 @@ public final class Plugin implements IMixinConfigPlugin {
                 LOG.info("Bons Space Program [compat]: {} not needed ({} not installed)", mixin, id);
                 return false;
             }
+        }
+        String without = ONLY_WITHOUT.get(mixin);
+        if (without != null && mods != null && mods.getModFileById(without) != null) {
+            return false;
         }
         return bons.spaceprogram.compat.Upstream.allow("compat", mixin, targetClassName);
     }

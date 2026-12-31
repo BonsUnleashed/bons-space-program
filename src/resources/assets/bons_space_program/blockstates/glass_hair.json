@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "tip=false": {
+   "model": "bons_space_program:block/moon_halls/glass_hair_middle"
+  },
+  "tip=true": {
+   "model": "bons_space_program:block/moon_halls/glass_hair_tip"
+  }
+ }
+}

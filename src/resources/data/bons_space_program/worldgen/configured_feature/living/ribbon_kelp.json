@@ -3,8 +3,8 @@
   "config": {
     "direction": "up",
     "allowed_placement": {
-      "type": "minecraft:matching_fluids",
-      "fluids": "minecraft:water"
+      "type": "minecraft:matching_block_tag",
+      "tag": "bons_space_program:living/grows_through"
     },
     "prioritize_tip": true,
     "layers": [

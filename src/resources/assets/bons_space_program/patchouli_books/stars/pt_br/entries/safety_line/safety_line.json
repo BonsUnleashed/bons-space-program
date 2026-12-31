@@ -1,0 +1,19 @@
+{
+ "name": "Cabo de segurança",
+ "icon": "bons_space_program:safety_line",
+ "category": "bons_space_program:items",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Uma corda para trabalhar lá fora. Clique com o botão direito num bloco da nave com ela para se prender, depois saia. Ela tem 24 blocos de comprimento e para você suavemente no fim.$(br2)Segure o botão direito no ar, e ela recolhe você. Agache-se e clique com o botão direito para soltar."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Ele continua preso numa nave em voo e leva você junto quando a nave vai para outro mundo. Você pode guardá-lo e trabalhar com as duas mãos: ele fica preso enquanto você o carregar. Não quebre o bloco em que ele está preso."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:base/safety_line"
+  }
+ ]
+}

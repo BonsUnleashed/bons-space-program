@@ -1,0 +1,15 @@
+{
+ "name": "Phare",
+ "icon": "bons_space_program:headlight",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Posez-le sur la coque, tourné vers l'extérieur. Il projette un cône de lumière jusqu'à 28 blocs devant.$(br2)Au poste de pilotage, L commande tous les phares du vaisseau. Une main vide en commande un, et un signal de redstone l'allume aussi. Sur un vaisseau avec un $(item)Entraînement de rover$(), les phares prennent un peu de son énergie."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:base/headlight"
+  }
+ ]
+}

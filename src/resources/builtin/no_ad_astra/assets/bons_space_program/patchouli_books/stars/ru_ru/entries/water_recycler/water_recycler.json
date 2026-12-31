@@ -1,0 +1,32 @@
+{
+  "name": "Рециркулятор воды",
+  "icon": "bons_space_program:water_recycler",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Он забирает из воздуха кабины влагу дыхания. За каждый мБ кислорода, который тратят $(item)распылители кислорода$() его комнаты, он возвращает один мБ воды. Ему нужно 10 FE за такт."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Поставьте его в комнате, рядом с ним $(item)Бак с водорослями$(), а по другую сторону бака распылитель: вода идёт прямо в бак, кислород прямо в распылитель. Тогда тратится только энергия.$(br2)Несколько рециркуляторов в одной комнате делят воду между собой."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/water_recycler",
+      "text": "С деталями Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/water_recycler",
+      "text": "С деталями Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/water_recycler",
+      "text": "С деталями Create.",
+      "flag": "mod:create"
+    }
+  ]
+}

@@ -6,7 +6,7 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "Las naves y los nódulos de Cosmic Horizons salen de la superficie a y 1000 y llegan al espacio de Sol. Los cohetes de Ad Astra salen a y 600 y abren su menú de planetas."
+   "text": "Las naves y los nódulos de Cosmic Horizons salen de la superficie a y 1000 y llegan al espacio de Sol. Los cohetes de Ad Astra suben hasta y 600: con tripulación, a las estaciones espaciales del mundo que dejan y de un planeta a su luna o de vuelta, pero no a los demás planetas de Cosmic Horizons; sin tripulación, con carga, a cualquier planeta."
   },
   {
    "type": "patchouli:text",

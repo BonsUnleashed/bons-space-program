@@ -19,7 +19,7 @@ public final class OutpostConfig {
         CYCLE = b.comment("Seconds one cutting takes without fertilizer.").defineInRange("seconds_per_cutting", 120, 1, 86400);
         FED_SPEED = b.comment("How many times faster it grows with bone meal or liquid ammonia.").defineInRange("fertilized_speed", 3.0, 1.0, 100.0);
         WATER = b.comment("Water one cutting takes (mB).").defineInRange("water_per_cutting_mb", 250, 0, 4000);
-        OXYGEN = b.comment("Oxygen one cutting gives (mB of Ad Astra's oxygen, pushed into the machines beside the planter); 0 = none.")
+        OXYGEN = b.comment("Oxygen one cutting gives (mB, pushed into the machines beside the planter); 0 = none.")
                 .defineInRange("oxygen_per_cutting_mb", 200, 0, 1000);
         b.pop();
         b.comment("What the scooped gases do in the world.").push("gases");

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "bons_space_program:block/stand_ins/moon_cobblestone",
+    "side": "bons_space_program:block/stand_ins/moon_cobblestone",
+    "top": "bons_space_program:block/stand_ins/moon_cobblestone"
+  }
+}

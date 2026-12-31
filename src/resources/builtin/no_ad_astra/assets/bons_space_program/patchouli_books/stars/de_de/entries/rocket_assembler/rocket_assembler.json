@@ -1,0 +1,32 @@
+{
+  "name": "Raketenassembler",
+  "icon": "bons_space_program:rocket_assembler",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Baue dein Schiff an der grünen Vorderseite des Assemblers und gib ihm dann an einer anderen Seite einen Redstone-Impuls. Alles, was mit dem Block an seiner Vorderseite verbunden ist, wird zu einem Valkyrien-Skies-Schiff, Maschinen samt Inhalt eingeschlossen."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Die seitliche Lampe zeigt das Ergebnis. Grün: fertig. Gelb: noch einmal versuchen (Chunk nicht geladen, nicht genug Energie, anderer Assembler am Werk). Rot: Bauwerk korrigieren (nichts an der Vorderseite, das Schiff berührt den Assembler, zu groß oder ein Block, der nicht zusammengebaut werden darf). Mit Jade kannst du den Grund beim Ansehen lesen."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/rocket_assembler",
+      "text": "Mit Cosmic-Horizons-Teilen."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/rocket_assembler",
+      "text": "Mit Mekanism-Teilen.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:rocket_assembler",
+      "flag": "mod:create",
+      "text": "Mit Create-Teilen."
+    }
+  ]
+}

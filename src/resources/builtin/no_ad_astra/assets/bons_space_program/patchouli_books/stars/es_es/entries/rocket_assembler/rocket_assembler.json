@@ -1,0 +1,32 @@
+{
+  "name": "Ensamblador de cohetes",
+  "icon": "bons_space_program:rocket_assembler",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Construye tu nave sobre la cara verde frontal del ensamblador y dale un pulso de redstone por otro lado. Todo lo conectado al bloque de su frente se convierte en una nave de Valkyrien Skies, incluidas las máquinas y su contenido."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La lámpara lateral muestra el resultado. Verde: hecho. Amarillo: reintenta (chunk sin cargar, energía insuficiente, otro ensamblador trabajando). Rojo: corrige la construcción (nada al frente, la nave toca el ensamblador, demasiado grande o un bloque no ensamblable). Con Jade, míralo para leer el motivo."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/rocket_assembler",
+      "text": "Con piezas de Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/rocket_assembler",
+      "text": "Con piezas de Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:rocket_assembler",
+      "flag": "mod:create",
+      "text": "Con piezas de Create."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Установка Сабатье",
+  "icon": "bons_space_program:sabatier_unit",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Топливо для пути домой с Марса или Венеры: установка делает метан и кислород из воды и углекислого газа тамошнего воздуха.$(br2)На каждый мБ метана она берёт 2 мБ воды и 1200 FE и заодно даёт 2 мБ кислорода, до 20 мБ метана в секунду. При меньшей мощности работает медленнее."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Она вдыхает через переднюю сторону. Эта сторона должна выходить на открытый воздух: не в кабину и не вплотную к блоку.$(br2)Если смотреть спереди, кислород выходит из зелёного порта слева, метан из оранжевого порта справа. Вода подаётся в синий порт сзади."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(item)Стартовый двигатель$() сжигает метан с кислородом прямо в таком виде.$(br2)Когда один из двух баков полон, излишек этого газа выпускается, а другой бак продолжает наполняться."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/sabatier_unit",
+      "text": "С деталями Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/sabatier_unit",
+      "text": "С деталями Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/sabatier_unit",
+      "text": "С деталями Create.",
+      "flag": "mod:create"
+    }
+  ]
+}

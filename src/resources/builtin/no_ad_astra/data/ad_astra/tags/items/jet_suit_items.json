@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "cosmos:nickel_suit_helmet",
+    "cosmos:nickel_suit_chestplate",
+    "cosmos:nickel_suit_leggings",
+    "cosmos:nickel_suit_boots"
+  ]
+}

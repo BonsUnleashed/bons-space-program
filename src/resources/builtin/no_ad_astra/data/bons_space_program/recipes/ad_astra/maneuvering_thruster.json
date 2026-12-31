@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " F ",
+    "IGI",
+    "SRS"
+  ],
+  "key": {
+    "F": {
+      "item": "minecraft:piston"
+    },
+    "I": {
+      "tag": "forge:plates/iron"
+    },
+    "G": {
+      "item": "minecraft:bucket"
+    },
+    "S": {
+      "tag": "forge:plates/steel"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:maneuvering_thruster",
+    "count": 2
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button_pressed",
+  "textures": {
+    "texture": "bons_space_program:block/stand_ins/glacian_planks"
+  }
+}

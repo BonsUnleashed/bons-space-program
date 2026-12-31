@@ -1,0 +1,57 @@
+{
+  "name": "Cockpit Controls",
+  "icon": "bons_space_program:flight_stick",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Build your own cockpit. Sticks, levers and switches send on a named channel, and every thruster or gyro on that channel follows it exactly, without redstone. All of it works within one ship. You do not need any of this to fly with the Helm."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Controls",
+      "text": "$(li)Flight Stick: right-click to take it, then steer with the movement keys. Right-click again to let go.$(li)Throttle Lever: click along the slot to set it.$(li)Cockpit Switch: on or off.$(li)Cockpit Gauge: shows a channel, or the speed or height of the ship."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Channel Tuner",
+      "text": "$(li)Right-click in the air: type the name of a channel.$(li)Right-click a block: put it on that channel.$(li)Sneak and right-click a block: take over the channel it has.$(br2)For a gyro, the side you click picks the axis."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Channel Adapter",
+      "text": "Turns a channel into a redstone signal from 0 to 15, for machines that do not know channels. Use it for Create and Clockwork machines, doors or lamps.$(br2)The helm sends channels too, so an adapter lets it steer engines of other mods."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:flight_stick",
+      "recipe2": "bons_space_program:throttle_lever"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:cockpit_switch",
+      "recipe2": "bons_space_program:cockpit_gauge"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:channel_adapter"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/channel_tuner",
+      "text": "The tuner, with Cosmic Horizons parts."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/channel_tuner",
+      "text": "The tuner, with Mekanism parts.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:channel_tuner",
+      "flag": "mod:create",
+      "text": "The tuner, with Create parts."
+    }
+  ]
+}

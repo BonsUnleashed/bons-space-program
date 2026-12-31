@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PVP",
+    "TNT",
+    "PCP"
+  ],
+  "key": {
+    "P": {
+      "tag": "forge:plates/steel"
+    },
+    "V": {
+      "item": "ad_astra:vent"
+    },
+    "T": {
+      "item": "ad_astra:gas_tank"
+    },
+    "N": {
+      "tag": "forge:plates/nickel"
+    },
+    "C": {
+      "item": "ad_astra:etrionic_capacitor"
+    }
+  },
+  "result": {
+    "item": "bons_space_program:sabatier_unit"
+  }
+}

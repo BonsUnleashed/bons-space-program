@@ -1,0 +1,32 @@
+{
+ "name": "Four à régolithe",
+ "icon": "bons_space_program:regolith_furnace",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Près de la moitié de la poussière de la Lune et de Mercure est de l'oxygène, lié au métal. Ce four fait fondre la poussière et libère l'oxygène.$(br2)Faites un clic droit avec du sol de l'un de ces astres ou alimentez-le avec un entonnoir, et fournissez-lui 60 FE par tick. Un bloc prend 8 secondes et donne 500 mB d'oxygène et une $(item)Scorie métallique$()."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "La prise verte à sa gauche, vue de face, donne l'oxygène à un tuyau, un réservoir ou un moteur voisin. Accroupissez-vous et faites un clic droit la main vide pour retirer la scorie, ou placez un entonnoir en dessous.$(br2)Fondue, la $(item)Scorie métallique$() donne des pépites de fer. Neuf scories font un titane brut."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/regolith_furnace",
+   "text": "Avec des pièces d'Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/regolith_furnace",
+   "text": "Avec des pièces de Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/regolith_furnace",
+   "text": "Avec des pièces de Create.",
+   "flag": "mod:create"
+  }
+ ]
+}

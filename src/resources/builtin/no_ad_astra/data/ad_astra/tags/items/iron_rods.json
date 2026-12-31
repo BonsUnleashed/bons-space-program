@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:iron_ingot",
+    {
+      "id": "#c:iron_rods",
+      "required": false
+    },
+    {
+      "id": "#forge:rods/iron",
+      "required": false
+    }
+  ]
+}

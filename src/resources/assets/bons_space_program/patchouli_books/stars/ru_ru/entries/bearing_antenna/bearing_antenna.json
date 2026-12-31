@@ -1,0 +1,28 @@
+{
+ "name": "Пеленгационная антенна",
+ "icon": "bons_space_program:bearing_antenna",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Вращающаяся антенна, которая ловит сигналы для $(item)пеленгационного экрана$(). Поставьте её на корпус так, чтобы перед ней было четыре свободных блока, или не дальше 48 блоков от экрана на базе.$(br2)Нажмите по ней ПКМ пустой рукой, чтобы проверить, свободна ли она."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/bearing_antenna",
+   "text": "С деталями Ad Astra."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/bearing_antenna",
+   "text": "С деталями Mekanism.",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/bearing_antenna",
+   "text": "С деталями Create.",
+   "flag": "mod:create"
+  }
+ ]
+}

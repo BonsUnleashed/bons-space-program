@@ -1,0 +1,37 @@
+{
+  "name": "Tanque de algas",
+  "icon": "bons_space_program:algae_tank",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Algas sob uma lâmpada transformam água na mesma quantidade de oxigênio. Elas levam três minutos para florescer. Em plena floração, um tanque faz 25 mB por segundo. Um $(item)Distribuidor de oxigênio$() usa 20 numa cabine de até 3.000 blocos."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Recebe água por qualquer lado, de um cano ou balde, e entrega o oxigênio a todo tanque e máquina que encoste nele. A lâmpada precisa de 10 FE por tick.$(br2)Clique com o botão direito num tanque maduro com a mão vazia para tirar $(item)Algas$(). Dá para comê-las, e três fazem farinha de osso."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "O convés-jardim",
+      "text": "Cada plantação, flor, muda ou outra planta numa cabine dá ao $(item)Distribuidor de oxigênio$() meio mB de oxigênio a cada cinco segundos. 200 plantas mantêm uma cabine pequena com ar.$(br2)Adicione um $(item)Reciclador de água$() e o ciclo se fecha: a tripulação respira, o reciclador devolve a água, as algas fazem oxigênio dela outra vez. Naves sem jardim funcionam como antes."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/algae_tank",
+      "text": "Com peças do Cosmic Horizons."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/algae_tank",
+      "text": "Com peças do Mekanism.",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/algae_tank",
+      "text": "Com peças do Create.",
+      "flag": "mod:create"
+    }
+  ]
+}

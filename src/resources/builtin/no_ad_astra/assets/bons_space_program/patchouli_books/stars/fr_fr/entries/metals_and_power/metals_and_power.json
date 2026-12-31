@@ -1,0 +1,36 @@
+{
+  "name": "Métaux et énergie",
+  "icon": "cosmos:steel_battery",
+  "category": "bons_space_program:blocks",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "L'acier sort d'un haut fourneau : mettez-y des lingots de fer. Le quartz y devient des cristaux de silicium.$(br2)Un tailleur de pierre découpe des plaques dans les lingots de fer, d'acier, de titane et de nickel.$(br2)Le minerai de titane se trouve dans la roche de la Lune et de Mars, le minerai de nickel dans celle de Vénus."
+    },
+    {
+      "type": "patchouli:blasting",
+      "recipe": "bons_space_program:no_ad_astra/steel_ingot",
+      "recipe2": "bons_space_program:no_ad_astra/silicon_crystal"
+    },
+    {
+      "type": "patchouli:stonecutting",
+      "recipe": "bons_space_program:no_ad_astra/iron_plate",
+      "recipe2": "bons_space_program:no_ad_astra/steel_plate"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Énergie solaire",
+      "text": "Les panneaux solaires et les batteries de Cosmic Horizons alimentent aussi les machines, les gyroscopes et les propulseurs de ce mod. Placez un panneau ou une batterie juste contre le bloc, ou amenez-y un câble."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:no_ad_astra/steel_battery",
+      "recipe2": "bons_space_program:no_ad_astra/cable"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Un panneau solaire charge la batterie sur laquelle il est posé ou qu'il touche de côté. Les câbles amènent l'énergie à une batterie par ses quatre côtés et ne la reprennent que par le dessus et le dessous.$(br2)Un câble vide une batterie même quand rien n'utilise l'énergie ; elle sert donc mieux juste à côté de la machine."
+    }
+  ]
+}

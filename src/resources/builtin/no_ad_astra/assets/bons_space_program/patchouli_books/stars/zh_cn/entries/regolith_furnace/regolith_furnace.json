@@ -1,0 +1,32 @@
+{
+  "name": "月壤熔炉",
+  "icon": "bons_space_program:regolith_furnace",
+  "category": "bons_space_program:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "月球和水星的尘土里将近一半是与金属结合的氧。这种熔炉把尘土熔化，将氧释放出来。$(br2)手持任一星球的地表方块右键点击它，或用漏斗输入，并以每刻60 FE供能。每个方块耗时8秒，产出500 mB氧气和一个$(item)金属炉渣$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "从正面看，左侧的绿色接口向旁边的管道、储罐或引擎输出氧气。潜行并空手右键点击可取出炉渣，也可以在下方放一个漏斗。$(br2)$(item)金属炉渣$()可烧炼成铁粒。九个炉渣可制成一个粗钛。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:ad_astra/regolith_furnace",
+      "text": "使用Cosmic Horizons部件。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:mekanism/regolith_furnace",
+      "text": "使用Mekanism部件。",
+      "flag": "mod:mekanism"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "bons_space_program:create/regolith_furnace",
+      "text": "使用Create部件。",
+      "flag": "mod:create"
+    }
+  ]
+}

@@ -6,7 +6,7 @@
  "pages": [
   {
    "type": "patchouli:text",
-   "text": "Naves e nódulos do Cosmic Horizons deixam o Mundo Superior em y 1.000 e chegam ao espaço de Sol. Foguetes do Ad Astra saem em y 600 e abrem o menu de planetas."
+   "text": "Naves e nódulos do Cosmic Horizons deixam o Mundo Superior em y 1.000 e chegam ao espaço de Sol. Foguetes do Ad Astra sobem até y 600: com tripulação, para as estações espaciais do mundo que deixaram e de um planeta à sua lua ou de volta, mas não para os outros planetas do Cosmic Horizons; sem tripulação, com carga, para qualquer planeta."
   },
   {
    "type": "patchouli:text",

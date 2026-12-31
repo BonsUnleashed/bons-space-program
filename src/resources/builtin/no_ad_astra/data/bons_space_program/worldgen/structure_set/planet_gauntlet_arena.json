@@ -1,0 +1,20 @@
+{
+  "structures": [
+    {
+      "structure": "bons_space_program:planet_gauntlet_arena",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 120,
+    "separation": 48,
+    "salt": 81336140
+  },
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "bosses_of_mass_destruction"
+    }
+  ]
+}

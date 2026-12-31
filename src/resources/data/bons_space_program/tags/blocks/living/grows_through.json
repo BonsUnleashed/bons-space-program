@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:water",
+    "minecraft:kelp",
+    "minecraft:kelp_plant",
+    "minecraft:seagrass",
+    "minecraft:tall_seagrass",
+    "bons_space_program:ribbon_kelp",
+    "bons_space_program:ribbon_kelp_tip",
+    "bons_space_program:tube_worm",
+    "bons_space_program:tube_plume",
+    "bons_space_program:silt_feather",
+    "bons_space_program:dark_earth_lumen_kelp",
+    "bons_space_program:dark_earth_lumen_kelp_tip"
+  ]
+}

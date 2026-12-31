@@ -1,0 +1,32 @@
+{
+ "name": "电解器",
+ "icon": "bons_space_program:electrolyser",
+ "category": "bons_space_program:blocks",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "它将水分解为二比一的液态氢和液态氧，正好是氢引擎燃烧的比例。$(br2)每刻消耗4 mB水和340 FE，产出4 mB氢气和2 mB氧气。"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "从正面看，氧气从左侧的绿色接口输出，氢气从右侧的橙色接口输出。水从后面的蓝色接口输入。$(br2)两个储罐中有一个装满时，多出的那种气体会被排掉。因此舱室可以只用它来取氧气。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:ad_astra/electrolyser",
+   "text": "使用Ad Astra部件。"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:mekanism/electrolyser",
+   "text": "使用Mekanism部件。",
+   "flag": "mod:mekanism"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "bons_space_program:create/electrolyser",
+   "text": "使用Create部件。",
+   "flag": "mod:create"
+  }
+ ]
+}

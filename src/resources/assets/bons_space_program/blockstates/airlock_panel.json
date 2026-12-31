@@ -1,0 +1,465 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north",
+        "lamp": "none",
+        "powered": "false"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_none"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "lamp": "none",
+        "powered": "true"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_none_down"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "lamp": "air",
+        "powered": "false"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_air"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "lamp": "air",
+        "powered": "true"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_air_down"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "lamp": "moving",
+        "powered": "false"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_moving"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "lamp": "moving",
+        "powered": "true"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_moving_down"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "lamp": "vacuum",
+        "powered": "false"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_vacuum"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "lamp": "vacuum",
+        "powered": "true"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_vacuum_down"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "lamp": "none",
+        "powered": "false"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_none",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "lamp": "none",
+        "powered": "true"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_none_down",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "lamp": "air",
+        "powered": "false"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_air",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "lamp": "air",
+        "powered": "true"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_air_down",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "lamp": "moving",
+        "powered": "false"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_moving",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "lamp": "moving",
+        "powered": "true"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_moving_down",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "lamp": "vacuum",
+        "powered": "false"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_vacuum",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "lamp": "vacuum",
+        "powered": "true"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_vacuum_down",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "lamp": "none",
+        "powered": "false"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_none",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "lamp": "none",
+        "powered": "true"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_none_down",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "lamp": "air",
+        "powered": "false"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_air",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "lamp": "air",
+        "powered": "true"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_air_down",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "lamp": "moving",
+        "powered": "false"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_moving",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "lamp": "moving",
+        "powered": "true"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_moving_down",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "lamp": "vacuum",
+        "powered": "false"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_vacuum",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "lamp": "vacuum",
+        "powered": "true"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_vacuum_down",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "lamp": "none",
+        "powered": "false"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_none",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "lamp": "none",
+        "powered": "true"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_none_down",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "lamp": "air",
+        "powered": "false"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_air",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "lamp": "air",
+        "powered": "true"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_air_down",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "lamp": "moving",
+        "powered": "false"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_moving",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "lamp": "moving",
+        "powered": "true"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_moving_down",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "lamp": "vacuum",
+        "powered": "false"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_vacuum",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "lamp": "vacuum",
+        "powered": "true"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_vacuum_down",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "suits": "none"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_suits_none"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "suits": "ok"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_suits_ok"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "suits": "bare"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_suits_bare"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "suits": "none"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_suits_none",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "suits": "ok"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_suits_ok",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "suits": "bare"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_suits_bare",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "suits": "none"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_suits_none",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "suits": "ok"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_suits_ok",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "suits": "bare"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_suits_bare",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "suits": "none"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_suits_none",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "suits": "ok"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_suits_ok",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "suits": "bare"
+      },
+      "apply": {
+        "model": "bons_space_program:block/airlock_panel_suits_bare",
+        "y": 270
+      }
+    }
+  ]
+}

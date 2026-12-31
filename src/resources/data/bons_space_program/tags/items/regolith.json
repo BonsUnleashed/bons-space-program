@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ad_astra:moon_sand",
+      "required": false
+    },
+    {
+      "id": "cosmos:moon_claydust",
+      "required": false
+    },
+    {
+      "id": "cosmos:siliconedmoonclay",
+      "required": false
+    },
+    {
+      "id": "cosmos:compressed_frozen_moon_claydust",
+      "required": false
+    },
+    {
+      "id": "ad_astra:moon_stone",
+      "required": false
+    },
+    {
+      "id": "ad_astra:moon_cobblestone",
+      "required": false
+    },
+    {
+      "id": "ad_astra:mercury_stone",
+      "required": false
+    },
+    {
+      "id": "ad_astra:mercury_cobblestone",
+      "required": false
+    }
+  ]
+}

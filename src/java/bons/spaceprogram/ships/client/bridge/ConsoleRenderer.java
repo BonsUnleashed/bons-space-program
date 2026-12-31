@@ -1,6 +1,8 @@
 package bons.spaceprogram.ships.client.bridge;
 
 import bons.spaceprogram.ships.client.bridge.StarChart.Body;
+import bons.spaceprogram.ships.reactor.ReactorReading;
+import bons.spaceprogram.ships.reactor.SteamRegulatorBlockEntity;
 import bons.spaceprogram.ships.space.Bridge;
 import bons.spaceprogram.ships.space.WorldInfo;
 import bons.spaceprogram.ships.space.bridge.ConsoleBlockEntity;
@@ -27,7 +29,8 @@ import org.joml.Vector3f;
 /**
  * 2.8.10 (B8): the display of a row of Bridge Consoles, drawn by the leftmost. One console: the globe of the planet below
  * and its readings; two: an artificial horizon as well; three: the route on a map of the system; four and more: the ship's
- * state; six and more: a list of the distances to every planet. The globe is turned like the planet outside, so the side seen on
+ * state; six and more: a list of the distances to every planet. 2.15.0 (ND2): with a Steam Regulator aboard a row of five or
+ * more also has a cell for the reactor; in a row of four it takes turns with the ship's state and stays while it is in trouble. The globe is turned like the planet outside, so the side seen on
  * it is the side seen through the window, and a spark marks the ship beside it.
  */
 public final class ConsoleRenderer implements BlockEntityRenderer<ConsoleBlockEntity> {
@@ -138,9 +141,18 @@ public final class ConsoleRenderer implements BlockEntityRenderer<ConsoleBlockEn
         }
         if (width >= 3) {
             int status = width >= ConsoleBlockEntity.STATUS_FROM ? 1 : 0;
-            route(h, 2F, width - status, text, chart, track, here, target, far);
+            ReactorReading reactor = status == 1 && be.status().m_128441_("reactor") ? ReactorReading.of(be.status().m_128469_("reactor")) : null;
+            int own = reactor != null && width > ConsoleBlockEntity.STATUS_FROM ? 1 : 0;
+            route(h, 2F, width - status - own, text, chart, track, here, target, far);
+            if (own == 1 && text) {
+                reactor(h, width - 2F, width - 1F, reactor, now);
+            }
             if (status == 1 && text) {
-                status(h, width - 1F, width, track, info, nearest, here != null, be.status());
+                if (reactor != null && own == 0 && (reactor.has(ReactorReading.ALARM) || now / 100 % 2 == 1)) {
+                    reactor(h, width - 1F, width, reactor, now);
+                } else {
+                    status(h, width - 1F, width, track, info, nearest, here != null, be.status());
+                }
             }
         }
         h.finish();
@@ -480,6 +492,37 @@ public final class ConsoleRenderer implements BlockEntityRenderer<ConsoleBlockEn
         } else {
             row(h, x0, x1, y, "bsp.console.row.hull", track.onShip ? "-" : SystemMap.say("bsp.console.none"), DIM);
         }
+    }
+
+    /** 2.15.0 (ND2): the reactor: how hot, how much it burns, its water, its waste and for how long the fuel lasts. */
+    private static void reactor(Holo h, float x0, float x1, ReactorReading v, long now) {
+        boolean alarm = v.has(ReactorReading.ALARM);
+        boolean run = v.has(ReactorReading.RUNNING);
+        h.text(SystemMap.say("bsp.console.reactor"), x0 + 0.08F, TITLE, Z, 0.0042F, DIM, 0F);
+        if (v.has(ReactorReading.UNFORMED)) {
+            h.fitted(SystemMap.say("bsp.console.reactor.none"), (x0 + x1) / 2, 0.36F, Z, 0.0060F, x1 - x0 - 0.14F, DIM, 0.5F);
+            return;
+        }
+        if (!alarm || now / 10 % 2 == 0) {
+            h.fitted(SystemMap.say(alarm ? "bsp.console.reactor.alarm" : run ? "bsp.console.reactor.runs" : "bsp.console.reactor.stopped"), x1 - 0.08F, TITLE, Z,
+                    0.0046F, 0.44F, alarm ? RED : run ? GREEN : DIM, 1F);
+        }
+        float y = 0.540F;
+        boolean fusion = v.has(ReactorReading.FUSION);   // 2.17.0 (EN9): millions of kelvin are as they should be there, and it leaves no waste
+        if (!fusion) {
+            y = row(h, x0, x1, y, "bsp.console.row.core", Math.round(v.kelvin()) + " K", v.kelvin() >= ReactorReading.HOT ? RED : v.kelvin() >= 800.0F ? AMBER : WHITE);
+        }
+        y = row(h, x0, x1, y, "bsp.console.row.burn", SteamRegulatorBlockEntity.rate(v.burn()) + " mB/t", run ? WHITE : DIM);
+        if (v.water() >= 0.0F) {
+            y = row(h, x0, x1, y, "bsp.console.row.water", Math.round(v.water() * 100.0F) + " %",
+                    v.water() < ReactorReading.WATER_ALARM ? RED : v.water() < ReactorReading.WATER_CAUTION ? AMBER : WHITE);
+        }
+        if (!fusion) {
+            y = row(h, x0, x1, y, "bsp.console.row.waste", Math.round(v.waste() * 100.0F) + " %",
+                    v.waste() >= ReactorReading.WASTE_ALARM ? RED : v.waste() >= ReactorReading.WASTE_CAUTION ? AMBER : WHITE);
+        }
+        boolean low = run && (v.fuel() <= 0.0F || v.hours() >= 0.0F && v.hours() < ReactorReading.HOURS_CAUTION);
+        row(h, x0, x1, y, "bsp.console.row.fuel", SteamRegulatorBlockEntity.fuel(v).getString(), low ? AMBER : WHITE);
     }
 
     private static float row(Holo h, float x0, float x1, float y, String key, String value, int colour) {

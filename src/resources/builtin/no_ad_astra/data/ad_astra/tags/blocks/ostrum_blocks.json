@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "cosmos:titanium_block",
+    {
+      "id": "#c:ostrum_blocks",
+      "required": false
+    },
+    {
+      "id": "#forge:storage_blocks/ostrum",
+      "required": false
+    }
+  ]
+}
